@@ -9,7 +9,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - **Tầng 3 · Sửa (học với cô):** giáo án / bản trình chiếu của cô **không bao giờ** đưa lên tầng 1–2; cô chấm 53/54, lộ trình riêng, app. Học viên lớp được dùng VIP miễn phí;
   đã mua VIP thì tiền VIP trừ vào học phí. Chấm viết lẻ cho người ngoài: không bán (giữ làm quyền lợi của lớp).
   Tầng 3 có 2 gói (cô chốt 2/11): **Cố vấn đồng hành 699.000đ/tháng** (kiểm tra đầu vào, lộ trình riêng, bài app, chấm chữa 2 bài viết/tuần, gọi 2 lần/tháng, hỏi đáp Zalo; chuyển lên lớp trừ 200.000đ tháng đầu)
-  và **Lớp học với cô** (trang ghi “Theo khóa”, không ghi giá lớp; học phí lớp chính thức 2.000.000đ/tháng chỉ báo qua tin nhắn).
+  và **Lớp học với cô** (trang ghi “Theo khóa”, không ghi giá lớp; học phí lớp chỉ báo qua tin nhắn: lớp 1:1 ôn TOPIK 2.500.000đ/tháng, tuần 3 buổi; có bạn được báo 2.000.000đ/tháng. Học sinh tự ôn tới cấp 4 rồi vào lớp 2 tháng cuối thì tư vấn cố vấn 699k, không giảm giá).
 - Không đưa nội dung chép từ sách (Seoul, Cool/Quick TOPIK, 합격 레시피, 박이정, EBS) lên site này.
 
 ## Cấu trúc
