@@ -8,6 +8,8 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
   Giá: 1 tháng 99.000đ · 3 tháng 199.000đ (khai trương 149.000đ cho 100 bạn đầu) · 6 tháng 299.000đ. Không bán gói ngày/tuần.
 - **Tầng 3 · Sửa (học với cô):** giáo án / bản trình chiếu của cô **không bao giờ** đưa lên tầng 1–2; cô chấm 53/54, lộ trình riêng, app. Học viên lớp được dùng VIP miễn phí;
   đã mua VIP thì tiền VIP trừ vào học phí. Chấm viết lẻ cho người ngoài: không bán (giữ làm quyền lợi của lớp).
+  Tầng 3 có 2 gói (cô chốt 2/11): **Cố vấn đồng hành 699.000đ/tháng** (kiểm tra đầu vào, lộ trình riêng, bài app, chấm chữa 2 bài viết/tuần, gọi 2 lần/tháng, hỏi đáp Zalo; chuyển lên lớp trừ 200.000đ tháng đầu)
+  và **Lớp học với cô** (trang ghi “Theo khóa”, không ghi giá lớp; học phí lớp chính thức 2.000.000đ/tháng chỉ báo qua tin nhắn).
 - Không đưa nội dung chép từ sách (Seoul, Cool/Quick TOPIK, 합격 레시피, 박이정, EBS) lên site này.
 
 ## Cấu trúc
