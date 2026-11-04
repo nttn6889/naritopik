@@ -66,7 +66,7 @@ Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 <li><a href="/viet-topik/cau-51/">Cách viết câu 51</a></li><li><a href="/viet-topik/cau-52/">Cách viết câu 52</a></li>
 <li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li></ul></div>
 <div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="https://hoc.naritopik.com/ve-co/">Về cô Ngân</a></li>
-<li><a href="https://hoc.naritopik.com/hoc-cung-co/">Học cùng cô</a></li><li><a href="https://hoc.naritopik.com/thi-thu/">Phòng thi thử</a></li></ul></div>
+<li><a href="/bang-gia/hoc-theo-tiet/">Học theo tiết 40 phút</a></li><li><a href="https://hoc.naritopik.com/hoc-cung-co/">Học cùng cô</a></li><li><a href="https://hoc.naritopik.com/thi-thu/">Phòng thi thử</a></li></ul></div>
 </div>
 <div class="copy">© {datetime.date.today().year} Nari TOPIK · naritopik.com</div>
 </div></footer>

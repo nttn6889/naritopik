@@ -20,6 +20,9 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
   rồi build: trang `/ngu-phap-topik/cau-1-2|cau-3-4/` + mỗi nhóm một trang.
 - `assets/site.css` giao diện chung (tím `#53468F`, vàng `#D4A843`, font Be Vietnam Pro). Logo trong `assets/`.
 - `ve-co/`, `hoc-cung-co/`, `thi-thu/` = trang chuyển hướng sang hoc.naritopik.com (link quảng cáo cũ) — giữ nguyên.
+- `/bang-gia/hoc-theo-tiet/` (`noi-dung/11-hoc-theo-tiet.html`, cô yêu cầu 4/11): hướng dẫn công khai cho học sinh mới khi tư vấn — học theo **tiết** (1 tiết = 1 set Zoom 40′, buổi 2 tiết,
+  tháng 24 tiết), quy định bù tiết (cô nghỉ / báo trước 24 giờ → bù đủ; không báo → tối đa 2 tiết/tháng; 1:1 và nhóm như nhau), các bước từ tư vấn đến học, ô tính số tiết đến ngày thi.
+  CSS + biến màu bọc trong `.htt` (không đụng `site.css`). Link ở thẻ “Lớp học với cô” + câu hỏi thường gặp của Bảng giá, Tầng 3 trang chủ, chân trang. Ảnh + tin nhắn tư vấn ở kho `nari-lop` `quang-cao/hoc-theo-set/`.
 - Thêm bài: tạo `noi-dung/NN-ten.html`, thêm thẻ vào trang hub (`19-viet-hub`, `29-de-thi-hub`, trang chủ), build, kiểm tra Playwright (khung 390px, không cuộn ngang), commit.
 
 ## Việc tiếp theo
