@@ -201,12 +201,20 @@ function order(q){
 }
 function norm(s){return String(s||"").replace(/[\s.。,!?~]/g,"").normalize("NFC")}
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function save(){if(VIEW)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function isOk(q,v){if(v==null||v==="")return false;if(q.a){var n=norm(v);return q.a.some(function(x){return norm(x)===n})}return v===0}
 function fmt(x){return String(Math.round(x*10)/10).replace(".",",")}
 var NUM = "①②③④⑤⑥";
 /* S = {n: tên, a:{id: chỉ số gốc | chuỗi}, t0: lúc bắt đầu (ms), d: lúc nộp} */
 var S = load(); S.a=S.a||{};
+/* Link kết quả gửi cô: #r=<base64url {n tên, a:[44 đáp án theo thứ tự Q: số = lựa chọn gốc | chuỗi gõ | null], u phút, d lúc nộp}>.
+   Mở link này = xem bài của em đó (không ghi vào máy người xem). Đổi thứ tự / đáp án câu cũ sẽ làm sai link đã gửi. */
+var VIEW = false;
+function b64e(o){return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function b64d(r){var b=String(r).replace(/-/g,"+").replace(/_/g,"/");while(b.length%4)b+="=";return JSON.parse(decodeURIComponent(escape(atob(b))))}
+(function(){var m=location.hash.match(/[#&]r=([A-Za-z0-9_-]+)/);if(!m)return;
+  try{var o=b64d(m[1]),a={};Q.forEach(function(q,i){var v=o.a&&o.a[i];if(v!=null&&v!=="")a[q.id]=v});
+    S={n:o.n||"",a:a,d:o.d||1,t0:(o.d||1)-(o.u||0)*60000};VIEW=true}catch(e){}})();
 var timer=null;
 
 /* ===== Vẽ câu ===== */
@@ -281,7 +289,7 @@ function intro(){
   stopTimer();
   var started=S.t0&&!S.d;
   var h='<p><b>Thời gian: '+MIN+' phút</b> (1 tiết) · <b>44 câu</b> · <b>100 điểm</b>. Từ vựng + ngữ pháp Seoul 3A Bài 3 (thời tiết), Bài 4 (nấu ăn), Bài 5 (mua quần áo).</p>'+structure()+
-  '<div class="note">Không mở sách, không tra từ. Câu chọn: bấm vào đáp án. Câu viết: gõ tiếng Hàn vào ô. Hết giờ trang tự nộp bài.</div>'+
+  '<div class="note">Không mở sách, không tra từ. Câu chọn: bấm vào đáp án. Câu viết: gõ tiếng Hàn vào ô. Hết giờ trang tự nộp bài. Làm xong bấm nút <b>“Gửi kết quả cho cô”</b> — <b>đừng gửi link trang này</b>, link trang không có bài làm của em.</div>'+
   '<div class="name"><label for="nm">Tên em:</label><input id="nm" value="'+esc(S.n||"")+'" placeholder="Tên hoặc biệt danh"></div>'+
   '<div class="row"><button class="btn" id="go">'+(started?'Làm tiếp':'Bắt đầu làm bài')+'</button>'+
   (S.d?'<button class="btn ghost" id="res">Xem kết quả lần trước</button>':'')+
@@ -336,18 +344,24 @@ function result(auto){
    '<p>'+(r.tot>=80?'Đạt — sang phần mới được rồi.':r.tot>=50?'Chưa đạt 80 điểm — ôn lại những mục còn sai bên dưới rồi làm lại.':'Cần ôn lại kỹ Bài 3–5 rồi làm lại.')+'</p>';
   h+='<div class="sum">'+PARTS.map(function(p){var x=r.pt[p.k];return tile(p.t,fmt(x.s)+' / '+fmt(x.m),x.s/x.m,x.c+'/'+x.n+' câu đúng')}).join("")+'</div>';
   h+='<div class="sum">'+[3,4,5].map(function(b){var x=r.b[b];return tile(BN[b],x.c+' / '+x.n+' câu',x.c/x.n,'')}).join("")+'</div>';
-  h+='<div class="row"><button class="btn" id="cp">Chép kết quả gửi cô</button><button class="btn ghost" id="again">Làm lại</button><button class="btn ghost" id="all">Xem cả bài</button></div>';
+  if(VIEW)h='<div class="note">Bài làm của <b>'+esc(S.n||"(không ghi tên)")+'</b> — mở từ link kết quả em gửi. Bấm <b>Xem cả bài</b> để xem từng câu em chọn.</div>'+h;
+  h+=VIEW?'<div class="row"><button class="btn" id="all">Xem cả bài</button><a class="btn ghost" href="./">Trang làm bài</a></div>':
+   '<div class="note">Bấm <b>“Gửi kết quả cho cô”</b> rồi gửi qua Zalo cho cô. Tin nhắn có <b>link kết quả</b> — cô mở link là thấy bài em làm.</div>'+
+   '<div class="row"><button class="btn" id="cp">Gửi kết quả cho cô</button><button class="btn ghost" id="again">Làm lại</button><button class="btn ghost" id="all">Xem cả bài</button></div><textarea id="cpt" class="in" rows="7" hidden readonly style="font-size:14px"></textarea>';
   h+=wrong.length?'<h2>Câu sai / bỏ trống <small>'+wrong.length+' câu — đọc lời giải</small></h2>'+allHTML("rev",function(q){return !isOk(q,S.a[q.id])}):'<p><b>Đúng hết 44 câu!</b></p>';
   $("#app").innerHTML=h;scr();
-  $("#cp").onclick=function(){
+  if(!VIEW)$("#cp").onclick=function(){
+    var link=location.origin+location.pathname+"#r="+b64e({n:S.n||"",a:Q.map(function(q){var v=S.a[q.id];return v==null||v===""?null:v}),u:Math.min(used,MIN),d:S.d});
     var t="Kiểm tra Seoul 3A Bài 3–5"+(S.n?" — "+S.n:"")+"\nĐiểm: "+fmt(r.tot)+"/100 ("+Math.min(used,MIN)+" phút)\n"+
       PARTS.map(function(p){var x=r.pt[p.k];return p.t+": "+fmt(x.s)+"/"+fmt(x.m)}).join(" · ")+"\n"+
       [3,4,5].map(function(b){return "Bài "+b+": "+r.b[b].c+"/"+r.b[b].n}).join(" · ")+"\n"+
-      (wrong.length?"Câu sai: "+wrong.map(function(q){var v=S.a[q.id];return q.n+" ("+q.g+(q.a&&v?": "+v:"")+")"}).join(", "):"Đúng hết");
-    var b=this;function done(){b.textContent="Đã chép ✔ — dán vào Zalo gửi cô"}
-    if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,function(){prompt("Chép đoạn này:",t)});else prompt("Chép đoạn này:",t);
+      (wrong.length?"Câu sai: "+wrong.map(function(q){var v=S.a[q.id];return q.n+" ("+q.g+(q.a&&v?": "+v:"")+")"}).join(", "):"Đúng hết")+"\nXem bài làm: "+link;
+    var b=this,ta=$("#cpt");ta.value=t;ta.hidden=false;
+    function show(){ta.focus();ta.select();b.textContent="Chép đoạn bên dưới rồi dán vào Zalo gửi cô"}
+    function copy(){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){b.textContent="Đã chép ✔ — mở Zalo, dán gửi cô"},show);else show()}
+    if(navigator.share)navigator.share({text:t}).catch(copy);else copy();
   };
-  $("#again").onclick=function(){if(confirm("Xóa bài đã làm và làm lại từ đầu?")){S.a={};delete S.t0;delete S.d;save();intro()}};
+  if(!VIEW)$("#again").onclick=function(){if(confirm("Xóa bài đã làm và làm lại từ đầu?")){S.a={};delete S.t0;delete S.d;save();intro()}};
   $("#all").onclick=function(){$("#app").innerHTML='<div class="row"><button class="btn ghost" id="bk">← Kết quả</button></div>'+allHTML("rev");scr();$("#bk").onclick=function(){result()}};
 }
 function coKey(){
