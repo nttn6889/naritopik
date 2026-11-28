@@ -1,7 +1,7 @@
 /* Hán Hàn: phần dùng chung (ô âm tiết, thẻ gốc có tab) */
-@import url('https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&family=Jua&family=Noto+Serif+TC:wght@600&display=swap');
-:root{--v:#53468F;--vl:#EEEAF8;--g:#C99A2E;--gl:#D4A843;--gy:#FFF4D6;--ink:#1F1B30;--mu:#6B6585;--line:#E4E0EF;--ok:#2E8B57;--bad:#D23B48}
-.ko{font-family:Jua,'Noto Sans KR',sans-serif;font-weight:400}
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@500;700&family=Noto+Serif+TC:wght@600;900&display=swap');
+:root{--pur-d:#3d3370;--soft:#f8f6fc;--v:#53468F;--vl:#EEEAF8;--g:#C99A2E;--gl:#D4A843;--gy:#FFF4D6;--ink:#1d1a2e;--mu:#5f5a78;--line:#e3dff0;--ok:#2E8B57;--bad:#D23B48}
+.ko{font-family:'Noto Sans KR','Apple SD Gothic Neo',sans-serif;font-weight:700}
 .hz,.zz,.hj{font-family:'Noto Serif TC','Noto Serif CJK TC',serif;font-weight:600}
 .chs{display:inline-flex;gap:3px;flex-wrap:nowrap}
 .ch{border:1.5px solid #D6D1E6;background:#fff;border-radius:9px;padding:2px 5px 1px;min-width:38px;display:flex;flex-direction:column;align-items:center;cursor:pointer;font:inherit;color:var(--ink);line-height:1.15}
@@ -10,29 +10,29 @@
 .L1{--k:#53468F}.L2{--k:#0E7C86}.L3{--k:#C0661B}.L4{--k:#2E8B57}.L5{--k:#B83A6B}.L6{--k:#2F6FB5}.L7{--k:#8A5A00}.L8{--k:#7A3FB0}.L9{--k:#A33B2B}.L10{--k:#3F6B2A}
 .ch[class*=" L"]{border-color:var(--k);background:color-mix(in srgb,var(--k) 9%,#fff)}
 .ch[class*=" L"] b,.ch[class*=" L"] i{color:var(--k)}
-.bd{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;color:#fff;font:700 13px Mali;flex:none}
+.bd{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;color:#fff;font:700 13px 'Be Vietnam Pro';flex:none}
 .bd.A{background:var(--ok)}.bd.B{background:var(--g)}.bd.C{background:var(--bad)}
 .bd.a,.bd.b,.bd.c{background:#fff;border:1.5px dashed;font-size:12px}
 .bd.a{color:var(--ok)}.bd.b{color:var(--g)}.bd.c{color:var(--bad)}
 .inl{white-space:nowrap;background:var(--g);color:#fff;border-radius:6px;padding:0 6px;font-size:11.5px;vertical-align:2px}
 .inl.m{background:var(--mu)}
-.hb{border:1px solid var(--gl);background:#fff;border-radius:8px;padding:1px 8px;font:600 14px Mali;cursor:pointer;color:var(--ink)}
+.hb{border:1px solid var(--gl);background:#fff;border-radius:8px;padding:1px 8px;font:600 14px 'Be Vietnam Pro';cursor:pointer;color:var(--ink)}
 .hb i{font:600 16px 'Noto Serif TC',serif;font-style:normal}
 /* thẻ gốc */
 #hhsh{position:fixed;inset:0;background:rgba(31,27,48,.45);display:none;z-index:50;align-items:flex-end;justify-content:center}
 #hhsh.on{display:flex}
-#hhsh .pn{background:#F6F4FB;width:100%;max-width:600px;max-height:88vh;overflow:auto;border-radius:22px 22px 0 0;padding:0 16px 24px;animation:hhup .18s ease-out;font:500 16px/1.5 Mali,system-ui,sans-serif;color:var(--ink)}
+#hhsh .pn{background:#f8f6fc;width:100%;max-width:600px;max-height:88vh;overflow:auto;border-radius:22px 22px 0 0;padding:0 16px 24px;animation:hhup .18s ease-out;font:400 16px/1.55 'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink)}
 @media(min-width:700px){#hhsh{align-items:center}#hhsh .pn{border-radius:22px}}
 @keyframes hhup{from{transform:translateY(40px);opacity:.4}}
-.pt{position:sticky;top:0;background:#F6F4FB;padding:12px 0 6px;z-index:2}
+.pt{position:sticky;top:0;background:#f8f6fc;padding:12px 0 6px;z-index:2}
 .pt .r1{display:flex;align-items:center;gap:8px}
-.pt button.nb{border:1px solid var(--line);background:#fff;border-radius:10px;padding:5px 12px;font:600 14px Mali;cursor:pointer;color:var(--v);flex:none}
+.pt button.nb{border:1px solid var(--line);background:#fff;border-radius:10px;padding:5px 12px;font:600 14px 'Be Vietnam Pro';cursor:pointer;color:var(--v);flex:none}
 .pt .x{margin-left:auto}
 .path{display:flex;gap:2px;overflow-x:auto;white-space:nowrap;font:600 16px 'Noto Serif TC',serif;color:var(--mu);scrollbar-width:none}
 .path span{cursor:pointer;padding:0 3px;border-radius:5px}.path span.cur{color:var(--v);background:var(--vl)}
 .tabs{display:flex;gap:6px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:thin}
-.tabs .tl{font:600 13px Mali;color:var(--mu);align-self:center;flex:none}
-.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:3px 10px;cursor:pointer;font:600 14px Mali;color:var(--ink);display:flex;gap:5px;align-items:baseline}
+.tabs .tl{font:600 13px 'Be Vietnam Pro';color:var(--mu);align-self:center;flex:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:3px 10px;cursor:pointer;font:600 14px 'Be Vietnam Pro';color:var(--ink);display:flex;gap:5px;align-items:baseline}
 .tab i{font:600 19px 'Noto Serif TC',serif;font-style:normal}
 .tab.on{background:var(--v);border-color:var(--v);color:#fff}
 .ph{display:flex;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:14px;border:1px solid var(--line);margin-top:6px}
@@ -47,6 +47,13 @@
 .wr .hv{font-weight:700;color:var(--v)}.wr .ng{font-size:14.5px}
 .wr .ng.no{color:var(--mu);font-style:italic;font-size:13px}
 .wr .ct{font-size:12px;color:var(--mu)}
-.mm{display:block;width:100%;border:1px dashed var(--line);background:#fff;border-radius:10px;padding:8px;margin-top:8px;font:600 14px Mali;color:var(--v);cursor:pointer}
-.go{display:block;width:100%;margin-top:12px;border:0;border-radius:12px;padding:11px;background:var(--v);color:#fff;font:700 16px Mali;cursor:pointer}
+.mm{display:block;width:100%;border:1px dashed var(--line);background:#fff;border-radius:10px;padding:8px;margin-top:8px;font:600 14px 'Be Vietnam Pro';color:var(--v);cursor:pointer}
+.go{display:block;width:100%;margin-top:12px;border:0;border-radius:12px;padding:11px;background:var(--v);color:#fff;font:700 16px 'Be Vietnam Pro';cursor:pointer}
 .lg{font-size:12.5px;color:var(--mu);margin-top:10px;line-height:1.7}
+
+/* giao diện đồng bộ naritopik.com (cô 28/11) */
+.ph{border-radius:20px;box-shadow:0 8px 24px rgba(83,70,143,.08)}
+.ph .zz{background:linear-gradient(160deg,#fff,#f6ecd0)}
+.pw{border-radius:16px}
+.tab{border-radius:20px}
+.go{border-radius:12px;font-weight:700}

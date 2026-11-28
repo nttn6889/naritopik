@@ -16,53 +16,61 @@
 <link rel="stylesheet" href="hh.css">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#F6F4FB;color:var(--ink);font:500 16px/1.55 Mali,system-ui,sans-serif}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.6 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px 60px}
-header{background:#fff;border-bottom:3px solid var(--gl);position:sticky;top:0;z-index:5}
-header .in{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
-header img{height:34px}
-header h1{font-size:17px;margin:0;color:var(--v)}
-.hero{background:var(--v);color:#fff;border-radius:0 0 24px 24px;margin:0 -16px 16px;padding:20px 20px}
-.hero h2{margin:0 0 4px;font-size:24px}
-.hero p{margin:4px 0;opacity:.92;font-size:14.5px}
-.sts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.sts span{background:rgba(255,255,255,.15);border-radius:10px;padding:3px 10px;font-size:13px}
-nav.tb{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}
-nav.tb button{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:7px 14px;font:700 15px Mali;color:var(--v);cursor:pointer}
-nav.tb button.on{background:var(--v);color:#fff;border-color:var(--v)}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .in{max-width:860px;margin:0 auto;padding:0 16px;height:60px;display:flex;align-items:center;gap:12px}
+header img{height:40px;display:block}
+header h1{margin:0 0 0 auto;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pur-d);background:var(--vl);border-radius:20px;padding:5px 12px}
+.hero{background:radial-gradient(900px 320px at 85% -20%,#f6ecd0 0,transparent 60%),linear-gradient(180deg,var(--vl),#fff);margin:0 -16px 18px;padding:34px 20px 26px;text-align:center;position:relative;overflow:hidden}
+.hero:before{content:'漢字';position:absolute;right:-6px;top:-14px;font:900 120px/1 'Noto Serif TC',serif;color:rgba(83,70,143,.06);pointer-events:none}
+.kick{display:inline-block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#9a7414;font-weight:700;background:#fff;border:1px solid #eadcb0;border-radius:20px;padding:4px 14px}
+.hero h2{margin:14px 0 8px;font-size:clamp(30px,7vw,44px);line-height:1.15;letter-spacing:-.02em;font-weight:800}
+.hero h2 em{font-style:normal;color:var(--v)}
+.hero p{margin:0 auto;max-width:560px;color:var(--mu);font-size:16px}
+.sts{display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.sts span{font-size:14px;color:var(--mu)}
+.sts b{color:var(--ink);font-weight:800}
+nav.tb{display:flex;gap:4px;overflow-x:auto;margin:0 0 16px;background:var(--vl);border-radius:14px;padding:5px;scrollbar-width:none}
+nav.tb button{flex:1 0 auto;border:0;background:transparent;border-radius:10px;padding:9px 14px;font:700 15px 'Be Vietnam Pro';color:var(--pur-d);cursor:pointer;white-space:nowrap}
+nav.tb button.on{background:#fff;color:var(--v);box-shadow:0 2px 8px rgba(83,70,143,.15)}
 .bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
-.bar input{flex:1;min-width:200px;font:600 16px Mali;padding:9px 12px;border-radius:12px;border:1.5px solid var(--line)}
-.f{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:3px 11px;font:600 13.5px Mali;cursor:pointer;color:var(--ink)}
+.bar input{flex:1;min-width:200px;font:500 16px 'Be Vietnam Pro';padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);outline:0}
+.bar input:focus{border-color:var(--v);box-shadow:0 0 0 3px var(--vl)}
+.f{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:3px 11px;font:600 13.5px 'Be Vietnam Pro';cursor:pointer;color:var(--ink)}
 .f.on{background:var(--gy);border-color:var(--g)}
 .cnt{font-size:13px;color:var(--mu);margin:4px 0 8px}
-.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 14px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 14px;box-shadow:0 6px 20px rgba(83,70,143,.06)}
 .gr{display:grid;grid-template-columns:44px 58px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);cursor:pointer}
 .gr:last-child{border:0}
-.gr .o{font:700 13px Mali;color:var(--gl);text-align:right}
+.gr .o{font:700 13px 'Be Vietnam Pro';color:var(--gl);text-align:right}
 .gr .hz{font-size:36px;text-align:center;color:var(--v);line-height:1}
 .gr .t1{font-weight:700}.gr .t1 .ko{font-size:20px;color:var(--v);font-weight:400}
 .gr .t2{font-size:14px}.gr .t2.no{color:var(--mu);font-style:italic}
 .gr .t3{font-size:13px;color:var(--mu)}.gr .t3 .ko{color:var(--ink)}
 .gr .n{font-size:12px;color:var(--mu);text-align:right}
-.stg{font:700 11px Mali;border-radius:6px;padding:0 6px;color:#fff;background:var(--v)}
+.stg{font:700 11px 'Be Vietnam Pro';border-radius:6px;padding:0 6px;color:#fff;background:var(--v)}
 .stg.s1{background:#2E8B57}.stg.s2{background:#2F6FB5}.stg.s3{background:#C0661B}.stg.s4{background:#B83A6B}.stg.s0{background:#999}
 .yg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .yc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 10px;cursor:pointer;text-align:left;font:inherit;color:var(--ink)}
 .yc .ko{font-size:26px;color:var(--v)}.yc small{color:var(--mu);font-size:12.5px;margin-left:6px}
 .yc .zs{font:600 17px 'Noto Serif TC',serif;color:var(--mu);letter-spacing:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lb{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:var(--ink)}
-.lb b{color:var(--v);font-size:18px}.lb .zs{font:600 20px 'Noto Serif TC',serif;color:var(--v);letter-spacing:3px}
+.lb{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px;text-decoration:none;color:var(--ink);transition:box-shadow .15s,transform .15s}
+a.lb:hover{box-shadow:0 8px 26px rgba(83,70,143,.13);transform:translateY(-2px)}
+a.lb{border:2px solid var(--v);box-shadow:0 10px 30px rgba(83,70,143,.12)}
+.lb b{color:var(--ink);font-size:19px;font-weight:800}.lb .zs{font:600 20px 'Noto Serif TC',serif;color:var(--v);letter-spacing:3px}
 .lb.soon{opacity:.55;pointer-events:none}
-.mm2{display:block;margin:12px auto 0;border:0;background:var(--v);color:#fff;border-radius:12px;padding:9px 20px;font:700 15px Mali;cursor:pointer}
+.mm2{display:block;margin:14px auto 0;border:2px solid var(--v);background:#fff;color:var(--v);border-radius:12px;padding:10px 22px;font:700 15px 'Be Vietnam Pro';cursor:pointer}
 .note{font-size:13px;color:var(--mu);margin-top:16px;line-height:1.7}
 </style>
 </head>
 <body>
-<header><div class="in"><a href="/"><img src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK"></a><h1>Nari Hán Hàn</h1></div></header>
+<header><div class="in"><a href="/"><img src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK" width="118" height="40"></a><h1>Hán Hàn</h1></div></header>
 <div class="wrap">
 <section class="hero">
-  <h2>Tra cứu Hán Hàn</h2>
-  <p>Mọi từ Hán Hàn trong kho đề Nari (đọc, nghe, viết) và các gốc chữ Hán, xếp theo lộ trình học. Bấm từng âm tiết để mở thẻ gốc; âm Hàn có nhiều gốc thì chuyển qua lại bằng tab.</p>
+  <span class="kick">App miễn phí · Ôn TOPIK II</span>
+  <h2>Tra cứu <em>Hán Hàn</em></h2>
+  <p>Mọi từ Hán Hàn trong đề TOPIK II thật, xếp theo gốc chữ Hán. Bấm từng âm tiết để mở thẻ gốc.</p>
   <div class="sts" id="sts"></div>
 </section>
 <nav class="tb" id="tb">
@@ -85,7 +93,7 @@ const st={v:'bai',g:-1,q:'',tf:'',n:150};
 const nd=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
 const ord=Object.keys(C).sort((a,b)=>(C[a][3]||9e4)-(C[b][3]||9e4)||C[b][4]-C[a][4]);
 const wst=w=>{let m=0;for(const c of w[1]){const o=C[c]&&C[c][3];if(!o)return 0;m=Math.max(m,C[c][5])}return m};
-document.getElementById('sts').innerHTML=`<span>${W.length.toLocaleString('vi')} từ</span><span>${Object.keys(C).length.toLocaleString('vi')} gốc</span><span>lộ trình 1.000 gốc · 4 giai đoạn</span><span>${Object.values(Y).filter(a=>a.length>1).length} âm Hàn có nhiều gốc</span>`;
+document.getElementById('sts').innerHTML=`<span>📚 <b>${W.length.toLocaleString('vi')}</b> từ</span><span>🔤 <b>${Object.keys(C).length.toLocaleString('vi')}</b> gốc chữ</span><span>🗺️ <b>1.000</b> gốc · 4 giai đoạn</span>`;
 function hashIn(){const p=new URLSearchParams(location.hash.slice(1));st.v=p.get('t')||'bai';st.q=p.get('q')||'';st.g=p.has('g')?+p.get('g'):-1;st.n=150;draw();if(p.get('c')&&C[p.get('c')])X.open(p.get('c'))}
 function setH(){const p=new URLSearchParams();p.set('t',st.v);if(st.q)p.set('q',st.q);if(st.g>=0)p.set('g',st.g);history.replaceState(null,'','#'+p)}
 function fb(lbl,arr,cur,key){return arr.map(([v,t])=>`<button class="f${cur===v?' on':''}" data-${key}="${v}">${t}</button>`).join('')}
