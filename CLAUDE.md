@@ -26,7 +26,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Thêm bài: tạo `noi-dung/NN-ten.html`, thêm thẻ vào trang hub (`19-viet-hub`, `29-de-thi-hub`, trang chủ), build, kiểm tra Playwright (khung 390px, không cuộn ngang), commit.
 
 ## Hán Hàn (cô chốt 28/11 — app miễn phí làm phễu)
-- `han-han/` = app Nari Hán Hàn (cài màn hình chính, không đăng nhập), `hoc-han-han/` = trang hướng dẫn cài app. **Bản chính ở kho `nari-giaoan`** (`han-han/`, `duyet/cai-app-han-han/`): sửa ở đó rồi chạy `bash tools/han_han/chep_naritopik.sh <kho naritopik>`; không sửa tay ở đây. Lời mời trong app: `han-han/moi.js`.
+- `han-han/` = app Nari Hán Hàn (cài màn hình chính, không đăng nhập), `hoc-han-han/` = trang hướng dẫn cài app. **Bản chính ở kho `nari-giaoan`** (`han-han/`, `duyet/cai-app-han-han/`): sửa ở đó rồi chạy `bash tools/han_han/chep_naritopik.sh <kho naritopik>`; không sửa tay ở đây. Lời mời + chân trang trong app: `han-han/moi.js`. Ba trang này nằm trong `STATIC` của `tools/build.py` để vào sitemap; trang chủ có thẻ “App từ vựng Hán Hàn”, chân trang có link.
 
 ## Việc tiếp theo
 - Google Search Console (cô xác minh tên miền), gửi `sitemap.xml`.

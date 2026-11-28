@@ -62,7 +62,7 @@ def layout(path, title, desc, body, nav='', ld=None, typ='website'):
 Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 <p>Zalo cô Ngân: <a href="{ZALO}" rel="nofollow">0399 214 554</a></p></div>
 <div><h4>Học miễn phí</h4><ul>
-<li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
+<li><a href="/hoc-han-han/">App từ vựng Hán Hàn</a></li><li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
 <li><a href="/viet-topik/cau-51/">Cách viết câu 51</a></li><li><a href="/viet-topik/cau-52/">Cách viết câu 52</a></li>
 <li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li></ul></div>
 <div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="https://hoc.naritopik.com/ve-co/">Về cô Ngân</a></li>
@@ -228,7 +228,13 @@ def build_ngu_phap():
             inner, [('Trang chủ', '/'), ('Ngữ pháp TOPIK', '/ngu-phap-topik/')], 'np')
 
 
+# Trang tĩnh không do build sinh (chép từ kho nari-giaoan bằng tools/han_han/chep_naritopik.sh) — vẫn đưa vào sitemap
+STATIC = ['/hoc-han-han/', '/han-han/', '/han-han/bai-01/']
+
+
 def build_sitemap():
+    for p in STATIC:
+        PAGES.append((p, TODAY))
     xs = ''.join(f'<url><loc>{SITE}{p}</loc><lastmod>{m}</lastmod></url>' for p, m in sorted(PAGES))
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{xs}</urlset>\n')
