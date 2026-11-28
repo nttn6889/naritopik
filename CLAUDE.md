@@ -25,6 +25,9 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
   CSS + biến màu bọc trong `.htt` (không đụng `site.css`). Link ở thẻ “Lớp học với cô” + câu hỏi thường gặp của Bảng giá, Tầng 3 trang chủ, chân trang. Ảnh + tin nhắn tư vấn ở kho `nari-lop` `quang-cao/hoc-theo-set/`.
 - Thêm bài: tạo `noi-dung/NN-ten.html`, thêm thẻ vào trang hub (`19-viet-hub`, `29-de-thi-hub`, trang chủ), build, kiểm tra Playwright (khung 390px, không cuộn ngang), commit.
 
+## Hán Hàn (cô chốt 28/11 — app miễn phí làm phễu)
+- `han-han/` = app Nari Hán Hàn (cài màn hình chính, không đăng nhập), `hoc-han-han/` = trang hướng dẫn cài app. **Bản chính ở kho `nari-giaoan`** (`han-han/`, `duyet/cai-app-han-han/`): sửa ở đó rồi chạy `bash tools/han_han/chep_naritopik.sh <kho naritopik>`; không sửa tay ở đây. Lời mời trong app: `han-han/moi.js`.
+
 ## Việc tiếp theo
 - Google Search Console (cô xác minh tên miền), gửi `sitemap.xml`.
 - Bài mới: câu 53, 54, giải đề thật, dấu hiệu từng dạng câu đọc (bản tóm tắt).

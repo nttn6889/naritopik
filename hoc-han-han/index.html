@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cài app Nari Hán Hàn – học từ Hán Hàn ôn TOPIK II miễn phí</title>
+<meta name="description" content="App miễn phí học từ Hán Hàn theo gốc chữ Hán cho người ôn TOPIK II: 4.963 từ trong đề thật, 1.000 gốc theo lộ trình, có âm Hán Việt. Cài lên điện thoại trong 1 phút.">
+<link rel="canonical" href="https://naritopik.com/hoc-han-han/">
+<link rel="icon" href="/han-han/icon/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap">
+<style>
+/* Trang hướng dẫn cài app Nari Hán Hàn (bản duyệt, cô 28/11). Giao diện theo naritopik.com (assets/site.css): tím #53468F, vàng #D4A843, Be Vietnam Pro.
+   Link app: APP ở cuối file. Kèm theo khi đưa lên trang khác: nari-topik-ngang.svg (cùng thư mục), ảnh QR qr-zalo.jpg, icon /han-han/icon/. */
+:root{--pur:#53468F;--pur-d:#3d3370;--pur-l:#EFEAF8;--gold:#D4A843;--gold-d:#9a7414;--ink:#1d1a2e;--muted:#5f5a78;--line:#e3dff0;--bg:#fff;--soft:#f8f6fc;--ok:#2f7a4f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
+.ko{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.hz{font-family:"Noto Serif TC",serif}
+a{color:var(--pur)}
+img{max-width:100%;height:auto}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.narrow{max-width:760px}
+
+/* đầu trang */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.top .logo img{display:block;height:42px;width:auto}
+.top nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+.top nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:8px 12px;border-radius:10px}
+.top nav a:hover{background:var(--pur-l);color:var(--pur)}
+.top nav a.cta{background:var(--pur);color:#fff}
+.top nav a.cta:hover{background:var(--pur-d)}
+@media(max-width:700px){.top nav a:not(.cta){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 400px at 80% -10%,#f6ecd0 0,transparent 60%),linear-gradient(180deg,var(--pur-l),#fff);padding:48px 0 44px;text-align:center}
+.hero .app{width:84px;height:84px;border-radius:22px;box-shadow:0 10px 26px rgba(83,70,143,.25);display:block;margin:0 auto 16px}
+.kick{display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d);font-weight:700;background:#fff;border:1px solid #eadcb0;border-radius:20px;padding:4px 14px}
+.hero h1{font-size:clamp(30px,6vw,50px);line-height:1.15;margin:18px 0 12px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--pur)}
+.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:640px;margin:0 auto 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;border:2px solid var(--pur);color:var(--pur);background:#fff;font-size:16px;font-family:inherit;cursor:pointer}
+.btn.main{background:var(--pur);color:#fff}
+.btn.zalo{background:#0068ff;border-color:#0068ff;color:#fff}
+.btn:hover{filter:brightness(.95)}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-top:26px;color:var(--muted);font-size:15px}
+.trust b{color:var(--ink)}
+
+section.blk{padding:52px 0}
+section.blk.alt{background:var(--soft)}
+.blk h2{font-size:clamp(25px,3.6vw,34px);line-height:1.25;margin:0 0 8px;text-align:center;letter-spacing:-.01em}
+.blk .sub{color:var(--muted);text-align:center;max-width:640px;margin:0 auto 30px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;color:var(--ink)}
+.card .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--pur-l);font-size:22px;margin-bottom:10px}
+.card h3{margin:0 0 6px;font-size:19px;line-height:1.3}
+a.card{text-decoration:none;transition:box-shadow .15s,transform .15s}
+a.card:hover{box-shadow:0 8px 26px rgba(83,70,143,.13);transform:translateY(-2px)}
+.card.hot{border:2px solid var(--pur);box-shadow:0 10px 30px rgba(83,70,143,.15)}
+.card .more{display:inline-block;margin-top:10px;font-weight:700;color:var(--pur);font-size:15px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* vì sao học theo gốc */
+.root{display:grid;gap:20px;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;background:#fff;border:2px solid var(--pur);border-radius:20px;padding:24px;box-shadow:0 10px 30px rgba(83,70,143,.12)}
+@media(max-width:700px){.root{grid-template-columns:1fr}}
+.root .hd{display:flex;gap:16px;align-items:center}
+.root .z{font:900 60px/1 "Noto Serif TC",serif;color:var(--pur);background:var(--pur-l);border-radius:18px;width:96px;height:96px;display:grid;place-items:center;flex:none}
+.root .hd>div>b{font-size:24px;display:block;line-height:1.3}
+.root .hd>div>span{display:block;color:var(--muted);font-size:15px}
+.fam{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fam li{border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:15px;color:var(--muted)}
+.fam .ko{display:block;font-size:19px;font-weight:700;color:var(--ink)}
+.box{border-radius:14px;padding:14px 18px;margin:18px 0 0}
+.box.tip{background:#fffaf0;border:1px solid #f1e2b5}
+.box.info{background:var(--pur-l);border:1px solid #d9d1ef}
+
+/* cài app */
+.seg{display:flex;gap:6px;justify-content:center;margin:0 auto 18px;background:var(--pur-l);border-radius:14px;padding:5px;max-width:360px}
+.seg button{flex:1;border:0;background:transparent;color:var(--pur-d);border-radius:10px;padding:10px;font:700 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.seg button.on{background:#fff;color:var(--pur);box-shadow:0 2px 8px rgba(83,70,143,.15)}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;font-size:15.5px}
+.steps[hidden]{display:none}
+.steps li::before{content:"Bước " counter(s);display:table;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--pur);background:var(--pur-l);border-radius:12px;padding:2px 10px;margin-bottom:8px}
+.steps li small{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+.k{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:8px;background:var(--pur-l);color:var(--pur-d);font-size:15px;vertical-align:-3px}
+
+/* học mỗi ngày */
+.week{display:grid;gap:12px;max-width:760px;margin:0 auto}
+.week .d{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.week .t{flex:none;min-width:64px;text-align:center;font-weight:800;font-size:14px;color:var(--pur);background:var(--pur-l);border-radius:10px;padding:4px 8px}
+.week .d p{margin:0;font-size:15.5px}
+
+/* nhóm Zalo */
+.join{display:grid;gap:24px;grid-template-columns:1.3fr 1fr;align-items:center;border-radius:20px;padding:28px;background:linear-gradient(135deg,var(--pur),#6b5bb5);color:#fff}
+@media(max-width:700px){.join{grid-template-columns:1fr;text-align:center}}
+.join h2{color:#fff;text-align:left;margin:0 0 8px}
+@media(max-width:700px){.join h2{text-align:center}}
+.join p{margin:0 0 16px;color:#ece8fa}
+.join ul{margin:0 0 18px;padding:0;list-style:none}
+.join li{padding:4px 0 4px 26px;position:relative;color:#ece8fa;font-size:15.5px}
+.join li::before{content:"✓";position:absolute;left:2px;color:var(--gold);font-weight:800}
+.join .btns{justify-content:flex-start}
+@media(max-width:700px){.join .btns{justify-content:center}.join ul{text-align:left}}
+.join .qr{text-align:center}
+.join .qr img{width:210px;border-radius:16px;background:#fff;padding:8px}
+.join .qr small{display:block;color:#ece8fa;font-size:13.5px;margin-top:6px}
+
+/* hỏi đáp */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 10px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--pur);font-weight:800;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:8px 0 0;color:var(--muted);font-size:15.5px}
+
+/* chân trang */
+footer{background:#1f1a36;color:#cfc9e6;margin-top:0;padding:36px 0 90px;font-size:15px}
+footer a{color:#fff;text-decoration:none}
+footer .logo{background:#EFEAF8;border-radius:12px;padding:8px 12px;display:inline-block}
+footer .logo img{height:40px;display:block}
+footer .copy{border-top:1px solid #3a3358;margin-top:22px;padding-top:14px;font-size:13.5px;color:#9a93b8}
+.zalo-fab{position:fixed;right:16px;bottom:16px;z-index:30;background:#0068ff;color:#fff;text-decoration:none;font-weight:800;border-radius:28px;padding:12px 18px;box-shadow:0 6px 18px rgba(0,104,255,.35);font-size:15px}
+</style></head><body>
+
+<header class="top"><div class="wrap">
+<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ"><img src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK" width="124" height="42"></a>
+<nav><a href="#cai-app">Cài app</a><a href="#co-gi">Trong app</a><a href="/ngu-phap-topik/">Ngữ pháp</a><a href="/bang-gia/">Bảng giá</a><a class="cta js-app" href="#">Mở app</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<img class="app" src="/han-han/icon/icon-192.png" width="84" height="84" alt="Biểu tượng app Nari Hán Hàn">
+<span class="kick">App miễn phí · Ôn TOPIK II</span>
+<h1>Học từ Hán Hàn<br><em>theo gốc chữ Hán.</em></h1>
+<p class="lead">1 gốc mở ra cả chục từ. Từ lấy từ <b>đề TOPIK II thật</b> — gốc nào ra đề nhiều thì học trước. Có âm Hán Việt để người Việt đoán nghĩa nhanh.</p>
+<div class="btns"><a class="btn main js-app" href="#">Mở app ngay →</a><a class="btn" href="#cai-app">Cách cài lên điện thoại</a></div>
+<div class="trust"><span>📚 <b>4.963</b> từ Hán Hàn trong đề</span><span>🈶 <b>1.827</b> gốc chữ Hán</span><span>🗺️ <b>1.000</b> gốc trong lộ trình</span></div>
+</div></section>
+
+<section class="blk" id="vi-sao"><div class="wrap narrow">
+<h2>Vì sao học theo gốc chữ?</h2>
+<p class="sub">Biết một chữ Hán là đọc được cả “gia đình từ” của nó.</p>
+<div class="root">
+  <div class="hd"><div class="z">用</div><div><b><span class="ko">용</span> · dụng</b><span>“dùng” — ra đề TOPIK II <b>1.348 lần</b>, nhiều nhất</span></div></div>
+  <ul class="fam">
+    <li><span class="ko">사용</span>sử dụng</li><li><span class="ko">이용</span>lợi dụng</li>
+    <li><span class="ko">활용</span>hoạt dụng</li><li><span class="ko">비용</span>phí dụng</li>
+    <li><span class="ko">적용</span>thích dụng</li><li><span class="ko">부작용</span>phó tác dụng</li>
+  </ul>
+</div>
+<div class="box tip">💡 Biết <b class="hz">用</b> = <b>dụng</b> thì gặp <span class="ko">채용</span> (thái dụng) cũng đoán được là “tuyển dụng”.</div>
+</div></section>
+
+<section class="blk alt" id="cai-app"><div class="wrap">
+<h2>Cài app lên màn hình điện thoại</h2>
+<p class="sub">Chỉ 1 phút, không cần tải từ App Store / CH Play. Mở link rồi “thêm vào màn hình chính” là có biểu tượng như app thật.</p>
+<div class="seg" id="tabs"><button data-t="ios">📱 iPhone</button><button data-t="and">🤖 Android</button></div>
+<ol class="steps" id="t-ios">
+  <li>Mở link app bằng <b>Safari</b>.<small>Đang mở trong Zalo / Facebook: bấm <span class="k">⋯</span> → <b>Mở bằng trình duyệt</b>.</small></li>
+  <li>Bấm nút <b>Chia sẻ</b> <span class="k">⬆︎</span> ở thanh dưới cùng.</li>
+  <li>Kéo xuống, chọn <b>Thêm vào MH chính</b> <span class="k">＋</span>.</li>
+  <li>Bấm <b>Thêm</b>.<small>Màn hình có biểu tượng logo Nari TOPIK + chữ 한자 “Nari Hán Hàn”.</small></li>
+</ol>
+<ol class="steps" id="t-and" hidden>
+  <li>Mở link app bằng <b>Chrome</b>.<small>Đang mở trong Zalo / Facebook: bấm <span class="k">⋮</span> → <b>Mở bằng trình duyệt</b>.</small></li>
+  <li>Bấm <span class="k">⋮</span> ở góc trên bên phải.</li>
+  <li>Chọn <b>Thêm vào màn hình chính</b> (hoặc <b>Cài đặt ứng dụng</b>).</li>
+  <li>Bấm <b>Thêm / Cài đặt</b>.<small>Màn hình có biểu tượng logo Nari TOPIK + chữ 한자 “Nari Hán Hàn”.</small></li>
+</ol>
+<div class="btns" style="margin-top:24px"><a class="btn main js-app" href="#">Mở link app</a></div>
+</div></section>
+
+<section class="blk" id="co-gi"><div class="wrap">
+<h2>Trong app có gì?</h2>
+<p class="sub">Mọi thứ xoay quanh gốc chữ Hán — chữ nào cũng bấm được.</p>
+<div class="grid">
+  <div class="card"><div class="ic">📘</div><h3>Bài học</h3><p>Mỗi bài 10 gốc chữ, có câu đề thật và câu đố ôn tập.</p></div>
+  <div class="card"><div class="ic">🗺️</div><h3>Lộ trình gốc</h3><p>1.000 gốc xếp theo số lần ra đề, chia 4 giai đoạn — học từ trên xuống là đúng thứ tự.</p></div>
+  <div class="card"><div class="ic">📚</div><h3>Tất cả từ</h3><p>Tra mọi từ Hán Hàn trong đề: chữ Hán, âm Hán Việt, nghĩa, số lần gặp.</p></div>
+  <div class="card"><div class="ic">🔁</div><h3>Cùng âm Hàn</h3><p>Một âm Hàn nhiều chữ Hán (<span class="ko">사</span> = sự / sử / xã…) — tách riêng để không nhầm.</p></div>
+  <div class="card"><div class="ic">👆</div><h3>Bấm chữ nào cũng được</h3><p>Bấm vào bất kỳ chữ Hán nào → mở thẻ gốc, xem cả “gia đình từ”.</p></div>
+</div>
+</div></section>
+
+<section class="blk alt"><div class="wrap">
+<h2>Học thế nào cho nhớ?</h2>
+<p class="sub">5 phút mỗi ngày, đều đặn cả tuần.</p>
+<div class="week">
+  <div class="d"><span class="t">T2–T6</span><p>Mỗi tối 1 gốc: đọc bài trong nhóm Zalo → bấm link mở thẻ gốc trong app → chép 3 từ vào sổ (tiếng Hàn – chữ Hán – nghĩa).</p></div>
+  <div class="d"><span class="t">T5</span><p>Làm đố vui trong nhóm.</p></div>
+  <div class="d"><span class="t">T7</span><p>Dịch 1 câu đề TOPIK thật có từ của tuần.</p></div>
+  <div class="d"><span class="t">CN</span><p>Ôn lại các gốc trong tuần bằng thẻ <b>Lộ trình gốc</b>.</p></div>
+  <div class="box info" style="margin:4px 0 0">💡 Gặp từ mới trong đề: tách từng âm ra và tra gốc trong app — dần dần sẽ tự đoán được nghĩa từ chưa học.</div>
+</div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+<div class="join">
+  <div>
+    <h2>Học cùng nhóm Zalo miễn phí</h2>
+    <p>Mỗi tối 20h, cô gửi 1 gốc chữ vào nhóm.</p>
+    <ul><li>Ảnh tóm tắt gốc chữ + từ hay ra đề</li><li>Phần học sâu: ví dụ, phân biệt từ dễ lẫn</li><li>Đố vui thứ 5, dịch câu đề thật thứ 7</li></ul>
+    <div class="btns"><a class="btn zalo" href="https://zaloapp.com/qr/g/uumxhxheipk7bblqvj5j?src=qr">Vào nhóm Zalo</a></div>
+  </div>
+  <div class="qr"><img src="qr-zalo.jpg" width="210" height="320" alt="Mã QR nhóm Zalo Hán Hàn"><small>Quét mã bằng Zalo</small></div>
+</div>
+</div></section>
+
+<section class="blk alt" id="hoc-voi-co"><div class="wrap">
+<h2>Muốn lên cấp TOPIK II nhanh hơn?</h2>
+<p class="sub">App giúp em có vốn từ. Còn kỹ năng làm từng dạng câu thì học thêm cùng Nari TOPIK.</p>
+<div class="grid">
+  <a class="card lk" href="/ngu-phap-topik/"><div class="ic">📘</div><h3>Học miễn phí theo dạng câu</h3><p>Ngữ pháp câu 1–4, dấu hiệu viết câu 51–52, cấu trúc đề — có ví dụ đề thật và bản dịch.</p><span class="more">Vào học ›</span></a>
+  <a class="card lk hot" href="https://zalo.me/0399214554" rel="nofollow"><div class="ic">🎯</div><h3>Học với cô Ngân</h3><p>Cô dạy chiến thuật từng dạng câu, chấm sửa từng câu bài viết 53–54, lộ trình riêng theo điểm yếu.</p><span class="more">Học thử miễn phí ›</span></a>
+  <a class="card lk" href="/bang-gia/"><div class="ic">🗂️</div><h3>Xem 3 cách học</h3><p>Biết → Luyện → Sửa. Chọn mức phù hợp, lên mức sau lúc nào cũng được.</p><span class="more">Xem bảng giá ›</span></a>
+</div>
+</div></section>
+
+<section class="blk" id="hoi-dap"><div class="wrap narrow">
+<h2>Câu hỏi thường gặp</h2>
+<div style="height:22px"></div>
+<details><summary>App có mất phí không?</summary><p>Miễn phí hoàn toàn.</p></details>
+<details><summary>Có tốn dung lượng điện thoại không?</summary><p>Rất ít — app chạy như một trang web, không phải cài file nặng.</p></details>
+<details><summary>Không thấy “Thêm vào màn hình chính”?</summary><p>Bạn đang mở trong Zalo / Facebook. Hãy chọn “Mở bằng trình duyệt” (Safari với iPhone, Chrome với Android) rồi làm lại.</p></details>
+<details><summary>Mới học sơ cấp có dùng được không?</summary><p>Được. Bắt đầu từ Giai đoạn 1 (150 gốc hay gặp nhất) — toàn từ quen như <span class="ko">학생, 사용, 생활</span>.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span class="logo"><img src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK" width="118" height="40"></span>
+<p>Hiểu từng câu – Vững từng cấp. Luyện thi TOPIK II cùng cô Ngân.<br>Xem thêm bài học miễn phí: <a href="/">naritopik.com</a></p>
+<div class="copy">© 2026 Nari TOPIK · App Nari Hán Hàn</div>
+</div></footer>
+<a class="zalo-fab" href="https://zaloapp.com/qr/g/uumxhxheipk7bblqvj5j?src=qr">💬 Nhóm Zalo</a>
+
+<script>
+const APP='/han-han/';
+document.querySelectorAll('.js-app').forEach(a=>a.href=APP);
+function tab(t){document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));document.getElementById('t-ios').hidden=t!=='ios';document.getElementById('t-and').hidden=t!=='and'}
+tab(/android/i.test(navigator.userAgent)?'and':'ios');
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)tab(b.dataset.t)});
+</script></body></html>
