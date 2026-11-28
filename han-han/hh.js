@@ -13,7 +13,7 @@ function row(w){return `<div class="wr">${chips(w[0],w[1])}<div><div class="hv">
 let stk=[], more=0, allt=0;
 function syls(c){return C[c][0].split('/')}
 function open(c,s,mode){ // mode: 'push' | 'tab' | 'jump'
-  if(!C[c])return; s=s||syls(c)[0];
+  if(!C[c])return; mount(); s=s||syls(c)[0];
   const top=stk[stk.length-1];
   if(mode==='tab'&&top){stk[stk.length-1]={c,s}}
   else{const j=stk.findIndex(x=>x.c===c); if(j>=0)stk=stk.slice(0,j+1),stk[j].s=s; else stk.push({c,s})}
