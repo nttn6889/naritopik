@@ -256,6 +256,8 @@ def build_lich_thi():
     nam = sorted({x['thi'][:4] for x in ds})
     nam_s = f'{nam[0]}–{nam[-1]}' if len(nam) > 1 else nam[0]
     cn = datetime.date.fromisoformat(j['cap_nhat']).strftime('%d/%m/%Y')
+    fv = os.path.join(ROOT, 'data', 'lich-thi-vn.json')
+    vn = json.load(open(fv, encoding='utf-8')) if os.path.exists(fv) else None
 
     def tt(x):
         if x['thi'] < hom:
@@ -268,7 +270,7 @@ def build_lich_thi():
             c, t = 'dong', 'Đã đóng đăng ký'
         return f'<span class="lt-t {c}">{t}</span>'
 
-    def bang(loai, ten):
+    def bang(loai, ten, ds=ds, dk='Đăng ký (tại Hàn Quốc)'):
         l = sorted([x for x in ds if x['loai'] == loai], key=lambda x: x['thi'])
         if not l:
             return ''
@@ -278,24 +280,43 @@ def build_lich_thi():
             f'<td>{ngay_vn(x["dk_tu"], False)} → {ngay_vn(x["dk_den"], False)}</td>'
             f'<td>{ngay_vn(x["diem"], False)}{" · " + x["diem_gio"] if x.get("diem_gio") else ""}</td><td>{tt(x)}</td></tr>' for x in l)
         return (f'<div class="tw"><table><caption class="sr">{esc(ten)}</caption><thead><tr><th>Kỳ</th><th>Ngày thi</th>'
-                f'<th>Đăng ký (tại Hàn Quốc)</th><th>Công bố điểm</th><th>Trạng thái</th></tr></thead><tbody>{rows}</tbody></table></div>')
+                f'<th>{dk}</th><th>Công bố điểm</th><th>Trạng thái</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
     sap = sorted([x for x in ds if x['thi'] >= hom and x['loai'] == 'PBT'], key=lambda x: x['thi'])
     hop = ''
     if sap:
         ke = sap[0]
-        hop = (f'<div class="lt-ke"><b>Kỳ TOPIK giấy gần nhất: kỳ {ke["ky"]}</b> · thi <b>{ngay_vn(ke["thi"])}</b> · '
-               f'đăng ký tại Hàn Quốc {ngay_vn(ke["dk_tu"], False)} → {ngay_vn(ke["dk_den"], False)} · '
-               f'công bố điểm {ngay_vn(ke["diem"], False)}.</div>')
+        kv = [x for x in (vn['ky'] if vn else []) if x['loai'] == 'PBT' and x['ky'] == ke['ky']]
+        if kv:
+            v = kv[0]
+            hop = (f'<div class="lt-ke"><b>Kỳ TOPIK giấy gần nhất: kỳ {ke["ky"]}</b> · thi <b>{ngay_vn(ke["thi"])}</b> · '
+                   f'đăng ký tại Việt Nam {ngay_vn(v["dk_tu"], False)} → {ngay_vn(v["dk_den"], False)} · '
+                   f'công bố điểm {ngay_vn(ke["diem"], False)}.</div>')
+        else:
+            hop = (f'<div class="lt-ke"><b>Kỳ TOPIK giấy tiếp theo: kỳ {ke["ky"]}</b>, thi <b>{ngay_vn(ke["thi"])}</b> tại Hàn Quốc '
+                   f'(đăng ký ở Hàn {ngay_vn(ke["dk_tu"], False)} → {ngay_vn(ke["dk_den"], False)}). '
+                   f'Ở Việt Nam, IIG Việt Nam <b>chưa công bố</b> lịch kỳ này; có lịch là trang này cập nhật ngay.</div>')
+    vn_h = ''
+    if vn:
+        vcn = datetime.date.fromisoformat(vn['cap_nhat']).strftime('%d/%m/%Y')
+        gio = ''.join(f'<li><b>{"TOPIK giấy" if k == "PBT" else "TOPIK IBT"}:</b> ' + ' · '.join(esc(x) for x in v) + '</li>'
+                      for k, v in vn['gio_thi'].items())
+        vn_h = (f'<h2>Lịch thi TOPIK tại Việt Nam {nam[0]}</h2>'
+                f'<p>Ở Việt Nam, đơn vị tổ chức thi TOPIK là <b>{esc(vn["don_vi"])}</b>. Bảng dưới là các kỳ IIG đã công bố '
+                f'(cập nhật {vcn}), ngày đăng ký là ngày nhận hồ sơ tại Việt Nam.</p>'
+                + bang('PBT', 'Lịch thi TOPIK giấy tại Việt Nam', vn['ky'], 'Đăng ký tại Việt Nam').replace('<th>Kỳ</th>', '<th>TOPIK giấy</th>')
+                + bang('IBT', 'Lịch thi TOPIK IBT tại Việt Nam', vn['ky'], 'Đăng ký tại Việt Nam').replace('<th>Kỳ</th>', '<th>TOPIK IBT</th>')
+                + f'<h3>Giờ thi tại Việt Nam</h3><ul>{gio}</ul>'
+                f'<p style="font-size:14px;color:var(--muted)">Nguồn: <a href="{vn["nguon"]}" rel="nofollow noopener">lịch thi tiếng Hàn của IIG Việt Nam</a>.</p>')
     dem = {k: len([x for x in ds if x['loai'] == k and x['thi'][:4] == nam[0]]) for k in ('PBT', 'IBT', 'NOI')}
 
     faq = [
         (f'Năm {nam[0]} có mấy kỳ thi TOPIK?',
          f'Theo lịch của topik.go.kr, năm {nam[0]} có {dem["PBT"]} kỳ TOPIK thi giấy (PBT), {dem["IBT"]} kỳ TOPIK trên máy tính (IBT) '
          f'và {dem["NOI"]} kỳ thi Nói chính thức. Ở nước ngoài không phải kỳ nào cũng có điểm thi, nên em xem thông báo của nơi thi gần mình.'),
-        ('Ngày đăng ký thi TOPIK ở Việt Nam có giống ngày trong bảng không?',
-         'Không hẳn. Ngày đăng ký trong bảng là ngày nhận hồ sơ tại Hàn Quốc. Ở Việt Nam, đơn vị tổ chức tại từng nơi thi '
-         'tự thông báo thời gian nhận hồ sơ, thường sớm hơn và có giới hạn chỗ, nên em cần theo dõi thông báo của nơi thi từ sớm.'),
+        ('Ngày đăng ký thi TOPIK ở Việt Nam có giống ở Hàn Quốc không?',
+         'Không. Ngày thi ở Việt Nam trùng với Hàn Quốc, nhưng ngày đăng ký do IIG Việt Nam công bố riêng, thường sớm hơn ở Hàn '
+         '(năm 2026 có kỳ sớm hơn gần 4 tuần) và có giới hạn chỗ. Em xem bảng “Lịch thi TOPIK tại Việt Nam” ở đầu trang.'),
         ('Mấy giờ thì có điểm TOPIK?',
          'Điểm công bố trên topik.go.kr (mục 성적확인) lúc 15:00 giờ Hàn Quốc, tức 13:00 giờ Việt Nam, vào ngày công bố điểm ghi trong bảng.'),
         ('Kết quả TOPIK có giá trị bao lâu?', 'Kết quả TOPIK có giá trị 2 năm kể từ ngày công bố điểm.'),
@@ -307,15 +328,15 @@ def build_lich_thi():
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
 
-    inner = (LT_CSS + hop
-             + f'<h2>Lịch thi TOPIK giấy (PBT) {nam_s}</h2>'
+    inner = (LT_CSS + hop + vn_h
+             + f'<h2>Lịch thi TOPIK giấy (PBT) {nam_s} tại Hàn Quốc</h2>'
              + '<p>TOPIK giấy là kỳ thi phổ biến nhất, thi cả TOPIK I và TOPIK II trong cùng ngày. Giờ công bố điểm là giờ Hàn Quốc.</p>'
              + bang('PBT', 'Lịch thi TOPIK giấy')
-             + f'<h2>Lịch thi TOPIK IBT (trên máy tính) {nam_s}</h2>' + bang('IBT', 'Lịch thi TOPIK IBT')
+             + f'<h2>Lịch thi TOPIK IBT (trên máy tính) {nam_s} tại Hàn Quốc</h2>' + bang('IBT', 'Lịch thi TOPIK IBT')
              + f'<h2>Lịch thi TOPIK Nói {nam_s}</h2>' + bang('NOI', 'Lịch thi TOPIK Nói')
              + '''<h2>Đăng ký thi TOPIK ở Việt Nam cần lưu ý gì</h2>
-<ul><li>Ngày đăng ký trong bảng là <b>ngày nhận hồ sơ tại Hàn Quốc</b>. Ở Việt Nam, nơi thi tự thông báo ngày nhận hồ sơ, thường <b>sớm hơn</b> và hết chỗ nhanh.</li>
-<li>Không phải kỳ nào cũng có điểm thi ở Việt Nam. Em chọn kỳ thi trước, rồi xem nơi thi gần mình có tổ chức kỳ đó không.</li>
+<ul><li>Đăng ký ở Việt Nam theo lịch của <b>IIG Việt Nam</b>, thường <b>sớm hơn</b> ở Hàn Quốc và hết chỗ nhanh. Ngày đăng ký trong hai bảng “tại Hàn Quốc” chỉ để tham khảo.</li>
+<li>Không phải kỳ nào cũng tổ chức ở Việt Nam (năm 2026, IIG không tổ chức kỳ 104 và IBT 11). Em chọn kỳ thi trong bảng Việt Nam.</li>
 <li>Ngày thi ở châu Mỹ có thể sớm hơn một ngày vì lệch múi giờ; ở châu Á (gồm Việt Nam) thi cùng ngày với Hàn Quốc.</li>
 <li>Điểm công bố lúc 15:00 giờ Hàn Quốc (13:00 giờ Việt Nam) trên topik.go.kr.</li></ul>
 <p>Đã chọn được kỳ thi? Em lên kế hoạch ôn theo <a href="/de-thi-topik/cau-truc-de-topik-2/">cấu trúc đề TOPIK II</a>, ôn ngữ pháp
@@ -324,14 +345,14 @@ def build_lich_thi():
              + f'''<p style="font-size:14px;color:var(--muted)">Nguồn: bảng lịch thi chính thức trên <a href="https://www.topik.go.kr/TWGUID/TWGUID0020.do" rel="nofollow noopener">topik.go.kr</a>
 (국립국제교육원). Trang này tự cập nhật theo nguồn, lần lấy gần nhất {cn}. Trước khi nộp hồ sơ, em kiểm tra lại thông báo của nơi thi.</p>''' + LT_JS)
 
-    title = f'Lịch thi TOPIK {nam_s}: ngày thi, đăng ký, ngày có điểm'
-    desc = (f'Lịch thi TOPIK {nam_s} đầy đủ: TOPIK giấy (PBT), TOPIK IBT và TOPIK Nói. Ngày thi, thời gian đăng ký, '
-            f'ngày công bố điểm, tự cập nhật theo topik.go.kr.')
+    title = f'Lịch thi TOPIK {nam_s} tại Việt Nam: ngày thi, đăng ký, có điểm'
+    desc = (f'Lịch thi TOPIK {nam_s} tại Việt Nam (IIG) và Hàn Quốc: TOPIK giấy, TOPIK IBT, TOPIK Nói. '
+            f'Ngày thi, thời gian đăng ký, giờ thi, ngày công bố điểm.')
     path = '/lich-thi-topik/'
     inner = ids_h2(inner)
     cr, cld = crumbs([('Trang chủ', '/'), ('Lịch thi TOPIK', path)])
     body = f'''<div class="wrap narrow"><article>{cr}
-<h1>Lịch thi TOPIK {nam_s}</h1><p class="lead">Ngày thi, thời gian đăng ký và ngày công bố điểm của các kỳ TOPIK giấy, TOPIK IBT và TOPIK Nói, lấy từ lịch chính thức của topik.go.kr.</p>
+<h1>Lịch thi TOPIK {nam_s}</h1><p class="lead">Ngày thi, thời gian đăng ký, giờ thi và ngày công bố điểm của các kỳ TOPIK tại Việt Nam (theo IIG Việt Nam) và tại Hàn Quốc (theo topik.go.kr).</p>
 <div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Cập nhật {cn}</span></div>
 {toc(inner)}{inner}{UPSELL}</article></div>'''
     ald = article_ld(path, title, desc)
