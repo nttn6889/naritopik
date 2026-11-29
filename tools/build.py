@@ -10,6 +10,18 @@ SITE = 'https://naritopik.com'
 ZALO = 'https://zalo.me/0399214554'
 TODAY = datetime.date.today().isoformat()
 PAGES = []  # (path, lastmod) cho sitemap
+LASTMOD = os.path.join(ROOT, 'data', 'sitemap-ngay.json')  # {path: [mã băm nội dung, ngày đổi gần nhất]}
+try:
+    OLD = json.load(open(LASTMOD))
+except (OSError, ValueError):
+    OLD = {}
+HASH = {}  # path -> mã băm bản chưa gắn ngày (bài viết có dòng "Cập nhật")
+NGAY = '@@NGAY@@'
+
+
+def sha(b):
+    import hashlib
+    return hashlib.sha1(b if isinstance(b, bytes) else b.encode()).hexdigest()[:12]
 
 NAV = [('/ngu-phap-topik/', 'Ngữ pháp', 'np'), ('/viet-topik/', 'Viết 51–54', 'viet'),
        ('/de-thi-topik/', 'Đề thi', 'de'), ('/lich-thi-topik/', 'Lịch thi', 'lt'), ('/bang-gia/', 'Bảng giá', 'gia'),
@@ -75,7 +87,7 @@ Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 '''
 
 
-def write(path, text, lastmod=TODAY):
+def write(path, text, lastmod=None):  # None = tự tính theo nội dung (build_sitemap)
     out = os.path.join(ROOT, path.strip('/'), 'index.html') if path != '/' else os.path.join(ROOT, 'index.html')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w').write(text)
@@ -95,7 +107,7 @@ def article_ld(path, title, desc):
             'inLanguage': 'vi', 'mainEntityOfPage': SITE + path, 'image': SITE + '/assets/og.jpg',
             'author': {'@type': 'Person', 'name': 'Cô Ngân – Nari TOPIK', 'url': '/ve-co/'},
             'publisher': {'@type': 'Organization', 'name': 'Nari TOPIK', 'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/favicon-64.png'}},
-            'dateModified': TODAY}
+            'dateModified': NGAY}
 
 
 UPSELL = f'''<div class="upsell"><h2>Biết rồi, giờ luyện cho quen tay</h2>
@@ -122,9 +134,15 @@ def article(path, title, desc, inner, crumb_items, nav, lead='', h1=None, relate
     cr, cld = crumbs(crumb_items)
     body = f'''<div class="wrap narrow"><article>{cr}
 <h1>{h1 or esc(title)}</h1>{f'<p class="lead">{lead}</p>' if lead else ''}
-<div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Cập nhật {datetime.date.today().strftime("%d/%m/%Y")}</span></div>
+<div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Cập nhật {NGAY}VN</span></div>
 {toc(inner)}{inner}{UPSELL}{related}</article></div>'''
-    write(path, layout(path, title, desc, body, nav, [article_ld(path, title, desc), cld], 'article'))
+    # Ngày cập nhật = ngày nội dung bài đổi lần cuối (không phải ngày build)
+    t = layout(path, title, desc, body, nav, [article_ld(path, title, desc), cld], 'article')
+    h = sha(t)
+    d = OLD[path][1] if path in OLD and OLD[path][0] == h else TODAY
+    HASH[path] = h
+    vn = datetime.date.fromisoformat(d).strftime('%d/%m/%Y')
+    write(path, t.replace(NGAY + 'VN', vn).replace(NGAY, d), d)
 
 
 # ---------- bài viết tay ----------
@@ -399,20 +417,43 @@ def build_lich_thi():
 <div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Cập nhật {cn}</span></div>
 {toc(inner)}{inner}{UPSELL}</article></div>'''
     ald = article_ld(path, title, desc)
-    ald['dateModified'] = j['cap_nhat']
+    ald['dateModified'] = j['cap_nhat']  # thay chỗ NGAY
     write(path, layout(path, title, desc, body, 'lt', [ald, cld, faq_ld], 'article'), j['cap_nhat'])
 
 
-# Trang tĩnh không do build sinh (chép từ kho nari-giaoan bằng tools/han_han/chep_naritopik.sh) — vẫn đưa vào sitemap
-STATIC = ['/ve-co/', '/hoc-han-han/', '/han-han/', '/han-han/bai-01/']
+# Trang tĩnh không do build sinh (vd. chép từ kho nari-giaoan bằng tools/han_han/chep_naritopik.sh):
+# tự quét mọi index.html còn lại, bỏ trang noindex / trang chuyển hướng / 404 — thêm thư mục mới là tự vào sitemap.
+def static_pages():
+    done = {p for p, _ in PAGES}
+    out = []
+    for d, subs, files in os.walk(ROOT):
+        subs[:] = sorted(x for x in subs if not x.startswith('.') and x not in ('tools', 'data', 'assets', 'noi-dung'))
+        if 'index.html' not in files:
+            continue
+        path = '/' + os.path.relpath(d, ROOT).replace(os.sep, '/').strip('./') + '/'
+        path = '/' if path == '//' else path
+        t = open(os.path.join(d, 'index.html'), encoding='utf-8', errors='ignore').read(20000).lower()
+        if path in done or 'noindex' in t or 'http-equiv="refresh"' in t:
+            continue
+        out.append(path)
+    return out
 
 
 def build_sitemap():
-    for p in STATIC:
-        PAGES.append((p, TODAY))
-    xs = ''.join(f'<url><loc>{SITE}{p}</loc><lastmod>{m}</lastmod></url>' for p, m in sorted(PAGES))
+    """lastmod = ngày nội dung trang đổi lần cuối (so mã băm), không phải ngày build — Google chỉ tin lastmod khi nó đúng."""
+    for p in static_pages():
+        PAGES.append((p, None))
+    old = OLD
+    new, rows = {}, []
+    for p, m in sorted(set(PAGES)):
+        f = os.path.join(ROOT, p.strip('/'), 'index.html') if p != '/' else os.path.join(ROOT, 'index.html')
+        h = HASH.get(p) or sha(open(f, 'rb').read())
+        d = m or (old[p][1] if p in old and old[p][0] == h else TODAY)
+        new[p] = [h, d]
+        rows.append(f'<url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod></url>')
+    json.dump(new, open(LASTMOD, 'w'), ensure_ascii=False, indent=0, sort_keys=True)
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(
-        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{xs}</urlset>\n')
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{"".join(rows)}</urlset>\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
 
 

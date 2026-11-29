@@ -1,0 +1,22 @@
+name: Build trang + sitemap
+# Mỗi lần đẩy main (thêm/sửa bài, chép Hán Hàn từ kho giáo án…) → chạy build để sitemap.xml luôn đủ trang, đúng ngày.
+# Không cần Search Console bấm tay: Google tự đọc lại sitemap. Lần đẩy của bot (GITHUB_TOKEN) không kích hoạt lại workflow này.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: dang-build, cancel-in-progress: false}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build.py
+      - name: Có thay đổi thì đẩy lại
+        run: |
+          git add -A
+          git diff --cached --quiet && { echo "Không có gì đổi"; exit 0; }
+          git config user.name "nari-bot"; git config user.email "bot@users.noreply.github.com"
+          git commit -m "Build lại trang + sitemap (tự động)" && git push
