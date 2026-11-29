@@ -19,7 +19,8 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Ngữ pháp: `python3 tools/lay_du_lieu.py ../narikoreanbox` → `data/ngu-phap.json` (nhóm V01_*/V03_* của kho từ + nghĩa câu ví dụ `EXV` + nhãn nhóm `GN` từ `ngu-phap-luyen/`),
   rồi build: trang `/ngu-phap-topik/cau-1-2|cau-3-4/` + mỗi nhóm một trang.
 - `assets/site.css` giao diện chung (tím `#53468F`, vàng `#D4A843`, font Be Vietnam Pro). Logo trong `assets/`.
-- `ve-co/`, `hoc-cung-co/`, `thi-thu/` = trang chuyển hướng sang hoc.naritopik.com (link quảng cáo cũ) — giữ nguyên.
+- `hoc-cung-co/`, `thi-thu/` = trang chuyển hướng sang hoc.naritopik.com (link quảng cáo cũ) — giữ nguyên.
+- **`ve-co/` = trang Về cô thật, công khai** (cô chốt 29/11: trước đây bắt đăng nhập bên lop; nay bản chính ở đây, `lop`/`giaoan` mọi link Về cô trỏ về `https://naritopik.com/ve-co/`, `ve-co/` bên đó chỉ còn trang chuyển hướng). Menu trên cùng có “Học Hán Hàn” (`/hoc-han-han/`) và “Về cô”.
 - `/bang-gia/hoc-theo-tiet/` (`noi-dung/11-hoc-theo-tiet.html`, cô yêu cầu 4/11): hướng dẫn công khai cho học sinh mới khi tư vấn — học theo **tiết** (1 tiết = 1 set Zoom 40′, buổi 2 tiết,
   tháng 24 tiết), quy định bù tiết (cô nghỉ / báo trước 24 giờ → bù đủ; không báo → tối đa 2 tiết/tháng; 1:1 và nhóm như nhau), các bước từ tư vấn đến học, ô tính số tiết đến ngày thi.
   CSS + biến màu bọc trong `.htt` (không đụng `site.css`). Link ở thẻ “Lớp học với cô” + câu hỏi thường gặp của Bảng giá, Tầng 3 trang chủ, chân trang. Ảnh + tin nhắn tư vấn ở kho `nari-lop` `quang-cao/hoc-theo-set/`.
