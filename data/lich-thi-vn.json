@@ -2,18 +2,108 @@
  "nguon": "https://online.iigvietnam.com/lich-thi-tieng-han",
  "don_vi": "IIG Việt Nam",
  "cap_nhat": "2026-11-29",
- "gio_thi": {"PBT": ["TOPIK I: 9:40 – 11:20", "TOPIK II: 12:50 – 16:20", "Có mặt tại phòng thi muộn nhất 30 phút trước giờ thi."],
-             "IBT": ["TOPIK I IBT: 9:30 – 10:40", "TOPIK II IBT: 13:00 – 15:05", "Có mặt tại phòng thi muộn nhất 40 phút trước giờ thi."]},
+ "gio_thi": {
+  "PBT": [
+   "TOPIK I: 9:40 – 11:20",
+   "TOPIK II: 12:50 – 16:20",
+   "Có mặt tại phòng thi muộn nhất 30 phút trước giờ thi."
+  ],
+  "IBT": [
+   "TOPIK I IBT: 9:30 – 10:40",
+   "TOPIK II IBT: 13:00 – 15:05",
+   "Có mặt tại phòng thi muộn nhất 40 phút trước giờ thi."
+  ]
+ },
  "ky": [
-  {"loai": "PBT", "ky": 105, "thi": "2026-04-12", "diem": "2026-05-29", "dk_tu": "2026-01-27", "dk_den": "2026-02-03"},
-  {"loai": "PBT", "ky": 106, "thi": "2026-05-17", "diem": "2026-06-25", "dk_tu": "2026-03-03", "dk_den": "2026-03-10"},
-  {"loai": "PBT", "ky": 107, "thi": "2026-07-05", "diem": "2026-08-13", "dk_tu": "2026-04-14", "dk_den": "2026-04-21"},
-  {"loai": "PBT", "ky": 108, "thi": "2026-10-18", "diem": "2026-12-10", "dk_tu": "2026-07-08", "dk_den": "2026-07-15"},
-  {"loai": "PBT", "ky": 109, "thi": "2026-11-15", "diem": "2026-12-22", "dk_tu": "2026-08-19", "dk_den": "2026-08-26"},
-  {"loai": "IBT", "ky": 12, "thi": "2026-03-21", "diem": "2026-04-10", "dk_tu": "2026-01-06", "dk_den": "2026-01-12"},
-  {"loai": "IBT", "ky": 13, "thi": "2026-06-13", "diem": "2026-07-03", "dk_tu": "2026-03-26", "dk_den": "2026-04-01"},
-  {"loai": "IBT", "ky": 14, "thi": "2026-09-12", "diem": "2026-10-02", "dk_tu": "2026-06-25", "dk_den": "2026-07-01"},
-  {"loai": "IBT", "ky": 15, "thi": "2026-10-24", "diem": "2026-11-13", "dk_tu": "2026-09-04", "dk_den": "2026-09-09"},
-  {"loai": "IBT", "ky": 16, "thi": "2026-11-28", "diem": "2026-12-18", "dk_tu": "2026-09-17", "dk_den": "2026-09-23"}
+  {
+   "loai": "IBT",
+   "ky": 12,
+   "thi": "2026-03-21",
+   "diem": "2026-04-10",
+   "dk_tu": "2026-01-06",
+   "dk_den": "2026-01-12",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-ibt-12/"
+  },
+  {
+   "loai": "IBT",
+   "ky": 13,
+   "thi": "2026-06-13",
+   "diem": "2026-07-03",
+   "dk_tu": "2026-03-26",
+   "dk_den": "2026-04-01",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-ibt-13/"
+  },
+  {
+   "loai": "IBT",
+   "ky": 14,
+   "thi": "2026-09-12",
+   "diem": "2026-10-02",
+   "dk_tu": "2026-06-25",
+   "dk_den": "2026-07-01",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-ibt-14/"
+  },
+  {
+   "loai": "IBT",
+   "ky": 15,
+   "thi": "2026-10-24",
+   "diem": "2026-11-13",
+   "dk_tu": "2026-09-04",
+   "dk_den": "2026-09-09",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-ibt-15"
+  },
+  {
+   "loai": "IBT",
+   "ky": 16,
+   "thi": "2026-11-28",
+   "diem": "2026-12-18",
+   "dk_tu": "2026-09-17",
+   "dk_den": "2026-09-23",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-ibt-16"
+  },
+  {
+   "loai": "PBT",
+   "ky": 105,
+   "thi": "2026-04-12",
+   "diem": "2026-05-29",
+   "dk_tu": "2026-01-27",
+   "dk_den": "2026-02-03",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-105/"
+  },
+  {
+   "loai": "PBT",
+   "ky": 106,
+   "thi": "2026-05-17",
+   "diem": "2026-06-25",
+   "dk_tu": "2026-03-03",
+   "dk_den": "2026-03-10",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-106/"
+  },
+  {
+   "loai": "PBT",
+   "ky": 107,
+   "thi": "2026-07-05",
+   "diem": "2026-08-13",
+   "dk_tu": "2026-04-14",
+   "dk_den": "2026-04-21",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-107/"
+  },
+  {
+   "loai": "PBT",
+   "ky": 108,
+   "thi": "2026-10-18",
+   "diem": "2026-12-10",
+   "dk_tu": "2026-07-08",
+   "dk_den": "2026-07-15",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-108/"
+  },
+  {
+   "loai": "PBT",
+   "ky": 109,
+   "thi": "2026-11-15",
+   "diem": "2026-12-22",
+   "dk_tu": "2026-08-19",
+   "dk_den": "2026-08-26",
+   "link": "https://online.iigvietnam.com/news/thong-bao-ky-thi-nang-luc-tieng-han-topik-109"
+  }
  ]
 }

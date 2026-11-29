@@ -137,6 +137,9 @@ def build_noi_dung():
         m = re.match(r'\s*<!--(.*?)-->', t, re.S)
         meta = json.loads(m.group(1))
         inner = t[m.end():]
+        if meta['path'] == '/':
+            tm = tin_moi(True)
+            inner = (f'<div class="wrap">{tm}</div>' if tm else '') + inner
         if meta.get('type') == 'page':
             write(meta['path'], layout(meta['path'], meta['title'], meta['desc'], inner, meta.get('nav', ''), meta.get('ld')))
         else:
@@ -245,6 +248,61 @@ def ngay_vn(s, thu=True):
     d = datetime.date.fromisoformat(s)
     return (f'{THU[d.weekday()]}, ' if thu else '') + d.strftime('%d/%m/%Y')
 
+TM_CSS = '''<style>.tm{border:2px solid #d9412b;border-radius:14px;overflow:hidden;margin:0 0 20px;background:var(--bg,#fff)}
+.tm-h{background:#d9412b;color:#fff;font-weight:800;padding:8px 14px;font-size:15px;letter-spacing:.3px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.tm-h a{color:#fff}.tm ul{list-style:none;margin:0;padding:0}.tm li{padding:10px 14px;border-top:1px solid var(--line,#eee);font-size:15.5px;line-height:1.5}.tm li:first-child{border-top:0}
+.tm-b{display:inline-block;border-radius:6px;padding:0 7px;font-size:12.5px;font-weight:800;margin-right:6px;white-space:nowrap}
+.tm-b.mo{background:#d9412b;color:#fff}.tm-b.sap{background:#fff1c9;color:#5a4405}.tm-b.moi{background:#1f9d55;color:#fff}
+.tm-c{color:#d9412b;font-weight:700;white-space:nowrap}.tm-n{color:var(--muted,#666);font-size:14px}.tm-x{padding:10px 14px;color:var(--muted,#666)}
+.tm.gon{margin:14px auto 0;max-width:1100px}.tm.gon li{font-size:15px}</style>'''
+TM_JS = '''<script>(function(){var h=new Date();h.setHours(0,0,0,0);var H=h.toISOString?new Date(h.getTime()-h.getTimezoneOffset()*6e4).toISOString().slice(0,10):'';
+function n(a,b){return Math.round((new Date(b)-new Date(a))/864e5)}
+document.querySelectorAll('.tm').forEach(function(t){var con=0;t.querySelectorAll('li[data-den]').forEach(function(l){var d=l.dataset,b=l.querySelector('.tm-b'),c=l.querySelector('.tm-c');
+if(d.den<H){l.style.display='none';return}con++;
+if(d.tu<=H){b.className='tm-b mo';b.textContent='ĐANG MỞ ĐĂNG KÝ';c.textContent=(n(H,d.den)?'còn '+(n(H,d.den)+1)+' ngày':'hôm nay là ngày cuối')}
+else{b.className='tm-b sap';b.textContent='SẮP MỞ ĐĂNG KÝ';c.textContent='còn '+n(H,d.tu)+' ngày nữa mở'}
+var m=l.querySelector('.tm-b.moi');if(m&&d.them&&n(d.them,H)>14)m.remove()});
+var x=t.querySelector('.tm-x');if(x)x.style.display=con?'none':''})})();</script>'''
+
+
+def tin_moi(gon=False):
+    """Ô “Tin mới”: các kỳ đang / sắp mở đăng ký (Việt Nam trước, Hàn Quốc sau). Trạng thái + đếm ngày tính lại bằng JS."""
+    f, fv = os.path.join(ROOT, 'data', 'lich-thi.json'), os.path.join(ROOT, 'data', 'lich-thi-vn.json')
+    if not os.path.exists(f):
+        return ''
+    kr = json.load(open(f, encoding='utf-8'))['ky']
+    vn = json.load(open(fv, encoding='utf-8'))['ky'] if os.path.exists(fv) else []
+    hom = datetime.date.today().isoformat()
+    TEN = {'PBT': 'TOPIK giấy kỳ', 'IBT': 'TOPIK IBT kỳ', 'NOI': 'TOPIK Nói kỳ'}
+    vn_co = {(x['loai'], x['ky']) for x in vn}
+    it = []
+    for noi, l in (('vn', vn), ('kr', kr)):
+        for x in l:
+            if not x.get('dk_den') or x['dk_den'] < hom or (gon and noi == 'kr' and x['loai'] == 'NOI'):
+                continue
+            moi = x.get('them') and (datetime.date.fromisoformat(hom) - datetime.date.fromisoformat(x['them'])).days <= 14
+            dang = x['dk_tu'] <= hom
+            c = (f'còn {(datetime.date.fromisoformat(x["dk_den"]) - datetime.date.fromisoformat(hom)).days + 1} ngày' if dang
+                 else f'còn {(datetime.date.fromisoformat(x["dk_tu"]) - datetime.date.fromisoformat(hom)).days} ngày nữa mở')
+            noi_t = '🇻🇳 Tại Việt Nam (IIG)' if noi == 'vn' else '🇰🇷 Tại Hàn Quốc'
+            ghi = ''
+            if noi == 'kr' and x['loai'] != 'NOI' and (x['loai'], x['ky']) not in vn_co:
+                ghi = ' <span class="tm-n">· IIG Việt Nam chưa công bố lịch đăng ký kỳ này</span>'
+            link = f' · <a href="{x["link"]}" rel="nofollow noopener">thông báo IIG</a>' if noi == 'vn' and x.get('link') else ''
+            it.append((x['dk_tu'], noi,
+                f'<li data-tu="{x["dk_tu"]}" data-den="{x["dk_den"]}" data-them="{x.get("them") or ""}">'
+                f'{"<span class=\"tm-b moi\">MỚI</span>" if moi else ""}<span class="tm-b {"mo" if dang else "sap"}">{"ĐANG MỞ ĐĂNG KÝ" if dang else "SẮP MỞ ĐĂNG KÝ"}</span>'
+                f'<span class="tm-c">{c}</span><br><b>{TEN[x["loai"]]} {x["ky"]}</b> · {noi_t}: đăng ký <b>{ngay_vn(x["dk_tu"], False)} → {ngay_vn(x["dk_den"], False)}</b>'
+                f' · thi {ngay_vn(x["thi"])}{link}{ghi}</li>'))
+    it.sort(key=lambda t: (t[0], t[1] != 'vn'))
+    if gon:
+        it = it[:3]
+    xem = '<a href="/lich-thi-topik/">Xem cả lịch ›</a>' if gon else '<span>Cập nhật tự động</span>'
+    return (TM_CSS + f'<div class="tm{" gon" if gon else ""}"><div class="tm-h"><span>📢 TIN MỚI · LỊCH ĐĂNG KÝ THI TOPIK</span>{xem}</div><ul>'
+            + ''.join(t[2] for t in it) + '</ul><div class="tm-x"' + (' style="display:none"' if it else '')
+            + '>Hiện chưa có kỳ nào đang hoặc sắp mở đăng ký. Có lịch mới, ô này tự cập nhật.</div></div>' + TM_JS)
+
+
 
 def build_lich_thi():
     f = os.path.join(ROOT, 'data', 'lich-thi.json')
@@ -282,26 +340,13 @@ def build_lich_thi():
         return (f'<div class="tw"><table><caption class="sr">{esc(ten)}</caption><thead><tr><th>Kỳ</th><th>Ngày thi</th>'
                 f'<th>{dk}</th><th>Công bố điểm</th><th>Trạng thái</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
-    sap = sorted([x for x in ds if x['thi'] >= hom and x['loai'] == 'PBT'], key=lambda x: x['thi'])
-    hop = ''
-    if sap:
-        ke = sap[0]
-        kv = [x for x in (vn['ky'] if vn else []) if x['loai'] == 'PBT' and x['ky'] == ke['ky']]
-        if kv:
-            v = kv[0]
-            hop = (f'<div class="lt-ke"><b>Kỳ TOPIK giấy gần nhất: kỳ {ke["ky"]}</b> · thi <b>{ngay_vn(ke["thi"])}</b> · '
-                   f'đăng ký tại Việt Nam {ngay_vn(v["dk_tu"], False)} → {ngay_vn(v["dk_den"], False)} · '
-                   f'công bố điểm {ngay_vn(ke["diem"], False)}.</div>')
-        else:
-            hop = (f'<div class="lt-ke"><b>Kỳ TOPIK giấy tiếp theo: kỳ {ke["ky"]}</b>, thi <b>{ngay_vn(ke["thi"])}</b> tại Hàn Quốc '
-                   f'(đăng ký ở Hàn {ngay_vn(ke["dk_tu"], False)} → {ngay_vn(ke["dk_den"], False)}). '
-                   f'Ở Việt Nam, IIG Việt Nam <b>chưa công bố</b> lịch kỳ này; có lịch là trang này cập nhật ngay.</div>')
     vn_h = ''
     if vn:
         vcn = datetime.date.fromisoformat(vn['cap_nhat']).strftime('%d/%m/%Y')
         gio = ''.join(f'<li><b>{"TOPIK giấy" if k == "PBT" else "TOPIK IBT"}:</b> ' + ' · '.join(esc(x) for x in v) + '</li>'
                       for k, v in vn['gio_thi'].items())
-        vn_h = (f'<h2>Lịch thi TOPIK tại Việt Nam {nam[0]}</h2>'
+        vnam = sorted({x['thi'][:4] for x in vn['ky']})
+        vn_h = (f'<h2>Lịch thi TOPIK tại Việt Nam {vnam[0]}' + (f'–{vnam[-1]}' if len(vnam) > 1 else '') + '</h2>'
                 f'<p>Ở Việt Nam, đơn vị tổ chức thi TOPIK là <b>{esc(vn["don_vi"])}</b>. Bảng dưới là các kỳ IIG đã công bố '
                 f'(cập nhật {vcn}), ngày đăng ký là ngày nhận hồ sơ tại Việt Nam.</p>'
                 + bang('PBT', 'Lịch thi TOPIK giấy tại Việt Nam', vn['ky'], 'Đăng ký tại Việt Nam').replace('<th>Kỳ</th>', '<th>TOPIK giấy</th>')
@@ -328,7 +373,7 @@ def build_lich_thi():
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
 
-    inner = (LT_CSS + hop + vn_h
+    inner = (LT_CSS + vn_h
              + f'<h2>Lịch thi TOPIK giấy (PBT) {nam_s} tại Hàn Quốc</h2>'
              + '<p>TOPIK giấy là kỳ thi phổ biến nhất, thi cả TOPIK I và TOPIK II trong cùng ngày. Giờ công bố điểm là giờ Hàn Quốc.</p>'
              + bang('PBT', 'Lịch thi TOPIK giấy')
@@ -353,6 +398,7 @@ def build_lich_thi():
     cr, cld = crumbs([('Trang chủ', '/'), ('Lịch thi TOPIK', path)])
     body = f'''<div class="wrap narrow"><article>{cr}
 <h1>Lịch thi TOPIK {nam_s}</h1><p class="lead">Ngày thi, thời gian đăng ký, giờ thi và ngày công bố điểm của các kỳ TOPIK tại Việt Nam (theo IIG Việt Nam) và tại Hàn Quốc (theo topik.go.kr).</p>
+{tin_moi()}
 <div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Cập nhật {cn}</span></div>
 {toc(inner)}{inner}{UPSELL}</article></div>'''
     ald = article_ld(path, title, desc)

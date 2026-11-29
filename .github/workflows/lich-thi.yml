@@ -9,10 +9,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/lich_thi.py
+      # Một nguồn lỗi thì vẫn chạy nguồn kia (script lỗi thì không ghi đè dữ liệu cũ)
+      - run: python3 tools/lich_thi.py || echo "::warning::Không lấy được lịch topik.go.kr"
+      - run: python3 tools/lich_thi_vn.py || echo "::warning::Không lấy được lịch IIG Việt Nam"
       - name: Lịch đổi thì build lại và đẩy
         run: |
-          git diff --quiet data/lich-thi.json && { echo "Lịch không đổi"; exit 0; }
+          git diff --quiet data/ && { echo "Lịch không đổi"; exit 0; }
           python3 tools/build.py
           git config user.name "nari-bot"; git config user.email "bot@users.noreply.github.com"
           git add -A && git commit -m "Cập nhật lịch thi TOPIK (tự động)" && git push

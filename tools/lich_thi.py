@@ -63,7 +63,14 @@ def main():
     if OUT.exists():
         cu = json.loads(OUT.read_text("utf-8")).get("ky", [])
     k = {(x["loai"], x["ky"]): x for x in cu}
-    k.update({(x["loai"], x["ky"]): x for x in ds})
+    hom = datetime.date.today().isoformat()
+    for x in ds:  # GIỮ kỳ cũ; kỳ mới ghi ngày phát hiện ở "them" (ô Tin mới)
+        cu_x = k.get((x["loai"], x["ky"]))
+        if cu_x is None:
+            x["them"] = hom
+        elif cu_x.get("them"):
+            x["them"] = cu_x["them"]
+        k[(x["loai"], x["ky"])] = x
     kq = sorted(k.values(), key=lambda x: (x["thi"] or "", x["loai"]))
     if "--thu" in sys.argv:
         for x in kq: print(x)
