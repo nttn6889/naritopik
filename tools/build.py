@@ -12,7 +12,7 @@ TODAY = datetime.date.today().isoformat()
 PAGES = []  # (path, lastmod) cho sitemap
 
 NAV = [('/ngu-phap-topik/', 'Ngữ pháp', 'np'), ('/viet-topik/', 'Viết 51–54', 'viet'),
-       ('/de-thi-topik/', 'Đề thi', 'de'), ('/bang-gia/', 'Bảng giá', 'gia'),
+       ('/de-thi-topik/', 'Đề thi', 'de'), ('/lich-thi-topik/', 'Lịch thi', 'lt'), ('/bang-gia/', 'Bảng giá', 'gia'),
        ('https://hoc.naritopik.com/ve-co/', 'Về cô', 'co')]
 
 
@@ -64,7 +64,7 @@ Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 <div><h4>Học miễn phí</h4><ul>
 <li><a href="/hoc-han-han/">App từ vựng Hán Hàn</a></li><li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
 <li><a href="/viet-topik/cau-51/">Cách viết câu 51</a></li><li><a href="/viet-topik/cau-52/">Cách viết câu 52</a></li>
-<li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li></ul></div>
+<li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li><li><a href="/lich-thi-topik/">Lịch thi TOPIK</a></li></ul></div>
 <div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="https://hoc.naritopik.com/ve-co/">Về cô Ngân</a></li>
 <li><a href="/bang-gia/hoc-theo-tiet/">Học theo tiết 40 phút</a></li><li><a href="https://hoc.naritopik.com/hoc-cung-co/">Học cùng cô</a></li><li><a href="https://hoc.naritopik.com/thi-thu/">Phòng thi thử</a></li></ul></div>
 </div>
@@ -228,6 +228,117 @@ def build_ngu_phap():
             inner, [('Trang chủ', '/'), ('Ngữ pháp TOPIK', '/ngu-phap-topik/')], 'np')
 
 
+# ---------- lịch thi (data/lich-thi.json do tools/lich_thi.py lấy từ topik.go.kr) ----------
+THU = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
+LT_CSS = '''<style>.lt-ke{background:var(--soft);border:1px solid var(--line);border-left:5px solid var(--pur);border-radius:12px;padding:12px 16px;margin:0 0 18px;font-size:16.5px}
+.lt-t{display:inline-block;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:700;white-space:nowrap}
+.lt-t.mo{background:#e5f6ec;color:#16723d}.lt-t.sap{background:#fff1c9;color:#5a4405}.lt-t.qua,.lt-t.dong{background:#eee;color:#666}
+tr.qua td{opacity:.6}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}</style>'''
+# Trạng thái tính lại trên máy người xem (trang chỉ build khi lịch đổi)
+LT_JS = '''<script>(function(){var h=new Date().toISOString().slice(0,10);document.querySelectorAll('tr[data-thi]').forEach(function(r){var t=r.dataset,s=r.querySelector('.lt-t');if(!s)return;
+var c,x;if(t.thi<h){c='qua';x='Đã thi';r.classList.add('qua')}else if(t.tu<=h&&h<=t.den){c='mo';x='Đang mở đăng ký'}else if(h<t.tu){c='sap';x='Sắp mở đăng ký'}else{c='dong';x='Đã đóng đăng ký'}s.className='lt-t '+c;s.textContent=x})})();</script>'''
+
+
+def ngay_vn(s, thu=True):
+    if not s:
+        return '—'
+    d = datetime.date.fromisoformat(s)
+    return (f'{THU[d.weekday()]}, ' if thu else '') + d.strftime('%d/%m/%Y')
+
+
+def build_lich_thi():
+    f = os.path.join(ROOT, 'data', 'lich-thi.json')
+    if not os.path.exists(f):
+        return
+    j = json.load(open(f, encoding='utf-8'))
+    ds = [x for x in j['ky'] if x.get('thi')]
+    hom = datetime.date.today().isoformat()
+    nam = sorted({x['thi'][:4] for x in ds})
+    nam_s = f'{nam[0]}–{nam[-1]}' if len(nam) > 1 else nam[0]
+    cn = datetime.date.fromisoformat(j['cap_nhat']).strftime('%d/%m/%Y')
+
+    def tt(x):
+        if x['thi'] < hom:
+            c, t = 'qua', 'Đã thi'
+        elif x['dk_tu'] <= hom <= x['dk_den']:
+            c, t = 'mo', 'Đang mở đăng ký'
+        elif hom < x['dk_tu']:
+            c, t = 'sap', 'Sắp mở đăng ký'
+        else:
+            c, t = 'dong', 'Đã đóng đăng ký'
+        return f'<span class="lt-t {c}">{t}</span>'
+
+    def bang(loai, ten):
+        l = sorted([x for x in ds if x['loai'] == loai], key=lambda x: x['thi'])
+        if not l:
+            return ''
+        rows = ''.join(
+            f'<tr data-tu="{x["dk_tu"]}" data-den="{x["dk_den"]}" data-thi="{x["thi"]}"{" class=qua" if x["thi"] < hom else ""}>'
+            f'<td class="n">Kỳ {x["ky"]}</td><td><b>{ngay_vn(x["thi"])}</b></td>'
+            f'<td>{ngay_vn(x["dk_tu"], False)} → {ngay_vn(x["dk_den"], False)}</td>'
+            f'<td>{ngay_vn(x["diem"], False)}{" · " + x["diem_gio"] if x.get("diem_gio") else ""}</td><td>{tt(x)}</td></tr>' for x in l)
+        return (f'<div class="tw"><table><caption class="sr">{esc(ten)}</caption><thead><tr><th>Kỳ</th><th>Ngày thi</th>'
+                f'<th>Đăng ký (tại Hàn Quốc)</th><th>Công bố điểm</th><th>Trạng thái</th></tr></thead><tbody>{rows}</tbody></table></div>')
+
+    sap = sorted([x for x in ds if x['thi'] >= hom and x['loai'] == 'PBT'], key=lambda x: x['thi'])
+    hop = ''
+    if sap:
+        ke = sap[0]
+        hop = (f'<div class="lt-ke"><b>Kỳ TOPIK giấy gần nhất: kỳ {ke["ky"]}</b> · thi <b>{ngay_vn(ke["thi"])}</b> · '
+               f'đăng ký tại Hàn Quốc {ngay_vn(ke["dk_tu"], False)} → {ngay_vn(ke["dk_den"], False)} · '
+               f'công bố điểm {ngay_vn(ke["diem"], False)}.</div>')
+    dem = {k: len([x for x in ds if x['loai'] == k and x['thi'][:4] == nam[0]]) for k in ('PBT', 'IBT', 'NOI')}
+
+    faq = [
+        (f'Năm {nam[0]} có mấy kỳ thi TOPIK?',
+         f'Theo lịch của topik.go.kr, năm {nam[0]} có {dem["PBT"]} kỳ TOPIK thi giấy (PBT), {dem["IBT"]} kỳ TOPIK trên máy tính (IBT) '
+         f'và {dem["NOI"]} kỳ thi Nói chính thức. Ở nước ngoài không phải kỳ nào cũng có điểm thi, nên em xem thông báo của nơi thi gần mình.'),
+        ('Ngày đăng ký thi TOPIK ở Việt Nam có giống ngày trong bảng không?',
+         'Không hẳn. Ngày đăng ký trong bảng là ngày nhận hồ sơ tại Hàn Quốc. Ở Việt Nam, đơn vị tổ chức tại từng nơi thi '
+         'tự thông báo thời gian nhận hồ sơ, thường sớm hơn và có giới hạn chỗ, nên em cần theo dõi thông báo của nơi thi từ sớm.'),
+        ('Mấy giờ thì có điểm TOPIK?',
+         'Điểm công bố trên topik.go.kr (mục 성적확인) lúc 15:00 giờ Hàn Quốc, tức 13:00 giờ Việt Nam, vào ngày công bố điểm ghi trong bảng.'),
+        ('Kết quả TOPIK có giá trị bao lâu?', 'Kết quả TOPIK có giá trị 2 năm kể từ ngày công bố điểm.'),
+        ('TOPIK IBT khác TOPIK giấy thế nào?',
+         'TOPIK IBT làm bài trên máy tính tại điểm thi, có lịch riêng và thường có điểm sớm hơn TOPIK giấy. '
+         'Cả hai đều thi Nghe, Viết, Đọc nhưng cách làm bài và số câu có khác, em xem kỹ hướng dẫn của kỳ mình đăng ký.'),
+    ]
+    faq_h = ''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in faq)
+    faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
+
+    inner = (LT_CSS + hop
+             + f'<h2>Lịch thi TOPIK giấy (PBT) {nam_s}</h2>'
+             + '<p>TOPIK giấy là kỳ thi phổ biến nhất, thi cả TOPIK I và TOPIK II trong cùng ngày. Giờ công bố điểm là giờ Hàn Quốc.</p>'
+             + bang('PBT', 'Lịch thi TOPIK giấy')
+             + f'<h2>Lịch thi TOPIK IBT (trên máy tính) {nam_s}</h2>' + bang('IBT', 'Lịch thi TOPIK IBT')
+             + f'<h2>Lịch thi TOPIK Nói {nam_s}</h2>' + bang('NOI', 'Lịch thi TOPIK Nói')
+             + '''<h2>Đăng ký thi TOPIK ở Việt Nam cần lưu ý gì</h2>
+<ul><li>Ngày đăng ký trong bảng là <b>ngày nhận hồ sơ tại Hàn Quốc</b>. Ở Việt Nam, nơi thi tự thông báo ngày nhận hồ sơ, thường <b>sớm hơn</b> và hết chỗ nhanh.</li>
+<li>Không phải kỳ nào cũng có điểm thi ở Việt Nam. Em chọn kỳ thi trước, rồi xem nơi thi gần mình có tổ chức kỳ đó không.</li>
+<li>Ngày thi ở châu Mỹ có thể sớm hơn một ngày vì lệch múi giờ; ở châu Á (gồm Việt Nam) thi cùng ngày với Hàn Quốc.</li>
+<li>Điểm công bố lúc 15:00 giờ Hàn Quốc (13:00 giờ Việt Nam) trên topik.go.kr.</li></ul>
+<p>Đã chọn được kỳ thi? Em lên kế hoạch ôn theo <a href="/de-thi-topik/cau-truc-de-topik-2/">cấu trúc đề TOPIK II</a>, ôn ngữ pháp
+<a href="/ngu-phap-topik/cau-1-2/">câu 1–2</a>, <a href="/ngu-phap-topik/cau-3-4/">câu 3–4</a> và cách viết <a href="/viet-topik/cau-51/">câu 51</a>.</p>'''
+             + '<h2>Câu hỏi thường gặp về lịch thi TOPIK</h2>' + faq_h
+             + f'''<p style="font-size:14px;color:var(--muted)">Nguồn: bảng lịch thi chính thức trên <a href="https://www.topik.go.kr/TWGUID/TWGUID0020.do" rel="nofollow noopener">topik.go.kr</a>
+(국립국제교육원). Trang này tự cập nhật theo nguồn, lần lấy gần nhất {cn}. Trước khi nộp hồ sơ, em kiểm tra lại thông báo của nơi thi.</p>''' + LT_JS)
+
+    title = f'Lịch thi TOPIK {nam_s}: ngày thi, đăng ký, ngày có điểm'
+    desc = (f'Lịch thi TOPIK {nam_s} đầy đủ: TOPIK giấy (PBT), TOPIK IBT và TOPIK Nói. Ngày thi, thời gian đăng ký, '
+            f'ngày công bố điểm, tự cập nhật theo topik.go.kr.')
+    path = '/lich-thi-topik/'
+    inner = ids_h2(inner)
+    cr, cld = crumbs([('Trang chủ', '/'), ('Lịch thi TOPIK', path)])
+    body = f'''<div class="wrap narrow"><article>{cr}
+<h1>Lịch thi TOPIK {nam_s}</h1><p class="lead">Ngày thi, thời gian đăng ký và ngày công bố điểm của các kỳ TOPIK giấy, TOPIK IBT và TOPIK Nói, lấy từ lịch chính thức của topik.go.kr.</p>
+<div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Cập nhật {cn}</span></div>
+{toc(inner)}{inner}{UPSELL}</article></div>'''
+    ald = article_ld(path, title, desc)
+    ald['dateModified'] = j['cap_nhat']
+    write(path, layout(path, title, desc, body, 'lt', [ald, cld, faq_ld], 'article'), j['cap_nhat'])
+
+
 # Trang tĩnh không do build sinh (chép từ kho nari-giaoan bằng tools/han_han/chep_naritopik.sh) — vẫn đưa vào sitemap
 STATIC = ['/hoc-han-han/', '/han-han/', '/han-han/bai-01/']
 
@@ -244,5 +355,6 @@ def build_sitemap():
 if __name__ == '__main__':
     build_noi_dung()
     build_ngu_phap()
+    build_lich_thi()
     build_sitemap()
     print(len(PAGES), 'trang')

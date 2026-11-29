@@ -1,0 +1,18 @@
+name: Cập nhật lịch thi TOPIK
+on:
+  schedule: [{cron: '23 0 * * *'}]   # mỗi ngày 07:23 giờ Việt Nam
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  lich-thi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/lich_thi.py
+      - name: Lịch đổi thì build lại và đẩy
+        run: |
+          git diff --quiet data/lich-thi.json && { echo "Lịch không đổi"; exit 0; }
+          python3 tools/build.py
+          git config user.name "nari-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A && git commit -m "Cập nhật lịch thi TOPIK (tự động)" && git push
