@@ -129,7 +129,7 @@ def ids_h2(body):
     return re.sub(r'<h2>(.*?)</h2>', lambda m: f'<h2 id="{slug(re.sub("<[^>]+>", "", m.group(1)))[:60]}">{m.group(1)}</h2>', body)
 
 
-def article(path, title, desc, inner, crumb_items, nav, lead='', h1=None, related=''):
+def article(path, title, desc, inner, crumb_items, nav, lead='', h1=None, related='', ld=()):
     inner = ids_h2(inner)
     cr, cld = crumbs(crumb_items)
     body = f'''<div class="wrap narrow"><article>{cr}
@@ -137,7 +137,7 @@ def article(path, title, desc, inner, crumb_items, nav, lead='', h1=None, relate
 <div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Cập nhật {NGAY}VN</span></div>
 {toc(inner)}{inner}{UPSELL}{related}</article></div>'''
     # Ngày cập nhật = ngày nội dung bài đổi lần cuối (không phải ngày build)
-    t = layout(path, title, desc, body, nav, [article_ld(path, title, desc), cld], 'article')
+    t = layout(path, title, desc, body, nav, [article_ld(path, title, desc), cld, *ld], 'article')
     h = sha(t)
     d = OLD[path][1] if path in OLD and OLD[path][0] == h else TODAY
     HASH[path] = h
@@ -159,7 +159,7 @@ def build_noi_dung():
             write(meta['path'], layout(meta['path'], meta['title'], meta['desc'], inner, meta.get('nav', ''), meta.get('ld')))
         else:
             article(meta['path'], meta['title'], meta['desc'], inner, [tuple(x) for x in meta['crumb']], meta.get('nav', ''),
-                    meta.get('lead', ''), meta.get('h1'), meta.get('related', ''))
+                    meta.get('lead', ''), meta.get('h1'), meta.get('related', ''), meta.get('ld') or [])
 
 
 # ---------- ngữ pháp ----------
@@ -458,6 +458,8 @@ def build_sitemap():
 
 
 if __name__ == '__main__':
+    import han_han_bai
+    han_han_bai.main()  # bài /tu-vung-han-han-topik/ sinh từ han-han/data.js
     build_noi_dung()
     build_ngu_phap()
     build_lich_thi()
