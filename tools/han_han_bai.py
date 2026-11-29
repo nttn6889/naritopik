@@ -107,6 +107,7 @@ def main():
         'ld': [ld],
         'related': '<div class=related><h2>Học tiếp</h2><div class=grid>'
                    '<a class=card href=/han-han/bai-01/><h3>Bài 1: 10 gốc mở đầu</h3><p>用 使 利 活 動 生 學 行 旅 事 — hơn 50 từ, câu đề thật, bài luyện.</p></a>'
+                   '<a class=card href=/han-han/bai-02/><h3>Bài 2: 시간 · 물건</h3><p>運 物 件 發 人 氣 故 間 時 食 — phân biệt 발전 · 발달 · 개발.</p></a>'
                    '<a class=card href=/han-han/><h3>Tra cứu Hán Hàn</h3><p>Tra mọi từ trong đề theo gốc chữ Hán, miễn phí.</p></a>'
                    '<a class=card href=/hoc-han-han/><h3>Cài app lên điện thoại</h3><p>Học mỗi ngày, không cần đăng nhập.</p></a></div></div>',
     }
@@ -148,7 +149,7 @@ Học theo <b>gốc chữ</b> thay vì học từng từ rời: biết một g�
 giai đoạn 3 có {gd.get(3, 0)}, giai đoạn 4 có {gd.get(4, 0)}. Mỗi bài 10 gốc, khoảng 25 phút:</p>
 <ol><li>Đọc âm Hán Việt của từ quen để thấy quy luật.</li><li>Học từng gốc và “gia đình từ” của nó.</li>
 <li>Gặp lại từ trong câu đề thật.</li><li>Tự luyện, rồi mở app ôn lại hằng ngày.</li></ol>
-<p><a class="btn" href="/han-han/bai-01/">Học Bài 1 ngay ›</a> <a class="btn ghost" href="/hoc-han-han/">Cài app miễn phí</a></p>
+<p><a class="btn" href="/han-han/bai-01/">Học Bài 1 ngay ›</a> <a class="btn ghost" href="/han-han/bai-02/">Bài 2</a> <a class="btn ghost" href="/hoc-han-han/">Cài app miễn phí</a></p>
 
 <h2>Câu hỏi thường gặp</h2>
 {faq_html}

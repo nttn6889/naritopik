@@ -89,7 +89,7 @@ a.lb{border:2px solid var(--v);box-shadow:0 10px 30px rgba(83,70,143,.12)}
 <script src="moi.js"></script>
 <script>
 const {c:C,w:W,y:Y}=HH, X=HHX;
-const BAI=[[1,'활동 · 생활','Hoạt động & Sinh hoạt','bai-01/']];
+const BAI=[[1,'활동 · 생활','Hoạt động & Sinh hoạt','bai-01/'],[2,'시간 · 물건','Thời gian & Đồ vật','bai-02/']];
 const st={v:'bai',g:-1,q:'',tf:'',n:150};
 const nd=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
 const ord=Object.keys(C).sort((a,b)=>(C[a][3]||9e4)-(C[b][3]||9e4)||C[b][4]-C[a][4]);
@@ -102,7 +102,7 @@ const GF=[[-1,'Tất cả'],[1,'GĐ1 · 1–150'],[2,'GĐ2 · 151–350'],[3,'G�
 function draw(){
   document.querySelectorAll('#tb button').forEach(b=>b.classList.toggle('on',b.dataset.v===st.v));
   const v=document.getElementById('v');
-  if(st.v==='bai'){v.innerHTML=BAI.map(b=>`<a class="lb" href="${b[3]}"><b>Bài ${b[0]} · <span class="ko">${b[1]}</span></b><br>${b[2]}<div class="zs">${ord.slice((b[0]-1)*10,b[0]*10).join(' ')}</div></a>`).join('')+`<div class="lb soon"><b>Bài 2</b> · sắp có<div class="zs">${ord.slice(10,20).join(' ')}</div></div>`;return}
+  if(st.v==='bai'){v.innerHTML=BAI.map(b=>`<a class="lb" href="${b[3]}"><b>Bài ${b[0]} · <span class="ko">${b[1]}</span></b><br>${b[2]}<div class="zs">${ord.slice((b[0]-1)*10,b[0]*10).join(' ')}</div></a>`).join('')+`<div class="lb soon"><b>Bài ${BAI.length+1}</b> · sắp có<div class="zs">${ord.slice(BAI.length*10,BAI.length*10+10).join(' ')}</div></div>`;return}
   if(st.v==='goc'){
     const q=nd(st.q.trim());
     let L=ord.filter(c=>(st.g<0||C[c][5]===st.g)&&(!q||c===st.q.trim()||nd(C[c][1]).includes(q)||C[c][0].includes(st.q.trim())||nd(C[c][2]).includes(q)));
