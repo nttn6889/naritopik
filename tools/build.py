@@ -137,9 +137,6 @@ def build_noi_dung():
         m = re.match(r'\s*<!--(.*?)-->', t, re.S)
         meta = json.loads(m.group(1))
         inner = t[m.end():]
-        if meta['path'] == '/':
-            tm = tin_moi(True)
-            inner = (f'<div class="wrap">{tm}</div>' if tm else '') + inner
         if meta.get('type') == 'page':
             write(meta['path'], layout(meta['path'], meta['title'], meta['desc'], inner, meta.get('nav', ''), meta.get('ld')))
         else:
