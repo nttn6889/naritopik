@@ -36,14 +36,21 @@ LOGO_V1 = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
         '<script>(function(){var h=document.currentScript.parentNode.parentNode;function g(){h.classList.toggle(\'gon\',scrollY>60)}addEventListener(\'scroll\',g,{passive:true});g()})()</script>')
 
 
-LOGO = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
+LOGO_V2 = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
         '<img class="logo-bt" src="/assets/nari-topik-bieu-tuong.svg" alt="" width="72" height="72">'
         '<span class="logo-chu"><b>Nari <i>TOPIK</i></b><small>Hiểu từng câu – Vững từng cấp</small></span></a>')
 
 
+# Cô 2/12: dùng đúng logo ngang chính thức (biểu tượng + Nari TOPIK + slogan) to như trang học liệu (cao 92px)
+LOGO = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
+        '<img class="logo-ngang" src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK – Hiểu từng câu, Vững từng cấp" width="272" height="92"></a>')
+CSS_CU, CSS = '/assets/site.css"', '/assets/site.css?v=4"'  # ?v= để trình duyệt tải CSS mới
+
+
 def ma_cu(t):
     """Các mã băm theo đầu trang cũ — trang chỉ đổi đầu trang thì vẫn giữ ngày cập nhật cũ. Đổi LOGO thì thêm bản trước vào danh sách."""
-    return {sha(t.replace(LOGO, x)) for x in (LOGO_CU, LOGO_V1)}
+    t = t.replace(CSS, CSS_CU)
+    return {sha(t.replace(LOGO, x)) for x in (LOGO_CU, LOGO_V1, LOGO_V2)}
 
 
 def esc(s):
@@ -74,7 +81,7 @@ def layout(path, title, desc, body, nav='', ld=None, typ='website'):
 <link rel="icon" href="/assets/favicon-64.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="{CSS[:-1]}">
 {lds}
 </head><body>
 <header class="top"><div class="wrap">
