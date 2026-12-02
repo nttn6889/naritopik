@@ -30,15 +30,20 @@ NAV = [('/ngu-phap-topik/', 'Ngữ pháp', 'np'), ('/viet-topik/', 'Viết 51–
 
 # Đầu trang (cô 2/12: trang chủ công khai → logo + menu to, trau chuốt). LOGO_CU giữ để mã băm “ngày cập nhật” không đổi chỉ vì đầu trang.
 LOGO_CU = '<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ"><img src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK" width="124" height="42"></a>'
-LOGO = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
+LOGO_V1 = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
         '<img class="logo-bt" src="/assets/nari-topik-bieu-tuong.svg" alt="" width="54" height="54">'
         '<span class="logo-chu"><b>Nari <i>TOPIK</i></b><small>Hiểu từng câu – Vững từng cấp</small></span></a>'
         '<script>(function(){var h=document.currentScript.parentNode.parentNode;function g(){h.classList.toggle(\'gon\',scrollY>60)}addEventListener(\'scroll\',g,{passive:true});g()})()</script>')
 
 
+LOGO = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
+        '<img class="logo-bt" src="/assets/nari-topik-bieu-tuong.svg" alt="" width="72" height="72">'
+        '<span class="logo-chu"><b>Nari <i>TOPIK</i></b><small>Hiểu từng câu – Vững từng cấp</small></span></a>')
+
+
 def ma_cu(t):
-    """Mã băm theo đầu trang cũ — trang chỉ đổi đầu trang thì vẫn giữ ngày cập nhật cũ."""
-    return sha(t.replace(LOGO, LOGO_CU))
+    """Các mã băm theo đầu trang cũ — trang chỉ đổi đầu trang thì vẫn giữ ngày cập nhật cũ. Đổi LOGO thì thêm bản trước vào danh sách."""
+    return {sha(t.replace(LOGO, x)) for x in (LOGO_CU, LOGO_V1)}
 
 
 def esc(s):
@@ -152,7 +157,7 @@ def article(path, title, desc, inner, crumb_items, nav, lead='', h1=None, relate
     # Ngày cập nhật = ngày nội dung bài đổi lần cuối (không phải ngày build)
     t = layout(path, title, desc, body, nav, [article_ld(path, title, desc), cld, *ld], 'article')
     h = sha(t)
-    d = OLD[path][1] if path in OLD and OLD[path][0] in (h, ma_cu(t)) else TODAY
+    d = OLD[path][1] if path in OLD and OLD[path][0] in {h} | ma_cu(t) else TODAY
     HASH[path] = h
     vn = datetime.date.fromisoformat(d).strftime('%d/%m/%Y')
     write(path, t.replace(NGAY + 'VN', vn).replace(NGAY, d), d)
@@ -462,7 +467,7 @@ def build_sitemap():
         f = os.path.join(ROOT, p.strip('/'), 'index.html') if p != '/' else os.path.join(ROOT, 'index.html')
         raw = open(f, 'rb').read()
         h = HASH.get(p) or sha(raw)
-        d = m or (old[p][1] if p in old and old[p][0] in (h, ma_cu(raw.decode('utf-8', 'replace'))) else TODAY)
+        d = m or (old[p][1] if p in old and old[p][0] in {h} | ma_cu(raw.decode('utf-8', 'replace')) else TODAY)
         new[p] = [h, d]
         rows.append(f'<url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod></url>')
     json.dump(new, open(LASTMOD, 'w'), ensure_ascii=False, indent=0, sort_keys=True)
