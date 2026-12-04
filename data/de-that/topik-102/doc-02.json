@@ -1,0 +1,286 @@
+{
+ "ky": 102,
+ "phan": "doc",
+ "so": 2,
+ "slug": "doc-cau-2",
+ "dang": "Điền ngữ pháp vào chỗ trống (câu 1–2)",
+ "huong_dan": "[1~2] (    )에 들어갈 가장 알맞은 것을 고르십시오.",
+ "huong_dan_vi": "Chọn đáp án phù hợp nhất để điền vào chỗ trống ( ).",
+ "de": "가을이 되면서 나뭇잎 색이 점점 붉게 (    ).",
+ "de_vi": "Cùng với việc mùa thu đến, màu lá cây dần dần (    ) sang đỏ.",
+ "opts": [
+  "변해 간다",
+  "변할 뻔했다",
+  "변한 척했다",
+  "변하면 된다"
+ ],
+ "opts_vi": [
+  "đang dần biến đổi",
+  "suýt nữa thì biến đổi",
+  "giả vờ đã biến đổi",
+  "biến đổi là được"
+ ],
+ "dap_an": 0,
+ "tom_tat": "Đáp án đúng là ① 변해 간다. Chữ 점점 (dần dần) cho biết màu lá đang thay đổi từng chút theo thời gian, nên cần đuôi -아/어 가다 (ngày càng, dần dần).",
+ "tu": [
+  [
+   "가을",
+   "danh từ",
+   "mùa thu",
+   "Mùa: 봄 xuân · 여름 hạ · 가을 thu · 겨울 đông"
+  ],
+  [
+   "되다",
+   "động từ",
+   "trở thành; (mùa, thời điểm) đến",
+   "가을이 되다 = mùa thu đến"
+  ],
+  [
+   "나뭇잎",
+   "danh từ",
+   "lá cây",
+   "나무 (cây) + 잎 (lá); chữ ㅅ giữa hai từ chỉ là âm nối, đọc [나문닙]"
+  ],
+  [
+   "색",
+   "danh từ",
+   "màu sắc",
+   "Hán tự 色 — Hán Việt “sắc”: 색깔 = màu"
+  ],
+  [
+   "점점",
+   "phó từ",
+   "dần dần, càng ngày càng",
+   "Dấu hiệu quan trọng nhất của câu: đi với -아/어 가다, -아/어지다, -(으)ㄹ수록"
+  ],
+  [
+   "붉다",
+   "tính từ",
+   "đỏ",
+   "붉게 = (một cách) đỏ → “sang màu đỏ”. Gần nghĩa: 빨갛다 (đỏ tươi)"
+  ],
+  [
+   "변하다",
+   "động từ",
+   "biến đổi, thay đổi",
+   "Hán tự 變 — Hán Việt “biến”. 변하다 + -아/어 → 변해"
+  ],
+  [
+   "뻔하다",
+   "động từ (đuôi)",
+   "suýt (nhưng không xảy ra)",
+   "Gặp ở đáp án ②: -(으)ㄹ 뻔하다"
+  ],
+  [
+   "척하다",
+   "động từ (đuôi)",
+   "giả vờ, làm ra vẻ",
+   "Gặp ở đáp án ③: -(으)ㄴ/는 척하다"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "V-아/어 가다",
+   "nghia": "Ngày càng…, dần dần… (một quá trình đang tiếp diễn, từ hiện tại hướng về phía trước).",
+   "cau_tao": "Gốc động từ + 아/어 + 가다. 변하다 → 변해 가다; 늘다 → 늘어 가다; 줄다 → 줄어 가다.",
+   "vd": [
+    [
+     "날씨가 점점 추워 간다.",
+     "Thời tiết ngày càng lạnh dần."
+    ],
+    [
+     "한국어 실력이 조금씩 늘어 가고 있어요.",
+     "Trình độ tiếng Hàn đang tăng dần từng chút."
+    ]
+   ],
+   "luu_y": "Hay đi cùng 점점, 차츰, 조금씩. Có thể nói -아/어 가고 있다 với nghĩa gần như nhau. Đừng nhầm với -아/어 오다 (quá trình kéo dài từ quá khứ đến nay): 많이 변해 왔다 = đã thay đổi nhiều (cho đến giờ)."
+  },
+  {
+   "mau": "-(으)면서 (nghĩa “cùng với việc…”)",
+   "nghia": "Đi cùng với việc A thì B xảy ra / thay đổi theo. Ở đây: cùng với việc mùa thu đến, màu lá thay đổi.",
+   "cau_tao": "Động từ + -(으)면서. Danh từ + 이/가 되면서 = “khi trở thành / khi đến…”.",
+   "vd": [
+    [
+     "시간이 지나면서 상처가 나았다.",
+     "Cùng với thời gian trôi qua, vết thương đã lành."
+    ],
+    [
+     "겨울이 되면서 해가 짧아졌다.",
+     "Khi mùa đông đến, ngày ngắn lại."
+    ]
+   ],
+   "luu_y": "Nghĩa quen thuộc của -(으)면서 là “vừa… vừa…” (cùng chủ ngữ). Khi vế trước nói về thời gian / thay đổi thì hai vế có thể khác chủ ngữ, như câu này (가을 ≠ 나뭇잎 색)."
+  },
+  {
+   "mau": "A-게 (붉게)",
+   "nghia": "Biến tính từ thành trạng từ: “một cách…, trở nên…”. 붉게 변하다 = chuyển sang màu đỏ.",
+   "cau_tao": "Gốc tính từ + -게. 붉다 → 붉게; 길다 → 길게; 맛있다 → 맛있게.",
+   "vd": [
+    [
+     "머리를 짧게 잘랐어요.",
+     "Tôi đã cắt tóc ngắn."
+    ],
+    [
+     "얼굴이 빨갛게 변했다.",
+     "Mặt chuyển đỏ."
+    ]
+   ],
+   "luu_y": "Sau -게 thường là động từ chỉ thay đổi / hành động: 변하다, 되다, 만들다, 쓰다…"
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Câu hoàn chỉnh (đáp án ①)",
+   "cum": [
+    [
+     "가을이 되면서",
+     "Trạng ngữ thời gian",
+     "Cùng với việc mùa thu đến"
+    ],
+    [
+     "나뭇잎 색이",
+     "Chủ ngữ",
+     "màu lá cây"
+    ],
+    [
+     "점점",
+     "Phó từ",
+     "dần dần"
+    ],
+    [
+     "붉게",
+     "Bổ nghĩa cho vị ngữ",
+     "sang màu đỏ"
+    ],
+    [
+     "변해 간다",
+     "Vị ngữ",
+     "(đang) biến đổi"
+    ]
+   ],
+   "dich": "Khi mùa thu đến, màu lá cây dần dần chuyển sang đỏ.",
+   "mo_ta": "Dịch theo thứ tự tiếng Việt: Khi mùa thu đến → màu lá cây → dần dần → chuyển → sang đỏ. Đặt “변해 간다” (vị ngữ) lên trước “붉게” khi dịch."
+  },
+  {
+   "nhan": "Nếu điền đáp án sai thì câu thành…",
+   "cum": [
+    [
+     "② 변할 뻔했다",
+     "-(으)ㄹ 뻔하다",
+     "“…suýt nữa thì chuyển sang đỏ” (nhưng thực tế không đổi) — vô lý vì lá đang đổi màu"
+    ],
+    [
+     "③ 변한 척했다",
+     "-(으)ㄴ 척하다",
+     "“…giả vờ đã chuyển sang đỏ” — lá cây không thể “giả vờ”"
+    ],
+    [
+     "④ 변하면 된다",
+     "-(으)면 되다",
+     "“…chỉ cần chuyển sang đỏ là được” — câu yêu cầu / hướng dẫn, không mô tả hiện tượng"
+    ]
+   ],
+   "dich": "Cả ba câu đều sai nghĩa hoặc không hợp ngữ cảnh miêu tả mùa thu."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc hướng dẫn",
+    "Câu 1–2 là dạng điền vào chỗ trống: chọn đuôi / ngữ pháp hợp nghĩa với cả câu. Cả 4 đáp án đều là 변하다 + đuôi khác nhau ⇒ đề thi <b>ngữ pháp</b>, không phải từ vựng."
+   ],
+   [
+    "Tìm dấu hiệu quanh chỗ trống",
+    "Chữ <b>점점</b> (dần dần) đứng ngay trước chỗ trống. Phía trước còn có <b>가을이 되면서</b> (cùng với việc mùa thu đến) và <b>붉게</b> (sang màu đỏ). Cả ba đều nói về một sự thay đổi đang diễn ra từng chút theo thời gian."
+   ],
+   [
+    "Gọi tên ngữ pháp cần dùng",
+    "Thay đổi dần theo thời gian ⇒ <b>-아/어 가다</b> (hoặc -아/어지다). Chỉ đáp án ① có đuôi này."
+   ],
+   [
+    "Loại trừ 3 đáp án còn lại",
+    "Kiểm tra từng đuôi xem có hợp nghĩa không (xem bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "점점",
+    "dần dần, ngày càng",
+    "→ đuôi diễn tả quá trình thay đổi: -아/어 가다, -아/어지다"
+   ],
+   [
+    "가을이 되면서",
+    "cùng với việc mùa thu đến",
+    "→ sự thay đổi diễn ra theo thời gian"
+   ],
+   [
+    "붉게",
+    "sang màu đỏ",
+    "→ kết quả của sự biến đổi, hợp với 변하다"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "점점 … 변해 간다",
+    "Phó từ 점점 hô ứng với đuôi -아/어 가다. Cặp tương tự: 점점 … -아/어지다 (점점 따뜻해진다), 점점 … -(으)ㄹ수록 (갈수록)."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "변해 간다",
+    "ĐÚNG",
+    "-아/어 가다 = đang dần thay đổi; hợp 점점. Thì hiện tại (-ㄴ다) là cách viết bình thường khi miêu tả hiện tượng tự nhiên."
+   ],
+   [
+    "②",
+    "변할 뻔했다",
+    "SAI",
+    "-(으)ㄹ 뻔하다 = “suýt nữa thì…” (sự việc không xảy ra). Mâu thuẫn với 점점 (đang xảy ra). Thường đi với những từ như 하마터면 (suýt chút nữa)."
+   ],
+   [
+    "③",
+    "변한 척했다",
+    "SAI",
+    "-(으)ㄴ 척하다 = “giả vờ…”. Chủ thể phải là người có chủ ý; chủ ngữ ở đây là màu lá cây."
+   ],
+   [
+    "④",
+    "변하면 된다",
+    "SAI",
+    "-(으)면 되다 = “chỉ cần… là được”. Dùng để hướng dẫn, cho phép; không hợp để miêu tả cảnh mùa thu và không hô ứng với 점점."
+   ]
+  ],
+  "meo": "Thấy 점점 / 차츰 / 조금씩 / 갈수록 ngay trước chỗ trống → ưu tiên đuôi chỉ sự thay đổi dần: -아/어 가다, -아/어지다, -게 되다. Đề thường để 3 đáp án nhiễu là các đuôi quen mặt (뻔하다, 척하다, -(으)면 되다) cùng gốc động từ — hãy đọc nghĩa của đuôi, đừng đọc gốc từ.",
+  "bay": "Bẫy kinh điển của câu 1–2: bốn đáp án cùng một động từ, chỉ khác đuôi. Học sinh biết nghĩa 변하다 rồi nên dễ chọn theo cảm giác. Cách chắc ăn: dịch thử từng đáp án vào câu (xem tab “Tách cụm”)."
+ },
+ "faq": [
+  [
+   "Đáp án câu 2 đề TOPIK II kỳ 102 (제102회 읽기) là gì?",
+   "Đáp án ① 변해 간다. Câu hoàn chỉnh: 가을이 되면서 나뭇잎 색이 점점 붉게 변해 간다 — “Khi mùa thu đến, màu lá cây dần dần chuyển sang đỏ”."
+  ],
+  [
+   "Vì sao phải dùng -아/어 가다 mà không phải -아/어 오다?",
+   "-아/어 가다 diễn tả sự thay đổi tiếp diễn từ hiện tại về phía trước (mùa thu đang tới, lá đang đổi màu). -아/어 오다 nhìn lại quá trình đã kéo dài từ quá khứ đến hiện tại."
+  ],
+  [
+   "점점 thường đi với đuôi nào trong đề TOPIK?",
+   "Thường gặp -아/어 가다, -아/어지다, -(으)ㄹ수록 và -게 되다. Thấy 점점 trước chỗ trống thì ưu tiên các đuôi chỉ sự thay đổi dần."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Ngữ pháp TOPIK câu 1–2: tổng hợp các nhóm đuôi",
+   "/ngu-phap-topik/cau-1-2/"
+  ],
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 102 đọc câu 2: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 102 (제102회) · Đọc câu 2: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 2 đề TOPIK II kỳ 102 (제102회 읽기 2번): 변해 간다. Từ vựng, ngữ pháp -아/어 가다, tách cụm dịch câu và cách loại trừ 3 đáp án sai."
+ }
+}

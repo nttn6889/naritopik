@@ -1,0 +1,354 @@
+{
+ "ky": 102,
+ "phan": "nghe",
+ "so": 6,
+ "slug": "nghe-cau-6",
+ "dang": "Nghe và chọn câu nói tiếp theo (câu 4–8)",
+ "huong_dan": "[4~8] 다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+ "huong_dan_vi": "Nghe đoạn hội thoại rồi chọn câu nói tiếp theo phù hợp nhất.",
+ "audio": "102-nghe-cau-6.mp3",
+ "de": "",
+ "opts": [
+  "그럼 관심이 없는 거네요.",
+  "아르바이트 경험이 다양해요.",
+  "그럼 사무실에 한번 가 보세요.",
+  "좋은 곳을 구했다니 다행이에요."
+ ],
+ "opts_vi": [
+  "Vậy là em không quan tâm nhỉ.",
+  "Kinh nghiệm làm thêm của em đa dạng nhỉ.",
+  "Vậy em thử đến văn phòng một lần xem.",
+  "Em tìm được chỗ tốt rồi, mừng quá."
+ ],
+ "dap_an": 2,
+ "loi_thoai": [
+  [
+   "Người nói 1",
+   "학과 사무실에서 아르바이트 할 사람을 찾던데 혹시 관심 있어요?",
+   "Em ơi, văn phòng khoa đang tìm người làm thêm, em có hứng thú không?"
+  ],
+  [
+   "Người nói 2",
+   "네. 그렇지 않아도 아르바이트를 하고 싶어서 알아보고 있었어요.",
+   "Có ạ. Đúng lúc em cũng đang muốn đi làm thêm nên đang tìm hiểu."
+  ],
+  [
+   "Người nói 1 (câu cần chọn)",
+   "그럼 사무실에 한번 가 보세요.",
+   "Vậy em thử đến văn phòng một lần xem."
+  ]
+ ],
+ "tom_tat": "Đáp án đúng là ③ 그럼 사무실에 한번 가 보세요. Người nói 2 xác nhận đang muốn làm thêm và đang tìm hiểu, nên người nói 1 gợi ý bước tiếp theo là đến văn phòng khoa.",
+ "tu": [
+  [
+   "학과",
+   "danh từ",
+   "khoa, ngành học",
+   "Hán tự 學科 — Hán Việt “học khoa”. 학과 사무실 = văn phòng khoa"
+  ],
+  [
+   "사무실",
+   "danh từ",
+   "văn phòng",
+   "Hán tự 事務室 — “sự vụ thất”"
+  ],
+  [
+   "아르바이트",
+   "danh từ",
+   "việc làm thêm (alba)",
+   "Từ gốc Đức (Arbeit). Hay nói tắt 알바 · 아르바이트를 하다 = đi làm thêm"
+  ],
+  [
+   "찾다",
+   "động từ",
+   "tìm, tìm kiếm",
+   "사람을 찾다 = tìm người (tuyển)"
+  ],
+  [
+   "혹시",
+   "phó từ",
+   "liệu… có (hỏi lịch sự, dè dặt)",
+   "Hay đứng đầu câu hỏi: 혹시 시간 있어요?"
+  ],
+  [
+   "관심",
+   "danh từ",
+   "sự quan tâm, hứng thú",
+   "Hán tự 關心. 관심(이) 있다 = có hứng thú ↔ 관심(이) 없다"
+  ],
+  [
+   "알아보다",
+   "động từ",
+   "tìm hiểu, hỏi han",
+   "알다 + 보다. 일자리를 알아보다 = tìm hiểu chỗ làm"
+  ],
+  [
+   "한번",
+   "phó từ",
+   "thử một lần",
+   "Đi với -아/어 보다: 한번 가 보세요 = thử đi xem"
+  ],
+  [
+   "구하다",
+   "động từ",
+   "tìm được, kiếm được",
+   "Hán tự 求 (cầu). 일자리를 구하다 = tìm được việc, 방을 구하다 = tìm được phòng"
+  ],
+  [
+   "다행이다",
+   "tính từ",
+   "may mắn, mừng",
+   "Hán tự 多幸. 다행이에요 = may quá / mừng quá"
+  ],
+  [
+   "경험",
+   "danh từ",
+   "kinh nghiệm",
+   "Hán tự 經驗 — Hán Việt “kinh nghiệm”"
+  ],
+  [
+   "다양하다",
+   "tính từ",
+   "đa dạng",
+   "Hán tự 多樣 — “đa dạng”"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "V-던데(요)",
+   "nghia": "Tôi đã thấy / đã nghe thấy… (nên nói cho bạn biết, hỏi bạn hoặc gợi ý). Phần sau thường là câu hỏi, đề nghị hoặc phản ứng.",
+   "cau_tao": "Gốc động từ / tính từ + -던데(요). 찾다 → 찾던데; 많다 → 많던데.",
+   "vd": [
+    [
+     "저 식당에 사람이 많던데 다른 곳에 갈까요?",
+     "Mình thấy quán đó đông lắm, hay đi chỗ khác nhé?"
+    ],
+    [
+     "민수 씨가 지금 찾던데 전화해 보세요.",
+     "Min-su đang tìm bạn đấy, bạn gọi thử đi."
+    ]
+   ],
+   "luu_y": "-던데 = -더- (nhớ lại điều trực tiếp thấy / nghe) + -ㄴ데 (nêu bối cảnh). Câu nghe: “사람을 찾던데 혹시 관심 있어요?” = (tôi biết) họ đang tìm người, vậy bạn có hứng thú không?"
+  },
+  {
+   "mau": "그렇지 않아도",
+   "nghia": "Vốn dĩ cũng đang…; đúng lúc (tôi cũng) đang… Dùng để đáp lại khi người kia nói đúng điều mình đang nghĩ hoặc cần.",
+   "cau_tao": "Cụm cố định, đứng đầu câu trả lời. Biến thể: 안 그래도 (khẩu ngữ).",
+   "vd": [
+    [
+     "A: 같이 운동할래요? B: 그렇지 않아도 운동을 시작하려던 참이었어요.",
+     "A: Cùng tập thể dục không? B: Đúng lúc tôi cũng đang định bắt đầu tập đây."
+    ]
+   ],
+   "luu_y": "Đây là tín hiệu phản hồi tích cực: người nói đang đồng ý và có sẵn nhu cầu. Hễ nghe 그렇지 않아도 thì câu nói tiếp theo thường là bước hành động (gợi ý, hướng dẫn), không phải câu phủ nhận."
+  },
+  {
+   "mau": "V-고 싶어서",
+   "nghia": "Vì muốn… nên…",
+   "cau_tao": "V-고 싶다 + -아/어서. 하고 싶어서 알아보고 있었어요 = vì muốn làm nên (đã) đang tìm hiểu.",
+   "vd": [
+    [
+     "한국에서 일하고 싶어서 한국어를 공부해요.",
+     "Vì muốn làm việc ở Hàn nên tôi học tiếng Hàn."
+    ]
+   ],
+   "luu_y": "Ngay sau đó là -고 있었어요 (đang… vào lúc đó, quá khứ tiếp diễn) — người nói đã tìm hiểu từ trước, chưa tìm được chỗ."
+  },
+  {
+   "mau": "V-아/어 보다 (가 보세요)",
+   "nghia": "Thử làm gì đó. -(으)세요 = hãy… (gợi ý, mệnh lệnh nhẹ). 한번 가 보세요 = hãy thử đến một lần xem.",
+   "cau_tao": "V + 아/어 + 보다 → 가다 → 가 보다 → 가 보세요.",
+   "vd": [
+    [
+     "이 음식 한번 먹어 보세요.",
+     "Anh thử ăn món này một lần xem."
+    ]
+   ],
+   "luu_y": "Dạng 4–8 hay chọn đáp án là câu gợi ý / hướng dẫn bước tiếp theo: -아/어 보세요, -(으)ㄹ게요, -(으)ㅂ시다."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Người nói 1",
+   "cum": [
+    [
+     "학과 사무실에서",
+     "Địa điểm",
+     "ở văn phòng khoa"
+    ],
+    [
+     "아르바이트 할 사람을",
+     "Tân ngữ",
+     "người sẽ làm thêm (tuyển người làm thêm)"
+    ],
+    [
+     "찾던데",
+     "Vị ngữ + -던데",
+     "(tôi thấy) đang tìm, nên…"
+    ],
+    [
+     "혹시",
+     "Phó từ",
+     "liệu có…"
+    ],
+    [
+     "관심 있어요?",
+     "Câu hỏi",
+     "em có hứng thú không?"
+    ]
+   ],
+   "dich": "Văn phòng khoa đang tìm người làm thêm, em có hứng thú không?",
+   "mo_ta": "Mẹo dịch: “아르바이트 할 사람” = người (sẽ) làm thêm. Định ngữ -(으)ㄹ đứng trước danh từ mang nghĩa tương lai."
+  },
+  {
+   "nhan": "Người nói 2",
+   "cum": [
+    [
+     "네",
+     "Trả lời",
+     "Có ạ"
+    ],
+    [
+     "그렇지 않아도",
+     "Liên từ",
+     "đúng lúc (em cũng)"
+    ],
+    [
+     "아르바이트를 하고 싶어서",
+     "Lý do",
+     "vì muốn đi làm thêm"
+    ],
+    [
+     "알아보고 있었어요",
+     "Vị ngữ",
+     "đang tìm hiểu (từ trước đó)"
+    ]
+   ],
+   "dich": "Có ạ. Đúng lúc em cũng đang muốn đi làm thêm nên đang tìm hiểu.",
+   "mo_ta": "Thông tin then chốt để chọn đáp án: người nói 2 <b>muốn làm thêm</b> và <b>đang tìm hiểu</b> (chưa tìm được chỗ)."
+  },
+  {
+   "nhan": "Câu đáp án ③",
+   "cum": [
+    [
+     "그럼",
+     "Liên từ",
+     "vậy thì"
+    ],
+    [
+     "사무실에",
+     "Địa điểm",
+     "đến văn phòng"
+    ],
+    [
+     "한번",
+     "Phó từ",
+     "một lần (thử)"
+    ],
+    [
+     "가 보세요",
+     "Vị ngữ",
+     "thử đi xem"
+    ]
+   ],
+   "dich": "Vậy em thử đến văn phòng một lần xem.",
+   "mo_ta": "Nối tự nhiên với “알아보고 있었어요”: có nhu cầu → chỉ chỗ để đi hỏi."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Nghe hướng dẫn",
+    "Câu 4–8: nghe hội thoại ngắn rồi chọn câu <b>tiếp theo</b>. Người nói tiếp thường là người nói đầu tiên, phản hồi trực tiếp lời cuối của người kia."
+   ],
+   [
+    "Nắm lời cuối của người nói 2",
+    "“그렇지 않아도 아르바이트를 하고 싶어서 알아보고 있었어요” ⇒ (1) có hứng thú, (2) đang muốn làm thêm, (3) đang tìm hiểu, chưa tìm được."
+   ],
+   [
+    "Đoán hướng câu trả lời",
+    "Có nhu cầu + chưa có chỗ ⇒ câu tiếp theo là <b>gợi ý hành động</b> (đến văn phòng hỏi)."
+   ],
+   [
+    "Loại trừ",
+    "Gạch từng đáp án mâu thuẫn hoặc lạc đề (xem bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "찾던데 혹시 관심 있어요?",
+    "đang tìm người, em có hứng thú không?",
+    "→ người nói 1 đang mời / giới thiệu việc"
+   ],
+   [
+    "그렇지 않아도",
+    "đúng lúc em cũng…",
+    "→ người nói 2 đồng ý, có nhu cầu"
+   ],
+   [
+    "알아보고 있었어요",
+    "đang tìm hiểu",
+    "→ chưa tìm được chỗ làm, cần thông tin"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "찾던데 … 그렇지 않아도 … 알아보고 있었어요",
+    "Lời mời (-던데 + câu hỏi) được đáp lại bằng lời đồng ý (그렇지 않아도). Hai bên cùng hướng về một việc ⇒ câu tiếp là hành động cụ thể, không phải sự từ chối hay lạc đề."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "그럼 관심이 없는 거네요.",
+    "SAI",
+    "Mâu thuẫn: người nói 2 vừa nói có nhu cầu. -(으)ㄴ/는 거네요 dùng để kết luận từ điều vừa nghe, mà điều vừa nghe là ngược lại."
+   ],
+   [
+    "②",
+    "아르바이트 경험이 다양해요.",
+    "SAI",
+    "Không đáp lại lời vừa nói, và không ai hỏi về kinh nghiệm làm thêm; đây là câu lạc đề."
+   ],
+   [
+    "③",
+    "그럼 사무실에 한번 가 보세요.",
+    "ĐÚNG",
+    "Hợp mạch: có nhu cầu → chỉ chỗ đi hỏi. 그럼 (vậy thì) nối tự nhiên; -아/어 보세요 = gợi ý hành động."
+   ],
+   [
+    "④",
+    "좋은 곳을 구했다니 다행이에요.",
+    "SAI",
+    "Chỉ dùng khi người kia báo đã tìm được chỗ tốt (-다니 = cảm thán khi nghe tin). Người nói 2 mới “đang tìm hiểu”."
+   ]
+  ],
+  "meo": "Dạng 4–8: gạch ngay đáp án nói ngược với lời cuối (①), đáp án đáp cho một câu hỏi chưa ai hỏi (②) và đáp án đã “nhảy cóc” sang kết quả chưa xảy ra (④). Phần còn lại thường là câu gợi ý hành động có -아/어 보세요, -(으)ㄹ게요.",
+  "bay": "Bẫy: đáp án ④ có từ 좋은 곳 và 구하다 nghe liên quan đến việc làm thêm nên dễ chọn. Nhưng nó phản hồi tin “đã tìm được”, còn bài nghe chỉ nói “đang tìm hiểu”. Luôn đối chiếu thì và trạng thái của sự việc."
+ },
+ "faq": [
+  [
+   "Đáp án câu nghe số 6 đề TOPIK II kỳ 102 là gì?",
+   "Đáp án ③ 그럼 사무실에 한번 가 보세요. (Vậy em thử đến văn phòng một lần xem.)"
+  ],
+  [
+   "Nghe câu 4–8 TOPIK II có mẹo gì để chọn nhanh?",
+   "Chú ý lời cuối của người nói thứ hai và tín hiệu như 그렇지 않아도, 그래서, 그런데. Gạch đáp án mâu thuẫn, lạc đề, hoặc nói về điều chưa xảy ra; chọn câu phản hồi trực tiếp, thường là gợi ý hành động."
+  ],
+  [
+   "그렇지 않아도 nghĩa là gì?",
+   "“Vốn dĩ cũng đang…”, “đúng lúc tôi cũng…”. Dùng khi người nói đồng ý và vốn đã có nhu cầu giống người kia."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II (phần Nghe)",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 102 nghe câu 6: đáp án, kịch bản, từ vựng",
+  "h1": "Đề TOPIK II kỳ 102 (제102회) · Nghe câu 6: đáp án, kịch bản, từ vựng",
+  "desc": "Đáp án câu nghe số 6 đề TOPIK II kỳ 102 (제102회 듣기 6번): ③. Kịch bản song ngữ, từ vựng, ngữ pháp -던데, 그렇지 않아도 và cách loại trừ đáp án sai."
+ }
+}

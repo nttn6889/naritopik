@@ -489,5 +489,7 @@ if __name__ == '__main__':
     build_noi_dung()
     build_ngu_phap()
     build_lich_thi()
+    import de_that
+    de_that.build(globals())  # /de-thi-topik/topik-<kỳ>/… sinh từ data/de-that/
     build_sitemap()
     print(len(PAGES), 'trang')
