@@ -1,0 +1,252 @@
+{
+ "ky": 52,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 52: 눕는 순간 잠이 솔솔~ / 아침까지 편안하게",
+ "qc": [
+  "눕는 순간 잠이 솔솔~",
+  "아침까지 편안하게"
+ ],
+ "qc_vi": [
+  "Vừa nằm xuống là ngủ say~",
+  "Thoải mái đến tận sáng"
+ ],
+ "opts": [
+  "수건",
+  "침대",
+  "시계",
+  "신발"
+ ],
+ "opts_vi": [
+  "khăn tắm",
+  "giường",
+  "đồng hồ",
+  "giày"
+ ],
+ "dap_an": 1,
+ "tom_tat": "Đáp án đúng là ② 침대: động từ 눕다 (nằm) trước 순간 chỉ hợp với giường.",
+ "tu": [
+  [
+   "눕다",
+   "động từ",
+   "nằm",
+   "ㅂ bất quy tắc: 눕는, 누워"
+  ],
+  [
+   "순간",
+   "danh từ",
+   "khoảnh khắc",
+   "瞬間"
+  ],
+  [
+   "잠",
+   "danh từ",
+   "giấc ngủ",
+   "잠이 오다 = buồn ngủ"
+  ],
+  [
+   "솔솔",
+   "phó từ",
+   "(ngủ) nhẹ nhàng, êm ái",
+   "Từ tượng thanh/hình"
+  ],
+  [
+   "아침",
+   "danh từ",
+   "buổi sáng",
+   "아침까지 = đến tận sáng"
+  ],
+  [
+   "편안하다",
+   "tính từ",
+   "thoải mái, dễ chịu",
+   "便安"
+  ],
+  [
+   "침대",
+   "danh từ",
+   "giường",
+   "寢臺 — Đáp án ②"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "V-는 순간",
+   "nghia": "Ngay khoảnh khắc (khi) làm gì đó thì…",
+   "cau_tao": "Gốc động từ + 는 순간.",
+   "vd": [
+    [
+     "눕는 순간 잠이 들었어요.",
+     "Vừa nằm xuống là tôi ngủ ngay."
+    ]
+   ],
+   "luu_y": "Gần nghĩa -자마자. Chữ đứng trước 순간 (눕는) chính là chữ quyết định."
+  },
+  {
+   "mau": "A-게 (편안하게)",
+   "nghia": "“Một cách…” (thoải mái).",
+   "cau_tao": "편안하다 → 편안하게.",
+   "vd": [
+    [
+     "편안하게 쉬세요.",
+     "Hãy nghỉ ngơi thoải mái."
+    ]
+   ],
+   "luu_y": "Chữ đẹp chung: giày, giường đều “thoải mái”."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "눕는 순간",
+     "Trạng ngữ",
+     "ngay khi nằm xuống"
+    ],
+    [
+     "잠이 솔솔~",
+     "Mệnh đề",
+     "giấc ngủ nhẹ nhàng đến"
+    ]
+   ],
+   "dich": "Vừa nằm xuống là ngủ say~"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "아침까지",
+     "Trạng ngữ",
+     "đến tận sáng"
+    ],
+    [
+     "편안하게",
+     "Phó từ",
+     "thoải mái"
+    ]
+   ],
+   "dich": "Thoải mái đến tận sáng"
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "눕는 순간 잠이 솔솔~",
+     "Dòng 1",
+     "Vừa nằm xuống là ngủ say~"
+    ],
+    [
+     "아침까지 편안하게",
+     "Dòng 2",
+     "Thoải mái đến tận sáng"
+    ]
+   ],
+   "dich": "Vừa nằm xuống là ngủ say~ Thoải mái đến tận sáng",
+   "mo_ta": "Hai dòng nói về <b>침대</b> (giường)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 수건 · 침대 · 시계 · 신발. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>눕는</b> (nằm) → đồ vật để nằm."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "눕는",
+    "nằm",
+    "→ đồ vật để nằm"
+   ],
+   [
+    "잠이 솔솔",
+    "ngủ say",
+    "→ giấc ngủ"
+   ],
+   [
+    "아침까지 편안하게",
+    "thoải mái đến sáng",
+    "→ chữ đẹp chung"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "눕는 순간 ↔ 침대",
+    "Động từ “nằm” gắn với giường."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "수건",
+    "SAI",
+    "Khăn tắm không dùng để nằm."
+   ],
+   [
+    "②",
+    "침대",
+    "ĐÚNG",
+    "Ta nằm trên giường và ngủ."
+   ],
+   [
+    "③",
+    "시계",
+    "SAI",
+    "Đồng hồ không liên quan đến “nằm”."
+   ],
+   [
+    "④",
+    "신발",
+    "SAI",
+    "Giày thì mang, không “nằm”."
+   ]
+  ],
+  "meo": "Động từ trước 순간 / 자마자 chính là chữ quyết định. Tra động từ → đồ vật đi cùng.",
+  "bay": "신발 cũng “편안하게”. Chữ 눕는 mới là chữ quyết định."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 52 (제52회 읽기 5번) là gì?",
+   "Đáp án ② 침대 (giường). Quảng cáo “눕는 순간 잠이 솔솔~ 아침까지 편안하게” — động từ 눕다 (nằm) trước 순간 chỉ hợp với giường."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 52?",
+   "눕는 (nằm). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 52 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 52 (제52회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 52 (제52회 읽기 5번): 침대. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

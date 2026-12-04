@@ -14,7 +14,7 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
-JS = '''<script>(function(){var d=document;d.documentElement.classList.add('js');
+JS = '''<script>(function(){var d=document;d.documentElement.classList.add('js');if(/[?&]nhung/.test(location.search))d.documentElement.classList.add('nhung');
 var tabs=[].slice.call(d.querySelectorAll('.tabs a')),panes=[].slice.call(d.querySelectorAll('.pane'));
 function show(id){var ok=panes.some(function(p){return p.id===id});if(!ok)id=panes[0].id;
 panes.forEach(function(p){p.hidden=p.id!==id});tabs.forEach(function(a){var on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);a.setAttribute('aria-selected',on)})}
@@ -56,6 +56,10 @@ def trang_trai(q):
     if q.get('audio'):
         h.append(f'<div class="aud"><audio controls preload="none" src="{esc(q["audio"])}">Trình duyệt chưa hỗ trợ phát âm thanh.</audio>'
                  '<p class="note">Bấm phát và nghe như khi thi. Lời thoại đầy đủ có ở tab “Tách cụm”.</p></div>')
+    if q.get('anh'):
+        h.append(f'<figure class="anh"><img src="{esc(q["anh"])}" alt="{esc(q.get("anh_alt", ""))}" loading="lazy"></figure>')
+        h.append('<div class="qc"><p class="note">Chữ trong ảnh:</p>' + ''.join(
+            f'<p class="ko">{esc(a)}</p><p class="note">{esc(b)}</p>' for a, b in zip(q['qc'], q['qc_vi'])) + '</div>')
     if q.get('de'):
         h.append(f'<p class="de ko">{esc(q["de"]).replace("(    )", "<span class=blank>(&nbsp;&nbsp;&nbsp;&nbsp;)</span>")}</p>'
                  f'<p class="note de-vi">{BL(q["de_vi"])}</p>')
@@ -67,7 +71,8 @@ def trang_trai(q):
     h.append('<p class="acts"><button type="button" id="xem-dap-an" class="btn-nho">Xem đáp án</button></p>')
     h.append('<p class="nguon">Câu đề trích từ đề thi TOPIK II do Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED) công bố, dùng để học tập. '
              'Phần giải thích bên phải do cô Ngân soạn.</p>')
-    return '<section class="trang trai" aria-label="Câu đề gốc"><div class="trai-in">' + ''.join(h) + '</div></section>'
+    return ('<section class="trang trai" aria-label="Câu đề gốc"><div class="trai-in">' + ''.join(h) + '</div>'
+            f'<div class="so-trang">Trang đề · TOPIK II 제{q["ky"]}회 {q["so"]}번</div></section>')
 
 
 def pane_tu(q):
@@ -125,11 +130,12 @@ def pane_giai(q):
 
 
 def trang_phai(q):
-    tabs = [('tu-vung', '1 · Từ vựng'), ('ngu-phap', '2 · Ngữ pháp'), ('tach-cum', '3 · Tách cụm'), ('giai-thich', '4 · Giải thích đáp án')]
+    tabs = [('tu-vung', '1 · Từ vựng'), ('ngu-phap', '2 · Ngữ pháp'), ('tach-cum', '3 · Tách cụm'), ('giai-thich', '4 · Giải thích')]
     nav = '<nav class="tabs" aria-label="Học liệu câu này">' + ''.join(
         f'<a href="#{i}" role="tab">{t}</a>' for i, t in tabs) + '</nav>'
     return ('<section class="trang phai" aria-label="Học liệu"><div class="gl"><b>Học liệu Nari TOPIK</b> · cô Ngân soạn</div>'
-            + nav + pane_tu(q) + pane_np(q) + pane_tach(q) + pane_giai(q) + '</section>')
+            + nav + '<div class="panes">' + pane_tu(q) + pane_np(q) + pane_tach(q) + pane_giai(q) + '</div>'
+            f'<div class="so-trang">Trang học liệu · Nari TOPIK · câu {q["so"]}</div></section>')
 
 
 def build(B):
@@ -166,7 +172,7 @@ def build(B):
                 + f'<a href="{hub}">Tất cả câu đề {ky}</a>' + (f'<a href="{hub}{nxt["slug"]}/">{PHAN[nxt["phan"]][0]} câu {nxt["so"]} ›</a>' if nxt else '<span></span>') + '</nav>'
             lk = ''.join(f'<li><a href="{u}">{esc(t)}</a></li>' for t, u in q['lien_ket'])
             faqh = '<section class="faq"><h2>Câu hỏi thường gặp</h2>' + ''.join(f'<h3>{esc(a)}</h3><p>{esc(b)}</p>' for a, b in q['faq']) + '</section>'
-            body = (f'<link rel="stylesheet" href="/assets/de-that.css?v=1"><div class="wrap dt"><article>{cr}<h1>{esc(seo["h1"])}</h1>'
+            body = (f'<link rel="stylesheet" href="/assets/de-that.css?v=2"><div class="wrap dt"><article>{cr}<h1>{esc(seo["h1"])}</h1>'
                     f'<p class="lead">{esc(q["tom_tat"])}</p><div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Dạng câu: {esc(q["dang"])}</span><span>Cập nhật {NGAY}VN</span></div>'
                     f'<div class="vo">{trang_trai(q)}{trang_phai(q)}</div>{pn}{faqh}'
                     f'<section class="lk"><h2>Học tiếp</h2><ul><li><a href="{hub}">Từ vựng và đáp án đề TOPIK II kỳ {ky}</a></li>{lk}</ul></section>'
@@ -191,7 +197,7 @@ def build(B):
         cr, cld = crumbs([('Trang chủ', '/'), ('Đề thi TOPIK', '/de-thi-topik/'), (f'Đề kỳ {ky}', hub)])
         il = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'name': f'{PHAN[q["phan"]][0]} câu {q["so"]} đề TOPIK II kỳ {ky}', 'url': SITE + hub + q['slug'] + '/'} for i, q in enumerate(qs)]}
-        body = (f'<link rel="stylesheet" href="/assets/de-that.css?v=1"><div class="wrap narrow dt"><article>{cr}<h1>{esc(title)}</h1>'
+        body = (f'<link rel="stylesheet" href="/assets/de-that.css?v=2"><div class="wrap narrow dt"><article>{cr}<h1>{esc(title)}</h1>'
                 f'<p class="lead">Mỗi câu của đề TOPIK II kỳ {ky} (제{ky}회) được trình bày như hai trang vở: bên trái là <b>câu đề gốc</b>, bên phải là <b>học liệu</b> gồm từ vựng, ngữ pháp, tách cụm dịch câu và giải thích đáp án (dấu hiệu, hô ứng, loại trừ).</p>'
                 f'<div class="meta"><span>✍️ Cô Ngân · Nari TOPIK</span><span>Cập nhật {NGAY}VN</span></div>'
                 f'<h2 id="cau">Các câu đã có lời giải</h2><div class="grid">{the}</div>'

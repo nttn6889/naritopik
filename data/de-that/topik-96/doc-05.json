@@ -1,0 +1,246 @@
+{
+ "ky": 96,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 96: 덮자마자 꿈나라로~ / 아침까지 포근하고 따뜻하게!",
+ "qc": [
+  "덮자마자 꿈나라로~",
+  "아침까지 포근하고 따뜻하게!"
+ ],
+ "qc_vi": [
+  "Vừa đắp lên là vào giấc mơ~",
+  "Êm ấm đến tận sáng!"
+ ],
+ "opts": [
+  "장갑",
+  "이불",
+  "화장품",
+  "손수건"
+ ],
+ "opts_vi": [
+  "găng tay",
+  "chăn",
+  "mỹ phẩm",
+  "khăn tay"
+ ],
+ "dap_an": 1,
+ "tom_tat": "Đáp án đúng là ② 이불: động từ 덮다 (đắp) trước -자마자 chỉ hợp với chăn.",
+ "tu": [
+  [
+   "덮다",
+   "động từ",
+   "đắp, đậy",
+   "Chữ quyết định"
+  ],
+  [
+   "꿈나라",
+   "danh từ",
+   "xứ mộng, giấc mơ",
+   "꿈나라로 가다 = đi vào giấc ngủ"
+  ],
+  [
+   "아침",
+   "danh từ",
+   "buổi sáng",
+   "아침까지 = đến tận sáng"
+  ],
+  [
+   "포근하다",
+   "tính từ",
+   "êm ấm, ấm áp",
+   "포근하고 따뜻하게"
+  ],
+  [
+   "따뜻하다",
+   "tính từ",
+   "ấm",
+   ""
+  ],
+  [
+   "이불",
+   "danh từ",
+   "chăn",
+   "Đáp án ②"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "V-자마자",
+   "nghia": "Vừa… là… ngay lập tức.",
+   "cau_tao": "Gốc động từ + 자마자. 덮다 → 덮자마자.",
+   "vd": [
+    [
+     "집에 오자마자 잤어요.",
+     "Vừa về nhà là tôi ngủ ngay."
+    ]
+   ],
+   "luu_y": "Giống 52 (눕는 순간); động từ đứng trước 자마자 là chữ quyết định."
+  },
+  {
+   "mau": "N까지 (아침까지)",
+   "nghia": "Đến tận (thời điểm).",
+   "cau_tao": "Danh từ chỉ thời gian + 까지.",
+   "vd": [
+    [
+     "저녁까지 일했어요.",
+     "Tôi làm việc đến tối."
+    ]
+   ],
+   "luu_y": "“Ấm đến tận sáng” là chữ đẹp chung."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "덮자마자",
+     "Trạng ngữ",
+     "vừa đắp lên là"
+    ],
+    [
+     "꿈나라로~",
+     "Trạng ngữ",
+     "vào giấc mơ~"
+    ]
+   ],
+   "dich": "Vừa đắp lên là vào giấc mơ~"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "아침까지",
+     "Trạng ngữ",
+     "đến tận sáng"
+    ],
+    [
+     "포근하고 따뜻하게",
+     "Phó từ",
+     "êm ấm và ấm áp"
+    ]
+   ],
+   "dich": "Êm ấm đến tận sáng!"
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "덮자마자 꿈나라로~",
+     "Dòng 1",
+     "Vừa đắp lên là vào giấc mơ~"
+    ],
+    [
+     "아침까지 포근하고 따뜻하게!",
+     "Dòng 2",
+     "Êm ấm đến tận sáng!"
+    ]
+   ],
+   "dich": "Vừa đắp lên là vào giấc mơ~ Êm ấm đến tận sáng!",
+   "mo_ta": "Hai dòng nói về <b>이불</b> (chăn)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 장갑 · 이불 · 화장품 · 손수건. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>덮자마자</b> (vừa đắp là) → đồ vật để đắp."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "덮자마자",
+    "vừa đắp là",
+    "→ đồ vật để đắp"
+   ],
+   [
+    "꿈나라",
+    "xứ mộng",
+    "→ giấc ngủ"
+   ],
+   [
+    "따뜻하게",
+    "ấm áp",
+    "→ chữ đẹp chung"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "덮자마자 ↔ 이불",
+    "Động từ 덮다 chỉ hợp với chăn (đắp)."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "장갑",
+    "SAI",
+    "Găng tay thì đeo (끼다), ấm nhưng không đắp."
+   ],
+   [
+    "②",
+    "이불",
+    "ĐÚNG",
+    "Đắp lên là đi ngủ ấm áp."
+   ],
+   [
+    "③",
+    "화장품",
+    "SAI",
+    "Mỹ phẩm thì bôi, không đắp."
+   ],
+   [
+    "④",
+    "손수건",
+    "SAI",
+    "Khăn tay không đắp để ngủ."
+   ]
+  ],
+  "meo": "Động từ trước -자마자 / -는 순간 gần như luôn là chữ quyết định. Hãy gạch nó đầu tiên.",
+  "bay": "장갑 cũng “따뜻하게”. Chữ phân biệt là 덮다."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 96 (제96회 읽기 5번) là gì?",
+   "Đáp án ② 이불 (chăn). Quảng cáo “덮자마자 꿈나라로~ 아침까지 포근하고 따뜻하게!” — động từ 덮다 (đắp) trước -자마자 chỉ hợp với chăn."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 96?",
+   "덮자마자 (vừa đắp là). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 96 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 96 (제96회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 96 (제96회 읽기 5번): 이불. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

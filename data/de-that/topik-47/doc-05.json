@@ -1,0 +1,252 @@
+{
+ "ky": 47,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 47: 비타민이 가득! / 하루 필요한 야채가~ 이 한 병에!",
+ "qc": [
+  "비타민이 가득!",
+  "하루 필요한 야채가~ 이 한 병에!"
+ ],
+ "qc_vi": [
+  "Đầy vitamin!",
+  "Lượng rau cần cho một ngày~ trong một chai này!"
+ ],
+ "opts": [
+  "주스",
+  "콜라",
+  "우유",
+  "커피"
+ ],
+ "opts_vi": [
+  "nước ép",
+  "coca",
+  "sữa",
+  "cà phê"
+ ],
+ "dap_an": 0,
+ "tom_tat": "Đáp án đúng là ① 주스: 4 đáp án đều là đồ uống nên phải dựa vào nguyên liệu 야채 (rau củ): chỉ nước ép (주스) hợp.",
+ "tu": [
+  [
+   "비타민",
+   "danh từ",
+   "vitamin",
+   ""
+  ],
+  [
+   "가득",
+   "phó từ",
+   "đầy ắp",
+   "비타민이 가득 = đầy vitamin"
+  ],
+  [
+   "하루",
+   "danh từ",
+   "một ngày",
+   "하루 필요한 = cần trong một ngày"
+  ],
+  [
+   "필요하다",
+   "tính từ",
+   "cần thiết",
+   "必要"
+  ],
+  [
+   "야채",
+   "danh từ",
+   "rau củ",
+   "野菜 — Chữ quyết định"
+  ],
+  [
+   "병",
+   "danh từ",
+   "chai, lọ",
+   "이 한 병에 = trong một chai này"
+  ],
+  [
+   "주스",
+   "danh từ",
+   "nước ép",
+   "Đáp án ①"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "V-ㄴ/는 N (하루 필요한 야채)",
+   "nghia": "Định ngữ: “rau cần trong một ngày”.",
+   "cau_tao": "Tính từ + ㄴ/은 + danh từ. 필요하다 → 필요한.",
+   "vd": [
+    [
+     "하루 필요한 물",
+     "lượng nước cần mỗi ngày"
+    ]
+   ],
+   "luu_y": "Phần đọc lên “lượng rau cần cho một ngày” là chữ quyết định."
+  },
+  {
+   "mau": "N에 (이 한 병에)",
+   "nghia": "“Trong / bằng” một chai này, chỉ phạm vi chứa.",
+   "cau_tao": "Danh từ + 에.",
+   "vd": [
+    [
+     "이 한 병에 야채가 들어 있다.",
+     "Rau có trong một chai này."
+    ]
+   ],
+   "luu_y": "한 병 = một chai → đồ uống."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "비타민이",
+     "Chủ ngữ",
+     "vitamin"
+    ],
+    [
+     "가득!",
+     "Phó từ",
+     "đầy ắp!"
+    ]
+   ],
+   "dich": "Đầy vitamin!"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "하루 필요한 야채가",
+     "Chủ ngữ",
+     "lượng rau cần cho một ngày"
+    ],
+    [
+     "이 한 병에~",
+     "Trạng ngữ",
+     "trong chai này~"
+    ]
+   ],
+   "dich": "Lượng rau cần cho một ngày~ trong một chai này!"
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "비타민이 가득!",
+     "Dòng 1",
+     "Đầy vitamin!"
+    ],
+    [
+     "하루 필요한 야채가~ 이 한 병에!",
+     "Dòng 2",
+     "Lượng rau cần cho một ngày~ trong một chai này!"
+    ]
+   ],
+   "dich": "Đầy vitamin! Lượng rau cần cho một ngày~ trong một chai này!",
+   "mo_ta": "Hai dòng nói về <b>주스</b> (nước ép)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 주스 · 콜라 · 우유 · 커피. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>야채</b> (rau củ) → nguyên liệu bên trong."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "야채",
+    "rau củ",
+    "→ nguyên liệu bên trong"
+   ],
+   [
+    "한 병",
+    "một chai",
+    "→ đồ uống đóng chai"
+   ],
+   [
+    "비타민이 가득",
+    "đầy vitamin",
+    "→ chữ đẹp chung"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "야채 ↔ 주스",
+    "4 đáp án đều là đồ uống: phải tìm nguyên liệu. Rau củ → nước ép rau củ."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "주스",
+    "ĐÚNG",
+    "Nước ép rau củ có thể chứa lượng rau một ngày."
+   ],
+   [
+    "②",
+    "콜라",
+    "SAI",
+    "Coca không phải đồ uống từ rau."
+   ],
+   [
+    "③",
+    "우유",
+    "SAI",
+    "Sữa bổ nhưng nguyên liệu không phải rau."
+   ],
+   [
+    "④",
+    "커피",
+    "SAI",
+    "Cà phê không phải rau."
+   ]
+  ],
+  "meo": "Khi cả 4 đáp án cùng nhóm (đều là đồ uống) thì động từ không còn giúp được: hãy tìm danh từ nguyên liệu trong quảng cáo.",
+  "bay": "우유 cũng “bổ, giàu vitamin” nên dễ nhầm. Phải thấy 야채."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 47 (제47회 읽기 5번) là gì?",
+   "Đáp án ① 주스 (nước ép). Quảng cáo “비타민이 가득! 하루 필요한 야채가~ 이 한 병에!” — 4 đáp án đều là đồ uống nên phải dựa vào nguyên liệu 야채 (rau củ): chỉ nước ép (주스) hợp."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 47?",
+   "야채 (rau củ). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 47 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 47 (제47회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 47 (제47회 읽기 5번): 주스. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "ky": 91,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 91: 입속 치아 사이사이를 깨끗이! / 부드럽게 잘 닦여요~",
+ "qc": [
+  "입속 치아 사이사이를 깨끗이!",
+  "부드럽게 잘 닦여요~"
+ ],
+ "qc_vi": [
+  "Sạch từng kẽ răng trong miệng!",
+  "Chải êm, sạch tốt~"
+ ],
+ "opts": [
+  "비누",
+  "칫솔",
+  "안경",
+  "수건"
+ ],
+ "opts_vi": [
+  "xà phòng",
+  "bàn chải đánh răng",
+  "kính",
+  "khăn"
+ ],
+ "dap_an": 1,
+ "tom_tat": "Đáp án đúng là ② 칫솔: 치아 (răng) cùng động từ 닦다 (chải) chỉ hợp với bàn chải đánh răng.",
+ "tu": [
+  [
+   "입속",
+   "danh từ",
+   "trong miệng",
+   "입 (miệng) + 속 (bên trong)"
+  ],
+  [
+   "치아",
+   "danh từ",
+   "răng",
+   "齒牙 — Chữ quyết định"
+  ],
+  [
+   "사이사이",
+   "danh từ",
+   "từng kẽ, giữa các…",
+   "치아 사이사이 = từng kẽ răng"
+  ],
+  [
+   "깨끗이",
+   "phó từ",
+   "sạch sẽ",
+   "깨끗하다 → 깨끗이"
+  ],
+  [
+   "부드럽다",
+   "tính từ",
+   "mềm mại, êm",
+   "부드럽게 = một cách êm ái"
+  ],
+  [
+   "닦이다",
+   "động từ",
+   "được lau, chải sạch",
+   "잘 닦여요 = chải sạch tốt"
+  ],
+  [
+   "칫솔",
+   "danh từ",
+   "bàn chải đánh răng",
+   "齒+솔 — Đáp án ②"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "-이- bị động: 닦이다 → 닦여요",
+   "nghia": "“Được chải, được lau” sạch. 잘 닦여요~ = chải sạch tốt.",
+   "cau_tao": "닦다 + 이 + 어요 → 닦여요.",
+   "vd": [
+    [
+     "이가 잘 닦여요.",
+     "Răng được chải sạch."
+    ]
+   ],
+   "luu_y": "Quảng cáo khen thứ dùng để chải/lau."
+  },
+  {
+   "mau": "A-게 / A-이 (부드럽게, 깨끗이)",
+   "nghia": "Biến tính từ thành phó từ.",
+   "cau_tao": "부드럽다 → 부드럽게; 깨끗하다 → 깨끗이.",
+   "vd": [
+    [
+     "부드럽게 닦아요.",
+     "Chải một cách nhẹ nhàng."
+    ]
+   ],
+   "luu_y": "Chữ đẹp chung, không quyết định."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "입속 치아 사이사이를",
+     "Tân ngữ",
+     "từng kẽ răng trong miệng"
+    ],
+    [
+     "깨끗이!",
+     "Phó từ",
+     "sạch sẽ!"
+    ]
+   ],
+   "dich": "Sạch từng kẽ răng trong miệng!"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "부드럽게",
+     "Phó từ",
+     "một cách êm ái"
+    ],
+    [
+     "잘 닦여요~",
+     "Vị ngữ",
+     "được chải sạch tốt~"
+    ]
+   ],
+   "dich": "Chải êm, sạch tốt~"
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "입속 치아 사이사이를 깨끗이!",
+     "Dòng 1",
+     "Sạch từng kẽ răng trong miệng!"
+    ],
+    [
+     "부드럽게 잘 닦여요~",
+     "Dòng 2",
+     "Chải êm, sạch tốt~"
+    ]
+   ],
+   "dich": "Sạch từng kẽ răng trong miệng! Chải êm, sạch tốt~",
+   "mo_ta": "Hai dòng nói về <b>칫솔</b> (bàn chải đánh răng)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 비누 · 칫솔 · 안경 · 수건. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>치아</b> (răng) → đồ vật chạm vào răng."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "치아",
+    "răng",
+    "→ đồ vật chạm vào răng"
+   ],
+   [
+    "닦여요",
+    "được chải/lau",
+    "→ đồ vật dùng để chải/lau"
+   ],
+   [
+    "깨끗이 · 부드럽게",
+    "sạch, êm",
+    "→ chữ đẹp chung"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "치아 + 닦다 ↔ 칫솔",
+    "Răng chỉ được chải bằng bàn chải đánh răng."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "비누",
+    "SAI",
+    "Xà phòng làm sạch nhưng không chạm vào “kẽ răng”."
+   ],
+   [
+    "②",
+    "칫솔",
+    "ĐÚNG",
+    "Chải răng: đáp án đúng."
+   ],
+   [
+    "③",
+    "안경",
+    "SAI",
+    "Kính cũng “lau” nhưng không dùng với răng."
+   ],
+   [
+    "④",
+    "수건",
+    "SAI",
+    "Khăn không dùng để chải kẽ răng."
+   ]
+  ],
+  "meo": "Danh từ bộ phận cơ thể (치아, 발, 눈…) thường là chữ quyết định: hỏi đồ vật nào chạm vào bộ phận đó.",
+  "bay": "비누, 수건 đều “làm sạch” nên dễ nhầm; chỉ 칫솔 chạm vào răng."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 91 (제91회 읽기 5번) là gì?",
+   "Đáp án ② 칫솔 (bàn chải đánh răng). Quảng cáo “입속 치아 사이사이를 깨끗이! 부드럽게 잘 닦여요~” — 치아 (răng) cùng động từ 닦다 (chải) chỉ hợp với bàn chải đánh răng."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 91?",
+   "치아 (răng). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 91 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 91 (제91회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 91 (제91회 읽기 5번): 칫솔. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "ky": 41,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 41: 시원한 바람을 만나다 / 맑고 깨끗한 자연 느낌 그대로!",
+ "qc": [
+  "시원한 바람을 만나다",
+  "맑고 깨끗한 자연 느낌 그대로!"
+ ],
+ "qc_vi": [
+  "Đón làn gió mát",
+  "Nguyên vẹn cảm giác thiên nhiên trong lành!"
+ ],
+ "opts": [
+  "청소기",
+  "선풍기",
+  "세탁기",
+  "전화기"
+ ],
+ "opts_vi": [
+  "máy hút bụi",
+  "quạt",
+  "máy giặt",
+  "điện thoại"
+ ],
+ "dap_an": 1,
+ "tom_tat": "Đáp án đúng là ② 선풍기: 바람 (gió) cùng 시원한 (mát) chỉ hợp với quạt, vật duy nhất tạo ra gió trong 4 đáp án.",
+ "tu": [
+  [
+   "시원하다",
+   "tính từ",
+   "mát mẻ",
+   "시원한 바람 = làn gió mát"
+  ],
+  [
+   "바람",
+   "danh từ",
+   "gió",
+   "Chữ quyết định"
+  ],
+  [
+   "만나다",
+   "động từ",
+   "gặp, đón nhận",
+   "바람을 만나다 = đón gió"
+  ],
+  [
+   "맑다",
+   "tính từ",
+   "trong lành",
+   "맑고 깨끗한 = trong và sạch"
+  ],
+  [
+   "자연",
+   "danh từ",
+   "tự nhiên",
+   "自然"
+  ],
+  [
+   "느낌",
+   "danh từ",
+   "cảm giác",
+   "그대로 = nguyên vẹn, y như vậy"
+  ],
+  [
+   "선풍기",
+   "danh từ",
+   "quạt",
+   "扇風機 — Đáp án ②"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "N을/를 만나다",
+   "nghia": "Gặp, đón nhận (dùng theo kiểu quảng cáo: “đón làn gió mát”).",
+   "cau_tao": "Danh từ + 을/를 + 만나다.",
+   "vd": [
+    [
+     "새로운 친구를 만났다.",
+     "Tôi gặp người bạn mới."
+    ]
+   ],
+   "luu_y": "Trong quảng cáo, “만나다” mang nghĩa trải nghiệm, không nhất thiết là gặp người."
+  },
+  {
+   "mau": "A-고 A-ㄴ N (맑고 깨끗한 느낌)",
+   "nghia": "Hai tính từ nối bằng -고 rồi bổ nghĩa cho danh từ.",
+   "cau_tao": "맑다 + 고 + 깨끗하다 → 맑고 깨끗한 + 느낌.",
+   "vd": [
+    [
+     "크고 예쁜 집",
+     "ngôi nhà to và đẹp"
+    ]
+   ],
+   "luu_y": "Chữ đẹp chung (깨끗하다) không dùng để chọn đáp án."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "시원한",
+     "Định ngữ",
+     "mát mẻ"
+    ],
+    [
+     "바람을",
+     "Tân ngữ",
+     "làn gió"
+    ],
+    [
+     "만나다",
+     "Vị ngữ",
+     "đón / gặp"
+    ]
+   ],
+   "dich": "Đón làn gió mát"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "맑고 깨끗한",
+     "Định ngữ",
+     "trong lành, sạch"
+    ],
+    [
+     "자연 느낌",
+     "Danh từ",
+     "cảm giác tự nhiên"
+    ],
+    [
+     "그대로!",
+     "Phó từ",
+     "nguyên vẹn!"
+    ]
+   ],
+   "dich": "Nguyên vẹn cảm giác thiên nhiên trong lành!"
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "시원한 바람을 만나다",
+     "Dòng 1",
+     "Đón làn gió mát"
+    ],
+    [
+     "맑고 깨끗한 자연 느낌 그대로!",
+     "Dòng 2",
+     "Nguyên vẹn cảm giác thiên nhiên trong lành!"
+    ]
+   ],
+   "dich": "Đón làn gió mát Nguyên vẹn cảm giác thiên nhiên trong lành!",
+   "mo_ta": "Hai dòng nói về <b>선풍기</b> (quạt)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 청소기 · 선풍기 · 세탁기 · 전화기. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>바람</b> (gió) → đồ vật tạo ra gió."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "바람",
+    "gió",
+    "→ đồ vật tạo ra gió"
+   ],
+   [
+    "시원한",
+    "mát mẻ",
+    "→ cảm giác của gió"
+   ],
+   [
+    "맑고 깨끗한",
+    "trong lành, sạch",
+    "→ chữ đẹp chung"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "시원한 바람 ↔ 선풍기",
+    "Trong 4 lựa chọn, chỉ có quạt tạo ra gió mát."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "청소기",
+    "SAI",
+    "Máy hút bụi hút bụi, không tạo gió mát. 깨끗한 chỉ là chữ đẹp."
+   ],
+   [
+    "②",
+    "선풍기",
+    "ĐÚNG",
+    "Tạo ra gió mát: đúng."
+   ],
+   [
+    "③",
+    "세탁기",
+    "SAI",
+    "Máy giặt giặt đồ, không tạo gió."
+   ],
+   [
+    "④",
+    "전화기",
+    "SAI",
+    "Điện thoại dùng để gọi, không tạo gió."
+   ]
+  ],
+  "meo": "Thấy danh từ gió/lạnh/nóng thì tìm máy tạo ra nó. Bỏ qua chữ đẹp như 깨끗하다 vì đồ nào cũng dùng được.",
+  "bay": "맑고 깨끗한 dễ khiến chọn máy hút bụi hay máy giặt. Chữ quyết định chỉ là 바람."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 41 (제41회 읽기 5번) là gì?",
+   "Đáp án ② 선풍기 (quạt). Quảng cáo “시원한 바람을 만나다 맑고 깨끗한 자연 느낌 그대로!” — 바람 (gió) cùng 시원한 (mát) chỉ hợp với quạt, vật duy nhất tạo ra gió trong 4 đáp án."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 41?",
+   "바람 (gió). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 41 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 41 (제41회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 41 (제41회 읽기 5번): 선풍기. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

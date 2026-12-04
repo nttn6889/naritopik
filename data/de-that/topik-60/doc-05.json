@@ -1,0 +1,262 @@
+{
+ "ky": 60,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 60: 몸에 좋은 영양소가 가득~ / 매일 아침 신선함을 마셔요!",
+ "qc": [
+  "몸에 좋은 영양소가 가득~",
+  "매일 아침 신선함을 마셔요!"
+ ],
+ "qc_vi": [
+  "Đầy chất dinh dưỡng tốt cho cơ thể~",
+  "Mỗi sáng uống sự tươi ngon!"
+ ],
+ "opts": [
+  "과자",
+  "안경",
+  "우유",
+  "신발"
+ ],
+ "opts_vi": [
+  "bánh snack",
+  "kính",
+  "sữa",
+  "giày"
+ ],
+ "dap_an": 2,
+ "tom_tat": "Đáp án đúng là ③ 우유: động từ 마시다 (uống) chỉ hợp với sữa trong 4 đáp án.",
+ "tu": [
+  [
+   "몸",
+   "danh từ",
+   "cơ thể",
+   "몸에 좋다 = tốt cho cơ thể"
+  ],
+  [
+   "영양소",
+   "danh từ",
+   "chất dinh dưỡng",
+   "營養素"
+  ],
+  [
+   "가득",
+   "phó từ",
+   "đầy ắp",
+   ""
+  ],
+  [
+   "매일",
+   "phó từ",
+   "mỗi ngày",
+   "每日"
+  ],
+  [
+   "신선함",
+   "danh từ",
+   "sự tươi mới",
+   "신선하다 → 신선함"
+  ],
+  [
+   "마시다",
+   "động từ",
+   "uống",
+   "Chữ quyết định"
+  ],
+  [
+   "우유",
+   "danh từ",
+   "sữa",
+   "牛乳 — Đáp án ③"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "N에 좋다 (몸에 좋은)",
+   "nghia": "Tốt cho… (sức khỏe).",
+   "cau_tao": "Danh từ + 에 + 좋다 → 좋은 + danh từ.",
+   "vd": [
+    [
+     "건강에 좋은 음식",
+     "món ăn tốt cho sức khỏe"
+    ]
+   ],
+   "luu_y": "Chữ đẹp quen thuộc của đồ ăn uống."
+  },
+  {
+   "mau": "V-아/어요! (마셔요)",
+   "nghia": "Đuôi 해요체 thân thiện, quảng cáo hay dùng để mời gọi.",
+   "cau_tao": "마시다 → 마셔요.",
+   "vd": [
+    [
+     "매일 아침 마셔요!",
+     "Mỗi sáng hãy uống!"
+    ]
+   ],
+   "luu_y": "Động từ trước ! là chữ quyết định."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "몸에 좋은",
+     "Định ngữ",
+     "tốt cho cơ thể"
+    ],
+    [
+     "영양소가",
+     "Chủ ngữ",
+     "chất dinh dưỡng"
+    ],
+    [
+     "가득~",
+     "Phó từ",
+     "đầy ắp~"
+    ]
+   ],
+   "dich": "Đầy chất dinh dưỡng tốt cho cơ thể~"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "매일 아침",
+     "Trạng ngữ",
+     "mỗi buổi sáng"
+    ],
+    [
+     "신선함을",
+     "Tân ngữ",
+     "sự tươi mới"
+    ],
+    [
+     "마셔요!",
+     "Vị ngữ",
+     "hãy uống!"
+    ]
+   ],
+   "dich": "Mỗi sáng uống sự tươi ngon!"
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "몸에 좋은 영양소가 가득~",
+     "Dòng 1",
+     "Đầy chất dinh dưỡng tốt cho cơ thể~"
+    ],
+    [
+     "매일 아침 신선함을 마셔요!",
+     "Dòng 2",
+     "Mỗi sáng uống sự tươi ngon!"
+    ]
+   ],
+   "dich": "Đầy chất dinh dưỡng tốt cho cơ thể~ Mỗi sáng uống sự tươi ngon!",
+   "mo_ta": "Hai dòng nói về <b>우유</b> (sữa)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 과자 · 안경 · 우유 · 신발. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>마셔요</b> (uống) → đồ có thể uống."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "마셔요",
+    "uống",
+    "→ đồ có thể uống"
+   ],
+   [
+    "영양소",
+    "chất dinh dưỡng",
+    "→ đồ ăn uống"
+   ],
+   [
+    "몸에 좋은",
+    "tốt cho cơ thể",
+    "→ chữ đẹp chung"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "마시다 ↔ 우유",
+    "Trong 4 đáp án, chỉ sữa uống được."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "과자",
+    "SAI",
+    "Bánh snack là đồ ăn, không “uống”."
+   ],
+   [
+    "②",
+    "안경",
+    "SAI",
+    "Kính đeo, không uống."
+   ],
+   [
+    "③",
+    "우유",
+    "ĐÚNG",
+    "Uống được, nhiều dinh dưỡng và tươi mỗi sáng."
+   ],
+   [
+    "④",
+    "신발",
+    "SAI",
+    "Giày mang, không uống."
+   ]
+  ],
+  "meo": "Nếu 4 đáp án khác nhóm thì một động từ là đủ. Hỏi: trong 4 thứ này, thứ nào “uống” được?",
+  "bay": "과자 cũng nói được “영양소 가득” nhưng không uống được."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 60 (제60회 읽기 5번) là gì?",
+   "Đáp án ③ 우유 (sữa). Quảng cáo “몸에 좋은 영양소가 가득~ 매일 아침 신선함을 마셔요!” — động từ 마시다 (uống) chỉ hợp với sữa trong 4 đáp án."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 60?",
+   "마셔요 (uống). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 60 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 60 (제60회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 60 (제60회 읽기 5번): 우유. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

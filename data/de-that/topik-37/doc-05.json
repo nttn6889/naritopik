@@ -1,0 +1,251 @@
+{
+ "ky": 37,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 37: 언제 어디서나 깨끗하게 싹싹! / 잘 풀리고 잘 닦입니다.",
+ "qc": [
+  "언제 어디서나 깨끗하게 싹싹!",
+  "잘 풀리고 잘 닦입니다."
+ ],
+ "qc_vi": [
+  "Lúc nào, ở đâu cũng sạch bong!",
+  "Rút ra dễ, lau sạch tốt."
+ ],
+ "opts": [
+  "연필",
+  "휴지",
+  "책상",
+  "거울"
+ ],
+ "opts_vi": [
+  "bút chì",
+  "giấy vệ sinh (cuộn)",
+  "bàn học",
+  "gương"
+ ],
+ "dap_an": 1,
+ "tom_tat": "Đáp án đúng là ② 휴지: 풀리고 (cuộn gỡ ra) cùng 잘 닦입니다 (lau chùi tốt) chỉ hợp với giấy cuộn 휴지.",
+ "tu": [
+  [
+   "언제 어디서나",
+   "cụm",
+   "lúc nào, ở đâu cũng",
+   "언제 (khi nào) + 어디서 (ở đâu) + -나"
+  ],
+  [
+   "깨끗하다",
+   "tính từ",
+   "sạch",
+   "깨끗하게 / 깨끗이 = một cách sạch sẽ"
+  ],
+  [
+   "싹싹",
+   "phó từ",
+   "(lau, chùi) sạch bong",
+   "Từ tượng hình"
+  ],
+  [
+   "풀리다",
+   "động từ",
+   "được gỡ ra, tuột ra (cuộn)",
+   "Chữ quyết định: cuộn giấy được rút ra"
+  ],
+  [
+   "닦이다",
+   "động từ",
+   "được lau, được chùi",
+   "닦다 (lau) + 이 (bị động)"
+  ],
+  [
+   "휴지",
+   "danh từ",
+   "giấy vệ sinh, giấy cuộn",
+   "休紙 — Đáp án ②"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "-이- (bị động): 닦이다",
+   "nghia": "Được / bị làm gì. 잘 닦입니다 = lau (chùi) được sạch, chùi dễ.",
+   "cau_tao": "닦다 + 이 → 닦이다; 닦입니다 / 닦여요.",
+   "vd": [
+    [
+     "유리가 잘 닦인다.",
+     "Kính lau rất sạch."
+    ]
+   ],
+   "luu_y": "Quảng cáo khen “thứ dùng để lau”, nên loại thứ bị lau (gương)."
+  },
+  {
+   "mau": "A-게 (깨끗하게)",
+   "nghia": "Biến tính từ thành phó từ: “một cách…”.",
+   "cau_tao": "Gốc tính từ + 게.",
+   "vd": [
+    [
+     "방을 깨끗하게 청소했어요.",
+     "Tôi dọn phòng thật sạch."
+    ]
+   ],
+   "luu_y": "깨끗하게 là chữ đẹp chung, không quyết định."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "언제 어디서나",
+     "Trạng ngữ",
+     "lúc nào, ở đâu cũng"
+    ],
+    [
+     "깨끗하게 싹싹!",
+     "Phó từ",
+     "sạch bong!"
+    ]
+   ],
+   "dich": "Lúc nào, ở đâu cũng sạch bong!"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "잘",
+     "Phó từ",
+     "tốt, dễ"
+    ],
+    [
+     "풀리고",
+     "Vị ngữ (-고)",
+     "được gỡ ra, và"
+    ],
+    [
+     "잘 닦입니다",
+     "Vị ngữ",
+     "lau (chùi) sạch tốt"
+    ]
+   ],
+   "dich": "Rút ra dễ, lau sạch tốt."
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "언제 어디서나 깨끗하게 싹싹!",
+     "Dòng 1",
+     "Lúc nào, ở đâu cũng sạch bong!"
+    ],
+    [
+     "잘 풀리고 잘 닦입니다.",
+     "Dòng 2",
+     "Rút ra dễ, lau sạch tốt."
+    ]
+   ],
+   "dich": "Lúc nào, ở đâu cũng sạch bong! Rút ra dễ, lau sạch tốt.",
+   "mo_ta": "Hai dòng nói về <b>휴지</b> (giấy vệ sinh (cuộn))."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 연필 · 휴지 · 책상 · 거울. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>풀리고</b> (được gỡ ra (cuộn)) → vật dạng cuộn: giấy."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "풀리고",
+    "được gỡ ra (cuộn)",
+    "→ vật dạng cuộn: giấy"
+   ],
+   [
+    "잘 닦입니다",
+    "lau chùi tốt",
+    "→ vật dùng để lau"
+   ],
+   [
+    "깨끗하게 싹싹",
+    "sạch bong",
+    "→ chữ đẹp chung, bỏ qua"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "풀리다 + 닦이다 ↔ 휴지",
+    "Rút cuộn ra rồi lau sạch: 2 hành động đều hợp giấy cuộn."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "연필",
+    "SAI",
+    "Bút chì để viết, không “được gỡ ra”."
+   ],
+   [
+    "②",
+    "휴지",
+    "ĐÚNG",
+    "Cuộn giấy tuột ra dễ và dùng để lau chùi."
+   ],
+   [
+    "③",
+    "책상",
+    "SAI",
+    "Bàn là thứ bị lau, không phải thứ dùng để lau, càng không “풀리다”."
+   ],
+   [
+    "④",
+    "거울",
+    "SAI",
+    "Gương là thứ bị lau (닦이다 chủ động nghĩa là “gương được lau”), không phải đồ lau."
+   ]
+  ],
+  "meo": "Chữ lạ như 풀리다 thì nhớ vật nào “gỡ ra / tuột ra” được: cuộn giấy, dây… Đồng thời 닦이다 = “được lau” nên đồ lau mới là đáp án.",
+  "bay": "Bẫy 거울 vì “깨끗하게 닦이다” cũng nói được với gương. Phải để ý 풀리고."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 37 (제37회 읽기 5번) là gì?",
+   "Đáp án ② 휴지 (giấy vệ sinh (cuộn)). Quảng cáo “언제 어디서나 깨끗하게 싹싹! 잘 풀리고 잘 닦입니다.” — 풀리고 (cuộn gỡ ra) cùng 잘 닦입니다 (lau chùi tốt) chỉ hợp với giấy cuộn 휴지."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 37?",
+   "풀리고 (được gỡ ra (cuộn)). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 37 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 37 (제37회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 37 (제37회 읽기 5번): 휴지. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

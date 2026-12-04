@@ -1,0 +1,266 @@
+{
+ "ky": 35,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 35: 날마다 새로운 세상을 읽는다. / 세상을 보는 눈!",
+ "qc": [
+  "날마다 새로운 세상을 읽는다.",
+  "세상을 보는 눈!"
+ ],
+ "qc_vi": [
+  "Mỗi ngày đọc một thế giới mới.",
+  "Đôi mắt nhìn ra thế giới!"
+ ],
+ "opts": [
+  "신문",
+  "사전",
+  "시계",
+  "연필"
+ ],
+ "opts_vi": [
+  "báo",
+  "từ điển",
+  "đồng hồ",
+  "bút chì"
+ ],
+ "dap_an": 0,
+ "tom_tat": "Đáp án đúng là ① 신문: động từ 읽다 (đọc) cùng 날마다 새로운 (mỗi ngày một cái mới) chỉ hợp với báo.",
+ "tu": [
+  [
+   "날마다",
+   "phó từ",
+   "mỗi ngày",
+   "날 (ngày) + 마다 (mỗi)"
+  ],
+  [
+   "새롭다",
+   "tính từ",
+   "mới",
+   "새로운 = (cái) mới"
+  ],
+  [
+   "세상",
+   "danh từ",
+   "thế giới, cuộc đời",
+   "Hán tự 世上"
+  ],
+  [
+   "읽다",
+   "động từ",
+   "đọc",
+   "Động từ quyết định của câu"
+  ],
+  [
+   "눈",
+   "danh từ",
+   "mắt",
+   "세상을 보는 눈 = đôi mắt nhìn ra thế giới (ví von)"
+  ],
+  [
+   "신문",
+   "danh từ",
+   "báo",
+   "Đáp án ①"
+  ],
+  [
+   "사전",
+   "danh từ",
+   "từ điển",
+   "辭典"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "V-는다 (읽는다)",
+   "nghia": "Đuôi câu văn viết (한다체), thường gặp trong khẩu hiệu quảng cáo: nói thẳng việc đồ vật làm.",
+   "cau_tao": "Gốc động từ + ㄴ다/는다. 읽다 → 읽는다 (có patchim → 는다).",
+   "vd": [
+    [
+     "나는 매일 책을 읽는다.",
+     "Mỗi ngày tôi đọc sách."
+    ],
+    [
+     "동생은 우유를 마신다.",
+     "Em tôi uống sữa."
+    ]
+   ],
+   "luu_y": "Quảng cáo hay đưa ý chính vào câu -ㄴ다 này, còn dòng khẩu hiệu có “!” thường chỉ là ví von."
+  },
+  {
+   "mau": "V-는 N (세상을 보는 눈)",
+   "nghia": "Định ngữ hiện tại: danh từ được bổ nghĩa bởi một hành động đang diễn ra. “Đôi mắt nhìn ra thế giới”.",
+   "cau_tao": "Gốc động từ + 는 + danh từ. 보다 → 보는; 읽다 → 읽는.",
+   "vd": [
+    [
+     "책을 읽는 사람",
+     "người đang đọc sách"
+    ]
+   ],
+   "luu_y": "Dòng này là khẩu hiệu ví von, không quyết định đáp án."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "날마다",
+     "Phó từ",
+     "mỗi ngày"
+    ],
+    [
+     "새로운 세상을",
+     "Tân ngữ",
+     "thế giới mới"
+    ],
+    [
+     "읽는다",
+     "Vị ngữ",
+     "đọc"
+    ]
+   ],
+   "dich": "Mỗi ngày đọc một thế giới mới."
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "세상을",
+     "Tân ngữ",
+     "thế giới"
+    ],
+    [
+     "보는",
+     "Định ngữ",
+     "nhìn"
+    ],
+    [
+     "눈!",
+     "Danh từ (khẩu hiệu)",
+     "đôi mắt!"
+    ]
+   ],
+   "dich": "Đôi mắt nhìn ra thế giới!"
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "날마다 새로운 세상을 읽는다.",
+     "Dòng 1",
+     "Mỗi ngày đọc một thế giới mới."
+    ],
+    [
+     "세상을 보는 눈!",
+     "Dòng 2",
+     "Đôi mắt nhìn ra thế giới!"
+    ]
+   ],
+   "dich": "Mỗi ngày đọc một thế giới mới. Đôi mắt nhìn ra thế giới!",
+   "mo_ta": "Hai dòng nói về <b>신문</b> (báo)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 신문 · 사전 · 시계 · 연필. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>읽는다</b> (đọc) → đồ vật dùng để đọc: 신문, 사전."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "읽는다",
+    "đọc",
+    "→ đồ vật dùng để đọc: 신문, 사전"
+   ],
+   [
+    "날마다 새로운",
+    "mỗi ngày một cái mới",
+    "→ nội dung thay đổi từng ngày: báo"
+   ],
+   [
+    "세상을 보는 눈!",
+    "đôi mắt nhìn thế giới",
+    "→ ví von, không dùng để chọn"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "읽는다 ↔ 신문",
+    "Động từ “đọc” hợp với đồ vật có chữ để đọc; thêm “mỗi ngày mới” thì chỉ còn báo."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "신문",
+    "ĐÚNG",
+    "Đọc được và mỗi ngày có nội dung mới. Chữ ví von “đôi mắt nhìn thế giới” cũng hợp với báo."
+   ],
+   [
+    "②",
+    "사전",
+    "SAI",
+    "Cũng “đọc” được nhưng không phải “mỗi ngày một thế giới mới”: nội dung từ điển không đổi hằng ngày."
+   ],
+   [
+    "③",
+    "시계",
+    "SAI",
+    "Chỉ để xem giờ, không có động từ “đọc” đi với đồng hồ."
+   ],
+   [
+    "④",
+    "연필",
+    "SAI",
+    "Dùng để viết, không phải để đọc."
+   ]
+  ],
+  "meo": "Gặp khẩu hiệu có “!” (ví von) thì bỏ qua, tìm câu có đuôi -ㄴ/는다 và gạch động từ. Rồi hỏi: trong 4 đáp án, đồ vật nào đi với động từ đó?",
+  "bay": "Từ điển cũng “đọc” được, nên nếu chỉ nhìn động từ sẽ phân vân giữa ① và ②. Chữ phân biệt là 날마다 새로운."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 35 (제35회 읽기 5번) là gì?",
+   "Đáp án ① 신문 (báo). Quảng cáo “날마다 새로운 세상을 읽는다. 세상을 보는 눈!” — động từ 읽다 (đọc) cùng 날마다 새로운 (mỗi ngày một cái mới) chỉ hợp với báo."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 35?",
+   "읽는다 (đọc). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 35 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 35 (제35회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 35 (제35회 읽기 5번): 신문. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

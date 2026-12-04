@@ -3,11 +3,23 @@
 .dt .note{font-size:14.5px;color:var(--muted)}
 .dt .scroll{overflow-x:auto}
 .dt h2{scroll-margin-top:130px}.dt h1{word-break:keep-all}
-.vo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid #d9d2ec;border-radius:20px;overflow:hidden;box-shadow:0 14px 44px rgba(83,70,143,.16);background:#fffdf8;margin:6px 0 22px}
-.trang{padding:22px 26px 26px;min-width:0}
+.vo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid #d9d2ec;border-radius:20px;overflow:hidden;box-shadow:0 14px 44px rgba(83,70,143,.16);background:#fffdf8;margin:6px 0 22px}
+.trang{padding:22px 26px 12px;min-width:0;display:flex;flex-direction:column}
 .trai{background:#fffdf8;box-shadow:inset -22px 0 26px -22px rgba(61,51,112,.28)}
 .phai{background:#fff;border-left:1px solid #e6e0f3;box-shadow:inset 22px 0 26px -22px rgba(61,51,112,.28)}
-.trai-in{position:sticky;top:132px}
+.trai-in{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0;overflow:auto}
+.panes{flex:1;min-height:0}
+.so-trang{flex:0 0 auto;text-align:center;font-size:12.5px;color:#8a8499;border-top:1px dashed #d9d2ec;margin-top:12px;padding-top:7px}
+.anh{margin:10px 0 4px;text-align:center}.anh img{max-width:100%;height:auto;border:1px solid #e3dff0;border-radius:8px;background:#fff}
+.qc{margin:4px 0 8px}.qc p{margin:2px 0}
+/* căn hai trang cân nhau: cùng chiều cao, nội dung cuộn bên trong như một trang vở */
+html.js .vo{height:clamp(620px,calc(100vh - 150px),780px)}
+html.js .panes{overflow:auto;padding-right:4px}
+html.js .trang{min-height:0}
+/* nhúng trong giáo án (?nhung) */
+html.nhung .top,html.nhung footer,html.nhung .zalo-fab,html.nhung .crumb,html.nhung article>h1,html.nhung .lead,html.nhung .meta,html.nhung .faq,html.nhung .lk,html.nhung .upsell,html.nhung .pn,html.nhung .bandc{display:none}
+html.nhung .wrap.dt{padding:6px}
+html.nhung .vo{height:calc(100vh - 14px);margin:0}
 .gl{font-size:13.5px;color:var(--muted);border-bottom:2px solid var(--pur);padding-bottom:6px;margin-bottom:14px;letter-spacing:.2px}
 .gl .so{background:var(--pur);color:#fff;border-radius:6px;padding:1px 8px;font-weight:700}
 .hd{font-size:16.5px;font-weight:700;margin:0 0 2px;line-height:1.55}
@@ -29,7 +41,7 @@
 .btn-nho:hover{background:var(--pur-l)}
 .nguon{font-size:12.5px;color:#8a8499;margin:18px 0 0;line-height:1.5}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
-.tabs a{text-decoration:none;font-weight:700;font-size:14px;padding:8px 11px;white-space:nowrap;border-radius:10px 10px 0 0;background:var(--pur-l);color:var(--pur);border:1.5px solid transparent}
+.tabs a{text-decoration:none;font-weight:700;font-size:13.5px;padding:7px 9px;white-space:nowrap;border-radius:10px 10px 0 0;background:var(--pur-l);color:var(--pur);border:1.5px solid transparent}
 .tabs a.on{background:#fff;border-color:var(--pur);border-bottom-color:#fff;box-shadow:0 2px 0 #fff}
 .pane{padding:4px 0 6px}
 .pane h2{font-size:21px;margin:8px 0 8px;color:var(--pur-d);line-height:1.3}
@@ -63,11 +75,12 @@
 .faq h3{font-size:17px;margin:16px 0 4px}.faq p{margin:0 0 6px}
 .lk ul{padding-left:20px}
 @media (max-width:900px){
- .vo{grid-template-columns:1fr}
+ html.js .vo{height:auto}html.js .panes{overflow:visible}.vo{grid-template-columns:1fr}
+ html.nhung .vo{height:auto}
  .trai{box-shadow:none;border-bottom:2px dashed #d9d2ec}.phai{border-left:0;box-shadow:none}
  .trai-in{position:static}.trang{padding:16px 14px 20px}
  .de{font-size:19px}.op{font-size:17px}.ops small{padding-left:14px}
  .tabs a{white-space:normal;flex:1 1 44%;text-align:center;border-radius:10px;padding:9px 6px;font-size:14px}
  .tabs a.on{border-bottom-color:var(--pur)}
 }
-@media print{.vo{grid-template-columns:1fr 1fr;box-shadow:none}.tabs,.acts,.aud,.say,.kq{display:none}.pane[hidden]{display:block!important}.trai-in{position:static}}
+@media print{html.js .vo{height:auto}html.js .panes{overflow:visible}.vo{grid-template-columns:1fr 1fr;box-shadow:none}.tabs,.acts,.aud,.say,.kq{display:none}.pane[hidden]{display:block!important}.trai-in{position:static}}

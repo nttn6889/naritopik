@@ -1,0 +1,246 @@
+{
+ "ky": 64,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 64: 더위를 싹~ / 자연 바람을 선물합니다.",
+ "qc": [
+  "더위를 싹~",
+  "자연 바람을 선물합니다."
+ ],
+ "qc_vi": [
+  "Đuổi sạch cái nóng~",
+  "Tặng bạn làn gió tự nhiên."
+ ],
+ "opts": [
+  "에어컨",
+  "청소기",
+  "냉장고",
+  "세탁기"
+ ],
+ "opts_vi": [
+  "điều hòa",
+  "máy hút bụi",
+  "tủ lạnh",
+  "máy giặt"
+ ],
+ "dap_an": 0,
+ "tom_tat": "Đáp án đúng là ① 에어컨: 더위 (cái nóng) cùng 바람 chỉ hợp với điều hòa vì lựa chọn không có quạt.",
+ "tu": [
+  [
+   "더위",
+   "danh từ",
+   "cái nóng, hơi nóng",
+   "Chữ quyết định"
+  ],
+  [
+   "싹",
+   "phó từ",
+   "(hết) sạch, sạch bay",
+   "싹~ = làm biến mất hoàn toàn"
+  ],
+  [
+   "자연",
+   "danh từ",
+   "tự nhiên",
+   "自然"
+  ],
+  [
+   "바람",
+   "danh từ",
+   "gió",
+   ""
+  ],
+  [
+   "선물하다",
+   "động từ",
+   "tặng quà",
+   "선물 = quà"
+  ],
+  [
+   "에어컨",
+   "danh từ",
+   "điều hòa",
+   "Đáp án ①"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "N을/를 선물하다",
+   "nghia": "Tặng (ai) cái gì. Quảng cáo dùng nghĩa bóng: “tặng bạn làn gió”.",
+   "cau_tao": "Danh từ + 을/를 + 선물하다 → 선물합니다.",
+   "vd": [
+    [
+     "친구에게 꽃을 선물했어요.",
+     "Tôi tặng bạn hoa."
+    ]
+   ],
+   "luu_y": "Nghĩa bóng, không phải quà thật."
+  },
+  {
+   "mau": "N을/를 싹~",
+   "nghia": "Làm cho N biến mất sạch (thường nói với cái xấu).",
+   "cau_tao": "Danh từ + 을/를 + 싹 (+ động từ ngầm: 없애다).",
+   "vd": [
+    [
+     "피로를 싹 풀어요.",
+     "Tan sạch mệt mỏi."
+    ]
+   ],
+   "luu_y": "더위 = thứ ta muốn xua đi."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "더위를",
+     "Tân ngữ",
+     "cái nóng"
+    ],
+    [
+     "싹~",
+     "Phó từ",
+     "sạch bay~"
+    ]
+   ],
+   "dich": "Đuổi sạch cái nóng~"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "자연 바람을",
+     "Tân ngữ",
+     "làn gió tự nhiên"
+    ],
+    [
+     "선물합니다",
+     "Vị ngữ",
+     "tặng bạn"
+    ]
+   ],
+   "dich": "Tặng bạn làn gió tự nhiên."
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "더위를 싹~",
+     "Dòng 1",
+     "Đuổi sạch cái nóng~"
+    ],
+    [
+     "자연 바람을 선물합니다.",
+     "Dòng 2",
+     "Tặng bạn làn gió tự nhiên."
+    ]
+   ],
+   "dich": "Đuổi sạch cái nóng~ Tặng bạn làn gió tự nhiên.",
+   "mo_ta": "Hai dòng nói về <b>에어컨</b> (điều hòa)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 에어컨 · 청소기 · 냉장고 · 세탁기. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>더위</b> (cái nóng) → máy làm mát."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "더위",
+    "cái nóng",
+    "→ máy làm mát"
+   ],
+   [
+    "바람",
+    "gió",
+    "→ máy tạo gió"
+   ],
+   [
+    "자연",
+    "tự nhiên",
+    "→ chữ đẹp chung"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "더위 + 바람 ↔ 에어컨",
+    "Đuổi nóng bằng gió mát. Đáp án không có 선풍기 nên chọn điều hòa."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "에어컨",
+    "ĐÚNG",
+    "Làm mát, đuổi cái nóng."
+   ],
+   [
+    "②",
+    "청소기",
+    "SAI",
+    "Hút bụi, không làm mát."
+   ],
+   [
+    "③",
+    "냉장고",
+    "SAI",
+    "Tủ lạnh cũng lạnh nhưng làm lạnh đồ ăn, không “tặng làn gió”."
+   ],
+   [
+    "④",
+    "세탁기",
+    "SAI",
+    "Máy giặt giặt đồ."
+   ]
+  ],
+  "meo": "Đọc 4 lựa chọn trước: nếu có cả quạt lẫn điều hòa thì phải xét thêm; ở đây chỉ có điều hòa nên không cần phân biệt.",
+  "bay": "냉장고 (cũng lạnh) là bẫy. Nhưng tủ lạnh không “tặng gió” và không đuổi nóng cho người."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 64 (제64회 읽기 5번) là gì?",
+   "Đáp án ① 에어컨 (điều hòa). Quảng cáo “더위를 싹~ 자연 바람을 선물합니다.” — 더위 (cái nóng) cùng 바람 chỉ hợp với điều hòa vì lựa chọn không có quạt."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 64?",
+   "더위 (cái nóng). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 64 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 64 (제64회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 64 (제64회 읽기 5번): 에어컨. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}

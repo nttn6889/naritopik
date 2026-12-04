@@ -1,0 +1,262 @@
+{
+ "ky": 102,
+ "phan": "doc",
+ "so": 5,
+ "slug": "doc-cau-5",
+ "dang": "Quảng cáo ngắn: chọn đồ vật được nói đến (câu 5–8)",
+ "huong_dan": "[5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+ "huong_dan_vi": "Đoạn sau nói về cái gì? Chọn đáp án phù hợp nhất.",
+ "de": "",
+ "de_vi": "",
+ "anh": "de-cau-5.jpg",
+ "anh_alt": "Quảng cáo câu 5 đề TOPIK II kỳ 102: 걸을 때 발이 편하게~ / 가볍고 디자인도 예뻐요.",
+ "qc": [
+  "걸을 때 발이 편하게~",
+  "가볍고 디자인도 예뻐요."
+ ],
+ "qc_vi": [
+  "Khi đi bộ, chân thật êm~",
+  "Nhẹ mà kiểu dáng cũng đẹp."
+ ],
+ "opts": [
+  "구두",
+  "우산",
+  "자전거",
+  "선풍기"
+ ],
+ "opts_vi": [
+  "giày da",
+  "ô",
+  "xe đạp",
+  "quạt"
+ ],
+ "dap_an": 0,
+ "tom_tat": "Đáp án đúng là ① 구두: 걸을 때 (khi đi bộ) cùng 발 (bàn chân) chỉ hợp với giày da.",
+ "tu": [
+  [
+   "걷다",
+   "động từ",
+   "đi bộ",
+   "ㄷ bất quy tắc: 걸을 때, 걸어요"
+  ],
+  [
+   "발",
+   "danh từ",
+   "bàn chân",
+   "Chữ quyết định"
+  ],
+  [
+   "편하다",
+   "tính từ",
+   "dễ chịu, êm",
+   "편하게 = một cách êm ái"
+  ],
+  [
+   "가볍다",
+   "tính từ",
+   "nhẹ",
+   "ㅂ bất quy tắc: 가볍고"
+  ],
+  [
+   "디자인",
+   "danh từ",
+   "kiểu dáng, thiết kế",
+   "design"
+  ],
+  [
+   "예쁘다",
+   "tính từ",
+   "đẹp",
+   "예뻐요"
+  ],
+  [
+   "구두",
+   "danh từ",
+   "giày da, giày tây",
+   "Đáp án ①"
+  ]
+ ],
+ "np": [
+  {
+   "mau": "V-(으)ㄹ 때",
+   "nghia": "Khi (làm gì).",
+   "cau_tao": "걷다 (ㄷ bất quy tắc) → 걸을 때.",
+   "vd": [
+    [
+     "걸을 때 조심하세요.",
+     "Khi đi bộ hãy cẩn thận."
+    ]
+   ],
+   "luu_y": "Chú ý ㄷ → ㄹ trước nguyên âm: 걷다 → 걸어요 / 걸을 때."
+  },
+  {
+   "mau": "A-게 / A-고 (편하게, 가볍고)",
+   "nghia": "A-게: một cách…; A-고: nối hai tính từ.",
+   "cau_tao": "편하다 → 편하게; 가볍다 → 가볍고 (ㅂ bất quy tắc chỉ đổi khi gặp nguyên âm).",
+   "vd": [
+    [
+     "가볍고 편해요.",
+     "Nhẹ và êm."
+    ]
+   ],
+   "luu_y": "가볍다, 편하다 là chữ đẹp chung: xe đạp cũng “nhẹ”."
+  }
+ ],
+ "tach": [
+  {
+   "nhan": "Dòng 1 của quảng cáo",
+   "cum": [
+    [
+     "걸을 때",
+     "Trạng ngữ",
+     "khi đi bộ"
+    ],
+    [
+     "발이",
+     "Chủ ngữ",
+     "bàn chân"
+    ],
+    [
+     "편하게~",
+     "Phó từ",
+     "êm ái~"
+    ]
+   ],
+   "dich": "Khi đi bộ, chân thật êm~"
+  },
+  {
+   "nhan": "Dòng 2 của quảng cáo",
+   "cum": [
+    [
+     "가볍고",
+     "Tính từ (-고)",
+     "nhẹ và"
+    ],
+    [
+     "디자인도",
+     "Chủ ngữ",
+     "kiểu dáng cũng"
+    ],
+    [
+     "예뻐요",
+     "Vị ngữ",
+     "đẹp"
+    ]
+   ],
+   "dich": "Nhẹ mà kiểu dáng cũng đẹp."
+  },
+  {
+   "nhan": "Cả quảng cáo",
+   "cum": [
+    [
+     "걸을 때 발이 편하게~",
+     "Dòng 1",
+     "Khi đi bộ, chân thật êm~"
+    ],
+    [
+     "가볍고 디자인도 예뻐요.",
+     "Dòng 2",
+     "Nhẹ mà kiểu dáng cũng đẹp."
+    ]
+   ],
+   "dich": "Khi đi bộ, chân thật êm~ Nhẹ mà kiểu dáng cũng đẹp.",
+   "mo_ta": "Hai dòng nói về <b>구두</b> (giày da)."
+  }
+ ],
+ "giai": {
+  "buoc": [
+   [
+    "Đọc 4 lựa chọn trước",
+    "Lựa chọn: 구두 · 우산 · 자전거 · 선풍기. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”."
+   ],
+   [
+    "Gạch chữ mồi",
+    "Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua."
+   ],
+   [
+    "Tìm chữ quyết định",
+    "Trong quảng cáo: <b>걸을 때 발</b> (khi đi bộ, chân) → đồ vật mang ở chân."
+   ],
+   [
+    "Loại trừ",
+    "Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới)."
+   ]
+  ],
+  "dau_hieu": [
+   [
+    "걸을 때 발",
+    "khi đi bộ, chân",
+    "→ đồ vật mang ở chân"
+   ],
+   [
+    "편하게",
+    "êm ái",
+    "→ chữ đẹp chung"
+   ],
+   [
+    "가볍고 디자인도",
+    "nhẹ và đẹp",
+    "→ chữ đẹp chung"
+   ]
+  ],
+  "ho_ung": [
+   [
+    "걸을 때 + 발 ↔ 구두",
+    "Đi bộ + bàn chân chỉ hợp với giày (cũng loại bỏ xe đạp vì đạp, không “đi bộ”)."
+   ]
+  ],
+  "loai_tru": [
+   [
+    "①",
+    "구두",
+    "ĐÚNG",
+    "Mang ở chân, đi bộ êm: đáp án đúng."
+   ],
+   [
+    "②",
+    "우산",
+    "SAI",
+    "Ô che mưa, không liên quan đến bàn chân."
+   ],
+   [
+    "③",
+    "자전거",
+    "SAI",
+    "Xe đạp cũng nhẹ, đẹp, đi đường, nhưng ta đạp xe chứ không “걸을 때”."
+   ],
+   [
+    "④",
+    "선풍기",
+    "SAI",
+    "Quạt không liên quan đến bàn chân."
+   ]
+  ],
+  "meo": "Bộ phận cơ thể (발) + động từ chuyển động (걷다) thì tìm đồ vật mang vào bộ phận đó.",
+  "bay": "Bẫy 자전거: “nhẹ, đẹp, đi đường”. Cần nhìn vào 걸을 때 발."
+ },
+ "faq": [
+  [
+   "Đáp án câu 5 đề TOPIK II kỳ 102 (제102회 읽기 5번) là gì?",
+   "Đáp án ① 구두 (giày da). Quảng cáo “걸을 때 발이 편하게~ 가볍고 디자인도 예뻐요.” — 걸을 때 (khi đi bộ) cùng 발 (bàn chân) chỉ hợp với giày da."
+  ],
+  [
+   "Chữ nào quyết định đáp án câu 5 kỳ 102?",
+   "걸을 때 발 (khi đi bộ, chân). Những chữ đẹp chung như 편하다 / 깨끗하다 / 가볍다 đồ vật nào cũng dùng được nên không dùng để chọn."
+  ],
+  [
+   "Câu 5 TOPIK II hỏi gì và làm thế nào cho nhanh?",
+   "Câu 5–8 yêu cầu chọn thứ được nói đến trong một đoạn quảng cáo / thông báo ngắn. Cách làm: đọc 4 lựa chọn, gạch chữ mồi, tìm chữ quyết định (động từ dùng đồ vật hoặc thứ đồ vật tạo ra), rồi loại trừ."
+  ]
+ ],
+ "lien_ket": [
+  [
+   "Cấu trúc đề TOPIK II",
+   "/de-thi-topik/cau-truc-de-topik-2/"
+  ]
+ ],
+ "seo": {
+  "title": "TOPIK II kỳ 102 đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "h1": "Đề TOPIK II kỳ 102 (제102회) · Đọc câu 5: đáp án, từ vựng, ngữ pháp",
+  "desc": "Đáp án câu 5 đề TOPIK II kỳ 102 (제102회 읽기 5번): 구두. Từ vựng, ngữ pháp trong quảng cáo, tách cụm dịch câu và cách loại trừ từng đáp án."
+ }
+}
