@@ -42,9 +42,13 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Supabase project `naritopik` (ref `gkkzygwaarwsulvewjiu`, org Han Ngu Nari, đăng nhập dashboard bằng GitHub). Bảng: profiles, courses, lessons, lesson_contents (RLS: bài trả phí chỉ trả về khi có quyền), enrollments, orders, payment_logs. Hàm: create_order (giá lấy từ server, mã CK `NARIxxxxxx`), grant_course, admin_grant, admin_mark_paid.
 - Đăng nhập Google: Google Cloud project `naritopik` (ferrous-byway-516809-f1), OAuth client web. Quản trị viên: nttn6889@gmail.com (`profiles.is_admin`).
 - SePay: webhook "Nari TOPIK - mo khoa khoa hoc" → Edge Function `sepay-webhook` (Verify JWT tắt, xác thực header `Apikey` = secret `SEPAY_API_KEY`). Mã nguồn hàm + schema SQL lưu ngoài kho (chưa đưa vào đây).
-- Chưa làm: đổi sang gói VIP theo thời gian (1/3/6 tháng) thay vì bán từng khóa; trang bảng giá; bỏ 2 khóa mẫu (tên Seoul — trái quy định không đưa nội dung sách); trang tĩnh cho bài học thử để Google đọc được.
+- **Gói Nari Luyện (cô chốt 5/12, đã chạy thật):** `courses.kind` = `plan` (vip-1m 99k/30 ngày, vip-3m 149k gạch 199k/90 ngày, vip-6m 299k/180 ngày; `thu-2k` gói thử 2.000đ đã ẩn) · `access` (`vip`) · `course` (4 phần Luyện: luyen-doc, thi-thu, tu-vung, viet-51-54; price>0 = cần VIP, 0 = miễn phí). Mua gói → `grant_course` cấp quyền `vip` (cộng dồn hạn). Học viên lớp: Quản trị → Cấp quyền tay → "Nari Luyện (VIP)". Chỉ bán được `kind = plan`.
+- Trang mua: `hoc/mua.html` (`?goi=vip-3m` mở thẳng hộp thanh toán). **Đồng bộ với `/bang-gia/`** (`noi-dung/10-bang-gia.html`): danh sách quyền lợi cột Tầng 2 = mảng `FEATURES` trong `mua.html`, giá ở bảng = giá trong Supabase — sửa thì sửa cả hai. Bảng giá ghi "Đang mở dần" vì 4 phần Luyện chưa có bài.
+- **VietinBank + SePay:** nội dung CK bắt buộc bắt đầu bằng `SEVQR` (`BANK.PREFIX` trong `config.js`), thiếu là SePay không nhận. Đã thử thật 5/12: tự mở khóa OK.
+- Đổi JS/CSS trong `hoc/` thì tăng `?v=` (style.css, app.js, config.js) — GitHub Pages cache lâu.
+- Chưa làm: đưa bài vào 4 phần Luyện (lessons + lesson_contents); trang tĩnh cho bài học thử để Google đọc được.
 
 ## Việc tiếp theo
-- Google Search Console (cô xác minh tên miền), gửi `sitemap.xml`.
+- Search Console: đã xác minh (thuộc tính miền) + sitemap gửi 28/11 (đọc OK). 5/12: 24 trang đã lập chỉ mục, 48 trang "Đã phát hiện – chưa lập chỉ mục" (site mới, cần thời gian + liên kết ngoài). Đã yêu cầu lập chỉ mục /hoc/ và /bang-gia/.
 - Bài mới: câu 53, 54, giải đề thật, dấu hiệu từng dạng câu đọc (bản tóm tắt).
 - Giai đoạn 2 (VIP): kho riêng tư + Cloudflare Pages + Supabase (tài khoản: miễn phí / VIP / lớp) + SePay (VietQR, webhook kích hoạt).
