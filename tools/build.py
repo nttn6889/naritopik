@@ -52,9 +52,17 @@ CSS_CU, CSS = '/assets/site.css"', '/assets/site.css?v=4"'  # ?v= để trình d
 CTA_CU = f'<a class="cta" href="{ZALO}" rel="nofollow">Học thử với cô</a>'
 NAV_LUYEN = '<a class="luyen" href="/hoc/">Nari Luyện</a>'
 CTA = '<a class="cta" href="/hoc/">★ Nari Luyện</a>'
-ACC = ('<a class="acc" id="acc" href="/hoc/?login=1" rel="nofollow"><span class="av">👤</span><span class="nm">Đăng nhập</span></a>'
+ACC_V1 = ('<a class="acc" id="acc" href="/hoc/?login=1" rel="nofollow"><span class="av">👤</span><span class="nm">Đăng nhập</span></a>'
        '<script>(function(){try{var s=JSON.parse(localStorage.getItem("sb-gkkzygwaarwsulvewjiu-auth-token")||"null"),u=s&&s.user;'
        'if(!u)return;var a=document.getElementById("acc"),m=u.user_metadata||{},n=(m.full_name||m.name||u.email||"").split(" ").pop();'
+       'a.href="/hoc/hom-nay.html";a.querySelector(".nm").textContent=n+" · Học tiếp";'
+       'if(m.avatar_url){a.querySelector(".av").innerHTML=\'<img src="\'+m.avatar_url+\'" alt="" referrerpolicy="no-referrer">\'}}catch(e){}})()</script>')
+# Tên gọi: Google có thể ghi tên kiểu Tây ("Thuy Ngan Nguyen") → nếu chữ cuối là họ thì lấy chữ ngay trước nó.
+ACC = ('<a class="acc" id="acc" href="/hoc/?login=1" rel="nofollow"><span class="av">👤</span><span class="nm">Đăng nhập</span></a>'
+       '<script>(function(){try{var s=JSON.parse(localStorage.getItem("sb-gkkzygwaarwsulvewjiu-auth-token")||"null"),u=s&&s.user;'
+       'if(!u)return;var a=document.getElementById("acc"),m=u.user_metadata||{},w=(m.full_name||m.name||(u.email||"").split("@")[0]).trim().split(/\\s+/),'
+       'H=/^(nguy[eễ]n|tr[aầ]n|l[eê]|ph[aạ]m|ho[aà]ng|hu[yỳ]nh|v[uũ]|v[oõ]|[dđ][aặ]ng|b[uù]i|[dđ][oỗ]|h[oồ]|ng[oô]|d[uư][oơ]ng|l[yý]|[dđ]inh|tr[uư][oơ]ng|phan|mai|t[oô])$/i,'
+       'n=w.length>1&&H.test(w[w.length-1])?w[w.length-2]:w[w.length-1];'
        'a.href="/hoc/hom-nay.html";a.querySelector(".nm").textContent=n+" · Học tiếp";'
        'if(m.avatar_url){a.querySelector(".av").innerHTML=\'<img src="\'+m.avatar_url+\'" alt="" referrerpolicy="no-referrer">\'}}catch(e){}})()</script>')
 HEAD_CSS = ('<style>.top nav a.luyen{color:var(--pur)}.top nav a.luyen::before{content:"★ ";color:var(--gold)}'
@@ -69,8 +77,9 @@ HEAD_CSS = ('<style>.top nav a.luyen{color:var(--pur)}.top nav a.luyen::before{c
 
 def ma_cu(t):
     """Các mã băm theo đầu trang cũ — trang chỉ đổi đầu trang thì vẫn giữ ngày cập nhật cũ. Đổi LOGO thì thêm bản trước vào danh sách."""
+    out = {sha(t.replace(ACC, x)) for x in (ACC_V1,)}  # đầu trang 5/12 bản 1
     t = t.replace(HEAD_CSS, '').replace(ACC, '').replace(NAV_LUYEN, '').replace(CTA, CTA_CU)
-    out = {sha(t)}
+    out |= {sha(t)}
     t = t.replace(CSS, CSS_CU)
     return out | {sha(t.replace(LOGO, x)) for x in (LOGO_CU, LOGO_V1, LOGO_V2)}
 

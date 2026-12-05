@@ -40,7 +40,9 @@ if (!user) {
   const doneCount = Object.keys(prog).length;
   const scored = Object.values(prog).filter((r) => r.total);
   const pct = scored.length ? Math.round(100 * scored.reduce((s, r) => s + r.score, 0) / scored.reduce((s, r) => s + r.total, 0)) : null;
-  const name = p?.full_name ? p.full_name.split(" ").pop() : user.email.split("@")[0];
+  const w = (p?.full_name || user.email.split("@")[0]).trim().split(/\s+/);
+  const H = /^(nguy[eễ]n|tr[aầ]n|l[eê]|ph[aạ]m|ho[aà]ng|hu[yỳ]nh|v[uũ]|v[oõ]|[dđ][aặ]ng|b[uù]i|[dđ][oỗ]|h[oồ]|ng[oô]|d[uư][oơ]ng|l[yý]|[dđ]inh|tr[uư][oơ]ng|phan|mai|t[oô])$/i;
+  const name = w.length > 1 && H.test(w[w.length - 1]) ? w[w.length - 2] : w[w.length - 1];
   const vip = "vip" in access;
 
   $("#app").innerHTML = `
