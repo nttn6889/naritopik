@@ -32,6 +32,8 @@ NAV_FREE = [('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu t
             ('/de-thi-topik/', 'Đề thi & cấu trúc đề', 'de', 'Mỗi dạng hỏi gì, bao nhiêu điểm'),
             ('/lich-thi-topik/', 'Lịch thi TOPIK', 'lt', 'Ngày thi, ngày đăng ký tại Việt Nam'),
             ('/hoc-han-han/', 'App từ vựng Hán Hàn', 'hh', '4.963 từ Hán Hàn trong đề thật')]
+NAV_TU = [('/#dang-cau', 'Theo dạng câu', 'Nghe 1–20 · Đọc 1–20, từ lấy từ câu đề thật'),
+          ('/#chu-de', 'Theo chủ đề', '12 nơi chốn hay gặp trong đề Nghe')]
 NAV_MAIN = [('/bang-gia/', 'Bảng giá', 'gia'), ('/ve-co/', 'Về cô', 'co')]
 
 
@@ -122,12 +124,13 @@ def slug(s):
 
 def layout(path, title, desc, body, nav='', ld=None, typ='website'):
     url = SITE + path
-    free_on = nav in {k for _, _, k, _ in NAV_FREE}
-    navh = (f'<div class="dd"><button class="dd-b{" on" if free_on else ""}" type="button" aria-haspopup="true" '
-            f'onclick="this.parentNode.classList.toggle(\'open\')">Học miễn phí <span aria-hidden="true">▾</span></button><div class="dd-m">'
-            + ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}><b>{t}</b><small>{d}</small></a>' for h, t, k, d in NAV_FREE)
-            + '</div></div>')
-    navh += ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}>{t}</a>' for h, t, k in NAV_MAIN)
+    # Cô 5/12 tối: menu chỉ còn phần tự ôn (Luyện đề · Từ vựng · Bảng giá); kiến thức miễn phí, Hán Hàn, Về cô ẩn khỏi menu, vẫn ở chân trang.
+    navh = '<a href="/#luyen-de">Luyện đề</a>'
+    navh += (f'<div class="dd"><button class="dd-b" type="button" aria-haspopup="true" '
+             f'onclick="this.parentNode.classList.toggle(\'open\')">Từ vựng <span aria-hidden="true">▾</span></button><div class="dd-m">'
+             + ''.join(f'<a href="{h}"><b>{t}</b><small>{d}</small></a>' for h, t, d in NAV_TU)
+             + '</div></div>')
+    navh += ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}>{t}</a>' for h, t, k in NAV_MAIN if k == 'gia')
     navh += CTA
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     full = title if 'Nari TOPIK' in title else f'{title} | Nari TOPIK'
@@ -164,7 +167,7 @@ Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 <li><a href="/hoc-han-han/">App từ vựng Hán Hàn</a></li><li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
 <li><a href="/viet-topik/cau-51/">Cách viết câu 51</a></li><li><a href="/viet-topik/cau-52/">Cách viết câu 52</a></li>
 <li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li><li><a href="/lich-thi-topik/">Lịch thi TOPIK</a></li></ul></div>
-<div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="/ve-co/">Về cô Ngân</a></li>
+<div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="/ve-co/">Về cô Ngân</a></li><li><a href="/viet-topik/">Viết 51–54</a></li><li><a href="/de-thi-topik/">Đề thi TOPIK</a></li>
 <li><a href="/bang-gia/hoc-theo-tiet/">Học theo tiết 40 phút</a></li><li><a href="https://hoc.naritopik.com/hoc-cung-co/">Học cùng cô</a></li><li><a href="https://hoc.naritopik.com/thi-thu/">Phòng thi thử</a></li></ul></div>
 </div>
 <div class="copy">© {datetime.date.today().year} Nari TOPIK · naritopik.com</div>
