@@ -11,7 +11,7 @@
 <body>
 <main class="wrap wide" id="app"><p class="muted">Đang tải…</p></main>
 <script type="module">
-import { sb, renderShell, esc, money, fmtDate, $, getProfile, toast } from "./app.js";
+import { sb, renderShell, esc, money, fmtDate, $, getProfile, toast } from "./app.js?v=5";
 await renderShell("admin");
 const p = await getProfile();
 if (!p?.is_admin) {

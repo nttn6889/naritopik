@@ -2,9 +2,10 @@
 //  Dùng chung cho mọi trang: kết nối Supabase, đăng nhập Google, thanh menu
 // =====================================================================
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
-import { CONFIG } from "./config.js";
+import { CONFIG } from "./config.js?v=5";
 
 export { CONFIG };
+// Đổi JS/CSS thì tăng số ?v= ở các trang (app.js?v=, config.js?v=, style.css?v=) để trình duyệt tải bản mới
 export const sb = createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_ANON_KEY, {
   auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
 });

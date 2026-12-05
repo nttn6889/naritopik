@@ -11,7 +11,7 @@
 <body>
 <main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
 <script type="module">
-import { sb, renderShell, esc, money, fmtDate, $, getProfile, login } from "./app.js";
+import { sb, renderShell, esc, money, fmtDate, $, getProfile, login } from "./app.js?v=5";
 const user = await renderShell("account");
 if (!user) {
   $("#app").innerHTML = `<div class="locked-box"><h2>Đăng nhập để xem khóa học của bạn</h2>
