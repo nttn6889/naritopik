@@ -130,7 +130,8 @@ export async function openCheckout(course, onPaid) {
   if (error) { toast(error.message, false); return; }
 
   const B = CONFIG.BANK;
-  const qr = `https://qr.sepay.vn/img?acc=${encodeURIComponent(B.ACCOUNT_NO)}&bank=${encodeURIComponent(B.BANK_CODE)}&amount=${order.amount}&des=${encodeURIComponent(order.code)}&template=compact`;
+  const des = (B.PREFIX ? B.PREFIX + " " : "") + order.code;
+  const qr = `https://qr.sepay.vn/img?acc=${encodeURIComponent(B.ACCOUNT_NO)}&bank=${encodeURIComponent(B.BANK_CODE)}&amount=${order.amount}&des=${encodeURIComponent(des)}&template=compact`;
 
   const wrap = document.createElement("div");
   wrap.className = "modal-bg";
@@ -147,9 +148,9 @@ export async function openCheckout(course, onPaid) {
             <tr><td>Số tài khoản</td><td><b>${esc(B.ACCOUNT_NO)}</b> <button class="copy" data-v="${esc(B.ACCOUNT_NO)}">Chép</button></td></tr>
             <tr><td>Chủ tài khoản</td><td>${esc(B.ACCOUNT_NAME)}</td></tr>
             <tr><td>Số tiền</td><td><b class="hl">${money(order.amount)}</b></td></tr>
-            <tr><td>Nội dung</td><td><b class="hl">${esc(order.code)}</b> <button class="copy" data-v="${esc(order.code)}">Chép</button></td></tr>
+            <tr><td>Nội dung</td><td><b class="hl">${esc(des)}</b> <button class="copy" data-v="${esc(des)}">Chép</button></td></tr>
           </table>
-          <p class="note">⚠️ Ghi <b>đúng nội dung ${esc(order.code)}</b> để hệ thống tự mở khóa.</p>
+          <p class="note">⚠️ Nếu tự gõ, ghi <b>đúng nội dung ${esc(des)}</b> (cả chữ ${esc(B.PREFIX || "")}) để hệ thống tự mở.</p>
           <div class="waiting"><span class="spinner"></span> Đang chờ xác nhận chuyển khoản…</div>
         </div>
       </div>

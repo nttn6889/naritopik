@@ -181,3 +181,6 @@ input, select { font: inherit; padding: 8px 10px; border: 1px solid var(--line);
 .pcard.dark { background: linear-gradient(160deg, #53468F, #3c3270); color: #fff; border: 0; }
 .pcard.dark .amt, .pcard.dark ul, .pcard.dark h3 { color: #fff; }
 .pcard.dark .muted { color: #d9d4f2; }
+.lv { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--gold); }
+.pcard.dark .btn { background: #fff; color: var(--brand); border: 0; }
+.wrap > .lv { display: block; margin-top: 10px; }

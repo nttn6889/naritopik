@@ -14,6 +14,8 @@ export const CONFIG = {
     BANK_CODE: "VietinBank",        // tên ngân hàng theo SePay: MBBank, Vietcombank, ACB, TPBank, BIDV, VietinBank...
     ACCOUNT_NO: "101872781770",
     ACCOUNT_NAME: "NGUYEN THI THUY NGAN",
+    // VietinBank qua SePay: nội dung CK BẮT BUỘC bắt đầu bằng SEVQR thì SePay mới nhận được
+    PREFIX: "SEVQR",
   },
 
   CONTACT: { ZALO: "https://zalo.me/0399214554", FACEBOOK: "https://naritopik.com/ve-co/" },

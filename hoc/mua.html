@@ -6,13 +6,16 @@
 <title>Mua gói Nari Luyện – VIP tự luyện TOPIK II | Nari TOPIK</title>
 <meta name="description" content="Gói Nari Luyện: đề TOPIK II có chấm điểm, giải thích từng đáp án sai, luyện theo dạng câu, lộ trình từ vựng. 1 tháng 99.000đ, 3 tháng 149.000đ (khai trương), 6 tháng 299.000đ. Chuyển khoản QR, mở ngay.">
 <link rel="icon" href="/assets/favicon-64.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <main class="wrap">
+  <a href="/bang-gia/" class="back">← Bảng giá 3 cách học</a>
+  <span class="lv">Tầng 2 · Luyện</span>
   <h1>Gói Nari Luyện</h1>
   <p>Một gói mở <b>toàn bộ phần Luyện</b>: đề có chấm điểm, giải thích vì sao từng đáp án sai, luyện theo dạng câu, lộ trình từ vựng, viết 51–54 so bài mẫu.
      Chuyển khoản bằng mã QR, hệ thống <b>tự mở sau khoảng 1 phút</b>. Không tự động gia hạn.</p>
+  <div class="vipbar"><span>🛠️ Phần Luyện đang được cô soạn và <b>mở dần từng phần</b> — Luyện Đọc theo dạng, Phòng thi thử, Lộ trình từ vựng, Viết 51–54.</span></div>
   <div id="status"></div>
   <div class="plans3" id="plans"><p class="muted">Đang tải…</p></div>
   <p class="muted">Đang học lớp với cô? Em được dùng Nari Luyện miễn phí — nhắn <a href="https://zalo.me/0399214554" rel="nofollow">Zalo cô</a> để được mở.
@@ -22,8 +25,10 @@
 import { sb, renderShell, myAccess, esc, money, fmtDate, param, $, openCheckout } from "./app.js";
 await renderShell("mua");
 
+// Giống hệt cột "Tầng 2 · Luyện" ở naritopik.com/bang-gia/ — sửa thì sửa cả hai
 const FEATURES = [
-  "Phòng thi thử: Đọc, Nghe có chấm điểm ngay",
+  "Tất cả của Tầng 1 (kiến thức miễn phí)",
+  "Phòng thi thử: đề Đọc, Nghe có chấm điểm ngay",
   "Giải thích vì sao đúng, vì sao từng lựa chọn sai",
   "Luyện theo dạng câu, ôn lại câu sai",
   "Lộ trình từ vựng mỗi ngày, ôn ngắt quãng",
@@ -43,22 +48,32 @@ async function render() {
   $("#plans").innerHTML = shown.map((p) => {
     const months = Math.round((p.duration_days || 30) / 30);
     const perMonth = months > 1 ? `≈ ${money(Math.round(p.price / months / 1000) * 1000)}/tháng` : "";
+    const sub = { "vip-1m": "Thử trong 1 tháng", "vip-3m": "Khai trương cho 100 bạn đầu tiên", "vip-6m": "Đến kỳ thi" }[p.id] || p.description || "";
     const best = p.id === "vip-3m";
     return `<div class="pcard ${best ? "best" : ""}">
       ${best ? `<span class="ribbon">Khai trương · 100 bạn đầu</span>` : ""}
       <h3>${esc(p.title)}</h3>
       <div class="amt">${p.list_price ? `<s>${money(p.list_price)}</s>` : ""}${money(p.price)}</div>
-      <div class="muted">${esc(p.description || "")}${perMonth ? " · " + perMonth : ""}</div>
+      <div class="muted">${esc(sub)}${perMonth ? " · " + perMonth : ""}</div>
       <ul>${FEATURES.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
       <button class="btn ${best ? "primary" : ""}" data-id="${esc(p.id)}">Chọn gói này</button>
     </div>`;
   }).join("") + `
     <div class="pcard dark">
+      <span class="lv">Tầng 3 · Sửa · Học với cô</span>
       <h3>Cố vấn đồng hành</h3>
       <div class="amt">699.000đ<span style="font-size:1rem;font-weight:400">/tháng</span></div>
-      <div class="muted">Cô theo sát từ xa · đã gồm Nari Luyện</div>
-      <ul><li>Kiểm tra đầu vào, lộ trình riêng</li><li>Cô chấm, chữa 2 bài viết/tuần</li><li>Gọi điều chỉnh 2 lần/tháng, hỏi đáp Zalo</li><li>Chuyển lên lớp: trừ 200.000đ tháng đầu</li></ul>
+      <div class="muted">Em tự học theo lộ trình riêng, cô chấm chữa và theo sát từ xa · đã gồm Nari Luyện</div>
+      <ul><li>Kiểm tra đầu vào, xác định điểm yếu, lộ trình riêng</li><li>Bài mỗi ngày trong app, cô theo dõi và nhắc</li><li>Cô chấm, chữa 2 bài viết/tuần</li><li>Gọi điều chỉnh 2 lần/tháng, hỏi đáp Zalo</li><li>Chuyển lên lớp: trừ 200.000đ học phí tháng đầu</li></ul>
       <a class="btn" href="https://zalo.me/0399214554" rel="nofollow">Nhắn Zalo cô</a>
+    </div>
+    <div class="pcard dark">
+      <span class="lv">Tầng 3 · Sửa · Học với cô</span>
+      <h3>Lớp học với cô</h3>
+      <div class="amt" style="font-size:1.5rem">Theo khóa</div>
+      <div class="muted">Cô dạy trực tiếp theo buổi · 1:1 hoặc nhóm nhỏ · online / Quỳnh Lưu · đã gồm Nari Luyện</div>
+      <ul><li>Bài giảng chiến thuật từng dạng câu</li><li>Cô sửa từng câu bài viết 53–54</li><li>Học theo tiết 40 phút, nghỉ được bù</li><li>Đã mua Nari Luyện? Tiền được trừ vào học phí</li></ul>
+      <a class="btn" href="/bang-gia/hoc-theo-tiet/">Xem cách học theo tiết</a>
     </div>`;
 
   const byId = Object.fromEntries(shown.map((p) => [p.id, p]));
