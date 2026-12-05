@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cá nhân — Nari TOPIK</title>
+<link rel="icon" href="/assets/favicon-64.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
+<script type="module">
+import { sb, renderShell, esc, money, fmtDate, $, getProfile, login } from "./app.js";
+const user = await renderShell("account");
+if (!user) {
+  $("#app").innerHTML = `<div class="locked-box"><h2>Đăng nhập để xem khóa học của bạn</h2>
+    <button class="btn primary" id="lg">Đăng nhập Google</button></div>`;
+  $("#lg").onclick = login;
+} else {
+  const p = await getProfile();
+  const [{ data: enr }, { data: orders }] = await Promise.all([
+    sb.from("enrollments").select("*, courses(title)").eq("user_id", user.id),
+    sb.from("orders").select("*, courses(title)").eq("user_id", user.id).order("created_at", { ascending: false }),
+  ]);
+  const now = Date.now();
+  const st = { pending: "Chờ thanh toán", paid: "Đã thanh toán", cancelled: "Đã hủy" };
+  $("#app").innerHTML = `
+    <h1>Xin chào, ${esc(p?.full_name || user.email)}</h1>
+    <p class="muted">${esc(user.email)}</p>
+    <section class="block"><h2>Khóa học của tôi</h2>
+      ${(enr || []).length ? `<table class="tbl"><tr><th>Khóa học</th><th>Hạn học</th><th></th></tr>
+        ${enr.map((e) => {
+          const live = !e.expires_at || new Date(e.expires_at).getTime() > now;
+          return `<tr><td>${esc(e.courses?.title)}</td><td>${fmtDate(e.expires_at)} ${live ? "" : `<span class="tag err">Hết hạn</span>`}</td>
+            <td><a class="btn sm" href="course.html?id=${encodeURIComponent(e.course_id)}">${live ? "Vào học" : "Gia hạn"}</a></td></tr>`;
+        }).join("")}</table>` : `<p class="muted">Bạn chưa mua khóa nào. <a href="./">Xem khóa học</a></p>`}
+    </section>
+    <section class="block"><h2>Lịch sử đơn hàng</h2>
+      ${(orders || []).length ? `<table class="tbl"><tr><th>Mã</th><th>Khóa học</th><th>Số tiền</th><th>Trạng thái</th><th>Ngày</th></tr>
+        ${orders.map((o) => `<tr><td><code>${esc(o.code)}</code></td><td>${esc(o.courses?.title)}</td><td>${money(o.amount)}</td>
+          <td><span class="tag ${o.status === "paid" ? "ok" : ""}">${st[o.status] || o.status}</span></td><td>${new Date(o.created_at).toLocaleString("vi-VN")}</td></tr>`).join("")}
+      </table>` : `<p class="muted">Chưa có đơn hàng.</p>`}
+      <p class="muted">Đã chuyển khoản nhưng chưa được mở khóa sau 10 phút? Nhắn Zalo cho Cô Ngân kèm mã đơn.</p>
+    </section>`;
+}
+</script>
+</body>
+</html>

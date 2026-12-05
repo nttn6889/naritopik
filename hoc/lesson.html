@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bài học — Nari TOPIK</title>
+<link rel="icon" href="/assets/favicon-64.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
+<script type="module">
+import { sb, renderShell, esc, money, param, $, openCheckout, getUser, login } from "./app.js";
+await renderShell("home");
+const id = Number(param("id"));
+
+// Đọc tiếng Hàn bằng giọng có sẵn của trình duyệt
+const speak = (t) => { try { const u = new SpeechSynthesisUtterance(t); u.lang = "ko-KR"; u.rate = 0.9; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch {} };
+window.speakKo = speak;
+
+async function render() {
+  const { data: lesson } = await sb.from("lessons").select("*, courses(*)").eq("id", id).maybeSingle();
+  if (!lesson) { $("#app").innerHTML = `<p>Không tìm thấy bài học. <a href="./">Về trang chủ</a></p>`; return; }
+  const course = lesson.courses;
+  document.title = lesson.title + " — " + course.title;
+
+  const [{ data: content }, { data: siblings }] = await Promise.all([
+    sb.from("lesson_contents").select("content").eq("lesson_id", id).maybeSingle(),
+    sb.from("lessons").select("id, title, sort").eq("course_id", course.id).eq("published", true).order("sort"),
+  ]);
+  const idx = siblings.findIndex((s) => s.id === id);
+  const prev = siblings[idx - 1], next = siblings[idx + 1];
+  const nav = `<div class="lnav">
+      ${prev ? `<a class="btn ghost" href="lesson.html?id=${prev.id}">← ${esc(prev.title)}</a>` : "<span></span>"}
+      ${next ? `<a class="btn ghost" href="lesson.html?id=${next.id}">${esc(next.title)} →</a>` : ""}
+    </div>`;
+  const head = `<a href="course.html?id=${encodeURIComponent(course.id)}" class="back">← ${esc(course.title)}</a>
+    <h1>${esc(lesson.title)}</h1>`;
+
+  // RLS không trả nội dung => bài bị khóa
+  if (!content) {
+    const user = await getUser();
+    $("#app").innerHTML = head + `
+      <div class="locked-box">
+        <div class="big">🔒</div>
+        <h2>Bài này thuộc phần trả phí</h2>
+        <p>Mở khóa toàn bộ <b>${esc(course.title)}</b> chỉ với <b>${money(course.price)}</b>.</p>
+        ${user ? `<button class="btn primary" id="buy">Mở khóa ngay</button>`
+               : `<button class="btn primary" id="lg">Đăng nhập Google để mua</button>`}
+      </div>` + nav;
+    $("#buy") && ($("#buy").onclick = () => openCheckout(course, render));
+    $("#lg") && ($("#lg").onclick = login);
+    return;
+  }
+
+  const c = content.content || {};
+  let html = head;
+  if (c.intro) html += `<p class="intro">${esc(c.intro)}</p>`;
+
+  // ---- TỪ VỰNG ----
+  if (Array.isArray(c.vocab) && c.vocab.length) {
+    html += `<section class="block"><div class="block-h"><h2>Từ vựng (${c.vocab.length})</h2>
+      <div class="seg"><button class="on" data-mode="list">Danh sách</button><button data-mode="card">Flashcard</button></div></div>
+      <div id="vocab"></div></section>`;
+  }
+  // ---- NGỮ PHÁP ----
+  if (Array.isArray(c.grammar) && c.grammar.length) {
+    html += `<section class="block"><h2>Ngữ pháp</h2>` + c.grammar.map((g) => `
+      <div class="gram">
+        <h3>${esc(g.pattern)}</h3>
+        ${g.meaning ? `<p class="meaning">${esc(g.meaning)}</p>` : ""}
+        ${g.explain ? `<p>${esc(g.explain)}</p>` : ""}
+        ${(g.examples || []).map((e) => `<div class="ex"><span class="ko" onclick="speakKo(this.textContent)">${esc(e.ko)}</span><span class="vi">${esc(e.vi || "")}</span></div>`).join("")}
+      </div>`).join("") + `</section>`;
+  }
+  // ---- MỤC TỰ DO (văn bản) ----
+  (c.sections || []).forEach((s) => {
+    html += `<section class="block"><h2>${esc(s.title || "")}</h2>${(s.paragraphs || [s.text || ""]).map((p) => `<p>${esc(p)}</p>`).join("")}</section>`;
+  });
+  // ---- BÀI TẬP ----
+  if (Array.isArray(c.exercises) && c.exercises.length) {
+    html += `<section class="block"><div class="block-h"><h2>Bài tập (${c.exercises.length})</h2><span id="score" class="tag"></span></div><div id="quiz"></div></section>`;
+  }
+  html += nav;
+  $("#app").innerHTML = html;
+
+  if (c.vocab?.length) setupVocab(c.vocab);
+  if (c.exercises?.length) setupQuiz(c.exercises);
+}
+
+function setupVocab(vocab) {
+  const box = $("#vocab");
+  const list = () => box.innerHTML = `<table class="vocab">
+    <thead><tr><th>Tiếng Hàn</th><th>Nghĩa</th><th class="hide-sm">Ví dụ</th></tr></thead><tbody>
+    ${vocab.map((v) => `<tr>
+      <td><span class="ko" onclick="speakKo(this.textContent)">${esc(v.ko)}</span>${v.hanviet ? `<small class="hv">${esc(v.hanviet)}</small>` : ""}${v.pron ? `<small class="muted">[${esc(v.pron)}]</small>` : ""}</td>
+      <td>${esc(v.vi)}</td>
+      <td class="hide-sm">${v.example ? `<span class="ko sm" onclick="speakKo(this.textContent)">${esc(v.example)}</span><br><small class="muted">${esc(v.example_vi || "")}</small>` : ""}</td>
+    </tr>`).join("")}</tbody></table>`;
+  let i = 0;
+  const card = () => {
+    const v = vocab[i];
+    box.innerHTML = `<div class="flash" id="fc"><div class="inner">
+        <div class="front"><span class="ko xl">${esc(v.ko)}</span><small class="muted">Chạm để lật</small></div>
+        <div class="back"><b>${esc(v.vi)}</b>${v.hanviet ? `<small class="hv">${esc(v.hanviet)}</small>` : ""}${v.example ? `<p class="ko sm">${esc(v.example)}</p><small>${esc(v.example_vi || "")}</small>` : ""}</div>
+      </div></div>
+      <div class="fc-ctrl"><button class="btn ghost" id="pv">←</button><span>${i + 1} / ${vocab.length}</span>
+      <button class="btn ghost" id="sp">🔊</button><button class="btn ghost" id="nx">→</button></div>`;
+    $("#fc").onclick = () => $("#fc").classList.toggle("flip");
+    $("#pv").onclick = () => { i = (i - 1 + vocab.length) % vocab.length; card(); };
+    $("#nx").onclick = () => { i = (i + 1) % vocab.length; card(); };
+    $("#sp").onclick = () => speak(v.ko);
+  };
+  document.querySelectorAll(".seg button").forEach((b) => b.onclick = () => {
+    document.querySelectorAll(".seg button").forEach((x) => x.classList.toggle("on", x === b));
+    b.dataset.mode === "card" ? card() : list();
+  });
+  list();
+}
+
+function setupQuiz(items) {
+  let right = 0, answered = 0;
+  $("#quiz").innerHTML = items.map((q, qi) => `
+    <div class="q" data-i="${qi}">
+      <p><b>${qi + 1}.</b> ${esc(q.question)}</p>
+      ${Array.isArray(q.options) && q.options.length
+        ? `<div class="opts">${q.options.map((o, oi) => `<button data-oi="${oi}">${esc(o)}</button>`).join("")}</div>`
+        : `<div class="fill"><input placeholder="Nhập đáp án"><button class="btn sm">Kiểm tra</button></div>`}
+      <div class="exp"></div>
+    </div>`).join("");
+  const isRight = (q, oi, text) => {
+    if (Array.isArray(q.options) && q.options.length) {
+      return typeof q.answer === "number" ? oi === q.answer : q.options[oi] === q.answer;
+    }
+    const norm = (s) => String(s).trim().replace(/\s+/g, " ").replace(/[.?!]$/, "");
+    const answers = Array.isArray(q.answer) ? q.answer : [q.answer];
+    return answers.some((a) => norm(a) === norm(text));
+  };
+  const finish = (el, q, ok) => {
+    answered++; if (ok) right++;
+    el.classList.add(ok ? "right" : "wrong");
+    const correct = Array.isArray(q.options) && typeof q.answer === "number" ? q.options[q.answer] : (Array.isArray(q.answer) ? q.answer[0] : q.answer);
+    el.querySelector(".exp").innerHTML = (ok ? "✅ Chính xác!" : `❌ Đáp án: <b>${esc(correct)}</b>`) + (q.explain ? `<br><small>${esc(q.explain)}</small>` : "");
+    $("#score").textContent = `${right}/${items.length} đúng`;
+  };
+  document.querySelectorAll(".q").forEach((el) => {
+    const q = items[el.dataset.i];
+    el.querySelectorAll(".opts button").forEach((b) => b.onclick = () => {
+      if (el.classList.contains("right") || el.classList.contains("wrong")) return;
+      const ok = isRight(q, Number(b.dataset.oi));
+      b.classList.add(ok ? "right" : "wrong");
+      if (!ok && typeof q.answer === "number") el.querySelectorAll(".opts button")[q.answer]?.classList.add("right");
+      finish(el, q, ok);
+    });
+    const fb = el.querySelector(".fill button");
+    if (fb) fb.onclick = () => {
+      if (el.classList.contains("right") || el.classList.contains("wrong")) return;
+      finish(el, q, isRight(q, null, el.querySelector("input").value));
+    };
+  });
+}
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Khóa học — Nari TOPIK</title>
+<link rel="icon" href="/assets/favicon-64.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
+<script type="module">
+import { sb, renderShell, myAccess, esc, money, fmtDate, param, $, openCheckout, getProfile } from "./app.js";
+await renderShell("home");
+const id = param("id");
+
+async function render() {
+  const [{ data: c }, { data: lessons }, access, profile] = await Promise.all([
+    sb.from("courses").select("*").eq("id", id).maybeSingle(),
+    sb.from("lessons").select("id, slug, title, sort, is_free").eq("course_id", id).eq("published", true).order("sort"),
+    myAccess(), getProfile(),
+  ]);
+  if (!c) { $("#app").innerHTML = `<p>Không tìm thấy khóa học. <a href="./">Về trang chủ</a></p>`; return; }
+  document.title = c.title + " — Nari TOPIK";
+  const owned = c.price === 0 || id in access || profile?.is_admin;
+  const freeCount = (lessons || []).filter((l) => l.is_free).length;
+
+  $("#app").innerHTML = `
+    <a href="./" class="back">← Tất cả khóa học</a>
+    <section class="course-head">
+      <div>
+        <h1>${esc(c.title)}</h1>
+        <p>${esc(c.description || "")}</p>
+        <p class="muted">${lessons.length} bài · ${freeCount} bài học thử miễn phí · Thời hạn: ${c.duration_days ? c.duration_days + " ngày" : "trọn đời"}</p>
+      </div>
+      <div class="buybox">
+        ${owned
+          ? `<div class="tag ok big">✓ Bạn đã mở khóa học này</div>${id in access ? `<p class="muted">Hạn học: ${fmtDate(access[id])}</p>` : ""}`
+          : `<div class="price">${money(c.price)}</div><button class="btn primary" id="buy">Mở khóa toàn bộ</button>
+             <p class="muted">Chuyển khoản QR · tự mở khóa sau ~1 phút</p>`}
+      </div>
+    </section>
+    <ol class="lessons">
+      ${lessons.map((l, i) => {
+        const open = owned || l.is_free;
+        return `<li class="${open ? "" : "locked"}">
+          <a href="lesson.html?id=${l.id}">
+            <span class="num">${i + 1}</span>
+            <span class="lt">${esc(l.title)}</span>
+            ${l.is_free && !owned ? `<span class="tag ok">Học thử</span>` : ""}
+            <span class="ic">${open ? "▶" : "🔒"}</span>
+          </a></li>`;
+      }).join("")}
+    </ol>`;
+  const buy = $("#buy");
+  if (buy) buy.onclick = () => openCheckout(c, render);
+}
+render();
+</script>
+</body>
+</html>

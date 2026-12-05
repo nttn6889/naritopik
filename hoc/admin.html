@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quản trị — Nari TOPIK</title>
+<link rel="icon" href="/assets/favicon-64.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main class="wrap wide" id="app"><p class="muted">Đang tải…</p></main>
+<script type="module">
+import { sb, renderShell, esc, money, fmtDate, $, getProfile, toast } from "./app.js";
+await renderShell("admin");
+const p = await getProfile();
+if (!p?.is_admin) {
+  $("#app").innerHTML = `<p>Trang này chỉ dành cho quản trị viên.</p>`;
+  throw new Error("not admin");
+}
+const dt = (d) => d ? new Date(d).toLocaleString("vi-VN") : "—";
+let courses = [];
+
+$("#app").innerHTML = `
+  <h1>Quản trị</h1>
+  <div class="tabs">
+    <button data-t="dash" class="on">Tổng quan</button>
+    <button data-t="orders">Đơn hàng</button>
+    <button data-t="users">Học viên</button>
+    <button data-t="grant">Cấp quyền tay</button>
+    <button data-t="logs">Giao dịch SePay</button>
+    <button data-t="courses">Khóa học & bài</button>
+  </div>
+  <div id="pane"></div>`;
+document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach((x) => x.classList.toggle("on", x === b));
+  TABS[b.dataset.t]();
+});
+const pane = () => $("#pane");
+const loadCourses = async () => { courses = (await sb.from("courses").select("*").order("sort")).data || []; };
+const courseOpts = () => courses.map((c) => `<option value="${esc(c.id)}">${esc(c.title)}</option>`).join("");
+
+const TABS = {
+  async dash() {
+    const monthStart = new Date(); monthStart.setDate(1); monthStart.setHours(0, 0, 0, 0);
+    const [u, paid, pend, act] = await Promise.all([
+      sb.from("profiles").select("id", { count: "exact", head: true }),
+      sb.from("orders").select("amount").eq("status", "paid").gte("paid_at", monthStart.toISOString()),
+      sb.from("orders").select("id", { count: "exact", head: true }).eq("status", "pending"),
+      sb.from("profiles").select("id", { count: "exact", head: true }).gte("last_seen_at", new Date(Date.now() - 7 * 864e5).toISOString()),
+    ]);
+    const rev = (paid.data || []).reduce((s, o) => s + o.amount, 0);
+    pane().innerHTML = `<div class="stats">
+      <div><b>${u.count ?? 0}</b><span>Học viên đã đăng ký</span></div>
+      <div><b>${act.count ?? 0}</b><span>Học trong 7 ngày qua</span></div>
+      <div><b>${money(rev)}</b><span>Doanh thu tháng này (${paid.data?.length || 0} đơn)</span></div>
+      <div><b>${pend.count ?? 0}</b><span>Đơn đang chờ thanh toán</span></div></div>`;
+  },
+
+  async orders() {
+    pane().innerHTML = `<div class="filters"><select id="fs"><option value="">Tất cả</option><option value="paid" selected>Đã thanh toán</option><option value="pending">Chờ thanh toán</option><option value="cancelled">Đã hủy</option></select></div><div id="ol"></div>`;
+    const load = async () => {
+      let q = sb.from("orders").select("*, profiles(email, full_name), courses(title)").order("created_at", { ascending: false }).limit(300);
+      if ($("#fs").value) q = q.eq("status", $("#fs").value);
+      const { data } = await q;
+      $("#ol").innerHTML = `<table class="tbl"><tr><th>Mã</th><th>Học viên</th><th>Khóa</th><th>Tiền</th><th>Trạng thái</th><th>Tạo lúc</th><th>Trả lúc</th><th></th></tr>
+        ${(data || []).map((o) => `<tr><td><code>${esc(o.code)}</code></td><td>${esc(o.profiles?.full_name || "")}<br><small>${esc(o.profiles?.email)}</small></td>
+        <td>${esc(o.courses?.title)}</td><td>${money(o.amount)}</td><td><span class="tag ${o.status === "paid" ? "ok" : ""}">${o.status}</span></td>
+        <td>${dt(o.created_at)}</td><td>${dt(o.paid_at)}</td>
+        <td>${o.status === "pending" ? `<button class="btn sm" data-pay="${o.id}">Xác nhận đã nhận tiền</button> <button class="btn ghost sm" data-cancel="${o.id}">Hủy</button>` : ""}</td></tr>`).join("")}</table>`;
+      document.querySelectorAll("[data-pay]").forEach((b) => b.onclick = async () => {
+        if (!confirm("Xác nhận cô ĐÃ NHẬN tiền cho đơn này và mở khóa cho học viên?")) return;
+        const { error } = await sb.rpc("admin_mark_paid", { p_order: Number(b.dataset.pay) });
+        error ? toast(error.message, false) : (toast("Đã mở khóa"), load());
+      });
+      document.querySelectorAll("[data-cancel]").forEach((b) => b.onclick = async () => {
+        const { error } = await sb.from("orders").update({ status: "cancelled" }).eq("id", b.dataset.cancel);
+        error ? toast(error.message, false) : load();
+      });
+    };
+    $("#fs").onchange = load; load();
+  },
+
+  async users() {
+    pane().innerHTML = `<div class="filters"><input id="qs" placeholder="Tìm theo email hoặc tên…"></div><div id="ul"></div>`;
+    const load = async () => {
+      let q = sb.from("profiles").select("*, enrollments(course_id, expires_at, source)").order("created_at", { ascending: false }).limit(300);
+      const s = $("#qs").value.trim().replace(/[,()%]/g, "");
+      if (s) q = q.or(`email.ilike.%${s}%,full_name.ilike.%${s}%`);
+      const { data } = await q;
+      $("#ul").innerHTML = `<table class="tbl"><tr><th>Học viên</th><th>Khóa đang có</th><th>Đăng ký</th><th>Truy cập gần nhất</th><th></th></tr>
+        ${(data || []).map((u) => `<tr class="${u.is_banned ? "dim" : ""}"><td>${esc(u.full_name || "")}${u.is_admin ? ` <span class="tag">admin</span>` : ""}<br><small>${esc(u.email)}</small></td>
+        <td>${(u.enrollments || []).map((e) => `<div>${esc(e.course_id)} — ${fmtDate(e.expires_at)} <button class="link" data-rv="${esc(u.id)}|${esc(e.course_id)}">thu hồi</button></div>`).join("") || "—"}</td>
+        <td>${dt(u.created_at)}</td><td>${dt(u.last_seen_at)}</td>
+        <td>${u.is_admin ? "" : `<button class="btn ghost sm" data-ban="${u.id}" data-v="${!u.is_banned}">${u.is_banned ? "Mở khóa TK" : "Khóa TK"}</button>`}</td></tr>`).join("")}</table>`;
+      document.querySelectorAll("[data-ban]").forEach((b) => b.onclick = async () => {
+        const v = b.dataset.v === "true";
+        if (v && !confirm("Khóa tài khoản này? Học viên sẽ không xem được bài trả phí.")) return;
+        const { error } = await sb.from("profiles").update({ is_banned: v }).eq("id", b.dataset.ban);
+        error ? toast(error.message, false) : load();
+      });
+      document.querySelectorAll("[data-rv]").forEach((b) => b.onclick = async () => {
+        const [uid, cid] = b.dataset.rv.split("|");
+        if (!confirm(`Thu hồi quyền học khóa ${cid}?`)) return;
+        const { error } = await sb.from("enrollments").delete().eq("user_id", uid).eq("course_id", cid);
+        error ? toast(error.message, false) : load();
+      });
+    };
+    let t; $("#qs").oninput = () => { clearTimeout(t); t = setTimeout(load, 300); }; load();
+  },
+
+  async grant() {
+    await loadCourses();
+    pane().innerHTML = `<div class="form">
+      <p class="muted">Dùng cho học viên lớp offline, học bổng, hoặc chuyển khoản sai nội dung. Học viên phải đăng nhập Google vào web ít nhất 1 lần trước.</p>
+      <label>Email Google của học viên<input id="ge" type="email" placeholder="hocvien@gmail.com"></label>
+      <label>Khóa học<select id="gc">${courseOpts()}</select></label>
+      <label>Số ngày được học (để trống = trọn đời)<input id="gd" type="number" min="1" placeholder="365"></label>
+      <button class="btn primary" id="gb">Cấp quyền</button></div>`;
+    $("#gb").onclick = async () => {
+      const d = $("#gd").value ? Number($("#gd").value) : null;
+      const { error } = await sb.rpc("admin_grant", { p_email: $("#ge").value, p_course: $("#gc").value, p_days: d });
+      error ? toast(error.message, false) : toast("Đã cấp quyền thành công");
+    };
+  },
+
+  async logs() {
+    const { data } = await sb.from("payment_logs").select("*").order("created_at", { ascending: false }).limit(200);
+    pane().innerHTML = `<p class="muted">Mọi khoản tiền SePay báo về. Dòng không khớp đơn → kiểm tra rồi dùng "Xác nhận đã nhận tiền" ở tab Đơn hàng hoặc "Cấp quyền tay".</p>
+      <table class="tbl"><tr><th>Thời gian</th><th>Số tiền</th><th>Nội dung CK</th><th>Kết quả</th></tr>
+      ${(data || []).map((l) => `<tr class="${l.note?.startsWith("OK") ? "" : "warn"}"><td>${dt(l.created_at)}</td><td>${money(l.amount)}</td><td>${esc(l.content)}</td><td>${esc(l.note)}</td></tr>`).join("")}</table>`;
+  },
+
+  async courses() {
+    await loadCourses();
+    pane().innerHTML = `<p class="muted">Sửa trực tiếp rồi bấm Lưu. Nội dung bài học được nhập bằng công cụ trong thư mục <code>scripts/</code>.</p>
+      <table class="tbl"><tr><th>Mã</th><th>Tên khóa</th><th>Mô tả</th><th>Giá (đ)</th><th>Số ngày (trống = trọn đời)</th><th>Hiện</th><th></th></tr>
+      ${courses.map((c) => `<tr data-id="${esc(c.id)}"><td><code>${esc(c.id)}</code></td>
+        <td><input data-f="title" value="${esc(c.title)}"></td><td><input data-f="description" value="${esc(c.description || "")}"></td>
+        <td><input data-f="price" type="number" value="${c.price}" style="width:100px"></td>
+        <td><input data-f="duration_days" type="number" value="${c.duration_days ?? ""}" style="width:90px"></td>
+        <td><input data-f="published" type="checkbox" ${c.published ? "checked" : ""}></td>
+        <td><button class="btn sm" data-save>Lưu</button> <button class="btn ghost sm" data-ls>Bài học</button></td></tr>`).join("")}
+      </table>
+      <h3>Thêm khóa mới</h3>
+      <div class="filters"><input id="nid" placeholder="mã-khoa (vd seoul-2a)"><input id="nt" placeholder="Tên khóa"><input id="np" type="number" placeholder="Giá"><button class="btn" id="nadd">Thêm</button></div>
+      <div id="lessonsBox"></div>`;
+    document.querySelectorAll("[data-save]").forEach((b) => b.onclick = async () => {
+      const tr = b.closest("tr"), v = (f) => tr.querySelector(`[data-f=${f}]`);
+      const { error } = await sb.from("courses").update({
+        title: v("title").value, description: v("description").value, price: Number(v("price").value || 0),
+        duration_days: v("duration_days").value ? Number(v("duration_days").value) : null, published: v("published").checked,
+      }).eq("id", tr.dataset.id);
+      error ? toast(error.message, false) : toast("Đã lưu");
+    });
+    document.querySelectorAll("[data-ls]").forEach((b) => b.onclick = () => showLessons(b.closest("tr").dataset.id));
+    $("#nadd").onclick = async () => {
+      const { error } = await sb.from("courses").insert({ id: $("#nid").value.trim(), title: $("#nt").value, price: Number($("#np").value || 0), sort: courses.length + 1 });
+      error ? toast(error.message, false) : TABS.courses();
+    };
+  },
+};
+
+async function showLessons(cid) {
+  const { data } = await sb.from("lessons").select("id, slug, title, sort, is_free, published").eq("course_id", cid).order("sort");
+  $("#lessonsBox").innerHTML = `<h3>Bài học của ${esc(cid)}</h3>
+    <table class="tbl"><tr><th>#</th><th>Tên bài</th><th>Miễn phí</th><th>Hiện</th></tr>
+    ${(data || []).map((l) => `<tr><td>${l.sort}</td><td><a href="lesson.html?id=${l.id}" target="_blank">${esc(l.title)}</a></td>
+      <td><input type="checkbox" data-l="${l.id}" data-f="is_free" ${l.is_free ? "checked" : ""}></td>
+      <td><input type="checkbox" data-l="${l.id}" data-f="published" ${l.published ? "checked" : ""}></td></tr>`).join("") || `<tr><td colspan="4">Chưa có bài — nhập bằng scripts/import-content.mjs</td></tr>`}</table>`;
+  document.querySelectorAll("[data-l]").forEach((cb) => cb.onchange = async () => {
+    const { error } = await sb.from("lessons").update({ [cb.dataset.f]: cb.checked }).eq("id", cb.dataset.l);
+    error ? toast(error.message, false) : toast("Đã cập nhật");
+  });
+  $("#lessonsBox").scrollIntoView({ behavior: "smooth" });
+}
+TABS.dash();
+</script>
+</body>
+</html>
