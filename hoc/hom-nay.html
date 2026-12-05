@@ -51,7 +51,8 @@ if (!user) {
         <h1>Chào ${esc(name)} 👋</h1>
         <div class="muted">${vip ? `⭐ Nari Luyện còn hạn đến <b>${fmtDate(access.vip)}</b>` : `Em đang dùng bản miễn phí · <a href="mua.html" style="color:#D4A843">Mở Nari Luyện</a>`}</div>
       </div>
-      ${days !== null ? `<div class="count"><b>${days}</b>ngày đến TOPIK ${ky.ky}<br><small>${fmtDate(ky.thi)}</small></div>` : ""}
+      ${days !== null ? `<div class="count"><b>${days}</b>ngày đến TOPIK ${ky.ky}<br><small>${fmtDate(ky.thi)} · tại Việt Nam</small></div>`
+        : `<a class="count" href="/lich-thi-topik/" style="color:#fff;text-decoration:none">📅<br><small>IIG chưa công bố<br>kỳ thi tới tại Việt Nam</small></a>`}
     </section>
 
     ${next ? `<a class="next" href="lesson.html?id=${next.id}">
