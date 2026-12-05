@@ -1,4 +1,4 @@
-<!--{"path": "/", "type": "page", "title": "Nari TOPIK – Tự ôn TOPIK II từ câu đề thật: từ vựng theo dạng câu, theo chủ đề, luyện đề", "desc": "Tự ôn TOPIK II theo câu đề thật: học từ vựng theo từng dạng câu, theo chủ đề hay gặp, rồi luyện đề trên hai trang vở: đề gốc một bên, từ vựng, ngữ pháp, tách cụm một bên.",
+<!--{"path": "/", "type": "page", "title": "Nari TOPIK – Ôn TOPIK II bằng chính câu đề thật", "desc": "Tự ôn TOPIK II theo câu đề thật: học từ vựng theo từng dạng câu, theo chủ đề hay gặp, rồi học từ vựng, ngữ pháp, tách cụm và giải thích theo từng câu đề.",
 "ld": [{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Nari TOPIK", "url": "https://naritopik.com/", "logo": "https://naritopik.com/assets/favicon-64.png", "slogan": "Hiểu từng câu – Vững từng cấp", "telephone": "+84399214554", "address": {"@type": "PostalAddress", "addressLocality": "Quỳnh Lưu", "addressRegion": "Nghệ An", "addressCountry": "VN"}}]}-->
 <style>
 /* Trang chủ bản 3 (cô 5/12 tối): chỉ tập trung tự ôn TOPIK II — Từ vựng theo dạng câu · theo chủ đề · Luyện đề hai trang vở.
@@ -83,6 +83,15 @@
 .nh .meo{background:#FFF7E3;border:1px solid #F0DFAE;border-radius:14px;padding:14px 16px;font-size:15.5px;line-height:1.65;margin-top:18px}
 .nh .vo-note{text-align:center;color:var(--mut);font-size:14.5px;margin-top:20px}
 
+/* CÁCH HỌC */
+.nh .why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nh .why>div{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 24px 20px}
+.nh .why b{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--nari-l);color:var(--nari);font-weight:800}
+.nh .why h3{font-size:19px;margin:14px 0 6px}
+.nh .why p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.65}
+.nh .steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.nh .steps span{background:var(--nari);color:#fff;font-weight:700;border-radius:999px;padding:9px 16px;font-size:15px}
+.nh .kh .nc h3{font-size:22px}
 /* DẠNG CÂU */
 .nh .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .nh .col{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 28px 16px}
@@ -130,6 +139,7 @@
 .nh .ngp-note{color:var(--mut);font-size:15px;margin-top:22px}
 
 @media(max-width:980px){
+ .nh .why{grid-template-columns:1fr}
  .nh .ncs,.nh .nexams,.nh .ngps{grid-template-columns:1fr}
  .nh .two{grid-template-columns:1fr}
  .nh .topics{grid-template-columns:repeat(2,1fr)}
@@ -150,10 +160,10 @@
 <div class="nh">
 
 <section class="nhero"><div class="in">
-<p class="kick">Tự ôn TOPIK II · từ câu đề thật</p>
-<h1>Học đúng từ <em>đề thi hỏi</em>, luyện đúng câu <em>đề thi ra</em></h1>
-<p class="sub">Ba việc cho người tự ôn: học từ vựng theo từng dạng câu, học từ vựng theo chủ đề hay gặp, rồi luyện đề thật trên hai trang vở: đề gốc một bên, từ vựng, ngữ pháp và tách cụm một bên.</p>
-<div class="acts"><a class="b go" href="#vo">Thử một trang vở ↓</a><a class="b" href="#goi">Xem gói học</a></div>
+<p class="kick">Nari TOPIK · Hiểu từng câu – Vững từng cấp</p>
+<h1>Ôn TOPIK II bằng <em>chính câu đề thật</em></h1>
+<p class="sub">Mỗi câu đề thật là một bài học: học hết từ vựng và ngữ pháp có trong câu, làm câu đề, xem tách cụm và dịch, đọc vì sao từng đáp án đúng hay sai, rồi sang câu tiếp. Kèm từ vựng theo dạng câu, theo chủ đề, và lớp học với cô khi cần người kèm.</p>
+<div class="acts"><a class="b go" href="/luyen-de/">Vào luyện đề</a><a class="b" href="#vo">Làm thử một câu ↓</a></div>
 <div class="facts">
 <div><b>12 kỳ</b><span>đề thật công khai làm gốc</span></div>
 <div><b>50 + 50</b><span>câu Nghe · câu Đọc mỗi kỳ</span></div>
@@ -163,6 +173,12 @@
 
 <section style="padding-top:24px"><div class="in">
 <div class="ncs">
+<a class="nc" href="/luyen-de/">
+ <div class="tp"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1 6-1 10 1v14c-4-2-7-2-10-1z"/><path d="M22 5c-3-1-6-1-10 1v14c4-2 7-2 10-1z"/></svg></span><span class="kr">기출 문제</span></div>
+ <h3>Học từ vựng – ngữ pháp theo từng câu đề</h3>
+ <p>Mỗi câu đề thật là một bài: học từ, làm câu, xem tách cụm và giải thích, rồi bấm câu tiếp.</p>
+ <ul><li>Từ vựng · Ngữ pháp · Tách cụm</li><li>Nghĩa tiếng Việt của 4 lựa chọn</li><li>Vì sao đúng, vì sao từng câu sai</li></ul>
+ <span class="go">Vào luyện đề →</span></a>
 <a class="nc" href="#dang-cau">
  <div class="tp"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="16" r="3"/></svg></span><span class="kr">유형별 어휘</span></div>
  <h3>Từ vựng theo dạng câu</h3>
@@ -175,18 +191,27 @@
  <p>Bệnh viện, ngân hàng, bưu điện… Gom từ theo nơi chốn và chủ đề hay ra trong đề.</p>
  <ul><li>12 nơi chốn hay gặp trong đề Nghe</li><li>Mỗi từ kèm câu đề thật có từ đó</li><li>Ôn lại đúng những từ mình sai</li></ul>
  <span class="go">Xem các chủ đề →</span></a>
-<a class="nc" href="#luyen-de">
- <div class="tp"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1 6-1 10 1v14c-4-2-7-2-10-1z"/><path d="M22 5c-3-1-6-1-10 1v14c4-2 7-2 10-1z"/></svg></span><span class="kr">기출 문제</span></div>
- <h3>Luyện đề hai trang vở</h3>
- <p>Làm từng câu đề thật. Làm xong, trang bên cạnh mở ra mọi thứ cần để hiểu câu đó.</p>
- <ul><li>Từ vựng · Ngữ pháp · Tách cụm</li><li>Nghĩa tiếng Việt của 4 lựa chọn</li><li>Vì sao đúng, vì sao từng câu sai</li></ul>
- <span class="go">Xem các kỳ đề →</span></a>
 </div>
+</div></section>
+
+<section id="cach-hoc"><div class="in">
+<p class="kick">Cách học ở Nari</p>
+<h2>Vì sao học từ vựng, ngữ pháp theo từng câu đề?</h2>
+<p class="sub">Học một danh sách 500 từ rời rạc thì nhanh quên và vào phòng thi vẫn không nhận ra. Học từ ngay trong câu đề thật thì mỗi từ gắn với một tình huống, một dạng câu, một cái bẫy cụ thể.</p>
+<div class="why">
+ <div><b>1</b><h3>Từ gắn với ngữ cảnh</h3><p>Mỗi từ được học trong đúng câu đề đã dùng nó, nên nhớ lâu và nhận ra ngay khi gặp lại trong đề khác.</p></div>
+ <div><b>2</b><h3>Không sót từ nào của câu</h3><p>Lấy hết từ trong bài nghe, đoạn văn, câu hỏi và cả 4 lựa chọn. Hiểu trọn câu, không phải đoán.</p></div>
+ <div><b>3</b><h3>Ngữ pháp học đúng chỗ ra đề</h3><p>Mỗi ngữ pháp kèm dấu hiệu nhận biết và cặp hô ứng, ví dụ thấy 점점 thì nghĩ ngay tới -아/어 가다.</p></div>
+ <div><b>4</b><h3>Tách cụm để đọc nhanh hơn</h3><p>Câu dài được tách thành từng cụm tô màu và dịch theo thứ tự tiếng Việt. Quen tay thì đọc đoạn văn nhanh hơn hẳn.</p></div>
+ <div><b>5</b><h3>Biết vì sao mình sai</h3><p>Mỗi lựa chọn sai đều có lý do bằng tiếng Việt. Sửa đúng lỗi của mình chứ không chỉ biết đáp án.</p></div>
+ <div><b>6</b><h3>Học liền mạch từng câu</h3><p>Làm xong bấm câu tiếp, theo đúng thứ tự đề thi. Câu đã làm được đánh dấu, lần sau học tiếp từ chỗ dừng.</p></div>
+</div>
+<div class="steps"><span>① Học từ vựng của câu</span><span>② Làm câu đề</span><span>③ Tách cụm · dịch</span><span>④ Đọc giải thích</span><span>⑤ Sang câu tiếp</span></div>
 </div></section>
 
 <section class="alt" id="vo"><div class="in">
 <p class="kick">Làm thử · không cần đăng nhập</p>
-<h2>Một trang vở luyện đề trông như thế này</h2>
+<h2>Làm thử một câu đề thật</h2>
 <p class="sub">Câu 2 phần Đọc, đề TOPIK II kỳ 102. Chọn một đáp án ở trang trái, trang phải sẽ giải thích.</p>
 <div class="vo" id="voBox">
  <div class="pg" id="trai">
@@ -202,6 +227,7 @@
   <div class="pane" id="pane"></div>
  </div>
 </div>
+<div class="acts" style="justify-content:center;margin-top:28px"><a class="b go" href="/luyen-de/">Học tiếp các câu khác →</a></div>
 <p class="vo-note">Đề thật lấy từ đề công khai của Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED). Phần giải thích do Nari TOPIK soạn.</p>
 </div></section>
 
@@ -248,10 +274,10 @@
 <div class="later">Chủ đề Đọc đang soạn: <span>Môi trường</span><span>Kinh tế · tiêu dùng</span><span>Sức khỏe</span><span>Văn hóa · nghệ thuật</span><span>Khoa học · công nghệ</span></div>
 </div></section>
 
-<section id="luyen-de"><div class="in">
+<section id="tu-on"><div class="in" id="luyen-de">
 <p class="kick">기출 문제 · Luyện đề thật</p>
 <h2>Luyện từng câu, từng kỳ đề thật</h2>
-<p class="sub">Mỗi câu đề có một trang vở như bản làm thử ở trên. Các câu đang được soạn lần lượt theo từng kỳ, bắt đầu từ kỳ gần nhất.</p>
+<p class="sub">Mỗi câu đề có một trang học như câu làm thử ở trên. Các câu đang được soạn lần lượt theo từng kỳ, bắt đầu từ kỳ gần nhất.</p>
 <div class="nexams">
  <div class="nex main"><h4>Kỳ 102</h4><div class="t">Đang soạn · có trước</div>
   <div class="bar"><span>Nghe</span><i><s style="width:48%"></s></i><em>24/50</em></div>
@@ -263,13 +289,25 @@
   <div class="bar"><span>Nghe</span><i><s style="width:0"></s></i><em>0/50</em></div>
   <div class="bar"><span>Đọc</span><i><s style="width:4%"></s></i><em>2/50</em></div></div>
 </div>
+<div class="acts" style="margin-top:24px"><a class="b go" href="/luyen-de/">Vào luyện đề</a></div>
 <div class="later">Sau đó: <span>Kỳ 83</span><span>Kỳ 64</span><span>Kỳ 60</span><span>Kỳ 52</span><span>Kỳ 47</span><span>Kỳ 41</span><span>Kỳ 35–37</span></div>
+</div></section>
+
+<section id="khoa-hoc"><div class="in">
+<p class="kick">Khóa học · Thi thử</p>
+<h2>Cần người kèm thì học với cô</h2>
+<p class="sub">Tự ôn được phần lớn. Phần viết 53–54 và lộ trình riêng thì nên có người sửa bài.</p>
+<div class="ncs kh">
+ <a class="nc" href="/khoa-hoc/bieu-do/"><h3>Khóa Biểu đồ</h3><p>Nghe câu 3 · Đọc câu 10 · Viết câu 53 trong 5 buổi, nhóm nhỏ.</p><span class="go">Xem khóa →</span></a>
+ <a class="nc" href="/bang-gia/hoc-theo-tiet/"><h3>Học với cô theo tiết</h3><p>Zoom 40 phút một tiết, 1:1 hoặc nhóm, cô sửa bài viết và theo lộ trình riêng.</p><span class="go">Xem cách học →</span></a>
+ <a class="nc" href="/thi-thu/"><h3>Phòng thi thử</h3><p>Làm đề trọn bộ theo giờ như thi thật để biết mình đang ở cấp nào.</p><span class="go">Vào thi thử →</span></a>
+</div>
 </div></section>
 
 <section class="alt" id="goi"><div class="in">
 <p class="kick">Gói tự ôn · Nari Luyện</p>
 <h2>Một gói mở cả ba phần</h2>
-<p class="sub">Từ vựng theo dạng câu, từ vựng theo chủ đề và luyện đề hai trang vở dùng chung một gói. Thanh toán bằng mã QR, gói tự mở sau khoảng một phút, không tự gia hạn.</p>
+<p class="sub">Học theo từng câu đề, từ vựng theo dạng câu và theo chủ đề dùng chung một gói. Mỗi phần luyện đề mở sẵn 3 câu đầu để học thử. Thanh toán bằng mã QR, gói tự mở sau khoảng một phút, không tự gia hạn.</p>
 <div class="ngps">
  <a class="ngp" href="/hoc/mua.html?goi=vip-1m"><h4>1 tháng</h4><div class="p">99.000đ</div><span class="bt">Chọn gói</span></a>
  <a class="ngp hot" href="/hoc/mua.html?goi=vip-3m"><span class="tag">Khai trương</span><h4>3 tháng</h4><div class="p">149.000đ<del>199.000đ</del></div><span class="bt">Chọn gói</span></a>

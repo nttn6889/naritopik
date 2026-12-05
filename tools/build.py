@@ -34,6 +34,11 @@ NAV_FREE = [('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu t
             ('/hoc-han-han/', 'App từ vựng Hán Hàn', 'hh', '4.963 từ Hán Hàn trong đề thật')]
 NAV_TU = [('/#dang-cau', 'Theo dạng câu', 'Nghe 1–20 · Đọc 1–20, từ lấy từ câu đề thật'),
           ('/#chu-de', 'Theo chủ đề', '12 nơi chốn hay gặp trong đề Nghe')]
+NAV_KHOA = [('/#tu-on', 'Tự ôn Nari Luyện', 'tuon', 'Học từ vựng – ngữ pháp theo từng câu đề thật'),
+            ('/khoa-hoc/bieu-do/', 'Khóa Biểu đồ', 'kbd', 'Nghe 3 · Đọc 10 · Viết 53, 5 buổi'),
+            ('/bang-gia/hoc-theo-tiet/', 'Học với cô theo tiết', 'htt', 'Zoom 40 phút một tiết, 1:1 hoặc nhóm')]
+NAV_GT = [('/ve-co/', 'Về cô Ngân', 'co', 'Người soạn bài và dạy lớp Nari'),
+          ('/#cach-hoc', 'Cách học ở Nari', 'ch', 'Vì sao học theo từng câu đề thật')]
 NAV_MAIN = [('/bang-gia/', 'Bảng giá', 'gia'), ('/ve-co/', 'Về cô', 'co')]
 
 
@@ -72,17 +77,17 @@ ACC = ('<a class="acc" id="acc" href="/hoc/?login=1" rel="nofollow"><span class=
        'if(!u)return;var a=document.getElementById("acc"),m=u.user_metadata||{},w=(m.full_name||m.name||(u.email||"").split("@")[0]).trim().split(/\\s+/),'
        'H=/^(nguy[eễ]n|tr[aầ]n|l[eê]|ph[aạ]m|ho[aà]ng|hu[yỳ]nh|v[uũ]|v[oõ]|[dđ][aặ]ng|b[uù]i|[dđ][oỗ]|h[oồ]|ng[oô]|d[uư][oơ]ng|l[yý]|[dđ]inh|tr[uư][oơ]ng|phan|mai|t[oô])$/i,'
        'n=w.length>1&&H.test(w[w.length-1])?w[w.length-2]:w[w.length-1];'
-       'a.href="/hoc/hom-nay.html";a.querySelector(".nm").textContent=n+" · Học tiếp";'
+       'a.href="/luyen-de/";a.querySelector(".nm").textContent=n+" · Học tiếp";'
        'if(m.avatar_url){a.querySelector(".av").innerHTML=\'<img src="\'+m.avatar_url+\'" alt="" referrerpolicy="no-referrer">\'}}catch(e){}})()</script>')
 HEAD_CSS = ('<style>.top nav a.luyen{color:var(--pur)}.top nav a.luyen::before{content:"★ ";color:var(--gold)}'
             '.top .acc{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px;'
             'border:1.5px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;white-space:nowrap;margin-left:12px;background:#fff}'
             '.top .acc{order:3}.top .acc:hover{border-color:var(--pur);color:var(--pur)}.top .acc .av{width:30px;height:30px;border-radius:50%;background:var(--pur-l);'
             'display:grid;place-items:center;overflow:hidden;font-size:15px}.top .acc .av img{width:100%;height:100%;object-fit:cover}'
-            '.top .logo{flex-shrink:0}@media(min-width:1181px) and (max-width:1780px){.top .logo img{height:66px}.top nav a{padding:9px 8px;font-size:15.5px}.top nav a.cta{padding:11px 14px;margin-left:6px;font-size:15.5px}.top .acc{margin-left:8px;font-size:14.5px}}'
+            '.top .logo{flex-shrink:0}@media(min-width:1181px) and (max-width:1780px){.top .logo img{height:80px}.top nav a{padding:9px 8px;font-size:15.5px}.top nav a.cta{padding:11px 14px;margin-left:6px;font-size:15.5px}.top .acc{margin-left:8px;font-size:14.5px}}'
             '@media(max-width:1180px){.top .acc{order:0;margin-left:auto}.top .acc~.menu-btn{margin-left:8px}}'
             '@media(max-width:560px){.top .acc .nm{max-width:92px;overflow:hidden;text-overflow:ellipsis}.top .acc{font-size:13.5px;padding:4px 10px 4px 4px}}'
-            '.top .dd{position:relative}.top .dd-b{font:inherit;font-weight:700;font-size:16.5px;color:var(--ink);background:none;border:0;padding:10px 14px;border-radius:12px;cursor:pointer}'
+            '.top .dd{position:relative}.top .dd-b{white-space:nowrap;font:inherit;font-weight:700;font-size:16.5px;color:var(--ink);background:none;border:0;padding:10px 14px;border-radius:12px;cursor:pointer}'
             '.top .dd-b:hover,.top .dd-b.on,.top .dd.open .dd-b{background:var(--pur-l);color:var(--pur)}'
             '.top .dd-m{display:none;position:absolute;top:100%;left:0;min-width:300px;background:#fff;border:1px solid var(--line);border-radius:16px;'
             'box-shadow:0 18px 40px rgba(61,51,112,.16);padding:8px;z-index:30}'
@@ -124,14 +129,15 @@ def slug(s):
 
 def layout(path, title, desc, body, nav='', ld=None, typ='website'):
     url = SITE + path
-    # Cô 5/12 tối: menu chỉ còn phần tự ôn (Luyện đề · Từ vựng · Bảng giá); kiến thức miễn phí, Hán Hàn, Về cô ẩn khỏi menu, vẫn ở chân trang.
-    navh = '<a href="/#luyen-de">Luyện đề</a>'
-    navh += (f'<div class="dd"><button class="dd-b" type="button" aria-haspopup="true" '
-             f'onclick="this.parentNode.classList.toggle(\'open\')">Từ vựng <span aria-hidden="true">▾</span></button><div class="dd-m">'
-             + ''.join(f'<a href="{h}"><b>{t}</b><small>{d}</small></a>' for h, t, d in NAV_TU)
-             + '</div></div>')
-    navh += ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}>{t}</a>' for h, t, k in NAV_MAIN if k == 'gia')
-    navh += CTA
+    # Cô 6/12: menu chuẩn Khóa học · Luyện đề · Thi thử · Tài liệu · Giới thiệu · Đăng nhập (bỏ Bảng giá, bỏ nút Nari Luyện)
+    def dd(label, items, on=False):
+        return (f'<div class="dd"><button class="dd-b{" on" if on else ""}" type="button" aria-haspopup="true" '
+                f'onclick="this.parentNode.classList.toggle(\'open\')">{label} <span aria-hidden="true">▾</span></button><div class="dd-m">'
+                + ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}><b>{t}</b><small>{d}</small></a>' for h, t, k, d in items) + '</div></div>')
+    navh = dd('Khóa học', NAV_KHOA, nav in {x[2] for x in NAV_KHOA})
+    navh += f'<a href="/luyen-de/"{" class=on" if nav == "ld" else ""}>Luyện đề</a><a href="/thi-thu/">Thi thử</a>'
+    navh += dd('Tài liệu', NAV_FREE, nav in {x[2] for x in NAV_FREE})
+    navh += dd('Giới thiệu', NAV_GT, nav in {x[2] for x in NAV_GT})
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     full = title if 'Nari TOPIK' in title else f'{title} | Nari TOPIK'
     return f'''<!doctype html>
