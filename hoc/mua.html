@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mua gói Nari Luyện – VIP tự luyện TOPIK II | Nari TOPIK</title>
+<meta name="description" content="Gói Nari Luyện: đề TOPIK II có chấm điểm, giải thích từng đáp án sai, luyện theo dạng câu, lộ trình từ vựng. 1 tháng 99.000đ, 3 tháng 149.000đ (khai trương), 6 tháng 299.000đ. Chuyển khoản QR, mở ngay.">
+<link rel="icon" href="/assets/favicon-64.png">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<main class="wrap">
+  <h1>Gói Nari Luyện</h1>
+  <p>Một gói mở <b>toàn bộ phần Luyện</b>: đề có chấm điểm, giải thích vì sao từng đáp án sai, luyện theo dạng câu, lộ trình từ vựng, viết 51–54 so bài mẫu.
+     Chuyển khoản bằng mã QR, hệ thống <b>tự mở sau khoảng 1 phút</b>. Không tự động gia hạn.</p>
+  <div id="status"></div>
+  <div class="plans3" id="plans"><p class="muted">Đang tải…</p></div>
+  <p class="muted">Đang học lớp với cô? Em được dùng Nari Luyện miễn phí — nhắn <a href="https://zalo.me/0399214554" rel="nofollow">Zalo cô</a> để được mở.
+     Đã mua VIP rồi muốn học với cô thì tiền VIP được trừ vào học phí. Xem <a href="/bang-gia/">so sánh 3 cách học</a>.</p>
+</main>
+<script type="module">
+import { sb, renderShell, myAccess, esc, money, fmtDate, param, $, openCheckout } from "./app.js";
+await renderShell("mua");
+
+const FEATURES = [
+  "Phòng thi thử: Đọc, Nghe có chấm điểm ngay",
+  "Giải thích vì sao đúng, vì sao từng lựa chọn sai",
+  "Luyện theo dạng câu, ôn lại câu sai",
+  "Lộ trình từ vựng mỗi ngày, ôn ngắt quãng",
+  "Viết 51–54: so bài em với bài mẫu",
+];
+
+async function render() {
+  const goi = param("goi");
+  const [{ data: plans }, access] = await Promise.all([
+    sb.from("courses").select("*").eq("kind", "plan").eq("published", true).order("sort"),
+    myAccess(),
+  ]);
+  $("#status").innerHTML = "vip" in access
+    ? `<div class="vipbar ok"><span>⭐ Em đang dùng Nari Luyện — hạn đến <b>${fmtDate(access.vip)}</b>. Mua thêm thì thời gian được <b>cộng dồn</b>.</span></div>` : "";
+
+  const shown = (plans || []).filter((p) => p.id !== "thu-2k" || goi === "thu-2k");
+  $("#plans").innerHTML = shown.map((p) => {
+    const months = Math.round((p.duration_days || 30) / 30);
+    const perMonth = months > 1 ? `≈ ${money(Math.round(p.price / months / 1000) * 1000)}/tháng` : "";
+    const best = p.id === "vip-3m";
+    return `<div class="pcard ${best ? "best" : ""}">
+      ${best ? `<span class="ribbon">Khai trương · 100 bạn đầu</span>` : ""}
+      <h3>${esc(p.title)}</h3>
+      <div class="amt">${p.list_price ? `<s>${money(p.list_price)}</s>` : ""}${money(p.price)}</div>
+      <div class="muted">${esc(p.description || "")}${perMonth ? " · " + perMonth : ""}</div>
+      <ul>${FEATURES.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
+      <button class="btn ${best ? "primary" : ""}" data-id="${esc(p.id)}">Chọn gói này</button>
+    </div>`;
+  }).join("") + `
+    <div class="pcard dark">
+      <h3>Cố vấn đồng hành</h3>
+      <div class="amt">699.000đ<span style="font-size:1rem;font-weight:400">/tháng</span></div>
+      <div class="muted">Cô theo sát từ xa · đã gồm Nari Luyện</div>
+      <ul><li>Kiểm tra đầu vào, lộ trình riêng</li><li>Cô chấm, chữa 2 bài viết/tuần</li><li>Gọi điều chỉnh 2 lần/tháng, hỏi đáp Zalo</li><li>Chuyển lên lớp: trừ 200.000đ tháng đầu</li></ul>
+      <a class="btn" href="https://zalo.me/0399214554" rel="nofollow">Nhắn Zalo cô</a>
+    </div>`;
+
+  const byId = Object.fromEntries(shown.map((p) => [p.id, p]));
+  document.querySelectorAll("[data-id]").forEach((b) => b.onclick = () => openCheckout(byId[b.dataset.id], render));
+  // Đến từ trang Bảng giá với ?goi=vip-3m (hoặc vừa đăng nhập xong) → mở luôn hộp thanh toán
+  if (goi && byId[goi] && !window.__opened) { window.__opened = true; openCheckout(byId[goi], render); }
+}
+render();
+</script>
+</body>
+</html>

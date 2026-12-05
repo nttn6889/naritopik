@@ -3,39 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nari TOPIK — Học tiếng Hàn, luyện thi TOPIK online cùng Cô Ngân</title>
-<meta name="description" content="Học từ vựng, ngữ pháp, luyện thi TOPIK và EPS-TOPIK online. Bài đầu miễn phí, học trên điện thoại và máy tính. Hàn Ngữ Nari – Cô Ngân.">
+<title>Nari Luyện – Tự luyện thi TOPIK II online có chấm điểm | Nari TOPIK</title>
+<meta name="description" content="Tự luyện TOPIK II online: đề có chấm điểm, giải thích từng đáp án sai, luyện theo dạng câu, lộ trình từ vựng. Có bài học thử miễn phí. Nari TOPIK – cô Ngân.">
 <link rel="icon" href="/assets/favicon-64.png">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <main class="wrap">
   <section class="hero">
-    <h1>Học tiếng Hàn & luyện thi TOPIK online</h1>
-    <p>Từ vựng có nghĩa tiếng Việt, ngữ pháp kèm ví dụ, flashcard và bài tập tương tác — biên soạn bởi Cô Ngân, 20+ năm gắn bó với tiếng Hàn.</p>
-    <p class="muted">Đăng nhập bằng Google · Bài đầu mỗi khóa học miễn phí · Mở khóa ngay sau khi chuyển khoản</p>
+    <h1>Nari Luyện · Tự luyện thi TOPIK II online</h1>
+    <p>Đề có chấm điểm, giải thích vì sao từng đáp án sai, luyện theo dạng câu, lộ trình từ vựng — biên soạn bởi cô Ngân, 20+ năm gắn bó với tiếng Hàn.</p>
+    <p class="muted">Đăng nhập bằng Google · Mỗi phần có bài học thử miễn phí · Mở VIP ngay sau khi chuyển khoản · <a href="/bang-gia/">So sánh 3 cách học</a></p>
   </section>
-  <h2>Khóa học</h2>
+  <div id="vipbar"></div>
+  <h2>Phần Luyện</h2>
   <div id="courses" class="grid"><p class="muted">Đang tải…</p></div>
 </main>
 <script type="module">
-import { sb, renderShell, myAccess, esc, money, $ } from "./app.js";
+import { sb, renderShell, myAccess, esc, fmtDate, $, canLearn, getProfile } from "./app.js";
 await renderShell("home");
-const [{ data: courses, error }, access] = await Promise.all([
-  sb.from("courses").select("*, lessons(count)").eq("published", true).order("sort"),
-  myAccess(),
+const ICON = { "luyen-doc": "📖", "thi-thu": "📝", "tu-vung": "🗂️", "viet-51-54": "✍️" };
+const [{ data: courses, error }, access, profile] = await Promise.all([
+  sb.from("courses").select("*, lessons(count)").eq("published", true).eq("kind", "course").order("sort"),
+  myAccess(), getProfile(),
 ]);
+$("#vipbar").innerHTML = "vip" in access
+  ? `<div class="vipbar ok"><span>⭐ Em đang dùng <b>Nari Luyện</b> — hạn đến <b>${fmtDate(access.vip)}</b>.</span><a href="mua.html">Gia hạn</a></div>`
+  : `<div class="vipbar"><span>Mở toàn bộ phần Luyện với <b>Nari Luyện</b> — từ 99.000đ/tháng.</span><a class="btn primary sm" href="mua.html">Xem gói</a></div>`;
 if (error) { $("#courses").innerHTML = `<p class="err">Lỗi tải dữ liệu: ${esc(error.message)}</p>`; }
 else {
   $("#courses").innerHTML = courses.map((c) => {
-    const owned = c.id in access, free = c.price === 0;
-    const badge = owned ? `<span class="tag ok">Đã mở</span>` : free ? `<span class="tag ok">Miễn phí</span>` : `<span class="tag">${money(c.price)}</span>`;
+    const free = c.price === 0, open = canLearn(c, access, profile), n = c.lessons?.[0]?.count ?? 0;
+    const badge = free ? `<span class="tag ok">Miễn phí</span>` : open ? `<span class="tag ok">Đã mở</span>` : `<span class="tag vip">VIP</span>`;
     return `<a class="card" href="course.html?id=${encodeURIComponent(c.id)}">
-      ${c.cover_url ? `<img src="${esc(c.cover_url)}" alt="">` : `<div class="cover">${esc(c.title.slice(0, 1))}</div>`}
+      ${c.cover_url ? `<img src="${esc(c.cover_url)}" alt="">` : `<div class="cover">${ICON[c.id] || esc(c.title.slice(0, 1))}</div>`}
       <div class="card-body">
         <h3>${esc(c.title)}</h3>
         <p>${esc(c.description || "")}</p>
-        <div class="row">${badge}<span class="muted">${c.lessons?.[0]?.count ?? 0} bài</span></div>
+        <div class="row">${badge}<span class="muted">${n ? n + " bài" : "Đang soạn bài"}</span></div>
       </div></a>`;
   }).join("") || `<p class="muted">Chưa có khóa học.</p>`;
 }

@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Quản trị — Nari TOPIK</title>
 <link rel="icon" href="/assets/favicon-64.png">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <main class="wrap wide" id="app"><p class="muted">Đang tải…</p></main>
@@ -38,7 +38,7 @@ document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => {
 });
 const pane = () => $("#pane");
 const loadCourses = async () => { courses = (await sb.from("courses").select("*").order("sort")).data || []; };
-const courseOpts = () => courses.map((c) => `<option value="${esc(c.id)}">${esc(c.title)}</option>`).join("");
+const courseOpts = () => courses.filter((c) => c.kind !== "plan").map((c) => `<option value="${esc(c.id)}">${esc(c.title)}${c.kind === "access" ? " — toàn bộ phần Luyện" : ""}</option>`).join("");
 
 const TABS = {
   async dash() {
@@ -112,7 +112,7 @@ const TABS = {
   async grant() {
     await loadCourses();
     pane().innerHTML = `<div class="form">
-      <p class="muted">Dùng cho học viên lớp offline, học bổng, hoặc chuyển khoản sai nội dung. Học viên phải đăng nhập Google vào web ít nhất 1 lần trước.</p>
+      <p class="muted">Học viên lớp của cô dùng VIP miễn phí: chọn <b>Nari Luyện (VIP)</b>. Cũng dùng khi chuyển khoản sai nội dung. Học viên phải đăng nhập Google vào web ít nhất 1 lần trước.</p>
       <label>Email Google của học viên<input id="ge" type="email" placeholder="hocvien@gmail.com"></label>
       <label>Khóa học<select id="gc">${courseOpts()}</select></label>
       <label>Số ngày được học (để trống = trọn đời)<input id="gd" type="number" min="1" placeholder="365"></label>

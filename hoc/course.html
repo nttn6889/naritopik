@@ -6,12 +6,12 @@
 <meta name="robots" content="noindex">
 <title>Khóa học — Nari TOPIK</title>
 <link rel="icon" href="/assets/favicon-64.png">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
 <script type="module">
-import { sb, renderShell, myAccess, esc, money, fmtDate, param, $, openCheckout, getProfile } from "./app.js";
+import { sb, renderShell, myAccess, esc, fmtDate, param, $, getProfile, canLearn } from "./app.js";
 await renderShell("home");
 const id = param("id");
 
@@ -23,7 +23,7 @@ async function render() {
   ]);
   if (!c) { $("#app").innerHTML = `<p>Không tìm thấy khóa học. <a href="./">Về trang chủ</a></p>`; return; }
   document.title = c.title + " — Nari TOPIK";
-  const owned = c.price === 0 || id in access || profile?.is_admin;
+  const owned = canLearn(c, access, profile);
   const freeCount = (lessons || []).filter((l) => l.is_free).length;
 
   $("#app").innerHTML = `
@@ -32,13 +32,13 @@ async function render() {
       <div>
         <h1>${esc(c.title)}</h1>
         <p>${esc(c.description || "")}</p>
-        <p class="muted">${lessons.length} bài · ${freeCount} bài học thử miễn phí · Thời hạn: ${c.duration_days ? c.duration_days + " ngày" : "trọn đời"}</p>
+        <p class="muted">${lessons.length ? lessons.length + " bài · " + freeCount + " bài học thử miễn phí" : "Cô đang soạn bài cho phần này"}</p>
       </div>
       <div class="buybox">
         ${owned
-          ? `<div class="tag ok big">✓ Bạn đã mở khóa học này</div>${id in access ? `<p class="muted">Hạn học: ${fmtDate(access[id])}</p>` : ""}`
-          : `<div class="price">${money(c.price)}</div><button class="btn primary" id="buy">Mở khóa toàn bộ</button>
-             <p class="muted">Chuyển khoản QR · tự mở khóa sau ~1 phút</p>`}
+          ? `<div class="tag ok big">✓ Em đã mở phần này</div>${"vip" in access ? `<p class="muted">Nari Luyện hạn đến ${fmtDate(access.vip)}</p>` : ""}`
+          : `<div class="tag vip big">Thuộc gói Nari Luyện</div><p class="muted">Từ 99.000đ/tháng · mở tất cả phần Luyện</p>
+             <a class="btn primary" href="mua.html">Xem gói & mở ngay</a>`}
       </div>
     </section>
     <ol class="lessons">
@@ -53,8 +53,6 @@ async function render() {
           </a></li>`;
       }).join("")}
     </ol>`;
-  const buy = $("#buy");
-  if (buy) buy.onclick = () => openCheckout(c, render);
 }
 render();
 </script>

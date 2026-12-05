@@ -6,12 +6,12 @@
 <meta name="robots" content="noindex">
 <title>Bài học — Nari TOPIK</title>
 <link rel="icon" href="/assets/favicon-64.png">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
 <script type="module">
-import { sb, renderShell, esc, money, param, $, openCheckout, getUser, login } from "./app.js";
+import { sb, renderShell, esc, param, $ } from "./app.js";
 await renderShell("home");
 const id = Number(param("id"));
 
@@ -40,17 +40,13 @@ async function render() {
 
   // RLS không trả nội dung => bài bị khóa
   if (!content) {
-    const user = await getUser();
     $("#app").innerHTML = head + `
       <div class="locked-box">
         <div class="big">🔒</div>
-        <h2>Bài này thuộc phần trả phí</h2>
-        <p>Mở khóa toàn bộ <b>${esc(course.title)}</b> chỉ với <b>${money(course.price)}</b>.</p>
-        ${user ? `<button class="btn primary" id="buy">Mở khóa ngay</button>`
-               : `<button class="btn primary" id="lg">Đăng nhập Google để mua</button>`}
+        <h2>Bài này thuộc gói Nari Luyện</h2>
+        <p>Mở toàn bộ phần Luyện (đề có chấm, giải thích từng đáp án, lộ trình từ vựng) từ <b>99.000đ/tháng</b>.</p>
+        <a class="btn primary" href="mua.html">Xem gói & mở ngay</a>
       </div>` + nav;
-    $("#buy") && ($("#buy").onclick = () => openCheckout(course, render));
-    $("#lg") && ($("#lg").onclick = login);
     return;
   }
 

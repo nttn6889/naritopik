@@ -57,6 +57,10 @@ export async function myAccess() {
   return map;
 }
 
+// Có quyền học khóa này không (mua riêng hoặc có VIP còn hạn)
+export const canLearn = (course, access, profile) =>
+  course.price === 0 || course.id in access || "vip" in access || !!profile?.is_admin;
+
 export function toast(msg, ok = true) {
   const t = document.createElement("div");
   t.className = "toast " + (ok ? "ok" : "err");
@@ -74,6 +78,7 @@ export async function renderShell(active = "") {
     <a class="brand" href="https://naritopik.com/"><img src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK"></a>
     <nav>
       <a href="./" class="${active === "home" ? "on" : ""}">Khóa học</a>
+      <a href="mua.html" class="${active === "mua" ? "on" : ""}">Gói VIP</a>
       <a href="account.html" class="${active === "account" ? "on" : ""}">Cá nhân</a>
       <span id="adminLink"></span>
     </nav>
@@ -119,7 +124,7 @@ const GOOGLE_ICON = `<svg width="18" height="18" viewBox="0 0 48 48" aria-hidden
 // ---------------------------------------------------------------------
 export async function openCheckout(course, onPaid) {
   const user = await getUser();
-  if (!user) { if (confirm("Bạn cần đăng nhập Google để mua khóa học. Đăng nhập ngay?")) login(); return; }
+  if (!user) { if (confirm("Em cần đăng nhập Google để mua gói. Đăng nhập ngay?")) login(); return; }
 
   const { data: order, error } = await sb.rpc("create_order", { p_course: course.id });
   if (error) { toast(error.message, false); return; }
@@ -161,7 +166,7 @@ export async function openCheckout(course, onPaid) {
 
   const success = () => {
     if (done) return; done = true;
-    wrap.querySelector(".pay").innerHTML = `<div class="success">🎉<h3>Thanh toán thành công!</h3><p>Khóa học đã được mở. Chúc bạn học tốt!</p></div>`;
+    wrap.querySelector(".pay").innerHTML = `<div class="success">🎉<h3>Thanh toán thành công!</h3><p>Gói đã được kích hoạt. Chúc em học tốt!</p></div>`;
     setTimeout(() => { close(); onPaid && onPaid(); }, 2000);
   };
   const check = async () => {
