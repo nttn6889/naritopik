@@ -35,6 +35,15 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - `han-han/` = app Nari Hán Hàn (cài màn hình chính, không đăng nhập), `hoc-han-han/` = trang hướng dẫn cài app. **Bản chính ở kho `nari-giaoan`** (`han-han/`, `duyet/cai-app-han-han/`): sửa ở đó rồi chạy `bash tools/han_han/chep_naritopik.sh <kho naritopik>`; không sửa tay ở đây. Lời mời + chân trang trong app: `han-han/moi.js`. Ba trang này nằm trong `STATIC` của `tools/build.py` để vào sitemap; trang chủ có thẻ “App từ vựng Hán Hàn”, chân trang có link.
 - **Bài SEO `/tu-vung-han-han-topik/`** (cô 29/11, để Google tìm “từ vựng Hán Hàn trong đề thi TOPIK”): sinh bằng `tools/han_han_bai.py` (build tự gọi) từ `han-han/data.js` → `noi-dung/40-tu-vung-han-han.html` (file sinh, sửa lời văn trong script). Số liệu, bảng 100 gốc, 30 từ tự tính lại khi chép `data.js` mới; mục “Bẫy” + câu hỏi thường gặp viết tay trong script. Link từ thẻ trang chủ + trang cài app (sửa ở bản chính giaoan `duyet/cai-app-han-han/`). Mỗi bài Hán Hàn một trang riêng (`han-han/bai-02/`… — 29/11 đã có Bài 2): soạn ở kho giaoan (`tools/han_han/baiNN.py` + `gen_bai.py`), `chep_naritopik.sh` tự chép mọi `bai-*` kèm tiêu đề / mô tả; sitemap tự nhận. Thêm bài mới thì thêm thẻ vào `related` trong `tools/han_han_bai.py`.
 
+## /hoc/ — học có đăng nhập + thu phí (dựng 5/12/2026)
+- Cô chốt 5/12: đặt chung tên miền tại `naritopik.com/hoc/` (không dùng kho riêng / tên miền phụ). Thư mục `hoc/` viết tay, build không sinh — sửa trực tiếp.
+- Trang: `index.html` (khóa học), `course.html?id=`, `lesson.html?id=` (từ vựng + flashcard + ngữ pháp + bài tập, đọc nội dung JSON), `account.html`, `admin.html` (quản trị: đơn, học viên, cấp quyền tay, giao dịch SePay, khóa & bài). `course/lesson/account/admin` để `noindex`.
+- Cấu hình ở `hoc/config.js` (khóa publishable Supabase — công khai được; VietinBank 101872781770). Không bao giờ để service_role / secret key trong kho này (kho công khai).
+- Supabase project `naritopik` (ref `gkkzygwaarwsulvewjiu`, org Han Ngu Nari, đăng nhập dashboard bằng GitHub). Bảng: profiles, courses, lessons, lesson_contents (RLS: bài trả phí chỉ trả về khi có quyền), enrollments, orders, payment_logs. Hàm: create_order (giá lấy từ server, mã CK `NARIxxxxxx`), grant_course, admin_grant, admin_mark_paid.
+- Đăng nhập Google: Google Cloud project `naritopik` (ferrous-byway-516809-f1), OAuth client web. Quản trị viên: nttn6889@gmail.com (`profiles.is_admin`).
+- SePay: webhook "Nari TOPIK - mo khoa khoa hoc" → Edge Function `sepay-webhook` (Verify JWT tắt, xác thực header `Apikey` = secret `SEPAY_API_KEY`). Mã nguồn hàm + schema SQL lưu ngoài kho (chưa đưa vào đây).
+- Chưa làm: đổi sang gói VIP theo thời gian (1/3/6 tháng) thay vì bán từng khóa; trang bảng giá; bỏ 2 khóa mẫu (tên Seoul — trái quy định không đưa nội dung sách); trang tĩnh cho bài học thử để Google đọc được.
+
 ## Việc tiếp theo
 - Google Search Console (cô xác minh tên miền), gửi `sitemap.xml`.
 - Bài mới: câu 53, 54, giải đề thật, dấu hiệu từng dạng câu đọc (bản tóm tắt).
