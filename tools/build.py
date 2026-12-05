@@ -34,9 +34,14 @@ NAV_FREE = [('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu t
             ('/hoc-han-han/', 'App từ vựng Hán Hàn', 'hh', '4.963 từ Hán Hàn trong đề thật')]
 NAV_TU = [('/#dang-cau', 'Theo dạng câu', 'Nghe 1–20 · Đọc 1–20, từ lấy từ câu đề thật'),
           ('/#chu-de', 'Theo chủ đề', '12 nơi chốn hay gặp trong đề Nghe')]
-NAV_KHOA = [('/#tu-on', 'Tự ôn Nari Luyện', 'tuon', 'Học từ vựng – ngữ pháp theo từng câu đề thật'),
+NAV_KHOA = [('/nang-cap/', 'Gói Nari Luyện', 'goi', 'Mở hết Luyện đề, Thi thử, Từ vựng, Hán Hàn'),
             ('/khoa-hoc/bieu-do/', 'Khóa Biểu đồ', 'kbd', 'Nghe 3 · Đọc 10 · Viết 53, 5 buổi'),
             ('/bang-gia/hoc-theo-tiet/', 'Học với cô theo tiết', 'htt', 'Zoom 40 phút một tiết, 1:1 hoặc nhóm')]
+NAV_LUYEN_TOPIK = [('/luyen-de/#luyen-de', 'Luyện đề', 'ld', 'Từng câu đề thật: từ vựng, ngữ pháp, giải thích'),
+                   ('/luyen-de/#thi-thu', 'Thi thử', 'ld', 'Đề chính thức, đồng hồ, chấm điểm ngay'),
+                   ('/luyen-de/#tu-vung', 'Từ vựng', 'ld', 'Từ cốt lõi theo số đề thật có xuất hiện'),
+                   ('/luyen-de/#han-han', 'Hán Hàn', 'ld', 'Học theo gốc chữ Hán, âm Hán Việt')]
+NAV_PP = [('/#cach-hoc', 'Cách học ở Nari', 'ch', 'Vì sao học theo từng câu đề thật')] + NAV_FREE
 NAV_GT = [('/ve-co/', 'Về cô Ngân', 'co', 'Người soạn bài và dạy lớp Nari'),
           ('/#cach-hoc', 'Cách học ở Nari', 'ch', 'Vì sao học theo từng câu đề thật')]
 NAV_MAIN = [('/bang-gia/', 'Bảng giá', 'gia'), ('/ve-co/', 'Về cô', 'co')]
@@ -134,10 +139,12 @@ def layout(path, title, desc, body, nav='', ld=None, typ='website'):
         return (f'<div class="dd"><button class="dd-b{" on" if on else ""}" type="button" aria-haspopup="true" '
                 f'onclick="this.parentNode.classList.toggle(\'open\')">{label} <span aria-hidden="true">▾</span></button><div class="dd-m">'
                 + ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}><b>{t}</b><small>{d}</small></a>' for h, t, k, d in items) + '</div></div>')
-    navh = dd('Khóa học', NAV_KHOA, nav in {x[2] for x in NAV_KHOA})
-    navh += f'<a href="/luyen-de/"{" class=on" if nav == "ld" else ""}>Luyện đề</a><a href="/thi-thu/">Thi thử</a>'
-    navh += dd('Tài liệu', NAV_FREE, nav in {x[2] for x in NAV_FREE})
-    navh += dd('Giới thiệu', NAV_GT, nav in {x[2] for x in NAV_GT})
+    # Cô 5/12 (bản 2): menu Trang chủ · Luyện TOPIK ▾ · Phương pháp ▾ · Khóa học ▾ · Về Nari. Luyện TOPIK = trang /luyen-de/ có menu trái cố định 4 phần.
+    navh = f'<a href="/"{" class=on" if path == "/" else ""}>Trang chủ</a>'
+    navh += dd('Luyện TOPIK', NAV_LUYEN_TOPIK, nav == 'ld')
+    navh += dd('Phương pháp', NAV_PP, nav in {x[2] for x in NAV_PP})
+    navh += dd('Khóa học', NAV_KHOA, nav in {x[2] for x in NAV_KHOA} or nav == 'gia')
+    navh += f'<a href="/ve-co/"{" class=on" if nav == "co" else ""}>Về Nari</a>'
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     full = title if 'Nari TOPIK' in title else f'{title} | Nari TOPIK'
     return f'''<!doctype html>
@@ -174,7 +181,7 @@ Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 <li><a href="/viet-topik/cau-51/">Cách viết câu 51</a></li><li><a href="/viet-topik/cau-52/">Cách viết câu 52</a></li>
 <li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li><li><a href="/lich-thi-topik/">Lịch thi TOPIK</a></li></ul></div>
 <div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="/ve-co/">Về cô Ngân</a></li><li><a href="/viet-topik/">Viết 51–54</a></li><li><a href="/de-thi-topik/">Đề thi TOPIK</a></li>
-<li><a href="/bang-gia/hoc-theo-tiet/">Học theo tiết 40 phút</a></li><li><a href="https://hoc.naritopik.com/hoc-cung-co/">Học cùng cô</a></li><li><a href="https://hoc.naritopik.com/thi-thu/">Phòng thi thử</a></li></ul></div>
+<li><a href="/bang-gia/hoc-theo-tiet/">Học theo tiết 40 phút</a></li><li><a href="https://hoc.naritopik.com/hoc-cung-co/">Học cùng cô</a></li><li><a href="/luyen-de/#thi-thu">Phòng thi thử</a></li><li><a href="/nang-cap/">Gói Nari Luyện</a></li></ul></div>
 </div>
 <div class="copy">© {datetime.date.today().year} Nari TOPIK · naritopik.com</div>
 </div></footer>
