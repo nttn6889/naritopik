@@ -1,81 +1,303 @@
-<!--{"path": "/", "type": "page", "title": "Nari TOPIK – Luyện thi TOPIK II: ngữ pháp, đọc, viết 51–54 cùng cô Ngân", "desc": "Học TOPIK II miễn phí: ngữ pháp câu 1–4 theo nhóm, dấu hiệu viết câu 51–52, cấu trúc đề. Tự luyện đề có chấm hoặc học với cô Ngân để lên cấp 3–6.",
-"ld": [{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Nari TOPIK", "url": "https://naritopik.com/", "logo": "https://naritopik.com/assets/favicon-64.png", "slogan": "Hiểu từng câu – Vững từng cấp", "telephone": "+84399214554", "address": {"@type": "PostalAddress", "addressLocality": "Quỳnh Lưu", "addressRegion": "Nghệ An", "addressCountry": "VN"}}]}-->
-<section class="hero"><div class="wrap">
-<span class="kick">Luyện thi TOPIK II · Cấp 3–6</span>
-<h1>Hiểu từng câu.<br><em>Vững từng cấp.</em></h1>
-<p class="lead">Mỗi dạng câu trong đề TOPIK đều có dấu hiệu. Nari TOPIK chỉ cho em thấy dấu hiệu đó, luyện tới khi quen tay, và sửa tới khi em hiểu.</p>
-<div class="btns"><a class="btn main" href="/hoc/">Vào Nari Luyện – làm thử miễn phí</a><a class="btn" href="/ngu-phap-topik/">Đọc kiến thức miễn phí</a></div>
-<div class="trust"><span>📘 <b>178</b> mẫu ngữ pháp câu 1–4</span><span>✍️ <b>72</b> ô câu 51 · <b>32</b> ô câu 52 đã thống kê</span><span>🎓 Cô Ngân · ĐH Daegu (Hàn Quốc)</span></div>
+<!--{"path": "/", "type": "page", "title": "Nari TOPIK – Tự luyện TOPIK II có chấm điểm, giải thích bằng tiếng Việt", "desc": "Luyện TOPIK II theo từng dạng câu: làm bài có chấm ngay, đọc giải thích vì sao từng đáp án sai, ôn lại câu sai. Bài do cô Ngân soạn. Làm thử miễn phí, gói từ 99.000đ.",
+"ld": [{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Nari TOPIK", "url": "https://naritopik.com/", "logo": "https://naritopik.com/assets/favicon-64.png", "slogan": "Hiểu từng câu – Vững từng cấp", "telephone": "+84399214554", "address": {"@type": "PostalAddress", "addressLocality": "Quỳnh Lưu", "addressRegion": "Nghệ An", "addressCountry": "VN"}},
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+ {"@type": "Question", "name": "Nari Luyện là gì?", "acceptedAnswer": {"@type": "Answer", "text": "Nari Luyện là phần tự luyện TOPIK II trên naritopik.com: bài luyện theo từng dạng câu, chấm điểm ngay, giải thích bằng tiếng Việt vì sao đúng và vì sao từng lựa chọn sai. Bài do cô Ngân soạn."}},
+ {"@type": "Question", "name": "Có phải cài app không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Em học ngay trên trình duyệt của điện thoại hoặc máy tính, đăng nhập bằng tài khoản Google. Tiến độ được lưu theo tài khoản."}},
+ {"@type": "Question", "name": "Thanh toán thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Em chọn gói, quét mã QR bằng app ngân hàng. Khoảng 1 phút sau gói tự mở, không cần nhắn tin. Gói không tự động gia hạn."}},
+ {"@type": "Question", "name": "Đang học lớp với cô có phải mua thêm không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Học viên lớp của cô được dùng Nari Luyện miễn phí trong suốt thời gian học."}}]}]}-->
+<style>
+/* Trang chủ kiểu landing (cô 5/12). Mọi lớp bắt đầu bằng .lp để không đụng site.css. Motif: phiếu trả lời OMR của phòng thi. */
+.lp{--ink:#1E1938;--nari:#53468F;--nari-d:#3D3370;--gold:#D4A843;--omr:#C8443A;--omr-l:#FBECEA;--lav:#F4F2FA;--line:#E4E0F0;--mut:#6A6584;color:var(--ink)}
+.lp .in{max-width:1180px;margin:0 auto;padding:0 24px}
+.lp h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;font-weight:800}
+.lp .lede{font-size:18px;line-height:1.65;color:var(--mut);max-width:62ch;margin:0 0 28px}
+.lp .ko{font-family:"Noto Sans KR",sans-serif;word-break:keep-all}
+.lp .b{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:14px;font-weight:800;font-size:16.5px;text-decoration:none;border:2px solid var(--nari);color:var(--nari);background:#fff}
+.lp .b.go{background:var(--nari);color:#fff;box-shadow:0 10px 24px rgba(83,70,143,.28)}
+.lp .b.go:hover{background:var(--nari-d)}
+.lp .b:focus-visible,.lp button:focus-visible,.lp summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.lp section{padding:84px 0}
+
+/* HERO */
+.lp .hero{text-align:left;padding:56px 0 72px;background:linear-gradient(180deg,#fff 0,var(--lav) 100%)}
+.lp .hero .in{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.lp .hero h1{font-size:clamp(36px,5.2vw,62px);line-height:1.06;letter-spacing:-.03em;margin:0 0 20px;font-weight:800}
+.lp .hero .lede{font-size:19px}
+.lp .hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.lp .hero .note{margin-top:16px;font-size:14.5px;color:var(--mut)}
+
+/* Phiếu OMR */
+.lp .sheet{background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 30px 60px rgba(30,25,56,.14);position:relative;overflow:hidden}
+.lp .sheet::before{content:"";position:absolute;left:44px;top:0;bottom:0;width:2px;background:var(--omr);opacity:.35}
+.lp .sheet .hd{display:flex;justify-content:space-between;align-items:center;padding:14px 20px 14px 60px;border-bottom:2px solid var(--omr);color:var(--omr);font-weight:800;font-size:14px}
+.lp .sheet .hd span:last-child{color:var(--mut);font-weight:600}
+.lp .sheet .bd{padding:22px 22px 20px 60px}
+.lp .q-n{position:absolute;left:12px;top:72px;width:22px;text-align:center;font-weight:800;color:var(--omr);font-size:15px}
+.lp .q-t{font-size:15px;color:var(--mut);margin:0 0 8px}
+.lp .q-s{font-size:21px;line-height:1.6;margin:0 0 18px}
+.lp .q-s u{text-decoration:none;border-bottom:2px solid var(--ink);padding:0 4px}
+.lp .q-s .blank{display:inline-block;min-width:88px;border-bottom:2px solid var(--ink);text-align:center}
+.lp .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lp .opt{display:flex;align-items:center;gap:12px;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font:inherit;font-size:17px;text-align:left;color:var(--ink)}
+.lp .opt:hover{border-color:var(--nari)}
+.lp .opt .bub{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--omr);color:var(--omr);display:grid;place-items:center;font-size:14px;font-weight:800;transition:background .15s,color .15s}
+.lp .opt.pick .bub{background:var(--ink);border-color:var(--ink);color:#fff}
+.lp .opt.ok{border-color:#1e9e6a;background:#EAF7F1}.lp .opt.ok .bub{background:#1e9e6a;border-color:#1e9e6a;color:#fff}
+.lp .opt.no{border-color:var(--omr);background:var(--omr-l)}
+.lp .opt[disabled]{cursor:default}
+.lp .why{margin-top:16px;border-top:1px dashed var(--line);padding-top:14px;font-size:15.5px;line-height:1.6}
+.lp .why[hidden]{display:none}
+.lp .why .verdict{font-weight:800;margin-bottom:6px}
+.lp .why ol{margin:8px 0 0;padding:0;list-style:none}
+.lp .why li{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:5px 0}
+.lp .why li .bub{width:22px;height:22px;border-radius:50%;border:2px solid var(--omr);color:var(--omr);display:grid;place-items:center;font-size:12px;font-weight:800}
+.lp .why li.right .bub{background:#1e9e6a;border-color:#1e9e6a;color:#fff}
+.lp .sheet .ft{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 20px 14px 60px;background:var(--lav);font-size:14px;color:var(--mut)}
+.lp .sheet .ft button{white-space:nowrap;font:inherit;font-weight:700;color:var(--nari);background:none;border:0;cursor:pointer;padding:6px 0}
+.lp .sheet .ft a{font-weight:700;color:var(--nari)}
+
+/* Bản đồ đề thi */
+.lp .map{display:grid;grid-template-columns:60fr 50fr 70fr;gap:6px;margin:34px 0 18px}
+.lp .map .sec{border-radius:12px;padding:16px;color:#fff;min-height:108px;display:flex;flex-direction:column;justify-content:space-between}
+.lp .map .sec b{font-size:20px}.lp .map .sec span{font-size:14px;opacity:.85}
+.lp .map .s1{background:var(--nari)}.lp .map .s2{background:var(--omr)}.lp .map .s3{background:var(--ink)}
+.lp .map-caption{font-size:14px;color:var(--mut);margin:0 0 34px}
+.lp .parts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.lp .part{padding:22px 22px 6px 0;border-right:1px solid var(--line);margin-right:22px}
+.lp .part:last-child{border-right:0;margin-right:0}
+.lp .part .where{font-size:13.5px;font-weight:700;color:var(--omr);margin-bottom:10px}
+.lp .part h3{font-size:20px;margin:0 0 8px}
+.lp .part p{font-size:15.5px;line-height:1.6;color:var(--mut);margin:0 0 12px}
+.lp .part a{font-weight:700;color:var(--nari);font-size:15px}
+
+/* Cách học — đúng là một trình tự nên đánh số */
+.lp .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.lp .step{counter-increment:s;border-left:3px solid var(--gold);padding:4px 0 4px 20px}
+.lp .step::before{content:counter(s);display:block;font-size:44px;font-weight:800;color:var(--gold);line-height:1;margin-bottom:10px}
+.lp .step h3{font-size:21px;margin:0 0 8px}.lp .step p{color:var(--mut);line-height:1.65;margin:0}
+.lp .alt{background:var(--lav)}
+
+/* Cô Ngân */
+.lp .teacher{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.lp .teacher blockquote{margin:0;font-size:clamp(22px,2.4vw,28px);line-height:1.45;font-weight:600;letter-spacing:-.01em}
+.lp .teacher blockquote .by{margin-top:16px;font-size:15.5px;font-weight:700;color:var(--nari)}
+.lp .facts{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.lp .facts div{padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}
+.lp .facts b{display:block;font-size:30px;font-weight:800;color:var(--nari);letter-spacing:-.02em}
+.lp .facts span{font-size:14.5px;color:var(--mut)}
+
+/* Giá */
+.lp .plans{display:grid;grid-template-columns:.8fr 1fr 1.15fr 1fr;gap:16px;align-items:stretch;margin-top:30px}
+.lp .plan{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:24px 22px;display:flex;flex-direction:column}
+.lp .plan h3{font-size:19px;margin:0 0 6px}
+.lp .plan .pr{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:6px 0 2px}
+.lp .plan .pr s{font-size:16px;font-weight:600;color:var(--mut);margin-right:6px}
+.lp .plan .sub{font-size:14px;color:var(--mut);margin:0 0 16px;min-height:42px}
+.lp .plan ul{list-style:none;padding:0;margin:0 0 20px;font-size:15px;line-height:1.5;flex:1}
+.lp .plan li{padding:6px 0 6px 24px;position:relative}
+.lp .plan li::before{content:"✓";position:absolute;left:0;color:#1e9e6a;font-weight:800}
+.lp .plan li.x::before{content:"–";color:#b8b4c8}.lp .plan li.x{color:#9a96ad}
+.lp .plan .b{width:100%}
+.lp .plan.star{border:2.5px solid var(--gold);box-shadow:0 24px 50px rgba(83,70,143,.16);position:relative}
+.lp .plan.star .flag{position:absolute;top:-13px;left:22px;background:var(--gold);color:#2b2100;font-size:13px;font-weight:800;padding:4px 12px;border-radius:99px}
+.lp .plans-note{margin-top:18px;font-size:15px;color:var(--mut)}
+
+/* Kiến thức miễn phí */
+.lp .lib{columns:2;column-gap:48px;margin-top:20px}
+.lp .lib a{display:block;break-inside:avoid;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.lp .lib a b{font-size:17px}.lp .lib a span{display:block;color:var(--mut);font-size:14.5px;margin-top:2px}
+.lp .lib a:hover b{color:var(--nari)}
+
+/* FAQ */
+.lp .faq details,.lp .faq .lede{max-width:780px}
+.lp .faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.lp .faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.lp .faq summary::-webkit-details-marker{display:none}
+.lp .faq summary::after{content:"+";color:var(--nari);font-size:24px;line-height:1}
+.lp .faq details[open] summary::after{content:"–"}
+.lp .faq p{margin:0 0 18px;color:var(--mut);line-height:1.7;font-size:16px}
+
+/* Kêu gọi cuối */
+.lp .end{background:var(--ink);color:#fff;text-align:left}
+.lp .end h2{color:#fff;max-width:20ch}
+.lp .end .lede{color:#cfcae6}
+.lp .end .b{border-color:#fff}.lp .end .b.go{background:var(--gold);border-color:var(--gold);color:#2b2100;box-shadow:none}
+
+@media(max-width:980px){
+ .lp .hero .in,.lp .teacher{grid-template-columns:1fr;gap:36px}
+ .lp .parts{grid-template-columns:1fr 1fr;row-gap:12px}.lp .part:nth-child(2){border-right:0;margin-right:0}
+ .lp .plans{grid-template-columns:1fr 1fr}
+ .lp .steps{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ .lp section{padding:60px 0}.lp .hero{padding:32px 0 52px}.lp .in{padding:0 18px}
+ .lp .opts{grid-template-columns:1fr}.lp .q-s{font-size:19px}
+ .lp .parts,.lp .plans{grid-template-columns:1fr}.lp .part{border-right:0;margin-right:0;border-bottom:1px solid var(--line)}
+ .lp .map .sec{min-height:92px;padding:12px}.lp .map .sec b{font-size:16px}
+ .lp .lib{columns:1}.lp .facts b{font-size:24px}
+ .lp .hero .acts .b{width:100%}
+}
+@media(prefers-reduced-motion:reduce){.lp *{transition:none!important}}
+</style>
+
+<div class="lp">
+
+<section class="hero"><div class="in">
+ <div>
+  <h1>Làm thử một câu TOPIK II. Sai ở đâu, cô chỉ đúng chỗ đó.</h1>
+  <p class="lede">Nari Luyện là bài luyện TOPIK II theo từng dạng câu. Em làm, máy chấm ngay, rồi đọc giải thích bằng tiếng Việt vì sao đáp án đúng và vì sao từng lựa chọn còn lại sai. Bài do cô Ngân soạn.</p>
+  <div class="acts"><a class="b go" href="/hoc/">Bắt đầu luyện miễn phí</a><a class="b" href="#gia">Xem gói Nari Luyện</a></div>
+  <p class="note">Đăng nhập bằng tài khoản Google. Học trên điện thoại hoặc máy tính, không cần cài app.</p>
+ </div>
+
+ <div class="sheet" id="sheet" aria-live="polite">
+  <div class="hd"><span>TOPIK II · 읽기</span><span id="qpos">Câu thử 1/2</span></div>
+  <span class="q-n" id="qn">1</span>
+  <div class="bd">
+   <p class="q-t" id="qt"></p>
+   <p class="q-s ko" id="qs"></p>
+   <div class="opts" id="opts"></div>
+   <div class="why" id="why" hidden></div>
+  </div>
+  <div class="ft"><span id="ftmsg">Chọn một đáp án để xem giải thích.</span><button type="button" id="nextq" hidden>Câu tiếp theo</button></div>
+ </div>
 </div></section>
 
-<section class="blk alt" id="nari-luyen"><div class="wrap">
-<style>#nari-luyen .kick{display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d);font-weight:700;background:#fff;border:1px solid #eadcb0;border-radius:20px;padding:4px 14px;margin-bottom:8px}.nl{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}.nl .parts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.nl .part{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink)}.nl .part:hover{border-color:var(--pur)}
-.nl .part b{display:block;font-size:17px;margin:6px 0 4px}.nl .part span{font-size:14px;color:var(--muted)}.nl .part i{font-style:normal;font-size:26px}
-.nl table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);font-size:15px}
-.nl th,.nl td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:center}.nl th:first-child,.nl td:first-child{text-align:left}
-.nl thead th{background:var(--pur);color:#fff}.nl thead th:last-child{background:var(--gold);color:#2b2100}.nl .y{color:#1e9e6a;font-weight:800}.nl .n{color:#b8b4c8}
-.nl .price{margin:14px 0 6px;font-size:15px}.nl .price b{font-size:26px;color:var(--pur)}
-@media(max-width:860px){.nl{grid-template-columns:1fr}}@media(max-width:480px){.nl .parts{grid-template-columns:1fr}}</style>
-<span class="kick">Tầng 2 · Tự luyện có chấm điểm</span>
-<h2>Nari Luyện – biết rồi thì luyện cho quen tay</h2>
-<p class="sub">Đăng nhập bằng Google là làm thử được ngay. Bài luyện do cô Ngân soạn theo từng dạng câu TOPIK II, giải thích bằng tiếng Việt vì sao đúng, vì sao từng lựa chọn sai.</p>
-<div class="nl">
-<div class="parts">
-<a class="part" href="/hoc/course.html?id=luyen-doc"><i>📖</i><b>Luyện Đọc theo dạng câu</b><span>Dấu hiệu từng dạng, bài luyện có chấm, giải thích từng đáp án sai.</span></a>
-<a class="part" href="/hoc/course.html?id=thi-thu"><i>📝</i><b>Phòng thi thử</b><span>Đề Đọc, Nghe như thi thật, chấm điểm ngay, xem lại câu sai.</span></a>
-<a class="part" href="/hoc/course.html?id=tu-vung"><i>🗂️</i><b>Lộ trình từ vựng</b><span>Từ theo ngày, ôn ngắt quãng 1–3–7 ngày, flashcard, trắc nghiệm.</span></a>
-<a class="part" href="/hoc/course.html?id=viet-51-54"><i>✍️</i><b>Viết 51–54</b><span>Làm bài theo đề, so với bài mẫu và các lỗi hay gặp.</span></a>
-</div>
-<div>
-<table><thead><tr><th></th><th>Miễn phí</th><th>Nari Luyện</th></tr></thead><tbody>
-<tr><td>Kiến thức theo dạng câu</td><td class="y">✓</td><td class="y">✓</td></tr>
-<tr><td>Bài học thử mỗi phần</td><td class="y">✓</td><td class="y">✓</td></tr>
-<tr><td>Toàn bộ bài luyện có chấm</td><td class="n">–</td><td class="y">✓</td></tr>
-<tr><td>Giải thích từng đáp án sai</td><td class="n">–</td><td class="y">✓</td></tr>
-<tr><td>Phòng thi thử, ôn câu sai</td><td class="n">–</td><td class="y">✓</td></tr>
-<tr><td>Lưu tiến độ trên mọi máy</td><td class="y">✓</td><td class="y">✓</td></tr>
-</tbody></table>
-<p class="price">Nari Luyện từ <b>99.000đ</b>/tháng · gói 3 tháng giá khai trương <b>149.000đ</b></p>
-<div class="btns"><a class="btn main" href="/hoc/">Làm thử miễn phí</a><a class="btn" href="/hoc/mua.html">Xem gói</a></div>
-</div>
-</div>
+<section id="nari-luyen"><div class="in">
+ <h2>Luyện đúng chỗ đề TOPIK II hay hỏi</h2>
+ <p class="lede">Đề TOPIK II có ba phần thi. Mỗi phần trong Nari Luyện luyện cho một phần cụ thể của đề, theo đúng thứ tự câu hỏi.</p>
+ <div class="map" aria-label="Cấu trúc đề TOPIK II">
+  <div class="sec s1"><b>듣기 · Nghe</b><span>50 câu · 60 phút</span></div>
+  <div class="sec s2"><b>쓰기 · Viết</b><span>4 câu · 50 phút</span></div>
+  <div class="sec s3"><b>읽기 · Đọc</b><span>50 câu · 70 phút</span></div>
+ </div>
+ <p class="map-caption">Độ rộng mỗi ô theo thời gian làm bài. Xem chi tiết từng dạng ở bài <a href="/de-thi-topik/cau-truc-de-topik-2/">cấu trúc đề TOPIK II</a>.</p>
+ <div class="parts">
+  <div class="part"><div class="where">Đọc, câu 1 đến 50</div><h3>Luyện Đọc theo dạng câu</h3><p>Mỗi dạng có dấu hiệu nhận biết và cách làm, rồi bài luyện có chấm và giải thích từng đáp án sai.</p><a href="/hoc/course.html?id=luyen-doc">Xem phần này</a></div>
+  <div class="part"><div class="where">Nghe và Đọc, cả đề</div><h3>Phòng thi thử</h3><p>Làm đề như thi thật, có giờ, chấm điểm ngay. Câu sai được gom lại để em ôn.</p><a href="/hoc/course.html?id=thi-thu">Xem phần này</a></div>
+  <div class="part"><div class="where">Viết, câu 51 đến 54</div><h3>Viết 51–54</h3><p>Làm bài theo đề, so với bài mẫu, xem những lỗi người Việt hay mắc.</p><a href="/hoc/course.html?id=viet-51-54">Xem phần này</a></div>
+  <div class="part"><div class="where">Dùng cho cả ba phần</div><h3>Lộ trình từ vựng</h3><p>Từ theo ngày, ôn lại sau 1, 3, 7 ngày, có flashcard và trắc nghiệm.</p><a href="/hoc/course.html?id=tu-vung">Xem phần này</a></div>
+ </div>
 </div></section>
 
-<section class="blk"><div class="wrap">
-<h2>Học miễn phí theo dạng câu</h2>
-<p class="sub">Kiến thức cốt lõi viết theo từng dạng câu của đề TOPIK II, có ví dụ từ đề thật và bản dịch tiếng Việt.</p>
-<div class="grid">
-<a class="card" href="/ngu-phap-topik/cau-1-2/"><div class="ic">📘</div><h3>Ngữ pháp câu 1–2</h3><p>67 mẫu xếp theo quan hệ hai vế: thời gian, mục đích, điều kiện, nhượng bộ, lý do, đuôi câu.</p><span class="more">Xem bảng ›</span></a>
-<a class="card" href="/ngu-phap-topik/cau-3-4/"><div class="ic">🔁</div><h3>Ngữ pháp tương đồng câu 3–4</h3><p>111 mẫu trong 43 nhóm đồng nghĩa: mẫu nào thay được cho nhau, mẫu nào không.</p><span class="more">Xem bảng ›</span></a>
-<a class="card" href="/viet-topik/cau-51/"><div class="ic">✉️</div><h3>Cách viết câu 51</h3><p>Thấy chữ gì quanh ô trống thì viết mẫu gì: bảng dấu hiệu từ 72 ô của 36 đề thật.</p><span class="more">Đọc bài ›</span></a>
-<a class="card" href="/viet-topik/cau-52/"><div class="ic">📝</div><h3>Cách viết câu 52</h3><p>Từ nối trước ô → đuôi câu, và cách tìm ý cho ô: “Chép hay Lật”.</p><span class="more">Đọc bài ›</span></a>
-<a class="card" href="/de-thi-topik/cau-truc-de-topik-2/"><div class="ic">🗂️</div><h3>Cấu trúc đề TOPIK II</h3><p>Nghe, Viết, Đọc: bao nhiêu câu, bao nhiêu phút, mỗi dạng hỏi gì, bao nhiêu điểm thì đạt cấp mấy.</p><span class="more">Đọc bài ›</span></a>
-<a class="card" href="/lich-thi-topik/"><div class="ic">📅</div><h3>Lịch thi TOPIK</h3><p>Ngày thi, ngày đăng ký, ngày có điểm của TOPIK giấy, IBT và Nói. Tự cập nhật theo topik.go.kr.</p><span class="more">Xem lịch ›</span></a>
-<a class="card" href="/hoc-han-han/"><div class="ic">🔤</div><h3>App từ vựng Hán Hàn</h3><p>4.963 từ Hán Hàn trong đề thật, học theo 1.000 gốc chữ Hán có âm Hán Việt. Cài lên điện thoại miễn phí.</p><span class="more">Cài app ›</span></a>
-<a class="card" href="/tu-vung-han-han-topik/"><div class="ic">🈶</div><h3>Từ vựng Hán Hàn trong đề TOPIK</h3><p>100 gốc chữ Hán ra đề TOPIK II nhiều nhất: âm Hán Việt, nghĩa, số lần ra đề, những từ dễ hiểu nhầm.</p><span class="more">Đọc bài ›</span></a>
-</div>
+<section class="alt"><div class="in">
+ <h2>Mỗi ngày học theo ba bước</h2>
+ <p class="lede">Không học dàn trải. Mỗi bài đi đúng một vòng: biết dấu hiệu, làm cho quen tay, rồi quay lại câu đã sai.</p>
+ <div class="steps">
+  <div class="step"><h3>Nhận ra dạng câu</h3><p>Đọc dấu hiệu của dạng câu: thấy chữ gì trong đề thì nghĩ tới ngữ pháp nào, ý nào. Phần này miễn phí trên naritopik.com.</p></div>
+  <div class="step"><h3>Làm bài có chấm</h3><p>Làm bài luyện cùng dạng. Chấm ngay sau mỗi câu, kèm giải thích vì sao từng lựa chọn sai.</p></div>
+  <div class="step"><h3>Ôn lại câu sai</h3><p>Câu sai được lưu theo tài khoản. Trang “Hôm nay học gì” nhắc em bài tiếp theo và số ngày còn lại đến kỳ thi.</p></div>
+ </div>
 </div></section>
 
-<section class="blk alt"><div class="wrap">
-<h2>Ba cách học, mỗi cách một việc</h2>
-<p class="sub">Biết → Luyện → Sửa. Em chọn mức phù hợp, lên mức sau lúc nào cũng được.</p>
-<div class="tiers">
-<div class="tier"><span class="lv">Tầng 1</span><h3>Biết</h3><p class="what">Kiến thức miễn phí trên trang này</p>
-<ul><li>Bảng ngữ pháp, dấu hiệu từng dạng câu</li><li>Cấu trúc đề, cách tính điểm</li><li>Ví dụ từ đề thật có dịch</li></ul>
-<a class="btn" href="/ngu-phap-topik/">Học ngay</a></div>
-<div class="tier"><span class="lv">Tầng 2</span><h3>Luyện <span class="soon">Đang mở dần</span></h3><p class="what">Nari Luyện – máy chấm, máy giải thích</p>
-<ul><li>Làm đề có chấm điểm ngay</li><li>Giải thích vì sao từng đáp án sai</li><li>Luyện theo dạng câu, lộ trình từ vựng, ôn ngắt quãng</li></ul>
-<a class="btn" href="/hoc/mua.html">Xem gói Nari Luyện</a></div>
-<div class="tier hot"><span class="tag">Hiệu quả nhất</span><span class="lv">Tầng 3</span><h3>Sửa</h3><p class="what">Học với cô Ngân – đã gồm VIP</p>
-<ul><li>Cô dạy chiến thuật từng dạng câu</li><li>Cô chấm, sửa từng câu bài viết 53–54</li><li>Lộ trình riêng theo điểm yếu, bài mỗi ngày trong app</li><li>Cố vấn đồng hành 699.000đ/tháng hoặc lớp theo khóa</li><li><a href="/bang-gia/hoc-theo-tiet/">Lớp học theo tiết 40 phút, nghỉ được bù tiết ›</a></li></ul>
-<a class="btn main" href="https://zalo.me/0399214554" rel="nofollow">Học thử miễn phí</a></div>
-</div>
+<section><div class="in teacher">
+ <blockquote>“Mỗi dạng câu trong đề TOPIK đều có dấu hiệu. Cô thống kê từ đề thật để chỉ cho em thấy dấu hiệu đó, rồi luyện tới khi em làm được mà không phải đoán.”
+  <span class="by" style="display:block">Cô Ngân, người soạn bài Nari TOPIK. <a href="/ve-co/">Đọc thêm về cô</a></span></blockquote>
+ <div>
+  <div class="facts">
+   <div><b>178</b><span>mẫu ngữ pháp câu 1–4 đã xếp theo nhóm</span></div>
+   <div><b>36</b><span>đề thật đã thống kê cho câu 51</span></div>
+   <div><b>4.963</b><span>từ Hán Hàn trong đề thật, có âm Hán Việt</span></div>
+   <div><b>~10 năm</b><span>cô sống và làm biên phiên dịch tại Hàn Quốc</span></div>
+  </div>
+  <p class="lede" style="margin-top:20px;font-size:16px">Cử nhân Đại học Daegu (Hàn Quốc). Cô dạy TOPIK trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
+ </div>
 </div></section>
 
-<section class="blk"><div class="wrap narrow" style="text-align:center">
-<h2>Cô Ngân là ai?</h2>
-<p>Cử nhân Đại học Daegu (Hàn Quốc), gần 10 năm sống và làm biên phiên dịch tại Hàn. Cô dạy TOPIK trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.
-Học liệu trên Nari TOPIK do cô tự soạn từ việc thống kê đề thật, từng dạng câu một.</p>
-<div class="btns"><a class="btn" href="/ve-co/">Đọc thêm về cô</a><a class="btn main" href="https://zalo.me/0399214554" rel="nofollow">Zalo 0399 214 554</a></div>
+<section class="alt" id="gia"><div class="in">
+ <h2>Chọn gói theo ngày thi của em</h2>
+ <p class="lede">Một gói mở toàn bộ phần Luyện. Thanh toán bằng mã QR, gói tự mở sau khoảng 1 phút. Không tự động gia hạn, mua thêm thì thời gian được cộng dồn.</p>
+ <div class="plans">
+  <div class="plan"><h3>Miễn phí</h3><div class="pr">0đ</div><p class="sub">Đọc kiến thức, làm bài học thử</p>
+   <ul><li>Kiến thức theo dạng câu</li><li>Bài học thử mỗi phần</li><li>Lưu tiến độ</li><li class="x">Toàn bộ bài luyện có chấm</li><li class="x">Phòng thi thử</li></ul>
+   <a class="b" href="/hoc/">Bắt đầu miễn phí</a></div>
+  <div class="plan"><h3>1 tháng</h3><div class="pr">99.000đ</div><p class="sub">Làm thử trong một tháng</p>
+   <ul><li>Toàn bộ phần Luyện</li><li>Giải thích từng đáp án sai</li><li>Phòng thi thử, ôn câu sai</li><li>Lộ trình từ vựng, Viết 51–54</li></ul>
+   <a class="b" href="/hoc/mua.html?goi=vip-1m">Chọn gói 1 tháng</a></div>
+  <div class="plan star"><span class="flag">Giá khai trương cho 100 bạn đầu</span><h3>3 tháng</h3><div class="pr"><s>199.000đ</s>149.000đ</div><p class="sub">Khoảng 50.000đ một tháng, đủ một vòng ôn trước kỳ thi</p>
+   <ul><li>Toàn bộ phần Luyện</li><li>Giải thích từng đáp án sai</li><li>Phòng thi thử, ôn câu sai</li><li>Lộ trình từ vựng, Viết 51–54</li></ul>
+   <a class="b go" href="/hoc/mua.html?goi=vip-3m">Chọn gói 3 tháng</a></div>
+  <div class="plan"><h3>6 tháng</h3><div class="pr">299.000đ</div><p class="sub">Khoảng 50.000đ một tháng, theo em đến kỳ thi</p>
+   <ul><li>Toàn bộ phần Luyện</li><li>Giải thích từng đáp án sai</li><li>Phòng thi thử, ôn câu sai</li><li>Lộ trình từ vựng, Viết 51–54</li></ul>
+   <a class="b" href="/hoc/mua.html?goi=vip-6m">Chọn gói 6 tháng</a></div>
+ </div>
+ <p class="plans-note">Muốn được cô chấm bài viết và theo sát lộ trình? Xem gói <a href="/bang-gia/">Cố vấn đồng hành và lớp học với cô</a>.</p>
 </div></section>
+
+<section><div class="in">
+ <h2>Kiến thức miễn phí</h2>
+ <p class="lede">Đọc trước khi luyện. Các bài này mở cho mọi người, không cần đăng nhập.</p>
+ <div class="lib">
+  <a href="/ngu-phap-topik/cau-1-2/"><b>Ngữ pháp câu 1–2</b><span>67 mẫu xếp theo quan hệ hai vế câu</span></a>
+  <a href="/ngu-phap-topik/cau-3-4/"><b>Ngữ pháp tương đồng câu 3–4</b><span>111 mẫu trong 43 nhóm đồng nghĩa</span></a>
+  <a href="/viet-topik/cau-51/"><b>Cách viết câu 51</b><span>Bảng dấu hiệu từ 72 ô trống của 36 đề thật</span></a>
+  <a href="/viet-topik/cau-52/"><b>Cách viết câu 52</b><span>Từ nối trước ô trống và cách tìm ý</span></a>
+  <a href="/de-thi-topik/cau-truc-de-topik-2/"><b>Cấu trúc đề TOPIK II</b><span>Mỗi dạng hỏi gì, bao nhiêu điểm thì đạt cấp mấy</span></a>
+  <a href="/lich-thi-topik/"><b>Lịch thi TOPIK</b><span>Ngày thi, ngày đăng ký tại Việt Nam và Hàn Quốc</span></a>
+  <a href="/hoc-han-han/"><b>App từ vựng Hán Hàn</b><span>4.963 từ, học theo 1.000 gốc chữ Hán</span></a>
+  <a href="/tu-vung-han-han-topik/"><b>Từ vựng Hán Hàn trong đề TOPIK</b><span>100 gốc chữ Hán ra đề nhiều nhất</span></a>
+ </div>
+</div></section>
+
+<section class="alt"><div class="in faq">
+ <h2>Câu hỏi thường gặp</h2>
+ <details><summary>Nari Luyện là gì?</summary><p>Là phần tự luyện TOPIK II trên naritopik.com: bài luyện theo từng dạng câu, chấm điểm ngay, giải thích bằng tiếng Việt vì sao đúng và vì sao từng lựa chọn sai. Bài do cô Ngân soạn, không chép từ sách.</p></details>
+ <details><summary>Có phải cài app không?</summary><p>Không. Em học ngay trên trình duyệt của điện thoại hoặc máy tính, đăng nhập bằng tài khoản Google. Tiến độ được lưu theo tài khoản nên đổi máy vẫn học tiếp được.</p></details>
+ <details><summary>Thanh toán thế nào?</summary><p>Em chọn gói, quét mã QR bằng app ngân hàng. Số tiền và nội dung chuyển khoản đã điền sẵn. Khoảng 1 phút sau gói tự mở, không cần nhắn tin. Gói không tự động gia hạn.</p></details>
+ <details><summary>Bây giờ đã có đủ bài chưa?</summary><p>Cô đang soạn và mở dần từng phần, bắt đầu từ các dạng câu hay ra đề nhất. Bài mới được thêm vào gói em đã mua, không tính thêm tiền.</p></details>
+ <details><summary>Đang học lớp với cô có phải mua thêm không?</summary><p>Không. Học viên lớp của cô được dùng Nari Luyện miễn phí trong suốt thời gian học. Đã mua Nari Luyện rồi mới vào lớp thì tiền gói được trừ vào học phí.</p></details>
+</div></section>
+
+<section class="end"><div class="in">
+ <h2>Bắt đầu bằng một bài luyện miễn phí</h2>
+ <p class="lede">Đăng nhập Google, làm bài học thử của phần em đang yếu, xem giải thích. Thấy hợp thì mở gói sau.</p>
+ <div class="acts" style="display:flex;gap:12px;flex-wrap:wrap"><a class="b go" href="/hoc/">Bắt đầu luyện miễn phí</a><a class="b" href="https://zalo.me/0399214554" rel="nofollow" style="background:transparent;color:#fff">Hỏi cô qua Zalo</a></div>
+</div></section>
+
+</div>
+
+<script>
+(function(){
+  // Câu thử do cô Ngân soạn theo dạng câu 1–2 và 3–4 (không chép từ đề hay sách)
+  var Q = [
+    {t: "(    )에 들어갈 가장 알맞은 것을 고르십시오.", s: "아침에 늦게 <span class=\"blank\">(    )</span> 버스를 놓쳤다.",
+     o: ["일어나서", "일어나려고", "일어나도", "일어나면"], a: 0,
+     w: ["<b>-아/어서</b> nối nguyên nhân với kết quả: dậy muộn <b>nên</b> lỡ xe buýt. Vế sau là chuyện đã xảy ra, hợp nghĩa.",
+         "<b>-(으)려고</b> chỉ mục đích (“để dậy”). Không ai lỡ xe buýt để dậy muộn, nên sai nghĩa.",
+         "<b>-아/어도</b> là “dù… vẫn”. “Dù dậy muộn vẫn lỡ xe” ngược logic, phải là dậy muộn mới lỡ xe.",
+         "<b>-(으)면</b> là điều kiện “nếu”. Vế sau 놓쳤다 đã ở quá khứ, là chuyện có thật, không dùng giả định."]},
+    {t: "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.", s: "비가 갑자기 <u>오는 바람에</u> 경기가 취소되었다.",
+     o: ["오는 탓에", "오는 대신에", "오는 동안에", "오는 김에"], a: 0,
+     w: ["<b>-는 탓에</b> cũng nêu nguyên nhân dẫn tới kết quả không mong muốn, giống <b>-는 바람에</b>. Trận đấu bị hủy vì mưa bất ngờ.",
+         "<b>-는 대신에</b> là “thay vì / bù lại”. Không có nghĩa nguyên nhân.",
+         "<b>-는 동안에</b> là “trong lúc”. Chỉ thời gian, không nói vì sao trận đấu bị hủy.",
+         "<b>-는 김에</b> là “nhân tiện làm việc này thì làm luôn việc kia”. Không hợp với việc trận đấu bị hủy."]}
+  ];
+  var B = ["①","②","③","④"], i = 0;
+  var $ = function(id){ return document.getElementById(id); };
+  function show(){
+    var q = Q[i];
+    $("qpos").textContent = "Câu thử " + (i + 1) + "/" + Q.length;
+    $("qn").textContent = i + 1;
+    $("qt").textContent = q.t; $("qs").innerHTML = q.s;
+    $("why").hidden = true; $("nextq").hidden = true;
+    $("ftmsg").textContent = "Chọn một đáp án để xem giải thích.";
+    $("opts").innerHTML = q.o.map(function(x, k){
+      return '<button type="button" class="opt" data-k="' + k + '"><span class="bub">' + B[k] + '</span><span class="ko">' + x + '</span></button>';
+    }).join("");
+    [].forEach.call($("opts").children, function(b){ b.onclick = function(){ pick(+b.dataset.k); }; });
+  }
+  function pick(k){
+    var q = Q[i], bs = $("opts").children;
+    [].forEach.call(bs, function(b, j){ b.disabled = true; if (j === q.a) b.classList.add("ok"); else if (j === k) b.classList.add("no"); });
+    bs[k].classList.add("pick");
+    $("why").innerHTML = '<div class="verdict">' + (k === q.a ? "Đúng rồi. " : "Chưa đúng. ") + "Đáp án là " + B[q.a] + ".</div><ol>" +
+      q.w.map(function(t, j){ return '<li class="' + (j === q.a ? "right" : "") + '"><span class="bub">' + B[j] + "</span><span>" + t + "</span></li>"; }).join("") + "</ol>";
+    $("why").hidden = false;
+    if (i < Q.length - 1) { $("nextq").hidden = false; $("ftmsg").textContent = "Trong Nari Luyện, mỗi câu đều được giải thích như thế này."; }
+    else { $("ftmsg").innerHTML = 'Luyện tiếp cùng dạng: <a href="/hoc/">vào Nari Luyện</a>'; }
+  }
+  $("nextq").onclick = function(){ i++; show(); };
+  show();
+})();
+</script>

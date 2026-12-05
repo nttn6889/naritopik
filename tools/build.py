@@ -26,6 +26,13 @@ def sha(b):
 NAV = [('/ngu-phap-topik/', 'Ngữ pháp', 'np'), ('/viet-topik/', 'Viết 51–54', 'viet'),
        ('/de-thi-topik/', 'Đề thi', 'de'), ('/lich-thi-topik/', 'Lịch thi', 'lt'), ('/bang-gia/', 'Bảng giá', 'gia'),
        ('/hoc-han-han/', 'Học Hán Hàn', 'hh'), ('/ve-co/', 'Về cô', 'co')]
+# Cô 5/12: menu gọn kiểu trang bán tự học — kiến thức miễn phí gom vào 1 mục thả xuống
+NAV_FREE = [('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu theo nhóm, có ví dụ đề thật'),
+            ('/viet-topik/', 'Viết 51–54', 'viet', 'Dấu hiệu ô trống, cách tìm ý'),
+            ('/de-thi-topik/', 'Đề thi & cấu trúc đề', 'de', 'Mỗi dạng hỏi gì, bao nhiêu điểm'),
+            ('/lich-thi-topik/', 'Lịch thi TOPIK', 'lt', 'Ngày thi, ngày đăng ký tại Việt Nam'),
+            ('/hoc-han-han/', 'App từ vựng Hán Hàn', 'hh', '4.963 từ Hán Hàn trong đề thật')]
+NAV_MAIN = [('/bang-gia/', 'Bảng giá', 'gia'), ('/ve-co/', 'Về cô', 'co')]
 
 
 # Đầu trang (cô 2/12: trang chủ công khai → logo + menu to, trau chuốt). LOGO_CU giữ để mã băm “ngày cập nhật” không đổi chỉ vì đầu trang.
@@ -72,7 +79,17 @@ HEAD_CSS = ('<style>.top nav a.luyen{color:var(--pur)}.top nav a.luyen::before{c
             'display:grid;place-items:center;overflow:hidden;font-size:15px}.top .acc .av img{width:100%;height:100%;object-fit:cover}'
             '.top .logo{flex-shrink:0}@media(min-width:1181px) and (max-width:1780px){.top .logo img{height:66px}.top nav a{padding:9px 8px;font-size:15.5px}.top nav a.cta{padding:11px 14px;margin-left:6px;font-size:15.5px}.top .acc{margin-left:8px;font-size:14.5px}}'
             '@media(max-width:1180px){.top .acc{order:0;margin-left:auto}.top .acc~.menu-btn{margin-left:8px}}'
-            '@media(max-width:560px){.top .acc .nm{max-width:92px;overflow:hidden;text-overflow:ellipsis}.top .acc{font-size:13.5px;padding:4px 10px 4px 4px}}</style>')
+            '@media(max-width:560px){.top .acc .nm{max-width:92px;overflow:hidden;text-overflow:ellipsis}.top .acc{font-size:13.5px;padding:4px 10px 4px 4px}}'
+            '.top .dd{position:relative}.top .dd-b{font:inherit;font-weight:700;font-size:16.5px;color:var(--ink);background:none;border:0;padding:10px 14px;border-radius:12px;cursor:pointer}'
+            '.top .dd-b:hover,.top .dd-b.on,.top .dd.open .dd-b{background:var(--pur-l);color:var(--pur)}'
+            '.top .dd-m{display:none;position:absolute;top:100%;left:0;min-width:300px;background:#fff;border:1px solid var(--line);border-radius:16px;'
+            'box-shadow:0 18px 40px rgba(61,51,112,.16);padding:8px;z-index:30}'
+            '.top .dd:hover .dd-m,.top .dd:focus-within .dd-m,.top .dd.open .dd-m{display:block}'
+            '.top .dd-m a{display:block;padding:10px 12px;border-radius:10px;font-size:15.5px}.top .dd-m a small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:2px}'
+            '.top .dd-m a.on::after{display:none}'
+            '@media(min-width:1181px) and (max-width:1780px){.top .dd-b{font-size:15.5px;padding:9px 10px}}'
+            '@media(max-width:1180px){.top .dd-b{display:none}.top .dd-m{display:block;position:static;box-shadow:none;border:0;padding:0;min-width:0}'
+            '.top .dd-m a small{display:none}}</style>')
 
 
 def ma_cu(t):
@@ -105,7 +122,12 @@ def slug(s):
 
 def layout(path, title, desc, body, nav='', ld=None, typ='website'):
     url = SITE + path
-    navh = ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}>{t}</a>' for h, t, k in NAV)
+    free_on = nav in {k for _, _, k, _ in NAV_FREE}
+    navh = (f'<div class="dd"><button class="dd-b{" on" if free_on else ""}" type="button" aria-haspopup="true" '
+            f'onclick="this.parentNode.classList.toggle(\'open\')">Học miễn phí <span aria-hidden="true">▾</span></button><div class="dd-m">'
+            + ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}><b>{t}</b><small>{d}</small></a>' for h, t, k, d in NAV_FREE)
+            + '</div></div>')
+    navh += ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}>{t}</a>' for h, t, k in NAV_MAIN)
     navh += CTA
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     full = title if 'Nari TOPIK' in title else f'{title} | Nari TOPIK'
