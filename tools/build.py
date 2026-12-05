@@ -47,10 +47,32 @@ LOGO = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
 CSS_CU, CSS = '/assets/site.css"', '/assets/site.css?v=4"'  # ?v= để trình duyệt tải CSS mới
 
 
+# Cô 5/12: tập trung bán tự luyện → menu có "Nari Luyện", nút chính dẫn vào /hoc/, nút Đăng nhập trên mọi trang
+# (đọc phiên Supabase trong localStorage cùng tên miền: đã đăng nhập thì hiện tên + "Học tiếp").
+CTA_CU = f'<a class="cta" href="{ZALO}" rel="nofollow">Học thử với cô</a>'
+NAV_LUYEN = '<a class="luyen" href="/hoc/">Nari Luyện</a>'
+CTA = '<a class="cta" href="/hoc/">★ Nari Luyện</a>'
+ACC = ('<a class="acc" id="acc" href="/hoc/?login=1" rel="nofollow"><span class="av">👤</span><span class="nm">Đăng nhập</span></a>'
+       '<script>(function(){try{var s=JSON.parse(localStorage.getItem("sb-gkkzygwaarwsulvewjiu-auth-token")||"null"),u=s&&s.user;'
+       'if(!u)return;var a=document.getElementById("acc"),m=u.user_metadata||{},n=(m.full_name||m.name||u.email||"").split(" ").pop();'
+       'a.href="/hoc/hom-nay.html";a.querySelector(".nm").textContent=n+" · Học tiếp";'
+       'if(m.avatar_url){a.querySelector(".av").innerHTML=\'<img src="\'+m.avatar_url+\'" alt="" referrerpolicy="no-referrer">\'}}catch(e){}})()</script>')
+HEAD_CSS = ('<style>.top nav a.luyen{color:var(--pur)}.top nav a.luyen::before{content:"★ ";color:var(--gold)}'
+            '.top .acc{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px;'
+            'border:1.5px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;white-space:nowrap;margin-left:12px;background:#fff}'
+            '.top .acc{order:3}.top .acc:hover{border-color:var(--pur);color:var(--pur)}.top .acc .av{width:30px;height:30px;border-radius:50%;background:var(--pur-l);'
+            'display:grid;place-items:center;overflow:hidden;font-size:15px}.top .acc .av img{width:100%;height:100%;object-fit:cover}'
+            '.top .logo{flex-shrink:0}@media(min-width:1181px) and (max-width:1780px){.top .logo img{height:66px}.top nav a{padding:9px 8px;font-size:15.5px}.top nav a.cta{padding:11px 14px;margin-left:6px;font-size:15.5px}.top .acc{margin-left:8px;font-size:14.5px}}'
+            '@media(max-width:1180px){.top .acc{order:0;margin-left:auto}.top .acc~.menu-btn{margin-left:8px}}'
+            '@media(max-width:560px){.top .acc .nm{max-width:92px;overflow:hidden;text-overflow:ellipsis}.top .acc{font-size:13.5px;padding:4px 10px 4px 4px}}</style>')
+
+
 def ma_cu(t):
     """Các mã băm theo đầu trang cũ — trang chỉ đổi đầu trang thì vẫn giữ ngày cập nhật cũ. Đổi LOGO thì thêm bản trước vào danh sách."""
+    t = t.replace(HEAD_CSS, '').replace(ACC, '').replace(NAV_LUYEN, '').replace(CTA, CTA_CU)
+    out = {sha(t)}
     t = t.replace(CSS, CSS_CU)
-    return {sha(t.replace(LOGO, x)) for x in (LOGO_CU, LOGO_V1, LOGO_V2)}
+    return out | {sha(t.replace(LOGO, x)) for x in (LOGO_CU, LOGO_V1, LOGO_V2)}
 
 
 def esc(s):
@@ -66,7 +88,7 @@ def slug(s):
 def layout(path, title, desc, body, nav='', ld=None, typ='website'):
     url = SITE + path
     navh = ''.join(f'<a href="{h}"{" class=on" if k == nav else ""}>{t}</a>' for h, t, k in NAV)
-    navh += f'<a class="cta" href="{ZALO}" rel="nofollow">Học thử với cô</a>'
+    navh += CTA
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     full = title if 'Nari TOPIK' in title else f'{title} | Nari TOPIK'
     return f'''<!doctype html>
@@ -82,10 +104,10 @@ def layout(path, title, desc, body, nav='', ld=None, typ='website'):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;700&display=swap">
 <link rel="stylesheet" href="{CSS[:-1]}">
-{lds}
+{lds}{HEAD_CSS}
 </head><body>
 <header class="top"><div class="wrap">
-{LOGO}
+{LOGO}{ACC}
 <button class="menu-btn" aria-label="Mở menu" onclick="this.nextElementSibling.classList.toggle('open')">☰</button>
 <nav>{navh}</nav>
 </div></header>

@@ -6,12 +6,12 @@
 <meta name="robots" content="noindex">
 <title>Bài học — Nari TOPIK</title>
 <link rel="icon" href="/assets/favicon-64.png">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
 <script type="module">
-import { sb, renderShell, esc, param, $ } from "./app.js?v=5";
+import { sb, renderShell, esc, param, $, saveProgress, myProgress, toast } from "./app.js?v=6";
 await renderShell("home");
 const id = Number(param("id"));
 
@@ -78,8 +78,16 @@ async function render() {
   if (Array.isArray(c.exercises) && c.exercises.length) {
     html += `<section class="block"><div class="block-h"><h2>Bài tập (${c.exercises.length})</h2><span id="score" class="tag"></span></div><div id="quiz"></div></section>`;
   }
+  const prog = await myProgress();
+  const hasQuiz = Array.isArray(c.exercises) && c.exercises.length;
+  html += `<div class="block" id="doneBox" style="text-align:center">${prog[id]
+      ? `<span class="done-mark">✓ Em đã học xong bài này</span>`
+      : hasQuiz ? `<span class="muted">Làm hết bài tập để lưu tiến độ</span>` : `<button class="btn primary" id="markDone">✓ Đánh dấu đã học xong</button>`}</div>`;
   html += nav;
   $("#app").innerHTML = html;
+  $("#markDone") && ($("#markDone").onclick = async () => {
+    await saveProgress(id); $("#doneBox").innerHTML = `<span class="done-mark">✓ Đã lưu tiến độ</span>`;
+  });
 
   if (c.vocab?.length) setupVocab(c.vocab);
   if (c.exercises?.length) setupQuiz(c.exercises);
@@ -139,6 +147,12 @@ function setupQuiz(items) {
     const correct = Array.isArray(q.options) && typeof q.answer === "number" ? q.options[q.answer] : (Array.isArray(q.answer) ? q.answer[0] : q.answer);
     el.querySelector(".exp").innerHTML = (ok ? "✅ Chính xác!" : `❌ Đáp án: <b>${esc(correct)}</b>`) + (q.explain ? `<br><small>${esc(q.explain)}</small>` : "");
     $("#score").textContent = `${right}/${items.length} đúng`;
+    if (answered === items.length) {
+      saveProgress(id, right, items.length).then(() => {
+        const b = document.getElementById("doneBox");
+        if (b) b.innerHTML = `<span class="done-mark">✓ Đã lưu: ${right}/${items.length} câu đúng</span>`;
+      });
+    }
   };
   document.querySelectorAll(".q").forEach((el) => {
     const q = items[el.dataset.i];

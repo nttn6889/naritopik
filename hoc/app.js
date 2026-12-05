@@ -33,10 +33,12 @@ export async function getProfile() {
   return data;
 }
 
-export async function login() {
+export async function login(next) {
+  // next: trang quay về sau khi đăng nhập (mặc định: trang đang xem, bỏ ?login=1)
+  const back = next || location.href.replace(/([?&])login=1&?/, "$1").replace(/[?&]$/, "");
   await sb.auth.signInWithOAuth({
     provider: "google",
-    options: { redirectTo: location.href, queryParams: { prompt: "select_account" } },
+    options: { redirectTo: back, queryParams: { prompt: "select_account" } },
   });
 }
 
@@ -56,6 +58,19 @@ export async function myAccess() {
     if (!e.expires_at || new Date(e.expires_at).getTime() > now) map[e.course_id] = e.expires_at;
   });
   return map;
+}
+
+// Tiến độ: bài đã học xong của học viên { lesson_id: {score,total,done_at} }
+export async function myProgress() {
+  const user = await getUser();
+  if (!user) return {};
+  const { data } = await sb.from("lesson_progress").select("*").eq("user_id", user.id);
+  return Object.fromEntries((data || []).map((r) => [r.lesson_id, r]));
+}
+export async function saveProgress(lessonId, score = null, total = null) {
+  const user = await getUser();
+  if (!user) return;
+  await sb.from("lesson_progress").upsert({ user_id: user.id, lesson_id: lessonId, score, total, done_at: new Date().toISOString() });
 }
 
 // Có quyền học khóa này không (mua riêng hoặc có VIP còn hạn)
@@ -78,7 +93,8 @@ export async function renderShell(active = "") {
   header.innerHTML = `
     <a class="brand" href="https://naritopik.com/"><img src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK"></a>
     <nav>
-      <a href="./" class="${active === "home" ? "on" : ""}">Khóa học</a>
+      <a href="hom-nay.html" class="${active === "today" ? "on" : ""}">Hôm nay</a>
+      <a href="./" class="${active === "home" ? "on" : ""}">Phần Luyện</a>
       <a href="mua.html" class="${active === "mua" ? "on" : ""}">Gói VIP</a>
       <a href="account.html" class="${active === "account" ? "on" : ""}">Cá nhân</a>
       <span id="adminLink"></span>
@@ -87,7 +103,7 @@ export async function renderShell(active = "") {
   document.body.prepend(header);
 
   const footer = document.createElement("footer");
-  footer.innerHTML = `© ${new Date().getFullYear()} ${esc(CONFIG.SITE_TAGLINE)} ·
+  footer.innerHTML = `<a href="https://naritopik.com/">naritopik.com</a> · <a href="/bang-gia/">Bảng giá</a> · © ${new Date().getFullYear()} ${esc(CONFIG.SITE_TAGLINE)} ·
     <a href="${esc(CONFIG.CONTACT.ZALO)}" target="_blank" rel="noopener">Zalo</a> ·
     <a href="${esc(CONFIG.CONTACT.FACEBOOK)}">Về cô</a>`;
   document.body.appendChild(footer);
@@ -96,7 +112,9 @@ export async function renderShell(active = "") {
   const box = $("#authBox");
   if (!user) {
     box.innerHTML = `<button class="btn google" id="btnLogin">${GOOGLE_ICON} Đăng nhập Google</button>`;
-    $("#btnLogin").onclick = login;
+    $("#btnLogin").onclick = () => login();
+    // Nút "Đăng nhập" trên naritopik.com dẫn tới /hoc/?login=1 → đăng nhập luôn, xong về trang Hôm nay
+    if (param("login") === "1") login(location.origin + "/hoc/hom-nay.html");
     return null;
   }
   const p = await getProfile();

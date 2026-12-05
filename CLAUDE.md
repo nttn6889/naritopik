@@ -46,6 +46,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Trang mua: `hoc/mua.html` (`?goi=vip-3m` mở thẳng hộp thanh toán). **Đồng bộ với `/bang-gia/`** (`noi-dung/10-bang-gia.html`): danh sách quyền lợi cột Tầng 2 = mảng `FEATURES` trong `mua.html`, giá ở bảng = giá trong Supabase — sửa thì sửa cả hai. Bảng giá ghi "Đang mở dần" vì 4 phần Luyện chưa có bài.
 - **VietinBank + SePay:** nội dung CK bắt buộc bắt đầu bằng `SEVQR` (`BANK.PREFIX` trong `config.js`), thiếu là SePay không nhận. Đã thử thật 5/12: tự mở khóa OK.
 - Đổi JS/CSS trong `hoc/` thì tăng `?v=` (style.css, app.js, config.js) — GitHub Pages cache lâu.
+- **Bước 1 giao diện (cô 5/12):** đầu trang toàn site (`build.py`: `CTA` = nút “★ Nari Luyện” → /hoc/, `ACC` = nút Đăng nhập đọc phiên Supabase trong localStorage, đã đăng nhập thì hiện tên + “Học tiếp” → /hoc/hom-nay.html; `HEAD_CSS` CSS riêng; `ma_cu` bỏ 3 phần này khi so mã băm nên đổi đầu trang không làm đổi ngày cập nhật). Bỏ nút “Học thử với cô” trên menu (Zalo vẫn ở nút nổi). Trang chủ có khu `#nari-luyen` (4 phần + bảng Miễn phí/Nari Luyện). `/hoc/?login=1` tự mở đăng nhập rồi về `hom-nay.html` (trang “Hôm nay học gì”: đếm ngày đến kỳ PBT gần nhất từ `data/lich-thi-vn.json`, bài tiếp theo, tiến độ từng phần). Tiến độ lưu ở bảng `lesson_progress` (RLS: mỗi người tự xem/ghi của mình); làm hết bài tập thì tự lưu điểm, bài không có bài tập thì nút “Đánh dấu đã học xong”.
 - Chưa làm: đưa bài vào 4 phần Luyện (lessons + lesson_contents); trang tĩnh cho bài học thử để Google đọc được.
 
 ## Việc tiếp theo

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hôm nay học gì — Nari Luyện</title>
+<link rel="icon" href="/assets/favicon-64.png">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
+<script type="module">
+import { sb, renderShell, myAccess, myProgress, getProfile, esc, fmtDate, $, canLearn, login } from "./app.js?v=6";
+const user = await renderShell("today");
+
+if (!user) {
+  $("#app").innerHTML = `<div class="locked-box"><div class="big">📚</div><h2>Đăng nhập để xem hôm nay học gì</h2>
+    <p>Tiến độ của em được lưu theo tài khoản Google, học trên điện thoại hay máy tính đều tiếp tục được.</p>
+    <button class="btn primary" id="lg">Đăng nhập Google</button></div>`;
+  $("#lg").onclick = () => login();
+} else {
+  const [p, access, prog, { data: courses }, { data: lessons }, lich] = await Promise.all([
+    getProfile(), myAccess(), myProgress(),
+    sb.from("courses").select("id, title, price, kind, sort").eq("kind", "course").eq("published", true).order("sort"),
+    sb.from("lessons").select("id, course_id, title, sort, is_free").eq("published", true).order("sort"),
+    fetch("/data/lich-thi-vn.json").then((r) => r.json()).catch(() => null),
+  ]);
+
+  // Kỳ thi TOPIK giấy (PBT) gần nhất tại Việt Nam
+  const today = new Date().toISOString().slice(0, 10);
+  const ky = (lich?.ky || []).filter((k) => k.loai === "PBT" && k.thi >= today).sort((a, b) => a.thi.localeCompare(b.thi))[0];
+  const days = ky ? Math.ceil((new Date(ky.thi) - new Date(today)) / 864e5) : null;
+
+  const byCourse = {};
+  (lessons || []).forEach((l) => (byCourse[l.course_id] ||= []).push(l));
+  const open = (l) => l.is_free || canLearn(courses.find((c) => c.id === l.course_id) || {}, access, p);
+  const ordered = (courses || []).flatMap((c) => byCourse[c.id] || []);
+  const next = ordered.find((l) => !prog[l.id] && open(l)) || ordered.find((l) => !prog[l.id]);
+  const doneCount = Object.keys(prog).length;
+  const scored = Object.values(prog).filter((r) => r.total);
+  const pct = scored.length ? Math.round(100 * scored.reduce((s, r) => s + r.score, 0) / scored.reduce((s, r) => s + r.total, 0)) : null;
+  const name = p?.full_name ? p.full_name.split(" ").pop() : user.email.split("@")[0];
+  const vip = "vip" in access;
+
+  $("#app").innerHTML = `
+    <section class="today-hero">
+      <div>
+        <h1>Chào ${esc(name)} 👋</h1>
+        <div class="muted">${vip ? `⭐ Nari Luyện còn hạn đến <b>${fmtDate(access.vip)}</b>` : `Em đang dùng bản miễn phí · <a href="mua.html" style="color:#D4A843">Mở Nari Luyện</a>`}</div>
+      </div>
+      ${days !== null ? `<div class="count"><b>${days}</b>ngày đến TOPIK ${ky.ky}<br><small>${fmtDate(ky.thi)}</small></div>` : ""}
+    </section>
+
+    ${next ? `<a class="next" href="lesson.html?id=${next.id}">
+        <span class="ic">▶️</span>
+        <span><small class="muted">Bài tiếp theo</small><br><b>${esc(next.title)}</b><br>
+        <small class="muted">${esc((courses.find((c) => c.id === next.course_id) || {}).title || "")}${open(next) ? "" : " · cần Nari Luyện"}</small></span>
+        <span class="btn primary go">Học ngay</span></a>`
+      : `<div class="next"><span class="ic">🛠️</span><span><b>Cô đang soạn bài cho các phần Luyện.</b><br>
+         <small class="muted">Trong lúc chờ, em xem <a href="/ngu-phap-topik/">kiến thức miễn phí</a> hoặc cài <a href="/hoc-han-han/">app từ vựng Hán Hàn</a>.</small></span></div>`}
+
+    <div class="stats mini">
+      <div><b>${doneCount}</b><span>Bài đã học</span></div>
+      <div><b>${pct !== null ? pct + "%" : "—"}</b><span>Tỉ lệ làm đúng</span></div>
+      <div><b>${(lessons || []).length}</b><span>Bài đang có</span></div>
+    </div>
+
+    <section class="block"><div class="block-h"><h2>Tiến độ từng phần</h2><a href="./">Xem tất cả ›</a></div>
+      <table class="tbl">${(courses || []).map((c) => {
+        const ls = byCourse[c.id] || [], d = ls.filter((l) => prog[l.id]).length;
+        return `<tr><td><a href="course.html?id=${encodeURIComponent(c.id)}">${esc(c.title)}</a></td>
+          <td style="width:40%"><div style="background:#eef0f5;border-radius:99px;height:8px"><div style="width:${ls.length ? Math.round(100 * d / ls.length) : 0}%;background:#53468F;height:8px;border-radius:99px"></div></div></td>
+          <td class="muted" style="white-space:nowrap">${ls.length ? d + "/" + ls.length + " bài" : "Đang soạn"}</td></tr>`;
+      }).join("")}</table>
+    </section>`;
+}
+</script>
+</body>
+</html>

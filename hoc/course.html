@@ -6,16 +6,17 @@
 <meta name="robots" content="noindex">
 <title>Khóa học — Nari TOPIK</title>
 <link rel="icon" href="/assets/favicon-64.png">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
 <script type="module">
-import { sb, renderShell, myAccess, esc, fmtDate, param, $, getProfile, canLearn } from "./app.js?v=5";
+import { sb, renderShell, myAccess, esc, fmtDate, param, $, getProfile, canLearn, myProgress } from "./app.js?v=6";
 await renderShell("home");
 const id = param("id");
 
 async function render() {
+  const prog = await myProgress();
   const [{ data: c }, { data: lessons }, access, profile] = await Promise.all([
     sb.from("courses").select("*").eq("id", id).maybeSingle(),
     sb.from("lessons").select("id, slug, title, sort, is_free").eq("course_id", id).eq("published", true).order("sort"),
@@ -49,7 +50,7 @@ async function render() {
             <span class="num">${i + 1}</span>
             <span class="lt">${esc(l.title)}</span>
             ${l.is_free && !owned ? `<span class="tag ok">Học thử</span>` : ""}
-            <span class="ic">${open ? "▶" : "🔒"}</span>
+            <span class="ic">${prog[l.id] ? "✅" : open ? "▶" : "🔒"}</span>
           </a></li>`;
       }).join("")}
     </ol>`;

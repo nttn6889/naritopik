@@ -20,6 +20,7 @@ code { background: #eef0f5; padding: 1px 6px; border-radius: 6px; }
 .wrap.wide { max-width: 1280px; }
 
 /* Thanh menu */
+.topbar::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: linear-gradient(90deg, #53468F 0 55%, #D4A843 55% 80%, #d64545 80%); }
 .topbar { display: flex; align-items: center; gap: 20px; padding: 12px 22px; background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; flex-wrap: wrap; }
 .brand img { height: 44px; width: auto; display: block; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; color: var(--ink); }
@@ -184,3 +185,19 @@ input, select { font: inherit; padding: 8px 10px; border: 1px solid var(--line);
 .lv { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--gold); }
 .pcard.dark .btn { background: #fff; color: var(--brand); border: 0; }
 .wrap > .lv { display: block; margin-top: 10px; }
+
+.topbar { position: sticky; }
+/* Hôm nay */
+.today-hero { background: linear-gradient(135deg, #53468F, #3c3270); color: #fff; border-radius: 18px; padding: 24px; display: flex; gap: 20px; justify-content: space-between; flex-wrap: wrap; align-items: center; }
+.today-hero h1 { margin: 0 0 6px; font-size: 1.6rem; }
+.today-hero .muted { color: #d9d4f2; }
+.today-hero .count { text-align: center; background: rgba(255,255,255,.1); border-radius: 14px; padding: 12px 18px; }
+.today-hero .count b { display: block; font-size: 2rem; color: #D4A843; }
+.stats.mini div { padding: 14px; } .stats.mini b { font-size: 1.4rem; }
+.next { display: flex; gap: 14px; align-items: center; background: #fff; border: 2px solid var(--gold); border-radius: 16px; padding: 16px; margin: 16px 0; text-decoration: none; color: inherit; }
+.next .ic { font-size: 2rem; }
+.next .go { margin-left: auto; }
+.done-mark { color: var(--ok); font-weight: 700; }
+.stats.mini { grid-template-columns: repeat(3, 1fr); }
+.stats.mini span { font-size: .8rem; }
+.next .go { white-space: nowrap; }
