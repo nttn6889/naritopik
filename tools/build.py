@@ -84,6 +84,15 @@ def ma_cu(t):
     return out | {sha(t.replace(LOGO, x)) for x in (LOGO_CU, LOGO_V1, LOGO_V2)}
 
 
+def sha_nd(t):
+    """Mã băm chỉ của phần nội dung: bỏ đầu trang, chân trang, CSS đầu trang, link CSS — đổi menu/giao diện không làm đổi ngày cập nhật (cô 5/12)."""
+    t = re.sub(r'<header class="top">.*?</header>', '', t, flags=re.S)
+    t = re.sub(r'<footer>.*?</footer>', '', t, flags=re.S)
+    t = re.sub(r'<style>\.top [^<]*</style>', '', t)
+    t = re.sub(r'<link rel="stylesheet" href="/assets/site\.css[^"]*">', '', t)
+    return sha(t)
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -194,8 +203,8 @@ def article(path, title, desc, inner, crumb_items, nav, lead='', h1=None, relate
 {toc(inner)}{inner}{UPSELL}{related}</article></div>'''
     # Ngày cập nhật = ngày nội dung bài đổi lần cuối (không phải ngày build)
     t = layout(path, title, desc, body, nav, [article_ld(path, title, desc), cld, *ld], 'article')
-    h = sha(t)
-    d = OLD[path][1] if path in OLD and OLD[path][0] in {h} | ma_cu(t) else TODAY
+    h = sha_nd(t)
+    d = OLD[path][1] if path in OLD and OLD[path][0] in {h, sha(t)} | ma_cu(t) else TODAY
     HASH[path] = h
     vn = datetime.date.fromisoformat(d).strftime('%d/%m/%Y')
     write(path, t.replace(NGAY + 'VN', vn).replace(NGAY, d), d)
@@ -504,8 +513,9 @@ def build_sitemap():
     for p, m in sorted(set(PAGES)):
         f = os.path.join(ROOT, p.strip('/'), 'index.html') if p != '/' else os.path.join(ROOT, 'index.html')
         raw = open(f, 'rb').read()
-        h = HASH.get(p) or sha(raw)
-        d = m or (old[p][1] if p in old and old[p][0] in {h} | ma_cu(raw.decode('utf-8', 'replace')) else TODAY)
+        txt = raw.decode('utf-8', 'replace')
+        h = HASH.get(p) or sha_nd(txt)
+        d = m or (old[p][1] if p in old and old[p][0] in {h, sha(raw)} | ma_cu(txt) else TODAY)
         new[p] = [h, d]
         rows.append(f'<url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod></url>')
     json.dump(new, open(LASTMOD, 'w'), ensure_ascii=False, indent=0, sort_keys=True)
