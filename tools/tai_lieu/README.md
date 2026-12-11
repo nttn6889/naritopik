@@ -18,3 +18,6 @@ Bố cục theo phiếu thi thật (25 ô/dòng; 53 = 12 dòng/300 ô, 54 = 28 d
 NARI_PDF_WORK=$NARI_PDF_WORK node giay_viet.js   # → giay-viet-topik-51-54-nari.pdf + giay-viet-1.png
 ```
 Chép PDF vào `tai-lieu/`, ảnh trang 1 (thu về rộng 520px, .jpg) vào `tai-lieu/anh/giay-viet.jpg`.
+
+## Phiếu trả lời Viết khuôn phiếu thi, A4 ngang (`giay_viet_thi.js`)
+`NARI_PDF_WORK=$NARI_PDF_WORK node giay_viet_thi.js` → `phieu-tra-loi-topik-viet-nari.pdf` + `phieu-thi-1.png`; chép PDF vào `tai-lieu/`, ảnh trang 1 (735×520 .jpg) vào `tai-lieu/anh/phieu-tra-loi-viet.jpg`.
