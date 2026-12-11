@@ -11,3 +11,10 @@ node in2.js && node in3.js                             # xuất PDF + ảnh từ
 ```
 Rồi chép 2 file PDF vào `tai-lieu/` (tên `ngu-phap-topik-cau-1-2-nari.pdf`, `…-cau-3-4-nari.pdf`) và ảnh trang 1 vào `tai-lieu/anh/`.
 Câu làm thử viết tay trong `cau12.py` (`Q`) và `cau34.py` (`QZ`).
+
+## Giấy luyện viết câu 51–54 (`giay_viet.js`)
+Bố cục theo phiếu thi thật (25 ô/dòng; 53 = 12 dòng/300 ô, 54 = 28 dòng/700 ô ở mặt sau).
+```bash
+NARI_PDF_WORK=$NARI_PDF_WORK node giay_viet.js   # → giay-viet-topik-51-54-nari.pdf + giay-viet-1.png
+```
+Chép PDF vào `tai-lieu/`, ảnh trang 1 (thu về rộng 520px, .jpg) vào `tai-lieu/anh/giay-viet.jpg`.
