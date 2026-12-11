@@ -27,8 +27,7 @@ NAV = [('/ngu-phap-topik/', 'Ngữ pháp', 'np'), ('/viet-topik/', 'Viết 51–
        ('/de-thi-topik/', 'Đề thi', 'de'), ('/lich-thi-topik/', 'Lịch thi', 'lt'), ('/bang-gia/', 'Bảng giá', 'gia'),
        ('/hoc-han-han/', 'Học Hán Hàn', 'hh'), ('/ve-co/', 'Về cô', 'co')]
 # Cô 5/12: menu gọn kiểu trang bán tự học — kiến thức miễn phí gom vào 1 mục thả xuống
-NAV_FREE = [('/tai-lieu/', 'Tải tài liệu PDF', 'tl', 'Ngữ pháp câu 1–4 bản in, miễn phí'),
-            ('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu theo nhóm, có ví dụ đề thật'),
+NAV_FREE = [('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu theo nhóm, có ví dụ đề thật'),
             ('/viet-topik/', 'Viết 51–54', 'viet', 'Dấu hiệu ô trống, cách tìm ý'),
             ('/de-thi-topik/', 'Đề thi & cấu trúc đề', 'de', 'Mỗi dạng hỏi gì, bao nhiêu điểm'),
             ('/lich-thi-topik/', 'Lịch thi TOPIK', 'lt', 'Ngày thi, ngày đăng ký tại Việt Nam'),
@@ -145,6 +144,7 @@ def layout(path, title, desc, body, nav='', ld=None, typ='website'):
     navh += dd('Luyện TOPIK', NAV_LUYEN_TOPIK, nav == 'ld')
     navh += dd('Phương pháp', NAV_PP, nav in {x[2] for x in NAV_PP})
     navh += dd('Khóa học', NAV_KHOA, nav in {x[2] for x in NAV_KHOA} or nav == 'gia')
+    navh += f'<a href="/tai-lieu/"{" class=on" if nav == "tl" else ""}>Tài liệu PDF</a>'  # cô 11/12: để thẳng trên menu, dễ tìm lại
     navh += f'<a href="/ve-co/"{" class=on" if nav == "co" else ""}>Về Nari</a>'
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     full = title if 'Nari TOPIK' in title else f'{title} | Nari TOPIK'

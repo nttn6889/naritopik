@@ -32,7 +32,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
   **Ô “📢 Tin mới · Lịch đăng ký”** (`tin_moi()` trong `build.py`): các kỳ đang / sắp mở đăng ký (Việt Nam trước), nhãn MỚI 14 ngày, đếm ngày bằng JS, kỳ Hàn chưa có ở IIG ghi “IIG chưa công bố”; đầu trang lịch thi (cô 29/11: bỏ dải ở trang chủ, chỉ để nổi bật ở trang lịch thi).
 
 ## Tài liệu PDF miễn phí `/tai-lieu/` (cô 11/12 — phễu kéo học sinh nhắn Zalo)
-- Trang `noi-dung/13-tai-lieu.html`; file trong `tai-lieu/` (PDF + ảnh bìa `anh/`). Menu “Phương pháp ▾” (`NAV_FREE`) mục đầu, chân trang, hộp “Bản PDF để in” trên `/ngu-phap-topik/cau-1-2|cau-3-4/`.
+- Trang `noi-dung/13-tai-lieu.html`; file trong `tai-lieu/` (PDF + ảnh bìa `anh/`). Menu trên cùng có mục riêng “Tài liệu PDF” (cô 11/12: để thẳng trên menu cho dễ tìm, không giấu trong ▾), thẻ dưới khu 3 thẻ đầu trang chủ, chân trang, hộp “Bản PDF để in” trên `/ngu-phap-topik/cau-1-2|cau-3-4/`.
 - PDF sinh bằng `tools/tai_lieu/` (xem README): khung viền tím dải sáng, nền trắng, logo mờ + “HÀN NGỮ NARI · Zalo 0399 214 554” in chéo, đầu trang web + Zalo, chân trang QR Zalo. Cô chốt: ghi “Lưu ý” (không “Cô Ngân lưu ý”), chân trang không ghi link luyện đề, lời mời Zalo chỉ ở trang cuối.
 - Đang chờ: bộ từ vựng 55 chủ đề, theo địa điểm, đồng nghĩa – trái nghĩa, quán ngữ (đã có trang mẫu chủ đề 01).
 
