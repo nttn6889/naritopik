@@ -27,7 +27,8 @@ NAV = [('/ngu-phap-topik/', 'Ngữ pháp', 'np'), ('/viet-topik/', 'Viết 51–
        ('/de-thi-topik/', 'Đề thi', 'de'), ('/lich-thi-topik/', 'Lịch thi', 'lt'), ('/bang-gia/', 'Bảng giá', 'gia'),
        ('/hoc-han-han/', 'Học Hán Hàn', 'hh'), ('/ve-co/', 'Về cô', 'co')]
 # Cô 5/12: menu gọn kiểu trang bán tự học — kiến thức miễn phí gom vào 1 mục thả xuống
-NAV_FREE = [('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu theo nhóm, có ví dụ đề thật'),
+NAV_FREE = [('/tai-lieu/', 'Tải tài liệu PDF', 'tl', 'Ngữ pháp câu 1–4 bản in, miễn phí'),
+            ('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu theo nhóm, có ví dụ đề thật'),
             ('/viet-topik/', 'Viết 51–54', 'viet', 'Dấu hiệu ô trống, cách tìm ý'),
             ('/de-thi-topik/', 'Đề thi & cấu trúc đề', 'de', 'Mỗi dạng hỏi gì, bao nhiêu điểm'),
             ('/lich-thi-topik/', 'Lịch thi TOPIK', 'lt', 'Ngày thi, ngày đăng ký tại Việt Nam'),
@@ -177,7 +178,7 @@ def layout(path, title, desc, body, nav='', ld=None, typ='website'):
 Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 <p>Zalo cô Ngân: <a href="{ZALO}" rel="nofollow">0399 214 554</a></p></div>
 <div><h4>Học miễn phí</h4><ul>
-<li><a href="/hoc-han-han/">App từ vựng Hán Hàn</a></li><li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
+<li><a href="/tai-lieu/">Tải tài liệu PDF</a></li><li><a href="/hoc-han-han/">App từ vựng Hán Hàn</a></li><li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
 <li><a href="/viet-topik/cau-51/">Cách viết câu 51</a></li><li><a href="/viet-topik/cau-52/">Cách viết câu 52</a></li>
 <li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li><li><a href="/lich-thi-topik/">Lịch thi TOPIK</a></li></ul></div>
 <div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="/ve-co/">Về cô Ngân</a></li><li><a href="/viet-topik/">Viết 51–54</a></li><li><a href="/de-thi-topik/">Đề thi TOPIK</a></li>
@@ -335,6 +336,9 @@ def build_ngu_phap():
                      '<span class="mau">-아/어 봤자 = -아/어도 소용없다</span>. Học theo nhóm đồng nghĩa dưới đây thì gặp mẫu nào cũng nhận ra “anh em” của nó.</p>'
                      '<div class="box tip"><p><b>Mẹo:</b> mỗi nhóm có nhãn cho biết các mẫu <b>thay được cho nhau</b> hay chỉ thay được trong một số trường hợp. '
                      'Đáp án đúng của câu 3–4 luôn nằm trong cùng một nhóm với phần gạch chân.</p></div>')
+        pdf = f'/tai-lieu/ngu-phap-topik-{sl}-nari.pdf'
+        intro += (f'<div class="box"><p>📄 <b>Bản PDF để in:</b> cả bảng {npat} mẫu kèm lưu ý và câu làm thử, khổ A4. '
+                  f'<a href="{pdf}" download>Tải PDF miễn phí</a> · <a href="/tai-lieu/">Xem các tài liệu khác</a></p></div>')
         inner = (intro + f'<div class="toc"><b>{len(groups)} nhóm · {npat} mẫu</b><ol>{lst}</ol></div>'
                  + ''.join(grp_block(g, 'h2', base + slug(grp_name(g)) + '/') for g in groups))
         desc = f'Bảng {npat} mẫu ngữ pháp TOPIK II {cau} chia {len(groups)} nhóm, có nghĩa tiếng Việt, câu ví dụ có dịch và mẫu nào thay được cho nhau. Miễn phí.'
