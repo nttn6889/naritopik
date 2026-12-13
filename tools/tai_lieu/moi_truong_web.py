@@ -15,7 +15,7 @@ faq = [
  ('Nên học từ vựng môi trường theo cách nào?',
   'Học theo cụm từ thay vì từ đơn: ví dụ học 빙하가 녹다, 가뭄이 들다, 일회용품 사용을 줄이다. Đề trắc nghiệm thường hỏi từ nào đi với động từ nào, và khi viết câu 53–54 dùng đúng cụm sẽ tự nhiên hơn.'),
  ('Có bản PDF từ vựng môi trường để in không?',
-  f'Có. Bản PDF {n} từ kèm Hán tự, cụm hay gặp, ví dụ có dịch và 10 câu kiểm tra có đáp án được tải miễn phí tại naritopik.com/tai-lieu/.'),
+  f'Có. Bản PDF {n} từ kèm cụm hay gặp, ví dụ có dịch và 10 câu kiểm tra có đáp án được tải miễn phí tại naritopik.com/tai-lieu/.'),
 ]
 ld = [{'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
     {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]
@@ -24,7 +24,7 @@ meta = {
  'path': PATH, 'nav': 'tl', 'type': 'article',
  'title': f'Từ vựng TOPIK II chủ đề Môi trường (환경): {n} từ + trắc nghiệm',
  'h1': f'Từ vựng TOPIK II chủ đề Môi trường (환경): {n} từ hay gặp trong đề thi',
- 'desc': f'{n} từ vựng tiếng Hàn chủ đề môi trường hay gặp trong đề TOPIK II: Hán tự, cụm từ, ví dụ có dịch, đồng nghĩa – trái nghĩa, bài trắc nghiệm tự chấm và PDF miễn phí.',
+ 'desc': f'{n} từ vựng tiếng Hàn chủ đề môi trường hay gặp trong đề TOPIK II: cụm từ hay gặp, ví dụ có dịch, đồng nghĩa – trái nghĩa, bài trắc nghiệm tự chấm và PDF miễn phí.',
  'lead': f'Ô nhiễm, rác thải, biến đổi khí hậu, bảo vệ môi trường: <b>{n} từ</b> chia 4 nhóm, mỗi từ kèm <b>cụm hay gặp</b> và câu ví dụ có dịch. Cuối bài có <b>10 câu trắc nghiệm tự chấm</b> và bản <b>PDF</b> để in.',
  'crumb': [['Trang chủ', '/'], ['Tài liệu PDF', '/tai-lieu/'], ['Từ vựng chủ đề Môi trường', PATH]],
  'related': '<div class=related><h2>Đọc tiếp</h2><div class=grid><a class=card href=/tu-vung-han-han-topik/><h3>Từ vựng Hán Hàn trong đề TOPIK</h3><p>100 gốc chữ Hán gặp nhiều nhất.</p></a><a class=card href=/viet-topik/><h3>Viết TOPIK 51–54</h3><p>Dùng từ vựng chủ đề vào bài viết.</p></a><a class=card href=/tai-lieu/><h3>Tài liệu PDF miễn phí</h3><p>Ngữ pháp câu 1–4, từ vựng theo chủ đề.</p></a></div></div>',
@@ -51,12 +51,12 @@ CSS = '''<style>
 </style>'''
 
 def bang(ds):
-    rows = ''.join(f'<tr><td><span class="kr" lang="ko">{w}</span>{f"<span class=hj>{hj}</span>" if hj else ""}</td>'
+    rows = ''.join(f'<tr><td><span class="kr" lang="ko">{w}</span></td>'
                    f'<td>{m}<span class="cum" lang="ko">{c}</span></td><td lang="ko">{ex}<span class="vi" lang="vi">{vi}</span></td></tr>'
-                   for w, hj, m, c, ex, vi in ds)
+                   for w, m, c, ex, vi in ds)
     return f'<div class="tw"><table class="vt"><tr><th>Từ vựng</th><th>Nghĩa · cụm hay gặp</th><th>Ví dụ · dịch</th></tr>{rows}</table></div>'
 
-pdfbox = f'<div class="pdf"><div>📄 <b>Bản PDF {n} từ để in</b> (A4, có Hán tự, ví dụ, 10 câu kiểm tra + đáp án). Miễn phí, không cần đăng ký.</div><a href="{PDF}" download>⬇ Tải PDF</a></div>'
+pdfbox = f'<div class="pdf"><div>📄 <b>Bản PDF {n} từ để in</b> (A4, chữ to, có ví dụ, 10 câu kiểm tra + đáp án). Miễn phí, không cần đăng ký.</div><a href="{PDF}" download>⬇ Tải PDF</a></div>'
 
 body = [CSS, '<div class="mt">', pdfbox,
  '<h2>Từ vựng môi trường xuất hiện ở đâu trong đề TOPIK II?</h2>',
