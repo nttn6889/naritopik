@@ -27,7 +27,7 @@ meta = {
  'desc': f'{n} từ vựng tiếng Hàn chủ đề môi trường hay gặp trong đề TOPIK II: cụm từ hay gặp, ví dụ có dịch, đồng nghĩa – trái nghĩa, bài trắc nghiệm tự chấm và PDF miễn phí.',
  'lead': f'Ô nhiễm, rác thải, biến đổi khí hậu, bảo vệ môi trường: <b>{n} từ</b> chia 4 nhóm, mỗi từ kèm <b>cụm hay gặp</b> và câu ví dụ có dịch. Cuối bài có <b>10 câu trắc nghiệm tự chấm</b> và bản <b>PDF</b> để in.',
  'crumb': [['Trang chủ', '/'], ['Tài liệu PDF', '/tai-lieu/'], ['Từ vựng chủ đề Môi trường', PATH]],
- 'related': '<div class=related><h2>Đọc tiếp</h2><div class=grid><a class=card href=/nghe-topik-chu-de-moi-truong/><h3>Nghe TOPIK chủ đề Môi trường</h3><p>9 câu đề thật có file nghe, lời thoại dịch.</p></a><a class=card href=/tu-vung-han-han-topik/><h3>Từ vựng Hán Hàn trong đề TOPIK</h3><p>100 gốc chữ Hán gặp nhiều nhất.</p></a><a class=card href=/viet-topik/><h3>Viết TOPIK 51–54</h3><p>Dùng từ vựng chủ đề vào bài viết.</p></a><a class=card href=/tai-lieu/><h3>Tài liệu PDF miễn phí</h3><p>Ngữ pháp câu 1–4, từ vựng theo chủ đề.</p></a></div></div>',
+ 'related': '<div class=related><h2>Đọc tiếp</h2><div class=grid><a class=card href=/nghe-topik-chu-de-moi-truong/><h3>Nghe TOPIK chủ đề Môi trường</h3><p>6 câu đề thật có file nghe, lời thoại dịch.</p></a><a class=card href=/tu-vung-han-han-topik/><h3>Từ vựng Hán Hàn trong đề TOPIK</h3><p>100 gốc chữ Hán gặp nhiều nhất.</p></a><a class=card href=/viet-topik/><h3>Viết TOPIK 51–54</h3><p>Dùng từ vựng chủ đề vào bài viết.</p></a><a class=card href=/tai-lieu/><h3>Tài liệu PDF miễn phí</h3><p>Ngữ pháp câu 1–4, từ vựng theo chủ đề.</p></a></div></div>',
  'ld': ld,
 }
 
@@ -72,7 +72,7 @@ body.append('<h2>Dùng từ vựng môi trường khi viết câu 53–54</h2>'
  '<li>일회용품 사용량은 2015년 이후 꾸준히 <b>증가하였다</b>. <span class="vi" lang="vi">Lượng đồ dùng một lần tăng đều từ sau năm 2015.</span></li>'
  '<li>환경을 <b>보호하기 위해서는</b> 개인과 정부가 함께 노력해야 한다. <span class="vi" lang="vi">Để bảo vệ môi trường, cá nhân và chính phủ phải cùng nỗ lực.</span></li>'
  '<li>무엇보다 작은 일부터 <b>실천하는 것이 중요하다</b>. <span class="vi" lang="vi">Quan trọng nhất là bắt tay làm từ việc nhỏ.</span></li></ul>'
- '<p>Muốn xem cách triển khai cả bài: <a href="/viet-topik/">hướng dẫn viết TOPIK 51–54</a>. Luyện nghe đề thật cùng chủ đề: <a href="/nghe-topik-chu-de-moi-truong/">9 câu Nghe TOPIK về môi trường</a>.</p>')
+ '<p>Muốn xem cách triển khai cả bài: <a href="/viet-topik/">hướng dẫn viết TOPIK 51–54</a>. Luyện nghe đề thật cùng chủ đề: <a href="/nghe-topik-chu-de-moi-truong/">6 câu Nghe TOPIK về môi trường</a>.</p>')
 
 qs = ''.join(f'<div class="qq" data-c="{c}"><p lang="ko"><b>{i}.</b> {q}</p><div class="op" lang="ko">'
              + ''.join(f'<button type="button" data-i="{k}">{"①②③④"[k-1]} {o}</button>' for k, o in enumerate(ops, 1))

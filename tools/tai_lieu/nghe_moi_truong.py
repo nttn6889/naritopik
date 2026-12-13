@@ -19,12 +19,6 @@ BAI = [
  ('102', [45, 46], 'Bài giảng: thăm dò tài nguyên không gây phá hủy môi trường',
   {45: '들은 내용과 같은 것을 고르십시오.', 46: '여자의 말하는 방식으로 가장 알맞은 것을 고르십시오.'},
   [('지하자원', 'tài nguyên dưới lòng đất'), ('환경 파괴', 'phá hủy môi trường'), ('굴착', 'đào, khoan'), ('대안', 'phương án thay thế'), ('인공위성', 'vệ tinh nhân tạo')]),
- ('64', [16], 'Phỏng vấn: “bác sĩ” chữa bệnh cho cây',
-  {16: '다음을 듣고 들은 내용과 같은 것을 고르십시오.'},
-  [('주변 환경', 'môi trường xung quanh'), ('민감하다', 'nhạy cảm'), ('개선하다', 'cải thiện'), ('처방하다', 'kê đơn, cho thuốc')]),
- ('64', [25, 26], 'Phỏng vấn: túi xách tái chế từ quần áo cứu hỏa',
-  {25: '남자의 중심 생각으로 가장 알맞은 것을 고르십시오.', 26: '들은 내용과 같은 것을 고르십시오.'},
-  [('재활용하다', 'tái chế'), ('버려지다', 'bị vứt bỏ'), ('소재', 'chất liệu'), ('화제가 되다', 'gây chú ý, thành chủ đề bàn tán')]),
 ]
 
 def load(ky):
@@ -70,7 +64,7 @@ ld = [{'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@t
 meta = {'path': PATH, 'nav': 'tl', 'type': 'article',
  'title': f'Luyện nghe TOPIK II chủ đề Môi trường: {so_cau} câu đề thật có dịch',
  'h1': f'Luyện nghe TOPIK II chủ đề Môi trường: {so_cau} câu đề thật có file nghe, đáp án, lời thoại dịch',
- 'desc': f'{so_cau} câu Nghe TOPIK II đề thật (kỳ 64, 102) về môi trường, khí hậu, năng lượng, thiên nhiên: file nghe, đáp án, lời thoại tiếng Hàn kèm dịch và từ vựng cần nhớ.',
+ 'desc': f'{so_cau} câu Nghe TOPIK II đề thật (kỳ 102) về môi trường, khí hậu, năng lượng, thiên nhiên: file nghe, đáp án, lời thoại tiếng Hàn kèm dịch và từ vựng cần nhớ.',
  'lead': f'Nghe đề thật theo chủ đề: <b>{so_cau} câu</b> về môi trường – khí hậu – năng lượng – thiên nhiên, có <b>file nghe</b>, đáp án, <b>lời thoại kèm dịch</b> và từ vựng cần nhớ.',
  'crumb': [['Trang chủ', '/'], ['Tài liệu PDF', '/tai-lieu/'], ['Nghe TOPIK chủ đề Môi trường', PATH]],
  'related': '<div class=related><h2>Đọc tiếp</h2><div class=grid><a class=card href=/tu-vung-topik-moi-truong/><h3>40 từ vựng chủ đề Môi trường</h3><p>Cụm hay gặp, ví dụ, trắc nghiệm, PDF.</p></a><a class=card href=/luyen-de/#thi-thu><h3>Thi thử TOPIK II</h3><p>Làm cả đề có đồng hồ, chấm điểm ngay.</p></a></div></div>',
