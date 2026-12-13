@@ -25,9 +25,6 @@ BAI = [
  ('64', [25, 26], 'Phỏng vấn: túi xách tái chế từ quần áo cứu hỏa',
   {25: '남자의 중심 생각으로 가장 알맞은 것을 고르십시오.', 26: '들은 내용과 같은 것을 고르십시오.'},
   [('재활용하다', 'tái chế'), ('버려지다', 'bị vứt bỏ'), ('소재', 'chất liệu'), ('화제가 되다', 'gây chú ý, thành chủ đề bàn tán')]),
- ('60', [43, 44], 'Phim tài liệu: đười ươi dùng lá cây làm thuốc',
-  {43: '이야기의 중심 내용으로 가장 알맞은 것을 고르십시오.', 44: '동물들이 이 나뭇잎을 꺼리는 이유로 맞는 것을 고르십시오.'},
-  [('서식지', 'nơi sinh sống (của động vật)'), ('목격되다', 'được chứng kiến, bắt gặp'), ('꺼리다', 'ngại, tránh'), ('통증', 'cơn đau')]),
 ]
 
 def load(ky):
@@ -73,7 +70,7 @@ ld = [{'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@t
 meta = {'path': PATH, 'nav': 'tl', 'type': 'article',
  'title': f'Luyện nghe TOPIK II chủ đề Môi trường: {so_cau} câu đề thật có dịch',
  'h1': f'Luyện nghe TOPIK II chủ đề Môi trường: {so_cau} câu đề thật có file nghe, đáp án, lời thoại dịch',
- 'desc': f'{so_cau} câu Nghe TOPIK II đề thật (kỳ 60, 64, 102) về môi trường, khí hậu, năng lượng, thiên nhiên: file nghe, đáp án, lời thoại tiếng Hàn kèm dịch và từ vựng cần nhớ.',
+ 'desc': f'{so_cau} câu Nghe TOPIK II đề thật (kỳ 64, 102) về môi trường, khí hậu, năng lượng, thiên nhiên: file nghe, đáp án, lời thoại tiếng Hàn kèm dịch và từ vựng cần nhớ.',
  'lead': f'Nghe đề thật theo chủ đề: <b>{so_cau} câu</b> về môi trường – khí hậu – năng lượng – thiên nhiên, có <b>file nghe</b>, đáp án, <b>lời thoại kèm dịch</b> và từ vựng cần nhớ.',
  'crumb': [['Trang chủ', '/'], ['Tài liệu PDF', '/tai-lieu/'], ['Nghe TOPIK chủ đề Môi trường', PATH]],
  'related': '<div class=related><h2>Đọc tiếp</h2><div class=grid><a class=card href=/tu-vung-topik-moi-truong/><h3>40 từ vựng chủ đề Môi trường</h3><p>Cụm hay gặp, ví dụ, trắc nghiệm, PDF.</p></a><a class=card href=/luyen-de/#thi-thu><h3>Thi thử TOPIK II</h3><p>Làm cả đề có đồng hồ, chấm điểm ngay.</p></a></div></div>',
