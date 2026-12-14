@@ -27,7 +27,7 @@ meta = {
  'desc': f'{n} từ vựng tiếng Hàn chủ đề môi trường hay gặp trong đề TOPIK II: cụm từ hay gặp, ví dụ có dịch, đồng nghĩa – trái nghĩa, bài trắc nghiệm tự chấm và PDF miễn phí.',
  'lead': f'Ô nhiễm, rác thải, biến đổi khí hậu, bảo vệ môi trường: <b>{n} từ</b> chia 4 nhóm, mỗi từ kèm <b>cụm hay gặp</b> và câu ví dụ có dịch. Cuối bài có <b>10 câu trắc nghiệm tự chấm</b> và bản <b>PDF</b> để in.',
  'crumb': [['Trang chủ', '/'], ['Tài liệu PDF', '/tai-lieu/'], ['Từ vựng chủ đề Môi trường', PATH]],
- 'related': '<div class=related><h2>Đọc tiếp</h2><div class=grid><a class=card href=/nghe-topik-chu-de-moi-truong/><h3>Nghe TOPIK chủ đề Môi trường</h3><p>6 câu đề thật có file nghe, lời thoại dịch.</p></a><a class=card href=/tu-vung-han-han-topik/><h3>Từ vựng Hán Hàn trong đề TOPIK</h3><p>100 gốc chữ Hán gặp nhiều nhất.</p></a><a class=card href=/viet-topik/><h3>Viết TOPIK 51–54</h3><p>Dùng từ vựng chủ đề vào bài viết.</p></a><a class=card href=/tai-lieu/><h3>Tài liệu PDF miễn phí</h3><p>Ngữ pháp câu 1–4, từ vựng theo chủ đề.</p></a></div></div>',
+ 'related': '<div class=related><h2>Đọc tiếp</h2><div class=grid><a class=card href=/thu-thach-topik/><h3>Thử thách TOPIK mỗi ngày</h3><p>Điền từ chủ đề môi trường, tự chấm, có dịch.</p></a><a class=card href=/nghe-topik-chu-de-moi-truong/><h3>Nghe TOPIK chủ đề Môi trường</h3><p>6 câu đề thật có file nghe, lời thoại dịch.</p></a><a class=card href=/tu-vung-han-han-topik/><h3>Từ vựng Hán Hàn trong đề TOPIK</h3><p>100 gốc chữ Hán gặp nhiều nhất.</p></a><a class=card href=/viet-topik/><h3>Viết TOPIK 51–54</h3><p>Dùng từ vựng chủ đề vào bài viết.</p></a><a class=card href=/tai-lieu/><h3>Tài liệu PDF miễn phí</h3><p>Ngữ pháp câu 1–4, từ vựng theo chủ đề.</p></a></div></div>',
  'ld': ld,
 }
 
