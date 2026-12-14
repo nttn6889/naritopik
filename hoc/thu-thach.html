@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thử thách TOPIK mỗi ngày — Đội chinh phục TOPIK 3·4·5 정복단</title>
+<meta name="description" content="Mỗi ngày 1 đề TOPIK II theo dạng câu, nộp bài là biết điểm ngay, có đáp án đủ câu kèm dịch tiếng Việt và giải thích ngữ pháp. Cô Ngân · Hàn Ngữ Nari.">
+<meta property="og:title" content="Thử thách TOPIK mỗi ngày — 정복단">
+<meta property="og:description" content="Mỗi ngày 1 đề 4 câu, chấm ngay, giải thích kỹ. Làm xong lên Bảng vàng!">
+<meta property="og:image" content="https://naritopik.com/assets/og.jpg">
+<link rel="icon" href="/assets/favicon-64.png">
+<link rel="stylesheet" href="style.css?v=5">
+<style>
+.tt-hero { background: linear-gradient(135deg, #f1eefb, #fff8e6); border-radius: var(--r); padding: 26px 24px; margin-bottom: 20px; }
+.tt-hero .kicker { font-weight: 700; color: var(--brand); letter-spacing: .02em; }
+.tt-hero h1 { margin: 4px 0 8px; font-size: clamp(1.45rem, 4.5vw, 2rem); }
+.tt-hero p { margin: 0 0 10px; }
+.tt-docs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.tt-docs a { background: #fff; border: 1px solid var(--line); padding: 6px 12px; border-radius: 99px; font-size: .9rem; }
+.tt-me { margin-top: 12px; font-weight: 600; }
+.tt-tabs { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; margin: 18px 0; }
+.tt-tab { border: 2px solid var(--line); background: #fff; border-radius: 12px; padding: 8px 6px; text-align: center; cursor: pointer; font: inherit; color: var(--ink); line-height: 1.3; }
+.tt-tab small { display: block; color: var(--muted); font-size: .78rem; }
+.tt-tab.on { border-color: var(--brand); box-shadow: 0 0 0 3px #53468f22; }
+.tt-tab.done { background: #e9f7f0; }
+.tt-tab.lock { opacity: .5; cursor: not-allowed; }
+.tt-box { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 20px 18px; margin-bottom: 18px; }
+.tt-box h2 { margin: 0 0 4px; font-size: 1.25rem; }
+.q { border-top: 1px dashed var(--line); padding: 18px 0 6px; }
+.q:first-of-type { border-top: 0; }
+.q .de { font-family: "Noto Sans KR", sans-serif; color: var(--muted); font-size: .95rem; margin-bottom: 6px; }
+.q .cau { font-family: "Noto Sans KR", sans-serif; font-size: 1.22rem; line-height: 1.9; margin: 0 0 12px; }
+.q .cau b.n { color: var(--brand); margin-right: 6px; font-family: "Be Vietnam Pro", sans-serif; }
+.q .cau u { text-decoration-thickness: 2px; text-underline-offset: 5px; text-decoration-color: var(--gold); }
+.opts { display: grid; gap: 8px; }
+.opt { display: flex; gap: 10px; align-items: center; border: 2px solid var(--line); border-radius: 12px; padding: 10px 14px; cursor: pointer; font-family: "Noto Sans KR", sans-serif; font-size: 1.1rem; background: #fff; text-align: left; width: 100%; color: var(--ink); }
+.opt .num { font-family: "Be Vietnam Pro", sans-serif; font-weight: 700; color: var(--muted); min-width: 1.4em; }
+.opt.pick { border-color: var(--brand); background: #f3f1fb; }
+.opt.right { border-color: var(--ok); background: #e9f7f0; }
+.opt.wrongpick { border-color: var(--err); background: #fdeeee; }
+.opt[disabled] { cursor: default; }
+.ex { background: #faf8f1; border-left: 4px solid var(--gold); border-radius: 10px; padding: 12px 14px; margin: 12px 0 6px; font-size: .98rem; }
+.ex .full { font-family: "Noto Sans KR", sans-serif; font-size: 1.08rem; font-weight: 700; }
+.ex .dich { color: #444; margin: 2px 0 8px; font-style: italic; }
+.mark { font-weight: 700; margin-left: 4px; }
+.mark.ok { color: var(--ok); } .mark.no { color: var(--err); }
+.tt-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 16px; }
+.btn.big { padding: 13px 22px; font-size: 1.05rem; font-weight: 700; }
+.score { text-align: center; padding: 18px 10px; border-radius: var(--r); background: linear-gradient(135deg, #53468F, #7a6cc0); color: #fff; margin-bottom: 14px; }
+.score .num { font-size: 2.6rem; font-weight: 800; line-height: 1.1; }
+.score p { margin: 6px 0 0; }
+.gold h3 { margin: 0 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; background: #fff8e6; border: 1px solid #f0dfae; border-radius: 99px; padding: 4px 12px 4px 4px; font-size: .92rem; }
+.chip img, .chip .av { width: 26px; height: 26px; border-radius: 50%; background: var(--gold); color: #fff; display: inline-grid; place-items: center; font-weight: 700; font-size: .8rem; }
+.chip.me { border-color: var(--brand); background: #f3f1fb; }
+.rank { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.rank td { padding: 7px 4px; border-bottom: 1px solid var(--line); }
+.rank td:last-child { text-align: right; white-space: nowrap; }
+.tt-note { font-size: .9rem; color: var(--muted); }
+.banner-warn { background: var(--warn); border: 1px solid #f3d9a4; border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; }
+@media (max-width: 560px) { .tt-box { padding: 16px 13px; } .q .cau { font-size: 1.12rem; } .opt { font-size: 1.04rem; } }
+</style>
+</head>
+<body>
+<main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
+<script type="module">
+import { sb, renderShell, getProfile, esc, $, login, param, toast, CONFIG } from "./app.js?v=6";
+
+const user = await renderShell("");
+const profile = user ? await getProfile() : null;
+const isAdmin = !!profile?.is_admin;
+const NUM = ["①", "②", "③", "④"];
+const todayVN = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+const dmy = (d) => d.slice(8, 10) + "/" + d.slice(5, 7);
+const PENDING = "nari-tt-pending";
+const blank = (t) => t.replace(/\(\s*\)/g, "(" + "&nbsp;".repeat(10) + ")");
+
+// ---- Tải đề của tuần
+const tuan = param("tuan") || (await fetch("thu-thach/hien-tai.json?t=" + Date.now()).then((r) => r.json()).catch(() => ({}))).tuan || "tuan-01";
+const W = await fetch(`thu-thach/${tuan}.json?t=${Date.now()}`).then((r) => r.json()).catch(() => null);
+if (!W) { $("#app").innerHTML = `<p>Chưa có đề cho tuần này. Em quay lại sau nhé!</p>`; throw 0; }
+const isOpen = (s) => isAdmin || s.ngay <= todayVN;
+
+// ---- Bài đã nộp của mình + bảng vàng
+let mine = {};       // set_id -> attempt
+let board = [];      // [{set_id, ten, avatar, nop_luc}]
+let dbError = null;
+async function loadData() {
+  const ids = W.de.map((s) => s.id);
+  const jobs = [sb.rpc("challenge_board", { p_sets: ids })];
+  if (user) jobs.push(sb.from("challenge_attempts").select("*").eq("user_id", user.id).in("set_id", ids));
+  const [b, m] = await Promise.all(jobs);
+  if (b.error) dbError = b.error;
+  board = b.data || [];
+  mine = Object.fromEntries((m?.data || []).map((a) => [a.set_id, a]));
+}
+await loadData();
+
+// ---- Đề đang chọn: ?de=…, nếu không thì đề mới nhất đã mở mà mình chưa làm, nếu không thì đề mới nhất đã mở
+const opened = W.de.filter(isOpen);
+let cur = W.de.find((s) => s.id === param("de"))
+  || [...opened].reverse().find((s) => s.ngay === todayVN)
+  || opened.find((s) => !mine[s.id])
+  || opened[opened.length - 1] || W.de[0];
+
+let picks = [];       // lựa chọn đang làm
+let practice = false; // làm lại để luyện (không lưu)
+
+function render() {
+  const doneCount = W.de.filter((s) => mine[s.id]).length;
+  $("#app").innerHTML = `
+    ${dbError ? `<div class="banner-warn">⚠️ Hệ thống lưu kết quả đang bảo trì — em vẫn làm bài và xem đáp án được nhé.</div>` : ""}
+    ${isAdmin ? `<div class="banner-warn">Cô đang xem với quyền quản trị: mọi đề đều mở sẵn. <a href="thu-thach-admin.html">→ Trang quản lý (ai làm, câu sai, tin dán Zalo)</a></div>` : ""}
+    <section class="tt-hero">
+      <div class="kicker">TOPIK 3·4·5 정복단 · Đội chinh phục TOPIK</div>
+      <h1>Thử thách mỗi ngày — ${esc(W.ten)}</h1>
+      <p>${esc(W.mo_ta)} Mỗi ngày 1 đề 4 câu, nộp bài là biết điểm và xem giải thích ngay.</p>
+      <div class="tt-docs">📚 Ôn trước khi làm: ${W.tai_lieu.map((t) => `<a href="${esc(t.url)}" target="_blank">${esc(t.ten)}</a>`).join("")}</div>
+      ${user ? `<div class="tt-me">Tuần này em đã làm <b>${doneCount}/${W.de.length}</b> đề ${"🔥".repeat(Math.min(doneCount, 7))}</div>`
+             : `<div class="tt-me">Đăng nhập Google khi nộp bài để lưu kết quả và lên Bảng vàng nhé.</div>`}
+    </section>
+
+    <div class="tt-tabs">${W.de.map((s) => {
+      const a = mine[s.id], open = isOpen(s);
+      return `<button class="tt-tab ${s.id === cur.id ? "on" : ""} ${a ? "done" : ""} ${open ? "" : "lock"}" data-id="${s.id}" ${open ? "" : "disabled"}>
+        <b>${esc(s.ten)}</b><small>${dmy(s.ngay)} · ${a ? `✓ ${a.score}/${a.total}` : open ? "Làm ngay" : "🔒 chưa mở"}</small></button>`;
+    }).join("")}</div>
+
+    <section class="tt-box" id="quiz"></section>
+    <section class="tt-box gold" id="gold"></section>
+    <section class="tt-box">
+      <h3 style="margin:0 0 6px">Muốn học kỹ hơn với cô?</h3>
+      <p class="tt-note" style="margin:0 0 10px">Cô Ngân — Hàn Ngữ Nari, 20 năm với tiếng Hàn. Lớp 1:1 và nhóm nhỏ ôn TOPIK II.</p>
+      <a class="btn" href="${esc(CONFIG.CONTACT.ZALO)}" target="_blank" rel="noopener">💬 Nhắn Zalo cô</a>
+      <a class="btn ghost" href="https://naritopik.com/ve-co/">Về cô</a>
+    </section>`;
+  document.querySelectorAll(".tt-tab:not(.lock)").forEach((b) => b.onclick = () => {
+    cur = W.de.find((s) => s.id === b.dataset.id); picks = []; practice = false;
+    history.replaceState(null, "", `?de=${cur.id}${param("tuan") ? "&tuan=" + param("tuan") : ""}`);
+    render(); $("#quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  renderQuiz(); renderGold();
+}
+
+function renderQuiz() {
+  const a = mine[cur.id];
+  const showResult = (a && !practice) || picks.done;
+  const chosen = showResult ? (picks.done ? picks : a.answers) : picks;
+  const score = showResult ? cur.cau.filter((q, i) => chosen[i] === q.dap).length : 0;
+  const box = $("#quiz");
+  box.innerHTML = `
+    <h2>${esc(cur.ten)} · ngày ${dmy(cur.ngay)}</h2>
+    <p class="tt-note" style="margin:0 0 6px">${practice ? "Làm lại để luyện — lần này không tính điểm." : a ? "Em đã nộp đề này. Kết quả lần đầu đã được lưu." : "Chọn đáp án cho cả 4 câu rồi bấm Nộp bài."}</p>
+    ${showResult ? `<div class="score"><div class="num">${score}/${cur.cau.length}</div>
+      <p>${score === cur.cau.length ? "Xuất sắc! Đúng hết rồi 🎉" : score >= cur.cau.length / 2 ? "Tốt lắm! Xem lại câu sai bên dưới nhé 💪" : "Không sao, đọc kỹ giải thích là lần sau làm được 💪"}</p></div>` : ""}
+    ${cur.cau.map((q, i) => `
+      <div class="q">
+        <div class="de">[${q.loai}] ${blank(esc(q.de))}</div>
+        <p class="cau"><b class="n">${i + 1}.</b>${blank(q.cau)}${showResult ? (chosen[i] === q.dap ? `<span class="mark ok">✓</span>` : `<span class="mark no">✗</span>`) : ""}</p>
+        <div class="opts">${q.o.map((t, k) => {
+          let cls = "";
+          if (showResult) { if (k === q.dap) cls = "right"; else if (k === chosen[i]) cls = "wrongpick"; }
+          else if (picks[i] === k) cls = "pick";
+          return `<button class="opt ${cls}" data-q="${i}" data-k="${k}" ${showResult ? "disabled" : ""}><span class="num">${NUM[k]}</span>${esc(t)}</button>`;
+        }).join("")}</div>
+        ${showResult ? `<div class="ex"><div>Đáp án <b>${NUM[q.dap]}</b></div>
+          <div class="full">${esc(q.full)}</div><div class="dich">${esc(q.dich)}</div><div>${q.gt}</div></div>` : ""}
+      </div>`).join("")}
+    <div class="tt-actions">${showResult
+      ? `<button class="btn" id="again">↻ Làm lại để luyện</button>${nextBtn()}`
+      : `<button class="btn primary big" id="submit">Nộp bài</button><span class="tt-note" id="left"></span>`}</div>`;
+
+  box.querySelectorAll(".opt:not([disabled])").forEach((b) => b.onclick = () => {
+    picks[+b.dataset.q] = +b.dataset.k; renderQuiz();
+  });
+  const left = cur.cau.length - cur.cau.filter((_, i) => picks[i] !== undefined).length;
+  if ($("#left")) $("#left").textContent = left ? `Còn ${left} câu chưa chọn` : "";
+  $("#submit") && ($("#submit").onclick = submit);
+  $("#again") && ($("#again").onclick = () => { practice = true; picks = []; renderQuiz(); });
+  const nx = $("#next"); nx && (nx.onclick = () => document.querySelector(`.tt-tab[data-id="${nx.dataset.id}"]`).click());
+}
+
+function nextBtn() {
+  const n = W.de.find((s) => isOpen(s) && !mine[s.id] && s.id !== cur.id);
+  return n ? `<button class="btn primary" id="next" data-id="${n.id}">Làm tiếp ${esc(n.ten)} →</button>` : "";
+}
+
+async function submit() {
+  if (cur.cau.some((_, i) => picks[i] === undefined)) { toast("Em chọn đủ 4 câu rồi nộp nhé!", false); return; }
+  if (practice || mine[cur.id]) { picks.done = true; renderQuiz(); return; }
+  if (!user) {
+    sessionStorage.setItem(PENDING, JSON.stringify({ set: cur.id, picks }));
+    const back = location.origin + location.pathname + `?de=${cur.id}` + (param("tuan") ? "&tuan=" + param("tuan") : "");
+    login(back);
+    return;
+  }
+  await save(picks);
+}
+
+async function save(ans) {
+  const wrong = cur.cau.map((q, i) => (ans[i] === q.dap ? null : i + 1)).filter(Boolean);
+  const row = { set_id: cur.id, answers: ans, score: cur.cau.length - wrong.length, total: cur.cau.length, wrong };
+  const { data, error } = await sb.from("challenge_attempts").insert(row).select().single();
+  if (error && error.code !== "23505") {
+    toast("Chưa lưu được kết quả, nhưng em vẫn xem được đáp án.", false);
+    picks = [...ans]; picks.done = true; renderQuiz(); return;
+  }
+  if (error) await loadData(); // đã nộp trước đó (máy khác) → lấy lại kết quả cũ
+  else { await loadData(); mine[cur.id] ||= data; }
+  picks = []; render();
+  toast("Đã lưu kết quả. Em có tên trên Bảng vàng rồi! 🏆");
+  $("#quiz").scrollIntoView({ behavior: "smooth" });
+}
+
+function renderGold() {
+  const today = board.filter((b) => b.set_id === cur.id);
+  const chip = (b) => `<span class="chip">${b.avatar ? `<img src="${esc(b.avatar)}" alt="" referrerpolicy="no-referrer">` : `<span class="av">${esc((b.ten || "?").slice(0, 1))}</span>`}${esc(b.ten)}</span>`;
+  // Bảng tuần: số đề mỗi bạn đã làm
+  const per = {};
+  board.forEach((b) => { const k = b.ten + "|" + (b.avatar || ""); (per[k] ||= { ten: b.ten, avatar: b.avatar, n: 0 }).n++; });
+  const week = Object.values(per).sort((x, y) => y.n - x.n).slice(0, 15);
+  $("#gold").innerHTML = `
+    <h3>🏆 Bảng vàng ${esc(cur.ten)} — ${today.length} bạn đã làm</h3>
+    ${today.length ? `<div class="chips">${today.map(chip).join("")}</div>` : `<p class="tt-note">Chưa có ai — em làm đầu tiên để mở hàng nhé! 😄</p>`}
+    ${week.length ? `<h3 style="margin-top:20px">🔥 Chăm chỉ nhất tuần</h3>
+      <table class="rank">${week.map((w, i) => `<tr><td>${i < 3 ? ["🥇", "🥈", "🥉"][i] : i + 1}</td><td>${esc(w.ten)}</td><td>${w.n}/${W.de.length} đề ${"🔥".repeat(Math.min(w.n, 7))}</td></tr>`).join("")}</table>` : ""}
+    <p class="tt-note" style="margin-top:12px">Bảng vàng chỉ hiện tên, không hiện điểm — điểm là của riêng em.</p>`;
+}
+
+render();
+
+// ---- Vừa đăng nhập xong để nộp bài → tự nộp
+const pend = JSON.parse(sessionStorage.getItem(PENDING) || "null");
+if (pend && user) {
+  sessionStorage.removeItem(PENDING);
+  const s = W.de.find((x) => x.id === pend.set);
+  if (s) {
+    cur = s;
+    if (mine[s.id]) { toast("Em đã nộp đề này trước đó rồi — đây là kết quả lần đầu."); render(); }
+    else { picks = pend.picks; render(); await save(pend.picks); }
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quản lý Thử thách mỗi ngày — Nari</title>
+<link rel="icon" href="/assets/favicon-64.png">
+<link rel="stylesheet" href="style.css?v=5">
+<style>
+.stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 14px 0 22px; }
+.stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.stat b { display: block; font-size: 1.6rem; }
+.set { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 16px; margin-bottom: 16px; }
+.set h3 { margin: 0 0 6px; }
+.bars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0; }
+.bar { background: #f5f6fa; border-radius: 10px; padding: 8px; font-size: .88rem; }
+.bar i { display: block; height: 8px; border-radius: 4px; background: var(--err); margin-top: 6px; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+td, th { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.row-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+textarea { width: 100%; min-height: 180px; font: inherit; font-size: .92rem; border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+.overflow { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main class="wrap" id="app"><p class="muted">Đang tải…</p></main>
+<script type="module">
+import { sb, renderShell, getProfile, esc, $, param, toast } from "./app.js?v=6";
+
+const user = await renderShell("admin");
+const p = user ? await getProfile() : null;
+if (!p?.is_admin) { $("#app").innerHTML = `<p>Trang này chỉ dành cho cô (quản trị viên).</p>`; throw 0; }
+
+const SITE = "https://naritopik.com/hoc/thu-thach.html";
+const NUM = ["①", "②", "③", "④"];
+const dmy = (d) => d.slice(8, 10) + "/" + d.slice(5, 7);
+const tuan = param("tuan") || (await fetch("thu-thach/hien-tai.json?t=" + Date.now()).then((r) => r.json())).tuan;
+const W = await fetch(`thu-thach/${tuan}.json?t=${Date.now()}`).then((r) => r.json());
+const short = (n) => { const w = String(n || "").trim().split(/\s+/); return w.slice(-2).join(" ") || "Bạn mới"; };
+
+async function load() {
+  const { data, error } = await sb.from("challenge_attempts")
+    .select("*, profiles(full_name, email)").in("set_id", W.de.map((s) => s.id)).order("created_at");
+  if (error) { $("#app").innerHTML = `<p class="err">Lỗi: ${esc(error.message)}<br>Cô đã chạy đoạn SQL cài đặt trong Supabase chưa?</p>`; return; }
+  render(data || []);
+}
+
+function render(rows) {
+  const by = {}; rows.forEach((r) => (by[r.set_id] ||= []).push(r));
+  const people = new Set(rows.map((r) => r.user_id));
+  const avg = rows.length ? (rows.reduce((s, r) => s + r.score / r.total, 0) / rows.length * 100).toFixed(0) : 0;
+  $("#app").innerHTML = `
+    <h1 style="margin:0">Thử thách mỗi ngày · ${esc(W.ten)}</h1>
+    <p class="muted">Link cho học sinh: <a href="${SITE}" target="_blank">${SITE}</a> · Đổi tuần: sửa <code>hoc/thu-thach/hien-tai.json</code></p>
+    <div class="stats">
+      <div class="stat"><b>${people.size}</b>bạn tham gia tuần này</div>
+      <div class="stat"><b>${rows.length}</b>lượt nộp bài</div>
+      <div class="stat"><b>${avg}%</b>điểm trung bình</div>
+    </div>
+    <div class="set">
+      <h3>📋 Tổng kết tuần (dán vào nhóm Zalo Chủ nhật)</h3>
+      <textarea id="weekTxt">${esc(weekText(rows))}</textarea>
+      <div class="row-actions"><button class="btn primary" data-copy="weekTxt">Chép</button></div>
+    </div>
+    ${W.de.map((s) => setCard(s, by[s.id] || [])).join("")}`;
+
+  document.querySelectorAll("[data-copy]").forEach((b) => b.onclick = () => {
+    navigator.clipboard.writeText($("#" + b.dataset.copy).value); toast("Đã chép — dán vào Zalo nhé!");
+  });
+  document.querySelectorAll("[data-del]").forEach((b) => b.onclick = async () => {
+    if (!confirm("Xóa bài nộp này để bạn ấy làm lại? Không hoàn tác được.")) return;
+    const { error } = await sb.from("challenge_attempts").delete().eq("id", b.dataset.del);
+    error ? toast(error.message, false) : (toast("Đã xóa"), load());
+  });
+}
+
+function wrongStats(s, list) {
+  return s.cau.map((q, i) => ({ so: i + 1, sai: list.filter((r) => r.wrong.includes(i + 1)).length }));
+}
+
+function setCard(s, list) {
+  const ws = wrongStats(s, list);
+  return `<div class="set">
+    <h3>${esc(s.ten)} · ${dmy(s.ngay)} — ${list.length} bạn đã làm</h3>
+    <div class="bars">${ws.map((w) => `<div class="bar">Câu ${w.so}: <b>${w.sai}</b> sai
+      <i style="width:${list.length ? (w.sai / list.length) * 100 : 0}%"></i></div>`).join("")}</div>
+    <details><summary>Danh sách (${list.length})</summary><div class="overflow"><table>
+      <tr><th>Học viên</th><th>Điểm</th><th>Câu sai</th><th>Nộp lúc</th><th></th></tr>
+      ${list.map((r) => `<tr><td>${esc(r.profiles?.full_name || "")}<br><small class="muted">${esc(r.profiles?.email || "")}</small></td>
+        <td><b>${r.score}/${r.total}</b></td><td>${r.wrong.join(", ") || "—"}</td>
+        <td>${new Date(r.created_at).toLocaleString("vi-VN")}</td>
+        <td><button class="link" data-del="${r.id}">Cho làm lại</button></td></tr>`).join("")}
+    </table></div></details>
+    <div class="row-actions" style="margin-top:14px"><b>Tin dán vào Zalo:</b></div>
+    <p class="muted" style="margin:4px 0">Sáng — giao đề:</p>
+    <textarea id="post-${s.id}" style="min-height:150px">${esc(postText(s))}</textarea>
+    <div class="row-actions"><button class="btn" data-copy="post-${s.id}">Chép tin giao đề</button></div>
+    <p class="muted" style="margin:12px 0 4px">Tối — bảng vàng + chữa câu sai nhiều nhất:</p>
+    <textarea id="gold-${s.id}">${esc(goldText(s, list))}</textarea>
+    <div class="row-actions"><button class="btn primary" data-copy="gold-${s.id}">Chép bảng vàng</button></div>
+  </div>`;
+}
+
+const plain = (h) => h.replace(/<[^>]+>/g, "");
+const zaloCau = (q) => plain(q.cau).replace(/\(\s*\)/, "(............)");
+
+function postText(s) {
+  return `📝 THỬ THÁCH TOPIK MỖI NGÀY · ${s.ten.toUpperCase()} (${dmy(s.ngay)})
+Dạng câu 1–4 TOPIK II · 4 câu · làm khoảng 5 phút
+
+Ví dụ câu 1:
+${zaloCau(s.cau[0])}
+${s.cau[0].o.map((t, k) => `${NUM[k]} ${t}`).join("\n")}
+
+👉 Làm cả 4 câu tại đây, nộp bài là biết điểm + giải thích ngay:
+${SITE}?de=${s.id}
+
+🔑 Đăng nhập bằng Google để lưu kết quả và có tên trên Bảng vàng tối nay nhé!`;
+}
+
+function goldText(s, list) {
+  const ws = wrongStats(s, list).sort((a, b) => b.sai - a.sai);
+  const hard = ws[0];
+  const q = hard && s.cau[hard.so - 1];
+  const names = [...new Set(list.map((r) => short(r.profiles?.full_name)))];
+  return `🏆 BẢNG VÀNG ${s.ten.toUpperCase()} · ${dmy(s.ngay)}
+Cô cảm ơn ${list.length} bạn đã làm bài hôm nay:
+${names.map((n, i) => `${i + 1}. ${n} ⭐`).join("\n") || "(chưa có bạn nào)"}
+${hard && hard.sai ? `
+📌 CÂU NHIỀU BẠN SAI NHẤT: Câu ${hard.so} (${hard.sai}/${list.length} bạn sai)
+${zaloCau(q)}
+${q.o.map((t, k) => `${NUM[k]} ${t}`).join("   ")}
+
+✅ Đáp án ${NUM[q.dap]}
+${q.full}
+→ ${q.dich}
+💡 ${plain(q.gt)}
+` : ""}
+Bạn nào chưa làm vẫn còn kịp nhé 👇
+${SITE}?de=${s.id}`;
+}
+
+function weekText(rows) {
+  const per = {};
+  rows.forEach((r) => { const k = r.user_id; (per[k] ||= { ten: short(r.profiles?.full_name), n: 0 }).n++; });
+  const list = Object.values(per).sort((a, b) => b.n - a.n);
+  const full = list.filter((x) => x.n === W.de.length);
+  return `🏆 TỔNG KẾT ${W.ten.toUpperCase()}
+${list.length} bạn đã tham gia thử thách tuần này 👏
+
+🔥 Làm đủ ${W.de.length}/${W.de.length} đề:
+${full.map((x) => "⭐ " + x.ten).join("\n") || "(tuần sau sẽ có bạn đầu tiên!)"}
+
+💪 Chăm chỉ tuần này:
+${list.filter((x) => x.n < W.de.length).map((x) => `${x.ten} — ${x.n} đề`).join("\n") || "—"}
+
+Tuần sau mình chinh phục dạng đề mới, các bạn nhớ theo dõi nhóm nhé!
+${SITE}`;
+}
+
+load();
+</script>
+</body>
+</html>

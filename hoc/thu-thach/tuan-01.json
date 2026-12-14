@@ -1,0 +1,451 @@
+{
+ "tuan": "tuan-01",
+ "ten": "Tuần 1 · Câu 1–4 · Ngữ pháp",
+ "mo_ta": "Câu 1–2: chọn ngữ pháp điền vào chỗ trống. Câu 3–4: chọn cách nói đồng nghĩa với phần gạch chân.",
+ "tai_lieu": [
+  {
+   "ten": "Ngữ pháp hay ra câu 1–2",
+   "url": "/ngu-phap-topik/cau-1-2/"
+  },
+  {
+   "ten": "Ngữ pháp hay ra câu 3–4",
+   "url": "/ngu-phap-topik/cau-3-4/"
+  },
+  {
+   "ten": "PDF câu 1–2 (bản in)",
+   "url": "/tai-lieu/ngu-phap-topik-cau-1-2-nari.pdf"
+  },
+  {
+   "ten": "PDF câu 3–4 (bản in)",
+   "url": "/tai-lieu/ngu-phap-topik-cau-3-4-nari.pdf"
+  }
+ ],
+ "de": [
+  {
+   "id": "t01-d1",
+   "ten": "Đề 1",
+   "ngay": "2026-12-15",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "어제는 너무 피곤해서 옷도 못 갈아입고 (    ).",
+     "o": [
+      "잠이 들어 버렸다",
+      "잠이 들기로 했다",
+      "잠이 들려고 했다",
+      "잠이 들 걸 그랬다"
+     ],
+     "dap": 0,
+     "full": "어제는 너무 피곤해서 옷도 못 갈아입고 잠이 들어 버렸다.",
+     "dich": "Hôm qua mệt quá nên chưa kịp thay quần áo đã ngủ thiếp đi mất.",
+     "gt": "<b>-아/어 버리다</b>: việc đã xảy ra trọn vẹn, thường kèm cảm giác tiếc hoặc ngoài ý muốn. “못 갈아입고” cho thấy ngủ mất lúc nào không hay. -려고 하다 (định làm), -기로 하다 (quyết định làm) không hợp vì không ai “quyết định” ngủ khi chưa thay đồ; -(으)ㄹ 걸 그랬다 là tiếc vì đã không làm."
+    },
+    {
+     "so": 2,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "비가 많이 (    ) 축구 경기는 예정대로 진행되었다.",
+     "o": [
+      "오다가",
+      "오느라고",
+      "왔는데도",
+      "오길래"
+     ],
+     "dap": 2,
+     "full": "비가 많이 왔는데도 축구 경기는 예정대로 진행되었다.",
+     "dich": "Dù mưa rất to nhưng trận bóng đá vẫn diễn ra theo đúng kế hoạch.",
+     "gt": "<b>-았/었는데도</b>: nhượng bộ — dù A nhưng B vẫn xảy ra (kết quả trái với mong đợi). -느라고 chỉ lý do khi chủ ngữ là người làm việc gì đó; -길래 là lý do dẫn tới hành động của người nói; -다가 là chuyển hành động."
+    },
+    {
+     "so": 3,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "갑자기 버스가 <u>멈추는 바람에</u> 넘어질 뻔했다.",
+     "o": [
+      "멈추는 대로",
+      "멈추는 탓에",
+      "멈추는 동안",
+      "멈추고 나서"
+     ],
+     "dap": 1,
+     "full": "갑자기 버스가 멈추는 바람에 넘어질 뻔했다.",
+     "dich": "Vì xe buýt đột ngột dừng lại nên tôi suýt nữa thì ngã.",
+     "gt": "<b>-는 바람에 ≈ -는 탓에</b>: nguyên nhân bất ngờ dẫn tới kết quả xấu. -는 대로 = ngay khi; -고 나서 = sau khi; -는 동안 = trong lúc."
+    },
+    {
+     "so": 4,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "아침을 거르면 점심에 과식을 <u>하기 십상이다</u>.",
+     "o": [
+      "하는 척한다",
+      "할 리가 없다",
+      "할 만하다",
+      "하기 쉽다"
+     ],
+     "dap": 3,
+     "full": "아침을 거르면 점심에 과식을 하기 십상이다.",
+     "dich": "Nếu bỏ bữa sáng thì rất dễ ăn quá nhiều vào bữa trưa.",
+     "gt": "<b>-기 십상이다 ≈ -기 쉽다</b>: rất dễ xảy ra (thường là điều không tốt). -(으)ㄹ 리가 없다 = không đời nào; -(으)ㄹ 만하다 = đáng để làm; -는 척하다 = giả vờ."
+    }
+   ]
+  },
+  {
+   "id": "t01-d2",
+   "ten": "Đề 2",
+   "ngay": "2026-12-16",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "이번 시험에 합격하려면 지금부터 열심히 (    ).",
+     "o": [
+      "공부하곤 했다",
+      "공부해야 한다",
+      "공부한 적이 있다",
+      "공부할 뻔했다"
+     ],
+     "dap": 1,
+     "full": "이번 시험에 합격하려면 지금부터 열심히 공부해야 한다.",
+     "dich": "Muốn đỗ kỳ thi lần này thì từ bây giờ phải học chăm chỉ.",
+     "gt": "Vế trước <b>-(으)려면</b> (nếu muốn…) thường đi với vế sau chỉ điều kiện cần: <b>-아/어야 하다</b>. “지금부터” là hiện tại–tương lai nên các đáp án quá khứ (-ㄹ 뻔했다, -ㄴ 적이 있다, -곤 했다) đều sai."
+    },
+    {
+     "so": 2,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "동생은 늘 밥을 (    ) 휴대폰을 본다.",
+     "o": [
+      "먹으려면",
+      "먹더니",
+      "먹느라고",
+      "먹으면서"
+     ],
+     "dap": 3,
+     "full": "동생은 늘 밥을 먹으면서 휴대폰을 본다.",
+     "dich": "Em tôi lúc nào cũng vừa ăn cơm vừa xem điện thoại.",
+     "gt": "<b>-(으)면서</b>: hai hành động xảy ra cùng lúc, cùng một chủ ngữ. -느라고 là lý do (thường kèm kết quả xấu); -(으)려면 = nếu muốn; -더니 = kể lại điều đã thấy."
+    },
+    {
+     "so": 3,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "밤을 새워서 일했더니 <u>쓰러질 정도로</u> 피곤하다.",
+     "o": [
+      "쓰러지는 대신",
+      "쓰러질 테니까",
+      "쓰러질 만큼",
+      "쓰러지기 위해"
+     ],
+     "dap": 2,
+     "full": "밤을 새워서 일했더니 쓰러질 정도로 피곤하다.",
+     "dich": "Làm việc thâu đêm nên giờ mệt đến mức muốn ngã quỵ.",
+     "gt": "<b>-(으)ㄹ 정도로 ≈ -(으)ㄹ 만큼</b>: đến mức… (chỉ mức độ). -(으)ㄹ 테니까 = vì chắc là / tôi sẽ… nên; -는 대신 = thay vì; -기 위해 = để (mục đích)."
+    },
+    {
+     "so": 4,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "시간이 지나면 누구나 첫사랑을 <u>잊기 마련이다</u>.",
+     "o": [
+      "잊는 법이다",
+      "잊을 리가 없다",
+      "잊을 뿐이다",
+      "잊는 척한다"
+     ],
+     "dap": 0,
+     "full": "시간이 지나면 누구나 첫사랑을 잊기 마련이다.",
+     "dich": "Thời gian trôi qua thì ai rồi cũng sẽ quên mối tình đầu.",
+     "gt": "<b>-기 마련이다 ≈ -는 법이다</b>: lẽ đương nhiên, quy luật tự nhiên. -(으)ㄹ 뿐이다 = chỉ…; -(으)ㄹ 리가 없다 = không đời nào (nghĩa ngược lại)."
+    }
+   ]
+  },
+  {
+   "id": "t01-d3",
+   "ten": "Đề 3",
+   "ngay": "2026-12-17",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "내일 비가 (    ) 등산은 예정대로 갈 거예요.",
+     "o": [
+      "오니까",
+      "오길래",
+      "오더라도",
+      "오느라고"
+     ],
+     "dap": 2,
+     "full": "내일 비가 오더라도 등산은 예정대로 갈 거예요.",
+     "dich": "Dù ngày mai có mưa thì vẫn sẽ đi leo núi theo kế hoạch.",
+     "gt": "<b>-더라도</b>: giả định nhượng bộ — dù (giả sử) A xảy ra thì B vẫn vậy. Dấu hiệu: “예정대로” (vẫn theo kế hoạch). -(으)니까, -길래, -느라고 đều chỉ lý do → nghĩa “vì mưa nên vẫn đi” là vô lý."
+    },
+    {
+     "so": 2,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "수업 시간에 졸지 (    ) 진한 커피를 마셨다.",
+     "o": [
+      "않아서",
+      "않더니",
+      "않거나",
+      "않으려고"
+     ],
+     "dap": 3,
+     "full": "수업 시간에 졸지 않으려고 진한 커피를 마셨다.",
+     "dich": "Tôi đã uống cà phê đặc để không ngủ gật trong giờ học.",
+     "gt": "<b>-지 않으려고</b>: mục đích phủ định — để không… -지 않아서 là lý do (vì không buồn ngủ nên uống cà phê → vô lý)."
+    },
+    {
+     "so": 3,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "그 사람이 그런 거짓말을 <u>했을 리가 없다</u>.",
+     "o": [
+      "했을지도 모른다",
+      "했을 턱이 없다",
+      "했을 뿐이다",
+      "한 셈이다"
+     ],
+     "dap": 1,
+     "full": "그 사람이 그런 거짓말을 했을 리가 없다.",
+     "dich": "Không đời nào người đó lại nói dối như vậy.",
+     "gt": "<b>-(으)ㄹ 리가 없다 ≈ -(으)ㄹ 턱이 없다</b>: khẳng định chắc chắn là không thể. Bẫy: -(으)ㄹ지도 모르다 = có lẽ đã… (nghĩa gần ngược lại)."
+    },
+    {
+     "so": 4,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "내가 부르는 소리를 들었으면서도 그는 <u>못 들은 척했다</u>.",
+     "o": [
+      "못 들은 체했다",
+      "못 들을 리가 없었다",
+      "못 들은 셈이었다",
+      "못 들을 뻔했다"
+     ],
+     "dap": 0,
+     "full": "내가 부르는 소리를 들었으면서도 그는 못 들은 척했다.",
+     "dich": "Dù đã nghe tôi gọi nhưng anh ấy vẫn giả vờ như không nghe thấy.",
+     "gt": "<b>-(으)ㄴ/는 척하다 ≈ -(으)ㄴ/는 체하다</b>: giả vờ. Hai cấu trúc dùng thay thế nhau hoàn toàn. -(으)ㄴ 셈이다 = coi như là."
+    }
+   ]
+  },
+  {
+   "id": "t01-d4",
+   "ten": "Đề 4",
+   "ngay": "2026-12-18",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "한국에 (    ) 벌써 3년이 되었다.",
+     "o": [
+      "올지",
+      "오는지",
+      "왔는지",
+      "온 지"
+     ],
+     "dap": 3,
+     "full": "한국에 온 지 벌써 3년이 되었다.",
+     "dich": "Đến Hàn Quốc đã được 3 năm rồi.",
+     "gt": "<b>V-(으)ㄴ 지 + thời gian + 되다/지나다</b>: đã bao lâu kể từ khi làm việc gì. Lưu ý viết <b>cách</b>: “온 지”. -는지, -(으)ㄹ지, -았는지 (viết liền) là “không biết là…”, dùng với 알다/모르다/궁금하다."
+    },
+    {
+     "so": 2,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "감기에 (    ) 따뜻한 옷을 입고 나가세요.",
+     "o": [
+      "걸리지 않도록",
+      "걸리는 바람에",
+      "걸리고 나서",
+      "걸리더니"
+     ],
+     "dap": 0,
+     "full": "감기에 걸리지 않도록 따뜻한 옷을 입고 나가세요.",
+     "dich": "Hãy mặc áo ấm khi ra ngoài để không bị cảm.",
+     "gt": "<b>-도록</b>: để cho (mục đích), rất hay đi với câu khuyên/đề nghị -(으)세요. -는 바람에 là nguyên nhân bất ngờ, không đi với câu mệnh lệnh."
+    },
+    {
+     "so": 3,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "일이 거의 다 끝났으니 오늘 할 일은 <u>끝난 셈이다</u>.",
+     "o": [
+      "끝나기 마련이다",
+      "끝날 뻔했다",
+      "끝난 것과 마찬가지이다",
+      "끝날 리가 없다"
+     ],
+     "dap": 2,
+     "full": "일이 거의 다 끝났으니 오늘 할 일은 끝난 셈이다.",
+     "dich": "Việc đã gần xong hết nên việc hôm nay coi như là xong rồi.",
+     "gt": "<b>-(으)ㄴ/는 셈이다 ≈ -(으)ㄴ/는 것과 마찬가지이다</b>: coi như là, gần như bằng với. -(으)ㄹ 뻔했다 = suýt nữa (nhưng không xảy ra)."
+    },
+    {
+     "so": 4,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "이 영화는 줄거리가 좋아서 두 번 <u>볼 만하다</u>.",
+     "o": [
+      "보기 십상이다",
+      "볼 가치가 있다",
+      "보는 척한다",
+      "볼 수밖에 없다"
+     ],
+     "dap": 1,
+     "full": "이 영화는 줄거리가 좋아서 두 번 볼 만하다.",
+     "dich": "Bộ phim này cốt truyện hay nên đáng để xem hai lần.",
+     "gt": "<b>-(으)ㄹ 만하다 ≈ -(으)ㄹ 가치가 있다</b>: đáng để làm. -(으)ㄹ 수밖에 없다 = không còn cách nào khác ngoài…; -기 십상이다 = rất dễ (điều xấu)."
+    }
+   ]
+  },
+  {
+   "id": "t01-d5",
+   "ten": "Đề 5",
+   "ngay": "2026-12-19",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "퇴근하고 집에 (    ) 갑자기 비가 쏟아지기 시작했다.",
+     "o": [
+      "가더라도",
+      "가려면",
+      "가는 대로",
+      "가는 길에"
+     ],
+     "dap": 3,
+     "full": "퇴근하고 집에 가는 길에 갑자기 비가 쏟아지기 시작했다.",
+     "dich": "Tan làm, trên đường về nhà thì trời đột nhiên đổ mưa.",
+     "gt": "<b>-는 길에</b>: trên đường đi/đến đâu đó (đi với 가다/오다/나가다…). -는 대로 = ngay khi; -더라도 = dù; -(으)려면 = nếu muốn."
+    },
+    {
+     "so": 2,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "밤늦게 라면을 (    ) 아침에 얼굴이 많이 부었다.",
+     "o": [
+      "먹는데도",
+      "먹다가는",
+      "먹었더니",
+      "먹으려고"
+     ],
+     "dap": 2,
+     "full": "밤늦게 라면을 먹었더니 아침에 얼굴이 많이 부었다.",
+     "dich": "Đêm khuya ăn mì nên sáng ra mặt sưng phù lên.",
+     "gt": "<b>-았/었더니</b>: tôi đã làm A → kết quả B (người nói tự trải qua). -다가는 = nếu cứ… thì sẽ (cảnh báo tương lai), không hợp với kết quả đã xảy ra."
+    },
+    {
+     "so": 3,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "회의가 <u>끝나는 대로</u> 바로 전화할게요.",
+     "o": [
+      "끝나더라도",
+      "끝나자마자",
+      "끝나는 동안",
+      "끝날까 봐"
+     ],
+     "dap": 1,
+     "full": "회의가 끝나는 대로 바로 전화할게요.",
+     "dich": "Họp xong là tôi sẽ gọi điện ngay.",
+     "gt": "<b>-는 대로 ≈ -자마자</b>: ngay khi… thì. -(으)ㄹ까 봐 = sợ rằng…; -더라도 = dù."
+    },
+    {
+     "so": 4,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "아침에 늦게 일어나서 <u>지각할까 봐</u> 택시를 탔다.",
+     "o": [
+      "지각할까 걱정이 돼서",
+      "지각하더라도",
+      "지각한 김에",
+      "지각하는 바람에"
+     ],
+     "dap": 0,
+     "full": "아침에 늦게 일어나서 지각할까 봐 택시를 탔다.",
+     "dich": "Sáng dậy muộn, sợ bị đi trễ nên tôi đã đi taxi.",
+     "gt": "<b>-(으)ㄹ까 봐 ≈ -(으)ㄹ까 걱정이 돼서</b>: vì sợ/lo rằng… nên. -는 바람에 = vì (đã thật sự đi trễ) — nghĩa khác."
+    }
+   ]
+  },
+  {
+   "id": "t01-d6",
+   "ten": "Đề 6",
+   "ngay": "2026-12-20",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "아무리 바빠도 아침은 꼭 (    ).",
+     "o": [
+      "먹을 뻔했다",
+      "먹을 리가 없다",
+      "먹으려고 한다",
+      "먹은 셈이다"
+     ],
+     "dap": 2,
+     "full": "아무리 바빠도 아침은 꼭 먹으려고 한다.",
+     "dich": "Dù bận đến mấy tôi cũng cố gắng ăn sáng đầy đủ.",
+     "gt": "<b>-(으)려고 하다</b>: dự định, cố gắng làm. Dấu hiệu “아무리 -아/어도 … 꼭” cho thấy ý chí của người nói. -(으)ㄹ 리가 없다 không dùng cho hành động của chính mình như vậy."
+    },
+    {
+     "so": 2,
+     "loai": "1-2",
+     "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
+     "cau": "어릴 때 사진을 (    ) 고향 생각이 난다.",
+     "o": [
+      "보는 바람에",
+      "보는데도",
+      "보려면",
+      "볼 때마다"
+     ],
+     "dap": 3,
+     "full": "어릴 때 사진을 볼 때마다 고향 생각이 난다.",
+     "dich": "Mỗi lần xem ảnh hồi nhỏ, tôi lại nhớ quê.",
+     "gt": "<b>-(으)ㄹ 때마다</b>: mỗi khi/mỗi lần. Câu nói về điều lặp lại, hiện tại. -는 바람에 chỉ nguyên nhân của một sự việc đã xảy ra (thường ở quá khứ)."
+    },
+    {
+     "so": 3,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "회사는 이 문제를 <u>해결하고자</u> 전문가 회의를 열었다.",
+     "o": [
+      "해결하려고",
+      "해결하더라도",
+      "해결한 탓에",
+      "해결하는 대로"
+     ],
+     "dap": 0,
+     "full": "회사는 이 문제를 해결하고자 전문가 회의를 열었다.",
+     "dich": "Công ty đã mở cuộc họp chuyên gia để giải quyết vấn đề này.",
+     "gt": "<b>-고자 ≈ -(으)려고</b>: để, nhằm (mục đích). -고자 trang trọng, hay gặp trong văn viết, tin tức."
+    },
+    {
+     "so": 4,
+     "loai": "3-4",
+     "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
+     "cau": "지금 <u>가 봤자</u> 기차는 이미 떠났을 거예요.",
+     "o": [
+      "가는 대로",
+      "가더라도",
+      "가느라고",
+      "가는 김에"
+     ],
+     "dap": 1,
+     "full": "지금 가 봤자 기차는 이미 떠났을 거예요.",
+     "dich": "Bây giờ có đi thì tàu cũng đã chạy mất rồi.",
+     "gt": "<b>-아/어 봤자 ≈ -아/어도, -더라도</b>: có làm thì cũng vô ích, kết quả không như mong muốn. -는 김에 = nhân tiện; -느라고 = vì mải làm."
+    }
+   ]
+  }
+ ]
+}

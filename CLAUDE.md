@@ -66,6 +66,13 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
   **`/nang-cap/`** (`noi-dung/06-nang-cap.html`, lớp `.nc`): landing gói Nari Luyện (gói mở khóa gì, 3 gói → `/hoc/mua.html?goi=…`, so sánh học thử / gói, 3 bước mua, câu hỏi thường gặp). Giá phải khớp `/bang-gia/` + `mua.html`.
 - Chưa làm: đưa bài vào 4 phần Luyện (lessons + lesson_contents); trang tĩnh cho bài học thử để Google đọc được.
 
+## Thử thách mỗi ngày — nhóm Zalo 정복단 (cô 14/12)
+- `hoc/thu-thach.html` (học sinh) + `hoc/thu-thach-admin.html` (cô: ai làm, điểm, câu sai nhiều, tin giao đề / bảng vàng / tổng kết tuần để chép dán Zalo). Viết tay, không do build sinh.
+- Mỗi tuần 1 dạng đề: `hoc/thu-thach/tuan-NN.json` (6 đề × 4 câu, `ngay` = ngày mở đề, giờ VN; trước ngày đó đề bị khóa, admin xem được hết). Tuần đang chạy: `hoc/thu-thach/hien-tai.json`. Tuần 1 sinh bằng script ngoài kho (đáp án đúng được xáo đều ①–④).
+- Chấm tự động, chỉ lưu **lần làm đầu** (bảng `challenge_attempts`, unique user+đề, không có quyền sửa); làm lại = luyện, không lưu. Chưa đăng nhập vẫn làm được, bấm Nộp → đăng nhập Google → tự nộp.
+- Bảng vàng công khai qua hàm `challenge_board` (chỉ tên ngắn 2 chữ cuối + ảnh, không email, không điểm). Cô chốt: công bố người đã làm, không gọi tên người chưa làm.
+- Đáp án nằm trong file JSON công khai (thử thách miễn phí, chấp nhận).
+
 ## Việc tiếp theo
 - Search Console: đã xác minh (thuộc tính miền) + sitemap gửi 28/11 (đọc OK). 5/12: 24 trang đã lập chỉ mục, 48 trang "Đã phát hiện – chưa lập chỉ mục" (site mới, cần thời gian + liên kết ngoài). Đã yêu cầu lập chỉ mục /hoc/ và /bang-gia/.
 - Bài mới: câu 53, 54, giải đề thật, dấu hiệu từng dạng câu đọc (bản tóm tắt).
