@@ -71,6 +71,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Mỗi tuần 1 dạng đề: `hoc/thu-thach/tuan-NN.json` (6 đề × 4 câu, `ngay` = ngày mở đề, giờ VN; trước ngày đó đề bị khóa, admin xem được hết). Tuần đang chạy: `hoc/thu-thach/hien-tai.json`. Tuần 1 sinh bằng script ngoài kho (đáp án đúng được xáo đều ①–④).
 - Chấm tự động, chỉ lưu **lần làm đầu** (bảng `challenge_attempts`, unique user+đề, không có quyền sửa); làm lại = luyện, không lưu. Chưa đăng nhập chỉ làm thử 2 câu đầu (`FREE`), câu 3–4 bị làm mờ + khung “Đăng nhập để làm tiếp” (cô 15/12: phải đăng nhập mới làm hết, không để làm xong rồi mới đòi đăng nhập); đăng nhập xong giữ nguyên 2 câu đã chọn.
 - Bảng vàng công khai qua hàm `challenge_board` (chỉ tên ngắn 2 chữ cuối + ảnh, không email, không điểm). Cô chốt: công bố người đã làm, không gọi tên người chưa làm.
+- Đăng nhập trong trình duyệt của Zalo/Facebook/TikTok (`inAppBrowser()` trong `hoc/app.js`): `login()` hiện hộp hướng dẫn “Mở bằng Safari/Chrome” + nút Chép link + “Vẫn đăng nhập ở đây” (cô 15/12: phải gõ email + mật khẩu mỗi lần; trình duyệt trong app không có tài khoản Google của máy, Google hay chặn).
 - Đáp án nằm trong file JSON công khai (thử thách miễn phí, chấp nhận).
 
 ## Việc tiếp theo

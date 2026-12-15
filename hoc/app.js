@@ -33,12 +33,45 @@ export async function getProfile() {
   return data;
 }
 
-export async function login(next) {
+// Trình duyệt bên trong app (Zalo, Facebook, Messenger, Instagram, TikTok…): không có sẵn tài khoản Google
+// của máy, Google còn hay chặn đăng nhập → hướng dẫn mở bằng Safari / Chrome.
+export const inAppBrowser = () => /Zalo|FBAN|FBAV|FB_IAB|Messenger|Instagram|Line\/|TikTok|musical_ly|BytedanceWebview/i.test(navigator.userAgent);
+
+function openInBrowserHint(back) {
+  const ios = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+  const wrap = document.createElement("div");
+  wrap.className = "modal-bg";
+  // style viết thẳng vì trang /luyen-de/ không nạp hoc/style.css
+  wrap.style.cssText = "position:fixed;inset:0;background:rgba(15,20,35,.55);display:grid;place-items:center;z-index:1000;padding:14px;font-family:'Be Vietnam Pro',system-ui,sans-serif;line-height:1.6";
+  wrap.innerHTML = `<div class="modal" style="max-width:440px;background:#fff;color:#1d2433;border-radius:18px;padding:22px;position:relative;max-height:92vh;overflow:auto">
+    <button class="close" aria-label="Đóng" style="position:absolute;right:12px;top:8px;border:0;background:none;font-size:1.6rem;cursor:pointer">×</button>
+    <h3 style="margin:0 0 8px;padding-right:28px">Mở bằng ${ios ? "Safari" : "Chrome"} để đăng nhập 1 chạm</h3>
+    <p>Em đang mở trang trong Zalo / Facebook. Trình duyệt này không có sẵn tài khoản Google của máy nên phải gõ email + mật khẩu, và Google hay chặn đăng nhập ở đây.</p>
+    <p><b>Cách làm:</b> bấm nút <b>⋯</b> (hoặc <b>⋮</b>) ở góc trên bên phải → chọn <b>“Mở bằng trình duyệt”</b> / <b>“Mở trong ${ios ? "Safari" : "Chrome"}”</b>.
+    Ở đó em chỉ cần chạm vào tài khoản Google có sẵn trong máy.</p>
+    <p>Hoặc chép link rồi dán vào ${ios ? "Safari" : "Chrome"}:</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn primary" id="cpLink">📋 Chép link</button>
+      <button class="btn ghost" id="stayHere">Vẫn đăng nhập ở đây</button>
+    </div></div>`;
+  document.body.appendChild(wrap);
+  const close = () => wrap.remove();
+  wrap.querySelector(".close").onclick = close;
+  wrap.addEventListener("click", (e) => { if (e.target === wrap) close(); });
+  wrap.querySelector("#cpLink").onclick = async (e) => {
+    try { await navigator.clipboard.writeText(back); e.target.textContent = "✓ Đã chép — dán vào trình duyệt"; }
+    catch { prompt("Chép link này:", back); }
+  };
+  wrap.querySelector("#stayHere").onclick = () => { close(); login(back, true); };
+}
+
+export async function login(next, force = false) {
   // next: trang quay về sau khi đăng nhập (mặc định: trang đang xem, bỏ ?login=1)
   const back = next || location.href.replace(/([?&])login=1&?/, "$1").replace(/[?&]$/, "");
+  if (!force && inAppBrowser()) { openInBrowserHint(back); return; }
   await sb.auth.signInWithOAuth({
     provider: "google",
-    options: { redirectTo: back, queryParams: { prompt: "select_account" } },
+    options: { redirectTo: back, queryParams: { prompt: "select_account" } }, // hiện danh sách tài khoản Google có sẵn để chạm chọn
   });
 }
 

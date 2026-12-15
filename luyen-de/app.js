@@ -2,7 +2,7 @@
 // #<phần> = trang chủ phần đó (giới thiệu | học thử) · #<phần>/<bài> = trang làm bài · #<kỳ>-<nghe|doc>-<câu> = câu Luyện đề (link cũ vẫn chạy).
 // Dữ liệu: data/ (tools/luyen_de_web.py) · thi-thu/ tu-vung/ han-han/ (tools/luyen_web_them.py) — cả hai script ở kho nari-giaoan.
 let A = null;
-try { A = await import("/hoc/app.js?v=6"); } catch (e) {}
+try { A = await import("/hoc/app.js?v=7"); } catch (e) {}
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const $ = (i) => document.getElementById(i);
 const login = (n) => A ? A.login(n) : (location.href = "/hoc/?login=1");
