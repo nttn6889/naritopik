@@ -28,6 +28,7 @@
 .tt-box h2 { margin: 0 0 4px; font-size: 1.25rem; }
 .q { border-top: 1px dashed var(--line); padding: 18px 0 6px; }
 .q:first-of-type { border-top: 0; }
+.q .src { display: inline-block; background: #fff4e0; color: #8a5a00; border-radius: 99px; padding: 2px 10px; font-size: .82rem; font-weight: 600; margin-bottom: 6px; }
 .q .de { font-family: "Noto Sans KR", sans-serif; color: var(--muted); font-size: .95rem; margin-bottom: 6px; }
 .q .cau { font-family: "Noto Sans KR", sans-serif; font-size: 1.22rem; line-height: 1.9; margin: 0 0 12px; }
 .q .cau b.n { color: var(--brand); margin-right: 6px; font-family: "Be Vietnam Pro", sans-serif; }
@@ -129,7 +130,7 @@ function render() {
     <div class="tt-tabs">${W.de.map((s) => {
       const a = mine[s.id], open = isOpen(s);
       return `<button class="tt-tab ${s.id === cur.id ? "on" : ""} ${a ? "done" : ""} ${open ? "" : "lock"}" data-id="${s.id}" ${open ? "" : "disabled"}>
-        <b>${esc(s.ten)}</b><small>${dmy(s.ngay)} · ${a ? `✓ ${a.score}/${a.total}` : open ? "Làm ngay" : "🔒 chưa mở"}</small></button>`;
+        <b>${esc(s.ten.split(" · ")[0])}</b>${s.ten.includes(" · ") ? `<small style="color:var(--brand);font-weight:600">${esc(s.ten.split(" · ")[1])}</small>` : ""}<small>${dmy(s.ngay)} · ${a ? `✓ ${a.score}/${a.total}` : open ? "Làm ngay" : "🔒 chưa mở"}</small></button>`;
     }).join("")}</div>
 
     <section class="tt-box" id="quiz"></section>
@@ -162,7 +163,7 @@ function renderQuiz() {
       <p>${score === cur.cau.length ? "Xuất sắc! Đúng hết rồi 🎉" : score >= cur.cau.length / 2 ? "Tốt lắm! Xem lại câu sai bên dưới nhé 💪" : "Không sao, đọc kỹ giải thích là lần sau làm được 💪"}</p></div>` : ""}
     ${cur.cau.map((q, i) => `${locked && i === FREE ? gateHtml() : ""}
       <div class="q ${locked && i >= FREE ? "locked" : ""}">
-        <div class="de">[${q.loai}] ${blank(esc(q.de))}</div>
+        ${q.nguon ? `<div class="src">📌 ${esc(q.nguon)}</div>` : ""}<div class="de">[${q.loai}] ${blank(esc(q.de))}</div>
         <p class="cau"><b class="n">${i + 1}.</b>${blank(q.cau)}${showResult ? (chosen[i] === q.dap ? `<span class="mark ok">✓</span>` : `<span class="mark no">✗</span>`) : ""}</p>
         <div class="opts">${q.o.map((t, k) => {
           let cls = "";
