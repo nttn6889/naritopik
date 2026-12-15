@@ -69,7 +69,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 ## Thử thách mỗi ngày — nhóm Zalo 정복단 (cô 14/12)
 - `hoc/thu-thach.html` (học sinh) + `hoc/thu-thach-admin.html` (cô: ai làm, điểm, câu sai nhiều, tin giao đề / bảng vàng / tổng kết tuần để chép dán Zalo). Viết tay, không do build sinh.
 - Mỗi tuần 1 dạng đề: `hoc/thu-thach/tuan-NN.json` (6 đề × 4 câu, `ngay` = ngày mở đề, giờ VN; trước ngày đó đề bị khóa, admin xem được hết). Tuần đang chạy: `hoc/thu-thach/hien-tai.json`. Tuần 1 sinh bằng script ngoài kho (đáp án đúng được xáo đều ①–④).
-- Chấm tự động, chỉ lưu **lần làm đầu** (bảng `challenge_attempts`, unique user+đề, không có quyền sửa); làm lại = luyện, không lưu. Chưa đăng nhập vẫn làm được, bấm Nộp → đăng nhập Google → tự nộp.
+- Chấm tự động, chỉ lưu **lần làm đầu** (bảng `challenge_attempts`, unique user+đề, không có quyền sửa); làm lại = luyện, không lưu. Chưa đăng nhập chỉ làm thử 2 câu đầu (`FREE`), câu 3–4 bị làm mờ + khung “Đăng nhập để làm tiếp” (cô 15/12: phải đăng nhập mới làm hết, không để làm xong rồi mới đòi đăng nhập); đăng nhập xong giữ nguyên 2 câu đã chọn.
 - Bảng vàng công khai qua hàm `challenge_board` (chỉ tên ngắn 2 chữ cuối + ảnh, không email, không điểm). Cô chốt: công bố người đã làm, không gọi tên người chưa làm.
 - Đáp án nằm trong file JSON công khai (thử thách miễn phí, chấp nhận).
 

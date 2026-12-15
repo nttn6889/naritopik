@@ -58,6 +58,10 @@
 .rank td { padding: 7px 4px; border-bottom: 1px solid var(--line); }
 .rank td:last-child { text-align: right; white-space: nowrap; }
 .tt-note { font-size: .9rem; color: var(--muted); }
+.q.locked { filter: blur(3px); opacity: .55; pointer-events: none; user-select: none; }
+.gate { text-align: center; background: linear-gradient(135deg, #53468F, #7a6cc0); color: #fff; border-radius: var(--r); padding: 20px 16px; margin: 14px 0; }
+.gate h3 { margin: 0 0 6px; } .gate p { margin: 0 0 14px; opacity: .95; }
+.gate .btn { background: #fff; color: var(--ink); font-weight: 700; padding: 12px 20px; }
 .banner-warn { background: var(--warn); border: 1px solid #f3d9a4; border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; }
 @media (max-width: 560px) { .tt-box { padding: 16px 13px; } .q .cau { font-size: 1.12rem; } .opt { font-size: 1.04rem; } }
 </style>
@@ -74,6 +78,7 @@ const NUM = ["①", "②", "③", "④"];
 const todayVN = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
 const dmy = (d) => d.slice(8, 10) + "/" + d.slice(5, 7);
 const PENDING = "nari-tt-pending";
+const FREE = 2; // số câu làm thử khi chưa đăng nhập
 const blank = (t) => t.replace(/\(\s*\)/g, "(" + "&nbsp;".repeat(10) + ")");
 
 // ---- Tải đề của tuần
@@ -118,7 +123,7 @@ function render() {
       <p>${esc(W.mo_ta)} Mỗi ngày 1 đề 4 câu, nộp bài là biết điểm và xem giải thích ngay.</p>
       <div class="tt-docs">📚 Ôn trước khi làm: ${W.tai_lieu.map((t) => `<a href="${esc(t.url)}" target="_blank">${esc(t.ten)}</a>`).join("")}</div>
       ${user ? `<div class="tt-me">Tuần này em đã làm <b>${doneCount}/${W.de.length}</b> đề ${"🔥".repeat(Math.min(doneCount, 7))}</div>`
-             : `<div class="tt-me">Đăng nhập Google khi nộp bài để lưu kết quả và lên Bảng vàng nhé.</div>`}
+             : `<div class="tt-me">Làm thử ${FREE} câu đầu miễn phí, đăng nhập Google để làm tiếp, lưu kết quả và lên Bảng vàng.</div>`}
     </section>
 
     <div class="tt-tabs">${W.de.map((s) => {
@@ -148,14 +153,15 @@ function renderQuiz() {
   const showResult = (a && !practice) || picks.done;
   const chosen = showResult ? (picks.done ? picks : a.answers) : picks;
   const score = showResult ? cur.cau.filter((q, i) => chosen[i] === q.dap).length : 0;
+  const locked = !user && !showResult;
   const box = $("#quiz");
   box.innerHTML = `
     <h2>${esc(cur.ten)} · ngày ${dmy(cur.ngay)}</h2>
-    <p class="tt-note" style="margin:0 0 6px">${practice ? "Làm lại để luyện — lần này không tính điểm." : a ? "Em đã nộp đề này. Kết quả lần đầu đã được lưu." : "Chọn đáp án cho cả 4 câu rồi bấm Nộp bài."}</p>
+    <p class="tt-note" style="margin:0 0 6px">${practice ? "Làm lại để luyện — lần này không tính điểm." : a ? "Em đã nộp đề này. Kết quả lần đầu đã được lưu." : locked ? `Làm thử ${FREE} câu đầu — đăng nhập Google để làm tiếp và xem kết quả.` : "Chọn đáp án cho cả 4 câu rồi bấm Nộp bài."}</p>
     ${showResult ? `<div class="score"><div class="num">${score}/${cur.cau.length}</div>
       <p>${score === cur.cau.length ? "Xuất sắc! Đúng hết rồi 🎉" : score >= cur.cau.length / 2 ? "Tốt lắm! Xem lại câu sai bên dưới nhé 💪" : "Không sao, đọc kỹ giải thích là lần sau làm được 💪"}</p></div>` : ""}
-    ${cur.cau.map((q, i) => `
-      <div class="q">
+    ${cur.cau.map((q, i) => `${locked && i === FREE ? gateHtml() : ""}
+      <div class="q ${locked && i >= FREE ? "locked" : ""}">
         <div class="de">[${q.loai}] ${blank(esc(q.de))}</div>
         <p class="cau"><b class="n">${i + 1}.</b>${blank(q.cau)}${showResult ? (chosen[i] === q.dap ? `<span class="mark ok">✓</span>` : `<span class="mark no">✗</span>`) : ""}</p>
         <div class="opts">${q.o.map((t, k) => {
@@ -169,7 +175,7 @@ function renderQuiz() {
       </div>`).join("")}
     <div class="tt-actions">${showResult
       ? `<button class="btn" id="again">↻ Làm lại để luyện</button>${nextBtn()}`
-      : `<button class="btn primary big" id="submit">Nộp bài</button><span class="tt-note" id="left"></span>`}</div>`;
+      : locked ? "" : `<button class="btn primary big" id="submit">Nộp bài</button><span class="tt-note" id="left"></span>`}</div>`;
 
   box.querySelectorAll(".opt:not([disabled])").forEach((b) => b.onclick = () => {
     picks[+b.dataset.q] = +b.dataset.k; renderQuiz();
@@ -177,8 +183,21 @@ function renderQuiz() {
   const left = cur.cau.length - cur.cau.filter((_, i) => picks[i] !== undefined).length;
   if ($("#left")) $("#left").textContent = left ? `Còn ${left} câu chưa chọn` : "";
   $("#submit") && ($("#submit").onclick = submit);
+  $("#gateLogin") && ($("#gateLogin").onclick = goLogin);
   $("#again") && ($("#again").onclick = () => { practice = true; picks = []; renderQuiz(); });
   const nx = $("#next"); nx && (nx.onclick = () => document.querySelector(`.tt-tab[data-id="${nx.dataset.id}"]`).click());
+}
+
+function gateHtml() {
+  const did = picks.slice(0, FREE).filter((x) => x !== undefined).length;
+  return `<div class="gate"><h3>🔒 Đăng nhập để làm tiếp câu ${FREE + 1}–${cur.cau.length}</h3>
+    <p>${did ? `Em đã làm ${did}/${FREE} câu — bài làm được giữ nguyên, ` : ""}đăng nhập Google (1 chạm) để làm tiếp, xem điểm, giải thích và có tên trên Bảng vàng.</p>
+    <button class="btn" id="gateLogin">Đăng nhập Google để làm tiếp</button></div>`;
+}
+
+function goLogin() {
+  sessionStorage.setItem(PENDING, JSON.stringify({ set: cur.id, picks: [...picks] }));
+  login(location.origin + location.pathname + `?de=${cur.id}` + (param("tuan") ? "&tuan=" + param("tuan") : ""));
 }
 
 function nextBtn() {
@@ -189,12 +208,7 @@ function nextBtn() {
 async function submit() {
   if (cur.cau.some((_, i) => picks[i] === undefined)) { toast("Em chọn đủ 4 câu rồi nộp nhé!", false); return; }
   if (practice || mine[cur.id]) { picks.done = true; renderQuiz(); return; }
-  if (!user) {
-    sessionStorage.setItem(PENDING, JSON.stringify({ set: cur.id, picks }));
-    const back = location.origin + location.pathname + `?de=${cur.id}` + (param("tuan") ? "&tuan=" + param("tuan") : "");
-    login(back);
-    return;
-  }
+  if (!user) { goLogin(); return; }
   await save(picks);
 }
 
@@ -238,7 +252,9 @@ if (pend && user) {
   if (s) {
     cur = s;
     if (mine[s.id]) { toast("Em đã nộp đề này trước đó rồi — đây là kết quả lần đầu."); render(); }
-    else { picks = pend.picks; render(); await save(pend.picks); }
+    else { picks = pend.picks.map((x) => (x === null ? undefined : x)); render();
+      toast("Đăng nhập xong! Em làm tiếp các câu còn lại nhé 💪");
+      document.querySelectorAll(".q")[FREE]?.scrollIntoView({ behavior: "smooth", block: "center" }); }
   }
 }
 </script>
