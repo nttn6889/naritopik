@@ -23,72 +23,76 @@
  "de": [
   {
    "id": "t01-d1",
-   "ten": "Đề 1",
+   "ten": "Đề 1 · Đề thật kỳ 60",
    "ngay": "2026-12-15",
    "cau": [
     {
      "so": 1,
      "loai": "1-2",
      "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
-     "cau": "어제는 너무 피곤해서 옷도 못 갈아입고 (    ).",
+     "cau": "휴대 전화를 (    ) 내려야 할 역을 지나쳤다.",
      "o": [
-      "잠이 들어 버렸다",
-      "잠이 들기로 했다",
-      "잠이 들려고 했다",
-      "잠이 들 걸 그랬다"
+      "보든지",
+      "보다가",
+      "보려면",
+      "보고서"
      ],
-     "dap": 0,
-     "full": "어제는 너무 피곤해서 옷도 못 갈아입고 잠이 들어 버렸다.",
-     "dich": "Hôm qua mệt quá nên chưa kịp thay quần áo đã ngủ thiếp đi mất.",
-     "gt": "<b>-아/어 버리다</b>: việc đã xảy ra trọn vẹn, thường kèm cảm giác tiếc hoặc ngoài ý muốn. “못 갈아입고” cho thấy ngủ mất lúc nào không hay. -려고 하다 (định làm), -기로 하다 (quyết định làm) không hợp vì không ai “quyết định” ngủ khi chưa thay đồ; -(으)ㄹ 걸 그랬다 là tiếc vì đã không làm."
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 60 · câu 1",
+     "full": "휴대 전화를 보다가 내려야 할 역을 지나쳤다.",
+     "dich": "Đang mải xem điện thoại thì đi quá ga cần xuống.",
+     "gt": "<b>-다가</b>: đang làm A thì xảy ra B (thường ngoài ý muốn). -든지 = hoặc / bất kể; -(으)려면 = nếu muốn; -고서 = làm xong rồi mới."
     },
     {
      "so": 2,
      "loai": "1-2",
      "de": "(    )에 들어갈 가장 알맞은 것을 고르십시오.",
-     "cau": "비가 많이 (    ) 축구 경기는 예정대로 진행되었다.",
+     "cau": "한국 친구 덕분에 한국 문화를 많이 (    ).",
      "o": [
-      "오다가",
-      "오느라고",
-      "왔는데도",
-      "오길래"
+      "알게 되었다",
+      "알도록 했다",
+      "알아도 된다",
+      "알아야 한다"
      ],
-     "dap": 2,
-     "full": "비가 많이 왔는데도 축구 경기는 예정대로 진행되었다.",
-     "dich": "Dù mưa rất to nhưng trận bóng đá vẫn diễn ra theo đúng kế hoạch.",
-     "gt": "<b>-았/었는데도</b>: nhượng bộ — dù A nhưng B vẫn xảy ra (kết quả trái với mong đợi). -느라고 chỉ lý do khi chủ ngữ là người làm việc gì đó; -길래 là lý do dẫn tới hành động của người nói; -다가 là chuyển hành động."
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 60 · câu 2",
+     "full": "한국 친구 덕분에 한국 문화를 많이 알게 되었다.",
+     "dich": "Nhờ có bạn người Hàn mà tôi đã biết được nhiều về văn hóa Hàn Quốc.",
+     "gt": "<b>-게 되다</b>: trở nên, dẫn đến kết quả (không do mình chủ động) — dấu hiệu “덕분에”. -도록 했다 = cho/bắt (ai) làm; -아/어도 된다 = được phép; -아/어야 한다 = phải."
     },
     {
      "so": 3,
      "loai": "3-4",
      "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
-     "cau": "갑자기 버스가 <u>멈추는 바람에</u> 넘어질 뻔했다.",
+     "cau": "동생은 차를 <u>타기만 하면</u> 멀미를 한다.",
      "o": [
-      "멈추는 대로",
-      "멈추는 탓에",
-      "멈추는 동안",
-      "멈추고 나서"
+      "탈 만해서",
+      "타는 탓에",
+      "탈 때마다",
+      "타는 동안"
      ],
-     "dap": 1,
-     "full": "갑자기 버스가 멈추는 바람에 넘어질 뻔했다.",
-     "dich": "Vì xe buýt đột ngột dừng lại nên tôi suýt nữa thì ngã.",
-     "gt": "<b>-는 바람에 ≈ -는 탓에</b>: nguyên nhân bất ngờ dẫn tới kết quả xấu. -는 대로 = ngay khi; -고 나서 = sau khi; -는 동안 = trong lúc."
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 60 · câu 3",
+     "full": "동생은 차를 타기만 하면 멀미를 한다.",
+     "dich": "Em tôi hễ cứ đi xe là bị say xe.",
+     "gt": "<b>-기만 하면 ≈ -(으)ㄹ 때마다</b>: hễ… là (lần nào cũng vậy). -(으)ㄹ 만하다 = đáng để; -는 탓에 = vì (xấu); -는 동안 = trong lúc."
     },
     {
      "so": 4,
      "loai": "3-4",
      "de": "밑줄 친 부분과 의미가 비슷한 것을 고르십시오.",
-     "cau": "아침을 거르면 점심에 과식을 <u>하기 십상이다</u>.",
+     "cau": "이 컴퓨터는 낡아서 <u>수리해 봐야</u> 오래 쓰기 어렵다.",
      "o": [
-      "하는 척한다",
-      "할 리가 없다",
-      "할 만하다",
-      "하기 쉽다"
+      "수리해 보니까",
+      "수리하는 대로",
+      "수리하는 바람에",
+      "수리한다고 해도"
      ],
      "dap": 3,
-     "full": "아침을 거르면 점심에 과식을 하기 십상이다.",
-     "dich": "Nếu bỏ bữa sáng thì rất dễ ăn quá nhiều vào bữa trưa.",
-     "gt": "<b>-기 십상이다 ≈ -기 쉽다</b>: rất dễ xảy ra (thường là điều không tốt). -(으)ㄹ 리가 없다 = không đời nào; -(으)ㄹ 만하다 = đáng để làm; -는 척하다 = giả vờ."
+     "nguon": "Đề thật TOPIK II kỳ 60 · câu 4",
+     "full": "이 컴퓨터는 낡아서 수리해 봐야 오래 쓰기 어렵다.",
+     "dich": "Máy tính này cũ rồi nên có sửa thì cũng khó dùng được lâu.",
+     "gt": "<b>-아/어 봐야 ≈ -ㄴ/는다고 해도</b>: có làm thì cũng vô ích, kết quả không thay đổi. -아/어 보니까 = thử làm thì thấy; -는 대로 = ngay khi; -는 바람에 = vì (xấu)."
     }
    ]
   },
