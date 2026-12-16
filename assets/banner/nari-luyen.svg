@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+<rect width="1200" height="600" fill="#EFEBFA"/>
+<circle cx="900" cy="300" r="260" fill="#E2DBF5"/><circle cx="1080" cy="120" r="90" fill="#F6E7BF"/>
+<!-- phiếu OMR -->
+<g transform="translate(600 120) rotate(-6)">
+ <rect width="250" height="340" rx="16" fill="#fff" stroke="#E6E2F0" stroke-width="3"/>
+ <rect x="0" y="0" width="250" height="46" rx="16" fill="#D23B45"/><rect x="0" y="30" width="250" height="16" fill="#D23B45"/>
+ <g font-family="Arial" font-size="15" fill="#5E5A75">
+ <g transform="translate(26 80)"><text y="5">1</text><g fill="none" stroke="#B9B2D2" stroke-width="2"><circle cx="50" cy="0" r="10"/><circle cx="85" cy="0" r="10"/><circle cx="155" cy="0" r="10"/><circle cx="190" cy="0" r="10"/></g><circle cx="120" cy="0" r="10" fill="#14112A"/></g>
+ <g transform="translate(26 120)"><text y="5">2</text><g fill="none" stroke="#B9B2D2" stroke-width="2"><circle cx="85" cy="0" r="10"/><circle cx="120" cy="0" r="10"/><circle cx="155" cy="0" r="10"/><circle cx="190" cy="0" r="10"/></g><circle cx="50" cy="0" r="10" fill="#14112A"/></g>
+ <g transform="translate(26 160)"><text y="5">3</text><g fill="none" stroke="#B9B2D2" stroke-width="2"><circle cx="50" cy="0" r="10"/><circle cx="85" cy="0" r="10"/><circle cx="120" cy="0" r="10"/><circle cx="190" cy="0" r="10"/></g><circle cx="155" cy="0" r="10" fill="#14112A"/></g>
+ <g transform="translate(26 200)"><text y="5">4</text><g fill="none" stroke="#B9B2D2" stroke-width="2"><circle cx="50" cy="0" r="10"/><circle cx="120" cy="0" r="10"/><circle cx="155" cy="0" r="10"/><circle cx="190" cy="0" r="10"/></g><circle cx="85" cy="0" r="10" fill="#14112A"/></g>
+ <g transform="translate(26 240)"><text y="5">5</text><g fill="none" stroke="#B9B2D2" stroke-width="2"><circle cx="50" cy="0" r="10"/><circle cx="85" cy="0" r="10"/><circle cx="120" cy="0" r="10"/><circle cx="155" cy="0" r="10"/><circle cx="190" cy="0" r="10"/></g></g>
+ </g>
+ <rect x="26" y="280" width="198" height="34" rx="10" fill="#53468F"/>
+</g>
+<!-- điện thoại -->
+<g transform="translate(860 90) rotate(5)">
+ <rect width="210" height="420" rx="34" fill="#14112A"/><rect x="12" y="14" width="186" height="392" rx="24" fill="#fff"/>
+ <rect x="30" y="44" width="110" height="12" rx="6" fill="#53468F"/>
+ <rect x="30" y="72" width="150" height="70" rx="12" fill="#F7F6FB"/>
+ <rect x="30" y="158" width="150" height="34" rx="10" fill="#E6F5EE" stroke="#1F8A5B" stroke-width="2"/>
+ <rect x="30" y="200" width="150" height="34" rx="10" fill="#F7F6FB"/>
+ <rect x="30" y="242" width="150" height="34" rx="10" fill="#FDECEE" stroke="#D23B45" stroke-width="2"/>
+ <rect x="30" y="284" width="150" height="34" rx="10" fill="#F7F6FB"/>
+ <rect x="30" y="340" width="150" height="40" rx="12" fill="#D4A843"/>
+ <path d="M160 168 l8 8 l14 -16" stroke="#1F8A5B" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g fill="#D4A843"><path d="M560 110 l6 14 l15 2 l-11 10 l3 15 l-13 -7 l-13 7 l3 -15 l-11 -10 l15 -2z"/><path d="M1120 470 l5 11 l12 2 l-9 8 l2 12 l-10 -6 l-10 6 l2 -12 l-9 -8 l12 -2z"/></g>
+</svg>

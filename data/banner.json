@@ -1,0 +1,47 @@
+{
+  "_huong_dan": "Khung ảnh trang chủ (cô sửa file này, không cần build). Mỗi mục là 1 ảnh trong khung chạy. 'loai': canh = ảnh cảnh / sinh viên lúc bình thường; quang-cao = banner quảng cáo. 'tu' / 'den' (YYYY-MM-DD, không bắt buộc) = chỉ hiện trong khoảng ngày đó. 'anh' = đường dẫn ảnh (bỏ ảnh vào assets/banner/, nên rộng 1600px, jpg/webp). 'nen' = màu nền của khung, nên gần màu ảnh. Lịch thi / điểm thi tự thêm từ data/lich-thi-vn.json, không cần ghi ở đây. 'giay' = số giây mỗi ảnh.",
+  "giay": 6,
+  "banner": [
+    {
+      "loai": "canh",
+      "anh": "/assets/banner/canh-cung-dien.svg",
+      "nen": "#FCE8DA",
+      "nhan": "한국 · Hàn Quốc",
+      "tieu_de": "Tiếng Hàn mở ra cả một đất nước",
+      "mo_ta": "Du học, việc làm, cuộc sống ở Hàn đều bắt đầu từ một tấm bằng TOPIK.",
+      "nut": "Bắt đầu ôn TOPIK II",
+      "link": "/luyen-de/"
+    },
+    {
+      "loai": "quang-cao",
+      "anh": "/assets/banner/nari-luyen.svg",
+      "nen": "#EFEBFA",
+      "nhan": "★ Gói Nari Luyện",
+      "tieu_de": "Luyện đề thật có giải thích tiếng Việt",
+      "mo_ta": "Từ vựng, ngữ pháp, tách cụm cho từng câu đề. 3 tháng 149.000đ (khai trương).",
+      "nut": "Xem gói Nari Luyện",
+      "link": "/nang-cap/"
+    },
+    {
+      "loai": "canh",
+      "anh": "/assets/banner/canh-dai-hoc.svg",
+      "nen": "#E4EEF7",
+      "nhan": "대학교 · Đại học Hàn Quốc",
+      "tieu_de": "Một ngày trên giảng đường Hàn Quốc",
+      "mo_ta": "TOPIK cấp 3–4 là điều kiện vào hầu hết các trường đại học Hàn. Ôn đúng dạng câu, đi nhanh hơn.",
+      "nut": "Xem cấu trúc đề TOPIK II",
+      "link": "/de-thi-topik/cau-truc-de-topik-2/"
+    },
+    {
+      "loai": "quang-cao",
+      "anh": "/tai-lieu/anh/cau-1-2.jpg",
+      "kieu": "bia",
+      "nen": "#F6EEDB",
+      "nhan": "📄 Tài liệu miễn phí",
+      "tieu_de": "Ngữ pháp TOPIK II câu 1–4, bản in A4",
+      "mo_ta": "Có ví dụ, lưu ý và câu làm thử. Tải về miễn phí.",
+      "nut": "Tải PDF miễn phí",
+      "link": "/tai-lieu/"
+    }
+  ]
+}

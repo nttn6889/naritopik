@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9D9C4"/><stop offset=".55" stop-color="#FCE8DA"/><stop offset="1" stop-color="#FFF4EA"/></linearGradient>
+<linearGradient id="mt1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9B6D9"/><stop offset="1" stop-color="#E7DCEB"/></linearGradient>
+<linearGradient id="mt2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C8BBE"/><stop offset="1" stop-color="#C5B8D8"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B3552"/><stop offset="1" stop-color="#25213A"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6E0"/><stop offset="1" stop-color="#FFF6E0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="600" fill="url(#sky)"/>
+<circle cx="860" cy="170" r="160" fill="url(#sun)"/><circle cx="860" cy="170" r="52" fill="#FFF3D6"/>
+<path d="M0 330 L120 250 L230 300 L360 190 L470 270 L600 200 L720 280 L850 210 L980 290 L1100 230 L1200 280 V600 H0Z" fill="url(#mt1)"/>
+<path d="M0 380 L150 300 L280 350 L420 280 L560 360 L700 300 L830 360 L980 310 L1200 370 V600 H0Z" fill="url(#mt2)" opacity=".85"/>
+<!-- tường thành -->
+<rect x="0" y="430" width="1200" height="170" fill="#EBD9C9"/>
+<rect x="0" y="430" width="1200" height="14" fill="#5B4A63"/>
+<!-- cung điện -->
+<g transform="translate(560 250)">
+ <rect x="40" y="150" width="400" height="40" fill="#D8C2AE"/>
+ <rect x="60" y="110" width="360" height="42" fill="#B5434A"/>
+ <g fill="#2F7A6B"><rect x="60" y="104" width="360" height="8"/></g>
+ <g fill="#F3E6D6"><rect x="90" y="118" width="40" height="34"/><rect x="150" y="118" width="40" height="34"/><rect x="290" y="118" width="40" height="34"/><rect x="350" y="118" width="40" height="34"/></g>
+ <rect x="215" y="118" width="50" height="34" fill="#4A2B33"/>
+ <path d="M10 108 Q20 96 40 92 L440 92 Q460 96 470 108 Q480 112 492 104 L470 80 L10 80 L-12 104 Q0 112 10 108Z" fill="url(#roof)"/>
+ <rect x="90" y="56" width="300" height="26" fill="#B5434A"/><rect x="90" y="52" width="300" height="6" fill="#2F7A6B"/>
+ <path d="M60 54 Q70 44 90 40 L390 40 Q410 44 420 54 Q432 58 444 50 L420 24 Q330 14 240 12 Q150 14 60 24 L36 50 Q48 58 60 54Z" fill="url(#roof)"/>
+</g>
+<!-- hoa anh đào -->
+<g>
+ <path d="M150 600 C160 520 140 470 170 420 C185 395 200 380 230 372" stroke="#5A3B3E" stroke-width="14" fill="none" stroke-linecap="round"/>
+ <path d="M170 430 C130 410 100 400 70 404" stroke="#5A3B3E" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <g fill="#F7B8C8"><circle cx="230" cy="360" r="58"/><circle cx="160" cy="380" r="62"/><circle cx="90" cy="395" r="52"/><circle cx="290" cy="395" r="44"/><circle cx="200" cy="320" r="46"/><circle cx="40" cy="420" r="40"/></g>
+ <g fill="#FBD3DD"><circle cx="210" cy="345" r="34"/><circle cx="130" cy="370" r="36"/><circle cx="260" cy="380" r="26"/><circle cx="80" cy="390" r="26"/></g>
+ <g fill="#F49AB0" opacity=".9"><circle cx="420" cy="470" r="5"/><circle cx="380" cy="520" r="4"/><circle cx="470" cy="420" r="4"/><circle cx="320" cy="470" r="5"/><circle cx="520" cy="500" r="3"/><circle cx="1080" cy="470" r="4"/><circle cx="1010" cy="520" r="5"/></g>
+ <path d="M1150 600 C1140 530 1160 480 1130 440" stroke="#5A3B3E" stroke-width="12" fill="none" stroke-linecap="round"/>
+ <g fill="#F7B8C8"><circle cx="1130" cy="420" r="58"/><circle cx="1190" cy="440" r="50"/><circle cx="1070" cy="440" r="44"/></g>
+ <g fill="#FBD3DD"><circle cx="1120" cy="410" r="32"/><circle cx="1180" cy="430" r="24"/></g>
+</g>
+</svg>
