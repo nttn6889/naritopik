@@ -109,10 +109,6 @@ function postText(s) {
   return `📝 THỬ THÁCH TOPIK MỖI NGÀY · ${s.ten.toUpperCase()} (${dmy(s.ngay)})
 Dạng câu 1–4 TOPIK II · 4 câu ${s.cau[0].nguon ? "trong đề thi thật" : ""} · làm khoảng 5 phút
 
-Ví dụ câu 1:
-${zaloCau(s.cau[0])}
-${s.cau[0].o.map((t, k) => `${NUM[k]} ${t}`).join("\n")}
-
 👉 Làm cả 4 câu tại đây, nộp bài là biết điểm + giải thích ngay:
 ${SITE}?de=${s.id}
 
