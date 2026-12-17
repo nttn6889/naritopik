@@ -105,6 +105,163 @@ GOC = {
   am_list=[('행 HÀNH / HÀNG','đi, làm; hàng','hanh'),('행 HẠNH','hạnh phúc, may mắn','hanh-may-man'),('행 HẠNH','cây mơ, cây hạnh (ít gặp)','')],
   meo='Từ có 행 mà nghĩa là <b>vui, may, phúc</b> → gốc HẠNH (행복, 행운, 다행, 불행). Nghĩa là <b>đi, làm</b> → gốc HÀNH (여행, 행동). Lưu ý thêm 요행 (cầu may, ăn may) cũng mang nghĩa may nhưng viết bằng gốc khác (hãnh).',
 ),
+'nu-con-gai': dict(
+  so=45, am='여', hv='NỮ', ngan='con gái, phụ nữ', app='%E5%A5%B3',
+  intro='Gốc <b>여 (nữ)</b> nghĩa là “con gái, phụ nữ”. Gốc này vốn đọc <b>녀</b>: đứng đầu từ đổi thành 여 (여자), đứng sau thường giữ 녀 (자녀, 소녀).',
+  vidu=('여학생', '여 (nữ = con gái) + 학생 (học sinh)', '→ <b>nữ sinh</b>'),
+  nghia=[
+   ('PHỤ NỮ, NỮ GIỚI', 'Chỉ người thuộc giới nữ. Đứng đầu từ đọc 여.', [
+    ('여자','nữ tử','con gái, phụ nữ','여 nữ + 자 tử (người)'),
+    ('여성','nữ tính','phụ nữ, nữ giới','여 nữ + 성 tính (giới)'),
+    ('여학생','nữ học sinh','nữ sinh','여 nữ + 학생 học sinh'),
+    ('여고','nữ cao','trường cấp 3 nữ','여 nữ + 고 cao (cấp 3)'),
+    ('여왕','nữ vương','nữ hoàng','여 nữ + 왕 vương (vua)'),
+    ('여배우','nữ bài ưu','nữ diễn viên','여 nữ + 배우 diễn viên'),
+    ('여주인','nữ chủ nhân','bà chủ','여 nữ + 주인 chủ nhân'),
+    ('여동생','nữ đồng sinh','em gái','여 nữ + 동생 em'),
+    ('남녀','nam nữ','nam và nữ','남 nam + 녀 nữ'),
+    ('남녀노소','nam nữ lão thiếu','mọi người (già trẻ gái trai)','남녀 + 노 lão (già) + 소 thiếu (trẻ)'),
+   ]),
+   ('CON GÁI (trong gia đình)', 'Đứng sau từ khác thường giữ âm 녀.', [
+    ('자녀','tử nữ','con cái','자 tử (con trai) + 녀 nữ (con gái)'),
+    ('장녀','trưởng nữ','con gái cả','장 trưởng + 녀 nữ'),
+    ('손녀','tôn nữ','cháu gái','손 tôn (cháu) + 녀 nữ'),
+    ('모녀','mẫu nữ','mẹ và con gái','모 mẫu (mẹ) + 녀 nữ'),
+    ('소녀','thiếu nữ','cô bé, thiếu nữ','소 thiếu (nhỏ) + 녀 nữ'),
+   ]),
+  ],
+  bay=[('여','KHÁC','ít gặp','Âm 여 còn vài gốc ít gặp. Chỉ cần biết từ, chưa cần học gốc:', [
+    ('여론','dư luận','dư luận','여 dư (đông người, khác gốc dư = thừa) + 론 luận'),
+    ('여전히','như tiền + 히','vẫn, vẫn như trước','여 như + 전 tiền (trước) + 히'),
+    ('결여','khuyết như','thiếu, thiếu sót','결 khuyết (thiếu) + 여 như'),
+    ('화려하다','hoa lệ','rực rỡ, lộng lẫy','화 hoa + 려 lệ (đẹp) + 하다'),
+    ('여과','lự quá','lọc','여 lự (lọc) + 과 quá (qua)'),
+  ], '⚠️ Âm 여 còn vài gốc ít gặp'),
+  ('여','','','Rất nhiều từ bắt đầu bằng 여 là <b>từ thuần Hàn</b>, không có gốc Hán, nên đừng cố tìm âm Hán Việt. Người mới học hay gặp nhất:', [
+    ('여기','—','ở đây','từ thuần Hàn'),
+    ('여보세요','—','a lô (nghe điện thoại)','từ thuần Hàn'),
+    ('여름','—','mùa hè','từ thuần Hàn'),
+    ('여덟','—','số tám','từ thuần Hàn'),
+    ('여러','—','nhiều, các','từ thuần Hàn'),
+    ('여우','—','con cáo','từ thuần Hàn'),
+  ], '⚠️ Không phải 여 nào cũng là gốc Hán!')], am_list=[('여 NỮ','con gái, phụ nữ','nu-con-gai'),('여 DỮ / DỰ','cho; tham gia','du-tham-gia'),('여 LỮ','đi xa','lu-di-xa'),('여 DƯ','thừa, còn lại','du-thua'),('여 (gốc khác)','dư luận, như, lệ, lự — ít gặp','')],
+  meo='Thấy 여 đi với từ chỉ người (여자, 여학생, 여왕) → gốc <b>NỮ</b>. Đứng sau từ khác thì thường đọc <b>녀</b> (자녀, 소녀, 손녀).',
+),
+'du-tham-gia': dict(
+  so=46, am='여', hv='DỮ / DỰ', ngan='cho; tham gia', app='%E8%88%87',
+  intro='Gốc <b>여 (dữ / dự)</b> có nghĩa “cho, trao” và “tham dự, góp vào”. Tiếng Việt có “tham dự”, “can dự” cùng gốc này.',
+  vidu=('참여', '참 (tham = tham gia) + 여 (dự = góp vào)', '→ <b>tham gia</b>'),
+  nghia=[
+   ('CHO, TRAO', 'Đưa cho người khác.', [
+    ('대여','thải dữ','cho thuê, cho mượn','대 thải (cho vay) + 여 cho'),
+    ('급여','cấp dữ','tiền lương','급 cấp (cấp phát) + 여 cho'),
+    ('수여','thụ dữ','trao (bằng, giải thưởng)','수 thụ (trao) + 여 cho'),
+    ('부여','phụ dữ','trao, gán (quyền, ý nghĩa)','부 phụ (gắn kèm) + 여 cho'),
+    ('기여','ký dữ','đóng góp','기 ký (gửi) + 여 cho'),
+    ('여건','dữ kiện','điều kiện, hoàn cảnh (cho sẵn)','여 cho + 건 kiện (việc)'),
+   ]),
+   ('THAM DỰ, DÍNH VÀO', 'Góp mặt, có phần trong một việc.', [
+    ('참여','tham dự','tham gia','참 tham + 여 dự'),
+    ('참여자','tham dự giả','người tham gia','참여 + 자 giả (người)'),
+    ('참여율','tham dự suất','tỉ lệ tham gia','참여 + 율 suất (tỉ lệ)'),
+    ('관여','quan dự','can dự, dính vào','관 quan (liên quan) + 여 dự'),
+   ]),
+   ('… HAY KHÔNG', 'Nghĩa phụ “và, với” → dùng để hỏi có hay không.', [
+    ('여부','dữ phủ','có hay không','여 dữ (và) + 부 phủ (không)'),
+   ]),
+  ],
+  bay=[('여','KHÁC','ít gặp','Âm 여 còn vài gốc ít gặp. Chỉ cần biết từ, chưa cần học gốc:', [
+    ('여론','dư luận','dư luận','여 dư (đông người, khác gốc dư = thừa) + 론 luận'),
+    ('여전히','như tiền + 히','vẫn, vẫn như trước','여 như + 전 tiền (trước) + 히'),
+    ('결여','khuyết như','thiếu, thiếu sót','결 khuyết (thiếu) + 여 như'),
+    ('화려하다','hoa lệ','rực rỡ, lộng lẫy','화 hoa + 려 lệ (đẹp) + 하다'),
+    ('여과','lự quá','lọc','여 lự (lọc) + 과 quá (qua)'),
+  ], '⚠️ Âm 여 còn vài gốc ít gặp'),
+  ('여','','','Rất nhiều từ bắt đầu bằng 여 là <b>từ thuần Hàn</b>, không có gốc Hán, nên đừng cố tìm âm Hán Việt. Người mới học hay gặp nhất:', [
+    ('여기','—','ở đây','từ thuần Hàn'),
+    ('여보세요','—','a lô (nghe điện thoại)','từ thuần Hàn'),
+    ('여름','—','mùa hè','từ thuần Hàn'),
+    ('여덟','—','số tám','từ thuần Hàn'),
+    ('여러','—','nhiều, các','từ thuần Hàn'),
+    ('여우','—','con cáo','từ thuần Hàn'),
+  ], '⚠️ Không phải 여 nào cũng là gốc Hán!')], am_list=[('여 NỮ','con gái, phụ nữ','nu-con-gai'),('여 DỮ / DỰ','cho; tham gia','du-tham-gia'),('여 LỮ','đi xa','lu-di-xa'),('여 DƯ','thừa, còn lại','du-thua'),('여 (gốc khác)','dư luận, như, lệ, lự — ít gặp','')],
+  meo='참여 là từ hay gặp nhất của gốc này: học 참여 trước, rồi nhớ 여 = “cho / góp vào”. Gặp 여부 (có hay không) thì nhớ như cụm cố định.',
+),
+'lu-di-xa': dict(
+  so=47, am='여', hv='LỮ', ngan='đi xa', app='%E6%97%85',
+  intro='Gốc <b>여 (lữ)</b> nghĩa là “đi xa, ở trọ nơi xa”. Gốc này vốn đọc 려, đứng đầu từ đổi thành 여.',
+  vidu=('여행', '여 (lữ = đi xa) + 행 (hành = đi)', '→ <b>du lịch</b>'),
+  nghia=[
+   ('ĐI XA, DU LỊCH', 'Rời nhà đi đến nơi xa.', [
+    ('여행','lữ hành','du lịch','여 lữ (đi xa) + 행 hành (đi)'),
+    ('여행사','lữ hành xã','công ty du lịch','여행 + 사 xã (công ty)'),
+    ('여행지','lữ hành địa','điểm du lịch','여행 + 지 địa (nơi)'),
+    ('여행객','lữ hành khách','khách du lịch','여행 + 객 khách'),
+    ('해외여행','hải ngoại lữ hành','du lịch nước ngoài','해외 hải ngoại + 여행'),
+    ('신혼여행','tân hôn lữ hành','tuần trăng mật','신혼 tân hôn (mới cưới) + 여행'),
+    ('여정','lữ trình','hành trình, chuyến đi','여 lữ + 정 trình (đường đi)'),
+   ]),
+   ('KHÁCH ĐI ĐƯỜNG, Ở TRỌ', 'Người đi xa và những thứ họ dùng.', [
+    ('여객','lữ khách','hành khách','여 lữ + 객 khách'),
+    ('여객선','lữ khách thuyền','tàu chở khách','여객 + 선 thuyền'),
+    ('여객기','lữ khách cơ','máy bay chở khách','여객 + 기 cơ (máy)'),
+    ('여권','lữ khoán','HỘ CHIẾU ⚠️','여 lữ + 권 khoán (giấy tờ): giấy để đi xa'),
+    ('여관','lữ quán','nhà trọ','여 lữ + 관 quán (nhà)'),
+   ]),
+  ],
+  bay=[('여','KHÁC','ít gặp','Âm 여 còn vài gốc ít gặp. Chỉ cần biết từ, chưa cần học gốc:', [
+    ('여론','dư luận','dư luận','여 dư (đông người, khác gốc dư = thừa) + 론 luận'),
+    ('여전히','như tiền + 히','vẫn, vẫn như trước','여 như + 전 tiền (trước) + 히'),
+    ('결여','khuyết như','thiếu, thiếu sót','결 khuyết (thiếu) + 여 như'),
+    ('화려하다','hoa lệ','rực rỡ, lộng lẫy','화 hoa + 려 lệ (đẹp) + 하다'),
+    ('여과','lự quá','lọc','여 lự (lọc) + 과 quá (qua)'),
+  ], '⚠️ Âm 여 còn vài gốc ít gặp'),
+  ('여','','','Rất nhiều từ bắt đầu bằng 여 là <b>từ thuần Hàn</b>, không có gốc Hán, nên đừng cố tìm âm Hán Việt. Người mới học hay gặp nhất:', [
+    ('여기','—','ở đây','từ thuần Hàn'),
+    ('여보세요','—','a lô (nghe điện thoại)','từ thuần Hàn'),
+    ('여름','—','mùa hè','từ thuần Hàn'),
+    ('여덟','—','số tám','từ thuần Hàn'),
+    ('여러','—','nhiều, các','từ thuần Hàn'),
+    ('여우','—','con cáo','từ thuần Hàn'),
+  ], '⚠️ Không phải 여 nào cũng là gốc Hán!')], am_list=[('여 NỮ','con gái, phụ nữ','nu-con-gai'),('여 DỮ / DỰ','cho; tham gia','du-tham-gia'),('여 LỮ','đi xa','lu-di-xa'),('여 DƯ','thừa, còn lại','du-thua'),('여 (gốc khác)','dư luận, như, lệ, lự — ít gặp','')],
+  meo='Gốc lữ gần như chỉ có trong <b>여행, 여객, 여권</b>: thấy 3 nhóm từ này là biết “đi xa”. Xem thêm gốc <a href="/han-han-theo-goc/hanh/">행 (hành)</a> trong 여행.',
+),
+'du-thua': dict(
+  so=48, am='여', hv='DƯ', ngan='thừa, còn lại', app='%E9%A4%98',
+  intro='Gốc <b>여 (dư)</b> nghĩa là “thừa, còn lại”. Tiếng Việt có “dư thừa”, “thặng dư” cùng gốc này.',
+  vidu=('여유', '여 (dư = thừa) + 유 (dụ = rộng rãi)', 'thừa thời gian, thừa sức → <b>thong thả, dư dả</b>'),
+  nghia=[
+   ('THỪA, DƯ RA', 'Có nhiều hơn mức cần.', [
+    ('여유','dư dụ','sự thong thả, dư dả','여 dư + 유 dụ (rộng rãi)'),
+    ('여유롭다','dư dụ + 롭다','thong thả, ung dung','여유 + 롭다 (đuôi tính từ)'),
+    ('여분','dư phần','phần dư, phần dự phòng','여 dư + 분 phần'),
+    ('여력','dư lực','sức còn dư','여 dư + 력 lực (sức)'),
+    ('여지','dư địa','chỗ trống, khả năng (còn cơ hội)','여 dư + 지 địa (chỗ)'),
+   ]),
+   ('CÒN LẠI SAU CÙNG', 'Phần còn sót lại sau một việc.', [
+    ('여가','dư hạ','thời gian rảnh','여 dư + 가 hạ (rảnh rỗi)'),
+    ('여생','dư sinh','quãng đời còn lại','여 dư + 생 sinh (đời sống)'),
+    ('잔여','tàn dư','phần còn lại','잔 tàn (sót lại) + 여 dư'),
+    ('여파','dư ba','ảnh hưởng còn lại','여 dư + 파 ba (sóng): sóng còn sót lại'),
+   ]),
+  ],
+  bay=[('여','KHÁC','ít gặp','Âm 여 còn vài gốc ít gặp. Chỉ cần biết từ, chưa cần học gốc:', [
+    ('여론','dư luận','dư luận','여 dư (đông người, khác gốc dư = thừa) + 론 luận'),
+    ('여전히','như tiền + 히','vẫn, vẫn như trước','여 như + 전 tiền (trước) + 히'),
+    ('결여','khuyết như','thiếu, thiếu sót','결 khuyết (thiếu) + 여 như'),
+    ('화려하다','hoa lệ','rực rỡ, lộng lẫy','화 hoa + 려 lệ (đẹp) + 하다'),
+    ('여과','lự quá','lọc','여 lự (lọc) + 과 quá (qua)'),
+  ], '⚠️ Âm 여 còn vài gốc ít gặp'),
+  ('여','','','Rất nhiều từ bắt đầu bằng 여 là <b>từ thuần Hàn</b>, không có gốc Hán, nên đừng cố tìm âm Hán Việt. Người mới học hay gặp nhất:', [
+    ('여기','—','ở đây','từ thuần Hàn'),
+    ('여보세요','—','a lô (nghe điện thoại)','từ thuần Hàn'),
+    ('여름','—','mùa hè','từ thuần Hàn'),
+    ('여덟','—','số tám','từ thuần Hàn'),
+    ('여러','—','nhiều, các','từ thuần Hàn'),
+    ('여우','—','con cáo','từ thuần Hàn'),
+  ], '⚠️ Không phải 여 nào cũng là gốc Hán!')], am_list=[('여 NỮ','con gái, phụ nữ','nu-con-gai'),('여 DỮ / DỰ','cho; tham gia','du-tham-gia'),('여 LỮ','đi xa','lu-di-xa'),('여 DƯ','thừa, còn lại','du-thua'),('여 (gốc khác)','dư luận, như, lệ, lự — ít gặp','')],
+  meo='<b>여유</b> và <b>여가</b> là 2 từ hay gặp nhất: thấy nghĩa “rảnh, thong thả, còn thừa” → gốc DƯ.',
+),
 }
 
 CSS = '''<style>.gk .w{font-size:1.25em;font-weight:700;color:var(--pur,#53468F)}.gk .hv{display:block;font-size:.85em;color:var(--muted,#5f5a78)}
@@ -132,14 +289,16 @@ def trang(slug, g):
      '<p><b>Nghĩa</b> là ý của gốc đó. Một gốc có thể có <b>nhiều nghĩa</b>, nên ta chia từ vựng theo từng nghĩa cho dễ nhớ. '
      'Ngược lại, <b>nhiều gốc khác nhau có thể đọc cùng một âm</b> tiếng Hàn (bẫy cùng âm, xem cuối bài).</p>',
      f'<div class="gbox"><div>Ví dụ tách gốc:</div><div><span class="big" lang="ko">{E(vk)}</span> = <span lang="ko">{vt}</span></div><div>→ {vn}</div></div>',
-     *([f'<h2>Âm {g["am"]} có {len(g["am_list"])} gốc khác nhau</h2><p>Tiếng Hàn chỉ có một âm <b lang="ko">{g["am"]}</b>, nhưng tiếng Việt tách được thành nhiều gốc. Trang này học gốc <b>{g["hv"].lower()}</b> ({E(g["ngan"])}).</p><div class="tw"><table class="gk"><thead><tr><th>Gốc</th><th>Nghĩa</th><th>Trang học</th></tr></thead><tbody>'
+     *([f'<h2>Âm {g["am"]} có những gốc nào?</h2><p>Tiếng Hàn chỉ có một âm <b lang="ko">{g["am"]}</b>, nhưng tiếng Việt tách được thành nhiều gốc. Trang này học gốc <b>{g["hv"].lower()}</b> ({E(g["ngan"])}).</p><div class="tw"><table class="gk"><thead><tr><th>Gốc</th><th>Nghĩa</th><th>Trang học</th></tr></thead><tbody>'
         + ''.join(f'<tr><td><b>{E(a)}</b></td><td>{E(n)}</td><td>' + (('<b>đang xem</b>' if sl == slug else f'<a href="/han-han-theo-goc/{sl}/">xem gốc này</a>') if sl else 'ở mục bẫy cuối bài') + '</td></tr>' for a, n, sl in g['am_list']) + '</tbody></table></div>'] if g.get('am_list') else []),
      '<p><b>Cách học:</b> nhìn từ → tách từng âm tiết → mỗi âm tiết là một gốc → ghép nghĩa các gốc lại là đoán được nghĩa từ.</p>',
      f'<h2>Gốc {g["am"]} ({g["hv"].lower()}) có {len(g["nghia"])} nghĩa</h2><ol>' + ''.join(f'<li><b>{E(t)}</b>: {len(tu)} từ</li>' for t, _, tu in g['nghia']) + '</ol>']
     for i, (t, gt, tu) in enumerate(g['nghia'], 1):
         b += [f'<h2>Nghĩa {i}: {E(t)}</h2>', f'<p>{E(gt)}</p>', bang(tu)]
-    for a, hv, ng, gt, tu in g['bay']:
-        b += [f'<h2>⚠️ Bẫy: {a} còn là gốc {hv} ({ng})</h2>', f'<p>{gt}</p>', bang(tu)]
+    for it in g['bay']:
+        a, hv, ng, gt, tu = it[:5]
+        head = it[5] if len(it) > 5 else f'⚠️ Bẫy: {a} còn là gốc {hv} ({ng})'
+        b += [f'<h2>{head}</h2>', f'<p>{gt}</p>', bang(tu)]
     b += ['<h2>Mẹo nhận biết</h2>', f'<div class="box tip">{g["meo"]}</div>',
           f'<p>👉 Mở thẻ gốc {g["am"]} trong app Nari Hán Hàn (bấm từng âm tiết để xem gốc khác): '
           f'<a href="/han-han/#t=goc&amp;c={g["app"]}">naritopik.com/han-han</a></p>',
