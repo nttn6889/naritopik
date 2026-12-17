@@ -1,0 +1,113 @@
+# Trang "Học Hán Hàn theo gốc" — mỗi gốc 1 trang /han-han-theo-goc/<slug>/ (cô 17/12, cho nhóm Zalo Hán Hàn, người sơ cấp).
+# Không hiện chữ Hán trên trang (cô chốt). Chạy: python3 tools/han_han_goc.py → ghi noi-dung/43-goc-<slug>.html, rồi build.
+# Mỗi từ: (tiếng Hàn, Hán Việt, nghĩa tiếng Việt, tách gốc)
+import json, os, html
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+E = html.escape
+
+GOC = {
+'hanh': dict(
+  so=43, am='행', hv='HÀNH', ngan='đi, làm', app='%E8%A1%8C',
+  intro='Gốc <b>행 (hành)</b> nghĩa gốc là “con đường, bước đi”. Từ “đi”, người ta dùng nó cho “làm, thực hiện”, rồi “lan ra”, và một cách đọc riêng là “hàng”.',
+  vidu=('여행', '여 (lữ = đi xa) + 행 (hành = đi)', 'đi xa → <b>du lịch</b>'),
+  nghia=[
+   ('ĐI, DI CHUYỂN', 'Hành trình, bộ hành, phi hành: 행 ở đây là bước đi, sự di chuyển.', [
+    ('여행','lữ hành','du lịch','여 lữ (đi xa) + 행 đi'),
+    ('여행사','lữ hành xã','công ty du lịch','여행 + 사 xã (công ty)'),
+    ('여행지','lữ hành địa','điểm du lịch','여행 + 지 địa (nơi)'),
+    ('여행객','lữ hành khách','khách du lịch','여행 + 객 khách'),
+    ('해외여행','hải ngoại lữ hành','du lịch nước ngoài','해외 hải ngoại (nước ngoài) + 여행'),
+    ('신혼여행','tân hôn lữ hành','tuần trăng mật','신혼 tân hôn (mới cưới) + 여행'),
+    ('비행','phi hành','bay','비 phi (bay) + 행 đi'),
+    ('비행기','phi hành cơ','máy bay','비행 + 기 cơ (máy)'),
+    ('보행','bộ hành','đi bộ','보 bộ (bước chân) + 행 đi'),
+    ('보행자','bộ hành giả','người đi bộ','보행 + 자 giả (người)'),
+    ('통행','thông hành','đi lại, qua lại','통 thông (thông qua) + 행 đi'),
+    ('일방통행','nhất phương thông hành','đường một chiều','일방 (một phía) + 통행'),
+    ('주행','tẩu hành','(xe) chạy','주 tẩu (chạy) + 행 đi'),
+    ('운행','vận hành','(xe, tàu) chạy theo tuyến','운 vận (chuyển) + 행 đi'),
+    ('행인','hành nhân','người qua đường','행 đi + 인 nhân (người)'),
+    ('행진','hành tiến','diễu hành','행 đi + 진 tiến (tiến lên)'),
+    ('행성','hành tinh','hành tinh','행 đi + 성 tinh (sao): sao đi quanh mặt trời'),
+   ]),
+   ('LÀM, THỰC HIỆN', 'Từ “đi” thành “làm”: đi làm một việc, thực hiện một việc.', [
+    ('행동','hành động','hành động','행 làm + 동 động'),
+    ('행위','hành vi','hành vi','행 làm + 위 vi (làm)'),
+    ('행사','hành sự','SỰ KIỆN, lễ hội ⚠️','행 làm + 사 sự (việc): việc được tổ chức'),
+    ('행사장','hành sự trường','nơi tổ chức sự kiện','행사 + 장 trường (nơi)'),
+    ('진행','tiến hành','tiến hành, diễn ra','진 tiến + 행 làm'),
+    ('진행자','tiến hành giả','người dẫn chương trình (MC)','진행 + 자 giả (người)'),
+    ('실행','thực hành','thực hiện (kế hoạch)','실 thực (thật) + 행 làm'),
+    ('시행','thi hành','thi hành (luật, chính sách)','시 thi (đưa ra) + 행 làm'),
+    ('수행','toại hành','thực hiện, hoàn thành (nhiệm vụ)','수 toại (làm trọn) + 행 làm'),
+    ('집행','chấp hành','thi hành (án, ngân sách)','집 chấp (cầm) + 행 làm'),
+    ('병행','tịnh hành','làm song song','병 tịnh (cùng lúc) + 행 làm'),
+    ('언행','ngôn hành','lời nói và việc làm','언 ngôn (lời) + 행 làm'),
+    ('행정','hành chính','hành chính','행 làm + 정 chính (việc nước)'),
+    ('폭행','bạo hành','hành hung, đánh người','폭 bạo (bạo lực) + 행 làm'),
+   ]),
+   ('LAN RA, ĐƯỢC LƯU HÀNH', 'Một thứ “đi” khắp nơi: lan ra, được nhiều người dùng.', [
+    ('유행','lưu hành','thịnh hành, mốt','유 lưu (trôi, chảy) + 행 đi'),
+    ('유행어','lưu hành ngữ','từ đang thịnh hành','유행 + 어 ngữ (từ)'),
+    ('발행','phát hành','phát hành (sách, báo, tiền)','발 phát (đưa ra) + 행 đi'),
+    ('흥행','hưng hành','ăn khách (phim, show)','흥 hưng (thịnh) + 행 đi'),
+    ('현행','hiện hành','hiện hành, đang áp dụng','현 hiện (bây giờ) + 행 đi'),
+   ]),
+   ('HÀNG (đọc là “hàng”)', 'Cùng chữ nhưng đọc Hán Việt là “hàng”: hàng lối, cửa hàng.', [
+    ('은행','ngân hàng','ngân hàng','은 ngân (bạc) + 행 hàng (cửa hàng)'),
+   ]),
+  ],
+  bay=('행','HẠNH','may mắn', 'Cùng đọc <b>행</b> nhưng là một gốc KHÁC: <b>hạnh</b> (may mắn). Không liên quan gì đến “đi, làm”.', [
+    ('행복','hạnh phúc','hạnh phúc','행 hạnh + 복 phúc'),
+    ('행복감','hạnh phúc cảm','cảm giác hạnh phúc','행복 + 감 cảm'),
+    ('행운','hạnh vận','may mắn','행 hạnh + 운 vận'),
+    ('다행','đa hạnh','may quá, may mà','다 đa (nhiều) + 행 hạnh'),
+    ('불행','bất hạnh','bất hạnh','불 bất (không) + 행 hạnh'),
+  ]),
+  meo='Gặp 행 thì nghĩ <b>“ĐI / LÀM”</b> trước (여행 = đi xa, 행동 = việc làm). Nghĩa là may mắn, vui vẻ (행복, 행운) thì đó là gốc <b>HẠNH</b>. 은행 là trường hợp riêng, nhớ luôn là “ngân hàng”.',
+),
+}
+
+CSS = '''<style>.gk .w{font-size:1.25em;font-weight:700;color:var(--pur,#53468F)}.gk .hv{display:block;font-size:.85em;color:var(--muted,#5f5a78)}
+.gk td{vertical-align:top}.gk td:last-child{font-size:.9em;color:var(--muted,#5f5a78)}.gbox{border:2px solid #53468F;border-radius:14px;padding:14px 16px;margin:14px 0;background:#f6f4fc}
+.gbox .big{font-size:2.2em;font-weight:800;color:#53468F}</style>'''
+
+
+def bang(tu):
+    r = ''.join(f'<tr><td><span class="w" lang="ko">{E(k)}</span><span class="hv">{E(h)}</span></td><td>{E(n)}</td><td lang="ko">{E(t)}</td></tr>' for k, h, n, t in tu)
+    return f'<div class="tw"><table class="gk"><thead><tr><th>Từ</th><th>Nghĩa</th><th>Tách gốc</th></tr></thead><tbody>{r}</tbody></table></div>'
+
+
+def trang(slug, g):
+    n_tu = sum(len(x[2]) for x in g['nghia']) + len(g['bay'][4])
+    path = f'/han-han-theo-goc/{slug}/'
+    title = f'Gốc Hán Hàn {g["am"]} ({g["hv"].lower()}): {len(g["nghia"])} nghĩa, {n_tu} từ vựng'
+    meta = dict(path=path, nav='hh', title=title + ' | Nari TOPIK',
+        h1=f'Gốc {g["am"]} ({g["hv"].lower()}): {len(g["nghia"])} nghĩa và {n_tu} từ vựng Hán Hàn',
+        desc=f'Học gốc Hán Hàn {g["am"]} ({g["hv"].lower()} – {g["ngan"]}) cho người mới: gốc là gì, nghĩa là gì, {n_tu} từ chia theo từng nghĩa, tách gốc từng từ và bẫy cùng âm.',
+        lead=g['intro'], crumb=[['Trang chủ', '/'], ['Học Hán Hàn', '/hoc-han-han/'], [f'Gốc {g["am"]}', path]])
+    vk, vt, vn = g['vidu']
+    b = [CSS,
+     '<h2>Gốc là gì? Nghĩa là gì?</h2>',
+     '<p><b>Gốc</b> là một âm tiết Hán (một chữ Hán) dùng để ghép thành nhiều từ. Giống tiếng Việt: chữ “hành” có trong <i>hành động, du hành, bộ hành</i>.</p>',
+     '<p><b>Nghĩa</b> là ý của gốc đó. Một gốc có thể có <b>nhiều nghĩa</b>, nên ta chia từ vựng theo từng nghĩa cho dễ nhớ. '
+     'Ngược lại, <b>nhiều gốc khác nhau có thể đọc cùng một âm</b> tiếng Hàn (bẫy cùng âm, xem cuối bài).</p>',
+     f'<div class="gbox"><div>Ví dụ tách gốc:</div><div><span class="big" lang="ko">{E(vk)}</span> = <span lang="ko">{vt}</span></div><div>→ {vn}</div></div>',
+     '<p><b>Cách học:</b> nhìn từ → tách từng âm tiết → mỗi âm tiết là một gốc → ghép nghĩa các gốc lại là đoán được nghĩa từ.</p>',
+     f'<h2>Gốc {g["am"]} ({g["hv"].lower()}) có {len(g["nghia"])} nghĩa</h2><ol>' + ''.join(f'<li><b>{E(t)}</b>: {len(tu)} từ</li>' for t, _, tu in g['nghia']) + '</ol>']
+    for i, (t, gt, tu) in enumerate(g['nghia'], 1):
+        b += [f'<h2>Nghĩa {i}: {E(t)}</h2>', f'<p>{E(gt)}</p>', bang(tu)]
+    a, hv, ng, gt, tu = g['bay']
+    b += [f'<h2>⚠️ Bẫy: {a} còn là gốc {hv} ({ng})</h2>', f'<p>{gt}</p>', bang(tu),
+          '<h2>Mẹo nhận biết</h2>', f'<div class="box tip">{g["meo"]}</div>',
+          f'<p>👉 Mở thẻ gốc {g["am"]} trong app Nari Hán Hàn (bấm từng âm tiết để xem gốc khác): '
+          f'<a href="/han-han/#t=goc&amp;c={g["app"]}">naritopik.com/han-han</a></p>',
+          '<p>📱 Nhóm Zalo “Học Hán Hàn miễn phí”: mỗi ngày 1 gốc. Cài app tra cứu: <a href="/hoc-han-han/">hướng dẫn cài app</a>.</p>']
+    out = os.path.join(ROOT, 'noi-dung', f'{g["so"]}-goc-{slug}.html')
+    open(out, 'w', encoding='utf-8').write('<!--' + json.dumps(meta, ensure_ascii=False) + '-->' + '\n'.join(b) + '\n')
+    print(out, n_tu, 'từ')
+
+
+if __name__ == '__main__':
+    for s, g in GOC.items():
+        trang(s, g)
