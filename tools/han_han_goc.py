@@ -57,14 +57,53 @@ GOC = {
     ('은행','ngân hàng','ngân hàng','은 ngân (bạc) + 행 hàng (cửa hàng)'),
    ]),
   ],
-  bay=('행','HẠNH','may mắn', 'Cùng đọc <b>행</b> nhưng là một gốc KHÁC: <b>hạnh</b> (may mắn). Không liên quan gì đến “đi, làm”.', [
+  bay=[('행','HẠNH','may mắn', 'Cùng đọc <b>행</b> nhưng là một gốc KHÁC: <b>hạnh</b> (may mắn). Không liên quan gì đến “đi, làm”. Học đủ ở trang <a href="/han-han-theo-goc/hanh-may-man/">gốc 행 (hạnh)</a>.', [
     ('행복','hạnh phúc','hạnh phúc','행 hạnh + 복 phúc'),
     ('행복감','hạnh phúc cảm','cảm giác hạnh phúc','행복 + 감 cảm'),
     ('행운','hạnh vận','may mắn','행 hạnh + 운 vận'),
     ('다행','đa hạnh','may quá, may mà','다 đa (nhiều) + 행 hạnh'),
     ('불행','bất hạnh','bất hạnh','불 bất (không) + 행 hạnh'),
   ]),
+  ('행','HẠNH','cây mơ, cây hạnh','Gốc thứ ba đọc 행: <b>hạnh</b> là tên cây (cây mơ, cây hạnh). Ít gặp, nhưng có 2 từ trùng âm rất dễ nhầm:', [
+    ('은행','ngân hạnh','quả bạch quả (ngân hạnh) ⚠️ trùng âm với 은행 ngân hàng','은 ngân (bạc) + 행 hạnh (cây)'),
+    ('은행나무','ngân hạnh + 나무','cây bạch quả','은행 + 나무 (cây, từ thuần Hàn)'),
+    ('행인','hạnh nhân','hạnh nhân ⚠️ trùng âm với 행인 người qua đường','행 hạnh + 인 nhân (hạt)'),
+  ])],
+  am_list=[('행 HÀNH / HÀNG','đi, làm; hàng','hanh'),('행 HẠNH','hạnh phúc, may mắn','hanh-may-man'),('행 HẠNH','cây mơ, cây hạnh (ít gặp)','')],
   meo='Gặp 행 thì nghĩ <b>“ĐI / LÀM”</b> trước (여행 = đi xa, 행동 = việc làm). Nghĩa là may mắn, vui vẻ (행복, 행운) thì đó là gốc <b>HẠNH</b>. 은행 là trường hợp riêng, nhớ luôn là “ngân hàng”.',
+),
+'hanh-may-man': dict(
+  so=44, am='행', hv='HẠNH', ngan='hạnh phúc, may mắn', app='%E5%B9%B8',
+  intro='Gốc <b>행 (hạnh)</b> nghĩa là “phúc, may”. Cùng đọc 행 như gốc <b>hành</b> (đi, làm) nhưng là một gốc hoàn toàn khác.',
+  vidu=('행복', '행 (hạnh = may, phúc) + 복 (phúc)', 'may mắn, có phúc → <b>hạnh phúc</b>'),
+  nghia=[
+   ('HẠNH PHÚC, VUI SƯỚNG', 'Cảm giác sung sướng, đủ đầy.', [
+    ('행복','hạnh phúc','hạnh phúc (danh từ)','행 hạnh + 복 phúc'),
+    ('행복하다','hạnh phúc + 하다','hạnh phúc (tính từ)','행복 + 하다'),
+    ('행복감','hạnh phúc cảm','cảm giác hạnh phúc','행복 + 감 cảm'),
+    ('불행','bất hạnh','sự bất hạnh','불 bất (không) + 행 hạnh'),
+    ('불행하다','bất hạnh + 하다','bất hạnh (tính từ)','불행 + 하다'),
+   ]),
+   ('MAY MẮN', 'Gặp chuyện tốt, thoát chuyện xấu.', [
+    ('행운','hạnh vận','vận may, may mắn','행 hạnh + 운 vận (vận số)'),
+    ('행운아','hạnh vận nhi','người may mắn','행운 + 아 nhi (đứa trẻ, người)'),
+    ('다행','đa hạnh','may quá, may mà','다 đa (nhiều) + 행 hạnh'),
+    ('다행히','đa hạnh + 히','may mà, may thay','다행 + 히 (đuôi trạng từ)'),
+    ('천만다행','thiên vạn đa hạnh','may vô cùng, quá may','천만 (nghìn vạn) + 다행'),
+   ]),
+  ],
+  bay=[('행','HÀNH','đi, làm','Cùng đọc <b>행</b> nhưng là gốc <b>hành</b>: đi, làm, lan ra, và đọc “hàng” trong 은행 ngân hàng. Học đủ 42 từ ở trang <a href="/han-han-theo-goc/hanh/">gốc 행 (hành)</a>.', [
+    ('여행','lữ hành','du lịch','여 lữ (đi xa) + 행 đi'),
+    ('행동','hành động','hành động','행 làm + 동 động'),
+    ('행사','hành sự','sự kiện, lễ hội','행 làm + 사 sự (việc)'),
+    ('은행','ngân hàng','ngân hàng','은 ngân (bạc) + 행 hàng'),
+  ]),
+  ('행','HẠNH','cây mơ, cây hạnh','Gốc thứ ba đọc 행, cũng là <b>hạnh</b> nhưng là tên cây. Ít gặp, có 2 từ trùng âm dễ nhầm:', [
+    ('은행','ngân hạnh','quả bạch quả ⚠️ trùng âm với 은행 ngân hàng','은 ngân (bạc) + 행 hạnh (cây)'),
+    ('행인','hạnh nhân','hạnh nhân ⚠️ trùng âm với 행인 người qua đường','행 hạnh + 인 nhân (hạt)'),
+  ])],
+  am_list=[('행 HÀNH / HÀNG','đi, làm; hàng','hanh'),('행 HẠNH','hạnh phúc, may mắn','hanh-may-man'),('행 HẠNH','cây mơ, cây hạnh (ít gặp)','')],
+  meo='Từ có 행 mà nghĩa là <b>vui, may, phúc</b> → gốc HẠNH (행복, 행운, 다행, 불행). Nghĩa là <b>đi, làm</b> → gốc HÀNH (여행, 행동). Lưu ý thêm 요행 (cầu may, ăn may) cũng mang nghĩa may nhưng viết bằng gốc khác (hãnh).',
 ),
 }
 
@@ -79,7 +118,7 @@ def bang(tu):
 
 
 def trang(slug, g):
-    n_tu = sum(len(x[2]) for x in g['nghia']) + len(g['bay'][4])
+    n_tu = sum(len(x[2]) for x in g['nghia'])
     path = f'/han-han-theo-goc/{slug}/'
     title = f'Gốc Hán Hàn {g["am"]} ({g["hv"].lower()}): {len(g["nghia"])} nghĩa, {n_tu} từ vựng'
     meta = dict(path=path, nav='hh', title=title + ' | Nari TOPIK',
@@ -93,13 +132,15 @@ def trang(slug, g):
      '<p><b>Nghĩa</b> là ý của gốc đó. Một gốc có thể có <b>nhiều nghĩa</b>, nên ta chia từ vựng theo từng nghĩa cho dễ nhớ. '
      'Ngược lại, <b>nhiều gốc khác nhau có thể đọc cùng một âm</b> tiếng Hàn (bẫy cùng âm, xem cuối bài).</p>',
      f'<div class="gbox"><div>Ví dụ tách gốc:</div><div><span class="big" lang="ko">{E(vk)}</span> = <span lang="ko">{vt}</span></div><div>→ {vn}</div></div>',
+     *([f'<h2>Âm {g["am"]} có {len(g["am_list"])} gốc khác nhau</h2><p>Tiếng Hàn chỉ có một âm <b lang="ko">{g["am"]}</b>, nhưng tiếng Việt tách được thành nhiều gốc. Trang này học gốc <b>{g["hv"].lower()}</b> ({E(g["ngan"])}).</p><div class="tw"><table class="gk"><thead><tr><th>Gốc</th><th>Nghĩa</th><th>Trang học</th></tr></thead><tbody>'
+        + ''.join(f'<tr><td><b>{E(a)}</b></td><td>{E(n)}</td><td>' + (('<b>đang xem</b>' if sl == slug else f'<a href="/han-han-theo-goc/{sl}/">xem gốc này</a>') if sl else 'ở mục bẫy cuối bài') + '</td></tr>' for a, n, sl in g['am_list']) + '</tbody></table></div>'] if g.get('am_list') else []),
      '<p><b>Cách học:</b> nhìn từ → tách từng âm tiết → mỗi âm tiết là một gốc → ghép nghĩa các gốc lại là đoán được nghĩa từ.</p>',
      f'<h2>Gốc {g["am"]} ({g["hv"].lower()}) có {len(g["nghia"])} nghĩa</h2><ol>' + ''.join(f'<li><b>{E(t)}</b>: {len(tu)} từ</li>' for t, _, tu in g['nghia']) + '</ol>']
     for i, (t, gt, tu) in enumerate(g['nghia'], 1):
         b += [f'<h2>Nghĩa {i}: {E(t)}</h2>', f'<p>{E(gt)}</p>', bang(tu)]
-    a, hv, ng, gt, tu = g['bay']
-    b += [f'<h2>⚠️ Bẫy: {a} còn là gốc {hv} ({ng})</h2>', f'<p>{gt}</p>', bang(tu),
-          '<h2>Mẹo nhận biết</h2>', f'<div class="box tip">{g["meo"]}</div>',
+    for a, hv, ng, gt, tu in g['bay']:
+        b += [f'<h2>⚠️ Bẫy: {a} còn là gốc {hv} ({ng})</h2>', f'<p>{gt}</p>', bang(tu)]
+    b += ['<h2>Mẹo nhận biết</h2>', f'<div class="box tip">{g["meo"]}</div>',
           f'<p>👉 Mở thẻ gốc {g["am"]} trong app Nari Hán Hàn (bấm từng âm tiết để xem gốc khác): '
           f'<a href="/han-han/#t=goc&amp;c={g["app"]}">naritopik.com/han-han</a></p>',
           '<p>📱 Nhóm Zalo “Học Hán Hàn miễn phí”: mỗi ngày 1 gốc. Cài app tra cứu: <a href="/hoc-han-han/">hướng dẫn cài app</a>.</p>']
