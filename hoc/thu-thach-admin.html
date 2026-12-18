@@ -37,6 +37,7 @@ const NUM = ["①", "②", "③", "④"];
 const dmy = (d) => d.slice(8, 10) + "/" + d.slice(5, 7);
 const tuan = param("tuan") || (await fetch("thu-thach/hien-tai.json?t=" + Date.now()).then((r) => r.json())).tuan;
 const W = await fetch(`thu-thach/${tuan}.json?t=${Date.now()}`).then((r) => r.json());
+const link = (id) => `${SITE}?de=${id}` + (W.link_tuan ? `&tuan=${W.tuan}` : "");
 const short = (n) => { const w = String(n || "").trim().split(/\s+/); return w.slice(-2).join(" ") || "Bạn mới"; };
 
 async function load() {
@@ -52,7 +53,7 @@ function render(rows) {
   const avg = rows.length ? (rows.reduce((s, r) => s + r.score / r.total, 0) / rows.length * 100).toFixed(0) : 0;
   $("#app").innerHTML = `
     <h1 style="margin:0">Thử thách mỗi ngày · ${esc(W.ten)}</h1>
-    <p class="muted">Link cho học sinh: <a href="${SITE}" target="_blank">${SITE}</a> · Đổi tuần: sửa <code>hoc/thu-thach/hien-tai.json</code></p>
+    <p class="muted">Link cho học sinh: <a href="${W.link_tuan ? SITE + "?tuan=" + W.tuan : SITE}" target="_blank">${W.link_tuan ? SITE + "?tuan=" + W.tuan : SITE}</a> · Đổi tuần: sửa <code>hoc/thu-thach/hien-tai.json</code></p>
     <div class="stats">
       <div class="stat"><b>${people.size}</b>bạn tham gia tuần này</div>
       <div class="stat"><b>${rows.length}</b>lượt nộp bài</div>
@@ -106,11 +107,11 @@ const plain = (h) => h.replace(/<[^>]+>/g, "");
 const zaloCau = (q) => plain(q.cau).replace(/\(\s*\)/, "(............)");
 
 function postText(s) {
-  return `📝 THỬ THÁCH TOPIK MỖI NGÀY · ${s.ten.toUpperCase()} (${dmy(s.ngay)})
-Dạng câu 1–4 TOPIK II · 4 câu ${s.cau[0].nguon ? "trong đề thi thật" : ""} · làm khoảng 5 phút
+  return `📝 ${W.zalo_tieu_de || "THỬ THÁCH TOPIK MỖI NGÀY"} · ${s.ten.toUpperCase()} (${dmy(s.ngay)})
+${W.zalo_dang || `Dạng câu 1–4 TOPIK II · 4 câu ${s.cau[0].nguon ? "trong đề thi thật" : ""}`} · làm khoảng ${W.phut || 5} phút
 
 👉 Làm cả 4 câu tại đây, nộp bài là biết điểm + giải thích ngay:
-${SITE}?de=${s.id}
+${link(s.id)}
 
 🔑 Đăng nhập bằng Google để làm tiếp, lưu kết quả và có tên trên Bảng vàng tối nay nhé!
 📌 Mẹo: bấm ⋯ góc trên → Mở bằng trình duyệt để đăng nhập Google chỉ 1 chạm.`;
@@ -135,7 +136,7 @@ ${q.full}
 💡 ${plain(q.gt)}
 ` : ""}
 Bạn nào chưa làm vẫn còn kịp nhé 👇
-${SITE}?de=${s.id}`;
+${link(s.id)}`;
 }
 
 function weekText(rows) {
@@ -152,8 +153,8 @@ ${full.map((x) => "⭐ " + x.ten).join("\n") || "(tuần sau sẽ có bạn đ�
 💪 Chăm chỉ tuần này:
 ${list.filter((x) => x.n < W.de.length).map((x) => `${x.ten} — ${x.n} đề`).join("\n") || "—"}
 
-Tuần sau mình chinh phục dạng đề mới, các bạn nhớ theo dõi nhóm nhé!
-${SITE}`;
+${W.zalo_tuan_sau || "Tuần sau mình chinh phục dạng đề mới, các bạn nhớ theo dõi nhóm nhé!"}
+${W.link_tuan ? `${SITE}?tuan=${W.tuan}` : SITE}`;
 }
 
 load();

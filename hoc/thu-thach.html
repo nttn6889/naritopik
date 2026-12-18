@@ -29,19 +29,19 @@
 .q { border-top: 1px dashed var(--line); padding: 18px 0 6px; }
 .q:first-of-type { border-top: 0; }
 .q .src { display: inline-block; background: #fff4e0; color: #8a5a00; border-radius: 99px; padding: 2px 10px; font-size: .82rem; font-weight: 600; margin-bottom: 6px; }
-.q .de { font-family: "Noto Sans KR", sans-serif; color: var(--muted); font-size: .95rem; margin-bottom: 6px; }
-.q .cau { font-family: "Noto Sans KR", sans-serif; font-size: 1.22rem; line-height: 1.9; margin: 0 0 12px; }
+.q .de { font-family: "Be Vietnam Pro", "Noto Sans KR", sans-serif; color: var(--muted); font-size: .95rem; margin-bottom: 6px; }
+.q .cau { font-family: "Be Vietnam Pro", "Noto Sans KR", sans-serif; font-size: 1.22rem; line-height: 1.9; margin: 0 0 12px; }
 .q .cau b.n { color: var(--brand); margin-right: 6px; font-family: "Be Vietnam Pro", sans-serif; }
 .q .cau u { text-decoration-thickness: 2px; text-underline-offset: 5px; text-decoration-color: var(--gold); }
 .opts { display: grid; gap: 8px; }
-.opt { display: flex; gap: 10px; align-items: center; border: 2px solid var(--line); border-radius: 12px; padding: 10px 14px; cursor: pointer; font-family: "Noto Sans KR", sans-serif; font-size: 1.1rem; background: #fff; text-align: left; width: 100%; color: var(--ink); }
+.opt { display: flex; gap: 10px; align-items: center; border: 2px solid var(--line); border-radius: 12px; padding: 10px 14px; cursor: pointer; font-family: "Be Vietnam Pro", "Noto Sans KR", sans-serif; font-size: 1.1rem; background: #fff; text-align: left; width: 100%; color: var(--ink); }
 .opt .num { font-family: "Be Vietnam Pro", sans-serif; font-weight: 700; color: var(--muted); min-width: 1.4em; }
 .opt.pick { border-color: var(--brand); background: #f3f1fb; }
 .opt.right { border-color: var(--ok); background: #e9f7f0; }
 .opt.wrongpick { border-color: var(--err); background: #fdeeee; }
 .opt[disabled] { cursor: default; }
 .ex { background: #faf8f1; border-left: 4px solid var(--gold); border-radius: 10px; padding: 12px 14px; margin: 12px 0 6px; font-size: .98rem; }
-.ex .full { font-family: "Noto Sans KR", sans-serif; font-size: 1.08rem; font-weight: 700; }
+.ex .full { font-family: "Be Vietnam Pro", "Noto Sans KR", sans-serif; font-size: 1.08rem; font-weight: 700; }
 .ex .dich { color: #444; margin: 2px 0 8px; font-style: italic; }
 .mark { font-weight: 700; margin-left: 4px; }
 .mark.ok { color: var(--ok); } .mark.no { color: var(--err); }
@@ -87,6 +87,7 @@ const tuan = param("tuan") || (await fetch("thu-thach/hien-tai.json?t=" + Date.n
 const W = await fetch(`thu-thach/${tuan}.json?t=${Date.now()}`).then((r) => r.json()).catch(() => null);
 if (!W) { $("#app").innerHTML = `<p>Chưa có đề cho tuần này. Em quay lại sau nhé!</p>`; throw 0; }
 const isOpen = (s) => isAdmin || s.ngay <= todayVN;
+if (W.title) document.title = W.title;
 
 // ---- Bài đã nộp của mình + bảng vàng
 let mine = {};       // set_id -> attempt
@@ -117,10 +118,10 @@ function render() {
   const doneCount = W.de.filter((s) => mine[s.id]).length;
   $("#app").innerHTML = `
     ${dbError ? `<div class="banner-warn">⚠️ Hệ thống lưu kết quả đang bảo trì — em vẫn làm bài và xem đáp án được nhé.</div>` : ""}
-    ${isAdmin ? `<div class="banner-warn">Cô đang xem với quyền quản trị: mọi đề đều mở sẵn. <a href="thu-thach-admin.html">→ Trang quản lý (ai làm, câu sai, tin dán Zalo)</a></div>` : ""}
+    ${isAdmin ? `<div class="banner-warn">Cô đang xem với quyền quản trị: mọi đề đều mở sẵn. <a href="thu-thach-admin.html${param("tuan") ? "?tuan=" + esc(param("tuan")) : ""}">→ Trang quản lý (ai làm, câu sai, tin dán Zalo)</a></div>` : ""}
     <section class="tt-hero">
-      <div class="kicker">TOPIK 3·4·5 정복단 · Đội chinh phục TOPIK</div>
-      <h1>Thử thách mỗi ngày — ${esc(W.ten)}</h1>
+      <div class="kicker">${esc(W.nhom || "TOPIK 3·4·5 정복단 · Đội chinh phục TOPIK")}</div>
+      <h1>${esc(W.tieu_de || "Thử thách mỗi ngày")} — ${esc(W.ten)}</h1>
       <p>${esc(W.mo_ta)} Mỗi ngày 1 đề 4 câu, nộp bài là biết điểm và xem giải thích ngay.</p>
       <div class="tt-docs">📚 Ôn trước khi làm: ${W.tai_lieu.map((t) => `<a href="${esc(t.url)}" target="_blank">${esc(t.ten)}</a>`).join("")}</div>
       ${user ? `<div class="tt-me">Tuần này em đã làm <b>${doneCount}/${W.de.length}</b> đề ${"🔥".repeat(Math.min(doneCount, 7))}</div>`
@@ -137,7 +138,7 @@ function render() {
     <section class="tt-box gold" id="gold"></section>
     <section class="tt-box">
       <h3 style="margin:0 0 6px">Muốn học kỹ hơn với cô?</h3>
-      <p class="tt-note" style="margin:0 0 10px">Cô Ngân — Hàn Ngữ Nari, 20 năm với tiếng Hàn. Lớp 1:1 và nhóm nhỏ ôn TOPIK II.</p>
+      <p class="tt-note" style="margin:0 0 10px">Cô Ngân — Hàn Ngữ Nari, 20 năm với tiếng Hàn. ${esc(W.lop || "Lớp 1:1 và nhóm nhỏ ôn TOPIK II.")}</p>
       <a class="btn" href="${esc(CONFIG.CONTACT.ZALO)}" target="_blank" rel="noopener">💬 Nhắn Zalo cô</a>
       <a class="btn ghost" href="https://naritopik.com/ve-co/">Về cô</a>
     </section>`;

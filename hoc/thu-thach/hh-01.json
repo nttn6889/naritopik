@@ -1,0 +1,472 @@
+{
+ "tuan": "hh-01",
+ "link_tuan": true,
+ "title": "Thử thách Hán Hàn mỗi ngày — Nhóm Hán Hàn · Nari TOPIK",
+ "nhom": "Nhóm học Hán Hàn · Học theo gốc chữ",
+ "tieu_de": "Thử thách Hán Hàn",
+ "ten": "Tuần 1 · 18–23/12",
+ "mo_ta": "Ôn lại gốc vừa học trong nhóm: đoán nghĩa, nhận gốc, tránh bẫy cùng âm. Làm 2–3 phút.",
+ "lop": "Lớp 1:1 và nhóm nhỏ: nền tảng, TOPIK I–II.",
+ "zalo_tieu_de": "THỬ THÁCH HÁN HÀN",
+ "zalo_dang": "4 câu siêu ngắn ôn gốc hôm nay",
+ "phut": 3,
+ "zalo_tuan_sau": "Tuần sau mình học tiếp gốc mới, các bạn nhớ làm thử thách mỗi ngày nhé!",
+ "tai_lieu": [
+  {
+   "ten": "Gốc 여 · nữ",
+   "url": "/han-han-theo-goc/nu-con-gai/"
+  },
+  {
+   "ten": "Gốc 여 · dự",
+   "url": "/han-han-theo-goc/du-tham-gia/"
+  },
+  {
+   "ten": "Gốc 여 · lữ",
+   "url": "/han-han-theo-goc/lu-di-xa/"
+  },
+  {
+   "ten": "Gốc 여 · dư",
+   "url": "/han-han-theo-goc/du-thua/"
+  },
+  {
+   "ten": "Bài 1 (10 gốc đầu)",
+   "url": "/han-han/bai-01/"
+  },
+  {
+   "ten": "Bài 2",
+   "url": "/han-han/bai-02/"
+  },
+  {
+   "ten": "App tra Hán Hàn",
+   "url": "/han-han/"
+  }
+ ],
+ "de": [
+  {
+   "id": "hh01-d1",
+   "ngay": "2026-12-18",
+   "ten": "Ngày 1 · Âm 여",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "<u>여권</u>을 잃어버렸어요.",
+     "o": [
+      "vé máy bay",
+      "hộ chiếu",
+      "ví tiền",
+      "hành lý"
+     ],
+     "dap": 1,
+     "full": "여권을 잃어버렸어요.",
+     "dich": "Tôi bị mất hộ chiếu rồi.",
+     "gt": "<b>여권</b> = 여 <b>lữ</b> (đi xa) + 권 khoán (giấy, vé) → giấy tờ mang theo khi đi xa = <b>hộ chiếu</b>. Cùng gốc LỮ: 여행 (du lịch), 여객 (hành khách)."
+    },
+    {
+     "so": 2,
+     "loai": "Gốc",
+     "de": "여 trong từ gạch chân là gốc nào?",
+     "cau": "모임에 <u>참여</u>했어요.",
+     "o": [
+      "NỮ — con gái",
+      "LỮ — đi xa",
+      "DỰ — tham gia, cho",
+      "DƯ — thừa, còn lại"
+     ],
+     "dap": 2,
+     "full": "모임에 참여했어요.",
+     "dich": "Tôi đã tham gia buổi họp mặt.",
+     "gt": "<b>참여</b> = 참 tham + 여 <b>dự</b> → tham dự = <b>tham gia</b>. Cùng gốc DỰ / DỮ: 대여 (cho thuê), 급여 (tiền lương)."
+    },
+    {
+     "so": 3,
+     "loai": "Bẫy",
+     "de": "Từ nào là từ thuần Hàn, KHÔNG có gốc Hán?",
+     "cau": "Bốn từ đều bắt đầu bằng 여:",
+     "o": [
+      "여자",
+      "여행",
+      "여름",
+      "여유"
+     ],
+     "dap": 2,
+     "full": "여름",
+     "dich": "mùa hè (từ thuần Hàn)",
+     "gt": "여자 nữ tử (con gái) · 여행 lữ hành (du lịch) · 여유 dư dụ (thong thả) đều có gốc Hán. <b>여름</b> (mùa hè) là từ thuần Hàn — giống 여기 (ở đây), 여덟 (số 8), 여보세요 (a lô)."
+    },
+    {
+     "so": 4,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "주말에는 (    ) 시간이 많아서 책을 읽어요.",
+     "o": [
+      "여자",
+      "여권",
+      "여행사",
+      "여유"
+     ],
+     "dap": 3,
+     "full": "주말에는 여유 시간이 많아서 책을 읽어요.",
+     "dich": "Cuối tuần có nhiều thời gian rảnh nên tôi đọc sách.",
+     "gt": "<b>여유</b> = 여 <b>dư</b> (thừa) + 유 dụ (rộng rãi) → <b>thong thả, dư dả</b>. 여유 시간 = thời gian dư ra = thời gian rảnh. Cùng gốc DƯ: 여가 (thời gian rảnh)."
+    }
+   ]
+  },
+  {
+   "id": "hh01-d2",
+   "ngay": "2026-12-19",
+   "ten": "Ngày 2 · Gốc 사 (sự)",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "길에서 교통<u>사고</u>가 났어요.",
+     "o": [
+      "tai nạn",
+      "suy nghĩ",
+      "công ty",
+      "lịch sử"
+     ],
+     "dap": 0,
+     "full": "길에서 교통사고가 났어요.",
+     "dich": "Trên đường đã xảy ra tai nạn giao thông.",
+     "gt": "<b>사고</b> = 사 <b>sự</b> (việc) + 고 cố (bất ngờ) → sự cố = <b>tai nạn</b>. 교통 = giao thông, nên 교통사고 = tai nạn giao thông."
+    },
+    {
+     "so": 2,
+     "loai": "Bẫy",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "내일 학교에서 (    )을/를 해요.",
+     "o": [
+      "사실",
+      "사건",
+      "사업",
+      "행사"
+     ],
+     "dap": 3,
+     "full": "내일 학교에서 행사를 해요.",
+     "dich": "Ngày mai trường tổ chức sự kiện.",
+     "gt": "“Sự kiện, lễ hội” tiếng Hàn là <b>행사</b> (hành sự: việc được tổ chức). ⚠️ <b>사건</b> đọc là “sự kiện” nhưng nghĩa là <b>vụ việc, vụ án</b> — thường là chuyện xấu."
+    },
+    {
+     "so": 3,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "그건 <u>사실</u>이에요.",
+     "o": [
+      "bí mật",
+      "sự thật",
+      "lời nói dối",
+      "tin đồn"
+     ],
+     "dap": 1,
+     "full": "그건 사실이에요.",
+     "dich": "Đó là sự thật.",
+     "gt": "<b>사실</b> = 사 sự + 실 thực → sự thực = <b>sự thật</b>. Đọc Hán Việt là hiểu ngay."
+    },
+    {
+     "so": 4,
+     "loai": "Bẫy",
+     "de": "Từ nào KHÔNG có gốc 사 (sự = việc)?",
+     "cau": "Bốn từ đều có âm 사:",
+     "o": [
+      "사무실",
+      "사건",
+      "사람",
+      "사업"
+     ],
+     "dap": 2,
+     "full": "사람",
+     "dich": "người (từ thuần Hàn)",
+     "gt": "사무실 sự vụ thất (phòng làm việc = văn phòng) · 사건 sự kiện (vụ việc) · 사업 sự nghiệp (kinh doanh) đều có gốc SỰ. <b>사람</b> (người) là từ thuần Hàn, chỉ trùng âm."
+    }
+   ]
+  },
+  {
+   "id": "hh01-d3",
+   "ngay": "2026-12-20",
+   "ten": "Ngày 3 · Ôn 10 gốc",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "이 컴퓨터를 <u>사용</u>해도 돼요?",
+     "o": [
+      "sửa",
+      "mua",
+      "dùng",
+      "bán"
+     ],
+     "dap": 2,
+     "full": "이 컴퓨터를 사용해도 돼요?",
+     "dich": "Tôi dùng máy tính này được không?",
+     "gt": "<b>사용</b> = 사 sử + 용 dụng → sử dụng = <b>dùng</b>. Hai gốc đầu tiên của lộ trình!"
+    },
+    {
+     "so": 2,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "지하철이 정말 <u>편리</u>해요.",
+     "o": [
+      "tiện lợi",
+      "đông đúc",
+      "đắt",
+      "chậm"
+     ],
+     "dap": 0,
+     "full": "지하철이 정말 편리해요.",
+     "dich": "Tàu điện ngầm thật là tiện lợi.",
+     "gt": "<b>편리</b> = 편 tiện + 리 lợi → <b>tiện lợi</b>. Gốc LỢI đứng đầu từ đọc 이 (이용), đứng sau đọc 리 (편리, 권리)."
+    },
+    {
+     "so": 3,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "저는 (    )을/를 좋아해서 강아지를 키워요.",
+     "o": [
+      "활동",
+      "동물",
+      "행동",
+      "생활"
+     ],
+     "dap": 1,
+     "full": "저는 동물을 좋아해서 강아지를 키워요.",
+     "dich": "Tôi thích động vật nên nuôi một chú cún.",
+     "gt": "<b>동물</b> = 동 động + 물 vật → <b>động vật</b>. 활동 hoạt động · 행동 hành động · 생활 sinh hoạt (cuộc sống) cũng toàn gốc đã học."
+    },
+    {
+     "so": 4,
+     "loai": "Nghĩa",
+     "de": "Từ nào nghĩa là “du lịch”?",
+     "cau": "Đi du lịch = (    ) 가다",
+     "o": [
+      "여행",
+      "은행",
+      "행복",
+      "행사"
+     ],
+     "dap": 0,
+     "full": "여행 가다",
+     "dich": "đi du lịch",
+     "gt": "<b>여행</b> = 여 lữ (đi xa) + 행 hành (đi) → <b>du lịch</b>. 은행 ngân hàng · 행복 hạnh phúc · 행사 sự kiện."
+    }
+   ]
+  },
+  {
+   "id": "hh01-d4",
+   "ngay": "2026-12-21",
+   "ten": "Ngày 4 · Gốc 운 (vận)",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Bẫy",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "아버지는 매일 <u>운전</u>을 하세요.",
+     "o": [
+      "tập thể dục",
+      "lái xe",
+      "nấu ăn",
+      "làm việc"
+     ],
+     "dap": 1,
+     "full": "아버지는 매일 운전을 하세요.",
+     "dich": "Bố tôi ngày nào cũng lái xe.",
+     "gt": "<b>운전</b> đọc Hán Việt là “vận chuyển” nhưng nghĩa là <b>LÁI XE</b> ⚠️. Người lái xe = 운전자, 운전기사."
+    },
+    {
+     "so": 2,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "건강을 위해서 매일 (    )을/를 해요.",
+     "o": [
+      "운전",
+      "운명",
+      "운동",
+      "행운"
+     ],
+     "dap": 2,
+     "full": "건강을 위해서 매일 운동을 해요.",
+     "dich": "Tôi tập thể dục mỗi ngày vì sức khỏe.",
+     "gt": "<b>운동</b> = 운 vận + 동 động → vận động = <b>tập thể dục, thể thao</b>. Giày thể thao = 운동화."
+    },
+    {
+     "so": 3,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "<u>행운</u>을 빌어요!",
+     "o": [
+      "may mắn",
+      "hạnh phúc",
+      "sức khỏe",
+      "thành công"
+     ],
+     "dap": 0,
+     "full": "행운을 빌어요!",
+     "dich": "Chúc bạn may mắn!",
+     "gt": "<b>행운</b> = 행 hạnh (may) + 운 vận (vận số) → <b>may mắn</b>. ⚠️ 행 ở đây là gốc HẠNH (may mắn), không phải HÀNH (đi)."
+    },
+    {
+     "so": 4,
+     "loai": "Gốc",
+     "de": "운 trong ba từ này đọc Hán Việt là gì?",
+     "cau": "운동 · 운전 · 행운",
+     "o": [
+      "vân",
+      "vấn",
+      "văn",
+      "vận"
+     ],
+     "dap": 3,
+     "full": "운 = vận",
+     "dich": "chuyển động; vận số",
+     "gt": "Patchim ㄴ thường ứng với vần <b>-n</b>: 운 vận · 인 nhân · 간 gian. Gốc VẬN vừa là “chuyển động” (운동, 운전), vừa là “vận số” (행운, 운명 vận mệnh)."
+    }
+   ]
+  },
+  {
+   "id": "hh01-d5",
+   "ngay": "2026-12-22",
+   "ten": "Ngày 5 · Gốc 물 (vật)",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Bẫy",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "생일 <u>선물</u>로 꽃을 받았어요.",
+     "o": [
+      "bánh kem",
+      "thiệp",
+      "quà",
+      "tiền"
+     ],
+     "dap": 2,
+     "full": "생일 선물로 꽃을 받았어요.",
+     "dich": "Tôi nhận được hoa làm quà sinh nhật.",
+     "gt": "<b>선물</b> Hán Việt là “thiện vật” (món đồ tốt) → <b>QUÀ TẶNG</b> ⚠️ — không đoán ra từ Hán Việt, phải nhớ riêng."
+    },
+    {
+     "so": 2,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "주말에 <u>박물관</u>에 갔어요.",
+     "o": [
+      "bảo tàng",
+      "thư viện",
+      "bệnh viện",
+      "chợ"
+     ],
+     "dap": 0,
+     "full": "주말에 박물관에 갔어요.",
+     "dich": "Cuối tuần tôi đã đi bảo tàng.",
+     "gt": "<b>박물관</b> = 박 bác (rộng, nhiều) + 물 vật + 관 quán (tòa nhà) → nơi trưng bày nhiều đồ vật = <b>bảo tàng</b>."
+    },
+    {
+     "so": 3,
+     "loai": "Bẫy",
+     "de": "Từ nào KHÔNG mang gốc 물 (vật)?",
+     "cau": "Gợi ý: có một từ thuần Hàn.",
+     "o": [
+      "동물",
+      "식물",
+      "물",
+      "인물"
+     ],
+     "dap": 2,
+     "full": "물",
+     "dich": "nước (từ thuần Hàn)",
+     "gt": "동물 động vật · 식물 thực vật · 인물 nhân vật đều có gốc VẬT. <b>물</b> đứng một mình là “nước” — từ thuần Hàn, chỉ trùng âm."
+    },
+    {
+     "so": 4,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "요즘 (    )가 너무 올라서 장 보기가 무서워요.",
+     "o": [
+      "물건",
+      "물가",
+      "선물",
+      "생물"
+     ],
+     "dap": 1,
+     "full": "요즘 물가가 너무 올라서 장 보기가 무서워요.",
+     "dich": "Dạo này vật giá tăng quá nên đi chợ cũng thấy sợ.",
+     "gt": "<b>물가</b> = 물 vật + 가 giá → <b>vật giá</b>, giá cả. 물건 đồ vật · 선물 quà · 생물 sinh vật."
+    }
+   ]
+  },
+  {
+   "id": "hh01-d6",
+   "ngay": "2026-12-23",
+   "ten": "Ngày 6 · Gốc 건 (kiện)",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "이 <u>물건</u>은 얼마예요?",
+     "o": [
+      "đồ vật, món hàng",
+      "tòa nhà",
+      "điều kiện",
+      "vụ việc"
+     ],
+     "dap": 0,
+     "full": "이 물건은 얼마예요?",
+     "dich": "Món đồ này bao nhiêu tiền?",
+     "gt": "<b>물건</b> = 물 vật + 건 kiện → <b>đồ vật, món hàng</b> ⚠️ (Hán Việt “vật kiện” nghe lạ, nhớ riêng)."
+    },
+    {
+     "so": 2,
+     "loai": "Bẫy",
+     "de": "Từ nào có âm 건 nhưng KHÔNG cùng gốc “kiện” (cái, vụ việc)?",
+     "cau": "조건 · 사건 · 물건 · 건강",
+     "o": [
+      "조건",
+      "사건",
+      "물건",
+      "건강"
+     ],
+     "dap": 3,
+     "full": "건강",
+     "dich": "sức khỏe",
+     "gt": "조건 điều kiện · 사건 sự kiện (vụ việc) · 물건 vật kiện (đồ vật) cùng một gốc KIỆN. <b>건강</b> (kiện khang = sức khỏe) cũng đọc “kiện” nhưng là gốc khác, nghĩa là <b>khỏe mạnh</b>."
+    },
+    {
+     "so": 3,
+     "loai": "Bẫy",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "<u>건물</u> 안에서는 담배를 피우면 안 돼요.",
+     "o": [
+      "căn phòng",
+      "tòa nhà",
+      "ô tô",
+      "nhà hàng"
+     ],
+     "dap": 1,
+     "full": "건물 안에서는 담배를 피우면 안 돼요.",
+     "dich": "Không được hút thuốc trong tòa nhà.",
+     "gt": "<b>건물</b> = 건 <b>kiến</b> (xây dựng) + 물 vật → vật được xây = <b>tòa nhà</b>. ⚠️ 건 ở đây là gốc KIẾN (xây), không phải KIỆN."
+    },
+    {
+     "so": 4,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "어젯밤 이 동네에서 무서운 (    )이 있었어요.",
+     "o": [
+      "조건",
+      "물건",
+      "행사",
+      "사건"
+     ],
+     "dap": 3,
+     "full": "어젯밤 이 동네에서 무서운 사건이 있었어요.",
+     "dich": "Tối qua ở khu này đã xảy ra một vụ việc đáng sợ.",
+     "gt": "<b>사건</b> = 사 sự + 건 kiện → <b>vụ việc, vụ án</b> (thường là chuyện xấu). Sự kiện vui, lễ hội thì dùng 행사."
+    }
+   ]
+  }
+ ]
+}
