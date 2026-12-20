@@ -495,6 +495,50 @@ GOC = {
   ], '⚠️ Không phải 사 nào cũng là gốc Hán!')], am_list=[('사 SỰ','việc','su-viec'),('사 XÃ','công ty, xã hội','xa-cong-ty'),('사 SỬ / SỨ','dùng; sứ giả','su-dung'),('사 TẢ','chép lại, chụp','ta-chep'),('사 SƯ','thầy, người làm nghề','su-thay'),('사 (còn 25 gốc khác)','cảm tạ, lịch sử, điều tra, bốn, chết…','')],
   meo='Đuôi <b>-사</b> ở cuối từ chỉ người → người làm nghề (의사, 교사, 변호사). Nhớ 2 bẫy: <b>교사</b> = giáo viên (giáo sư đại học là 교수), <b>박사</b> = tiến sĩ (bác sĩ là 의사).',
 ),
+'van': dict(
+  so=54, am='운', hv='VẬN', ngan='chuyển, vận', app='%E9%81%8B',
+  intro='Gốc <b>운 (vận)</b> nghĩa gốc là “chuyển động, chở đi”. Từ đó có lái xe, điều hành, và cả “vận số” (sự may rủi xoay vần). Âm 운 gần như luôn là gốc này, nên rất dễ học!',
+  vidu=('운동', '운 (vận = chuyển động) + 동 (động = động)', 'làm cho cơ thể chuyển động → <b>tập thể dục, thể thao</b>'),
+  nghia=[
+   ('CHUYỂN ĐỘNG (cơ thể)', 'Làm cho cơ thể vận động.', [
+    ('운동','vận động','thể thao, tập thể dục','운 vận + 동 động'),
+    ('운동화','vận động ngoa','giày thể thao','운동 + 화 ngoa (giày)'),
+    ('운동장','vận động trường','sân vận động, sân trường','운동 + 장 trường (sân, nơi)'),
+    ('운동복','vận động phục','quần áo thể thao','운동 + 복 phục (quần áo)'),
+    ('운동선수','vận động tuyển thủ','vận động viên','운동 + 선수 tuyển thủ'),
+   ]),
+   ('CHỞ ĐI, LÁI', 'Đưa người, đồ vật từ chỗ này sang chỗ khác.', [
+    ('운전','vận chuyển','LÁI XE ⚠️ (chở hàng là 운송)','운 vận + 전 chuyển (xoay)'),
+    ('운전자','vận chuyển giả','người lái xe','운전 + 자 giả (người)'),
+    ('운전기사','vận chuyển ký sư','tài xế','운전 + 기사 (người làm kỹ thuật)'),
+    ('운행','vận hành','(xe, tàu) chạy theo tuyến','운 vận + 행 hành (đi)'),
+    ('운반','vận ban','khuân, chuyển (đồ)','운 vận + 반 ban (dời đi)'),
+    ('운송','vận tống','vận chuyển (hàng hóa)','운 vận + 송 tống (gửi đi)'),
+   ]),
+   ('ĐIỀU HÀNH', 'Làm cho một tổ chức “chạy” được.', [
+    ('운영','vận doanh','điều hành, vận hành (cửa hàng, công ty)','운 vận + 영 doanh (kinh doanh)'),
+    ('운영자','vận doanh giả','người điều hành, quản lý','운영 + 자 giả (người)'),
+   ]),
+   ('VẬN SỐ, MAY RỦI', 'Số phận xoay vần lúc may lúc rủi.', [
+    ('행운','hạnh vận','may mắn','행 hạnh (may) + 운 vận'),
+    ('불운','bất vận','xui xẻo','불 bất (không) + 운 vận'),
+    ('운명','vận mệnh','số phận','운 vận + 명 mệnh'),
+    ('운세','vận thế','vận hạn, tử vi','운 vận + 세 thế (thế, chiều hướng)'),
+   ]),
+  ],
+  bay=[('운','','','Âm 운 rất hiếm gốc khác. Chỉ cần biết 2 từ:', [
+    ('운석','vẫn thạch','thiên thạch','운 vẫn (rơi xuống) + 석 thạch (đá)'),
+    ('기운','khí vận','sức lực, khí thế','기 khí + 운 vận'),
+   ], '⚠️ Âm 운 gần như chỉ có gốc VẬN'),
+   ('운','','','Mấy từ có 운 nhưng <b>không phải gốc Hán</b>, người mới học hay gặp:', [
+    ('가운데','—','ở giữa','từ thuần Hàn'),
+    ('서운하다','—','buồn, tiếc, hụt hẫng','từ thuần Hàn'),
+    ('운다 (울다)','—','khóc (울다 chia thành 운다)','từ thuần Hàn: 운 ở đây là động từ “khóc”'),
+    ('가운','—','áo choàng (bác sĩ, tốt nghiệp)','từ tiếng Anh “gown”'),
+   ], '⚠️ Không phải 운 nào cũng là gốc Hán!')],
+  am_list=[('운 VẬN','chuyển, chở, điều hành, vận số','van'),('운 (gốc khác)','vẫn (rơi), khí vận… rất ít gặp','')],
+  meo='Gặp <b>운</b> thì gần như chắc chắn là gốc <b>VẬN</b>. Nghĩ theo 4 hướng: cơ thể chuyển động (운동) · chở, lái (운전) · điều hành (운영) · may rủi (행운). Bẫy: 운전 đọc Hán Việt là “vận chuyển” nhưng nghĩa là <b>lái xe</b>.',
+),
 }
 
 CSS = '''<style>.gk .w{font-size:1.25em;font-weight:700;color:var(--pur,#53468F)}.gk .hv{display:block;font-size:.85em;color:var(--muted,#5f5a78)}
