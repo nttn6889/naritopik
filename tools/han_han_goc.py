@@ -539,6 +539,52 @@ GOC = {
   am_list=[('운 VẬN','chuyển, chở, điều hành, vận số','van'),('운 (gốc khác)','vẫn (rơi), khí vận… rất ít gặp','')],
   meo='Gặp <b>운</b> thì gần như chắc chắn là gốc <b>VẬN</b>. Nghĩ theo 4 hướng: cơ thể chuyển động (운동) · chở, lái (운전) · điều hành (운영) · may rủi (행운). Bẫy: 운전 đọc Hán Việt là “vận chuyển” nhưng nghĩa là <b>lái xe</b>.',
 ),
+'vat': dict(
+  so=55, am='물', hv='VẬT', ngan='vật, đồ', app='%E7%89%A9',
+  intro='Gốc <b>물 (vật)</b> nghĩa là “vật, đồ, thứ có hình dạng”: đồ dùng, con vật, cây cối, cả nhân vật. Nhưng cẩn thận: <b>물</b> còn là từ thuần Hàn nghĩa là <b>NƯỚC</b>!',
+  vidu=('동물', '동 (động = chuyển động) + 물 (vật)', 'vật biết chuyển động → <b>động vật</b>'),
+  nghia=[
+   ('ĐỒ VẬT, CÔNG TRÌNH', 'Thứ có hình dạng, cầm nắm hoặc nhìn thấy được.', [
+    ('물건','vật kiện','đồ vật, hàng hóa','물 vật + 건 kiện (cái)'),
+    ('선물','thiện vật','QUÀ TẶNG ⚠️','선 thiện (tốt) + 물 vật'),
+    ('물품','vật phẩm','vật phẩm, hàng hóa','물 vật + 품 phẩm'),
+    ('분실물','phân thất vật','đồ thất lạc','분실 (làm mất) + 물 vật'),
+    ('보물','bảo vật','báu vật','보 bảo (quý) + 물 vật'),
+    ('음식물','ẩm thực vật','thức ăn (음식물 쓰레기 = rác thức ăn)','음식 ẩm thực + 물 vật'),
+    ('건물','kiến vật','tòa nhà','건 kiến (xây) + 물 vật'),
+    ('박물관','bác vật quán','bảo tàng','박 bác (rộng) + 물 vật + 관 quán: nhà chứa nhiều vật'),
+   ]),
+   ('SINH VẬT (con vật, cây cối)', 'Vật sống.', [
+    ('동물','động vật','động vật','동 động + 물 vật'),
+    ('식물','thực vật','cây cối, thực vật','식 thực (trồng) + 물 vật'),
+    ('생물','sinh vật','sinh vật','생 sinh (sống) + 물 vật'),
+    ('동물원','động vật viên','vườn thú','동물 + 원 viên (vườn)'),
+    ('애완동물','ái ngoạn động vật','thú cưng','애완 (yêu, nuôi chơi) + 동물'),
+   ]),
+   ('NHÂN VẬT', 'Con người, khi nói như một “nhân vật”.', [
+    ('인물','nhân vật','nhân vật, người (nổi bật)','인 nhân (người) + 물 vật'),
+    ('등장인물','đăng trường nhân vật','nhân vật (trong truyện, phim)','등장 (xuất hiện) + 인물'),
+   ]),
+   ('VẬT CHẤT, GIÁ CẢ', 'Nói chung về vật chất và giá của đồ vật.', [
+    ('물질','vật chất','vật chất, chất','물 vật + 질 chất'),
+    ('물가','vật giá','giá cả, vật giá ⚠️','물 vật + 가 giá'),
+    ('물리','vật lý','vật lý','물 vật + 리 lý'),
+   ]),
+  ],
+  bay=[('물','','','<b>Bẫy lớn nhất:</b> 물 đứng một mình là từ thuần Hàn nghĩa là <b>NƯỚC</b>. Từ có “nước” thì không phải gốc vật:', [
+    ('물','—','nước','từ thuần Hàn'),
+    ('물고기','—','con cá','물 (nước) + 고기 (thịt): “thịt dưới nước”'),
+    ('눈물','—','nước mắt','눈 (mắt) + 물 (nước)'),
+    ('바닷물','—','nước biển','바다 (biển) + 물 (nước)'),
+    ('물병','— + bình','bình nước','물 (nước, thuần Hàn) + 병 bình (gốc Hán)'),
+    ('물가','—','bờ nước, mép nước ⚠️ trùng chữ với 물가 (vật giá)','물 (nước) + 가 (mép, thuần Hàn)'),
+   ], '⚠️ Không phải 물 nào cũng là gốc Hán: 물 = NƯỚC!'),
+   ('물','VẬT','chớ, đừng','Còn một gốc vật khác (nghĩa “chớ, đừng”), chỉ cần nhớ 1 từ rất hay dùng:', [
+    ('물론','vật luận','tất nhiên','물 vật (chớ) + 론 luận (bàn): khỏi phải bàn'),
+   ], '⚠️ 물론 = tất nhiên (gốc khác)')],
+  am_list=[('물 VẬT','vật, đồ, sinh vật, nhân vật','vat'),('물 VẬT (chớ)','chỉ có 물론 = tất nhiên',''),('물 (thuần Hàn)','NƯỚC — không phải gốc Hán','')],
+  meo='Từ có 물 nói về <b>đồ, con vật, cây, người</b> → gốc VẬT (동물, 선물, 건물). Từ nói về <b>nước</b> → thuần Hàn (눈물, 물고기). Mẹo âm: ㅁ đầu thường ứng với “v”: 물 vật · 무 vô · 문 văn · 미 vị.',
+),
 }
 
 CSS = '''<style>.gk .w{font-size:1.25em;font-weight:700;color:var(--pur,#53468F)}.gk .hv{display:block;font-size:.85em;color:var(--muted,#5f5a78)}
