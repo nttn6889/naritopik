@@ -1,0 +1,409 @@
+{
+ "tuan": "tuan-02",
+ "ten": "Tuần 2 · Câu 5–8 · Đọc quảng cáo, thông báo",
+ "mo_ta": "Câu 5–8: đọc quảng cáo / biển báo / thông báo ngắn rồi chọn xem đó là nói về cái gì (đồ vật · địa điểm · chủ đề · loại thông tin). Mẹo: tìm 2 từ khóa rồi ghép.",
+ "zalo_dang": "Dạng câu 5–8 TOPIK II (đọc quảng cáo, thông báo) · 4 câu trong đề thi thật",
+ "tai_lieu": [
+  {
+   "ten": "Luyện câu đề theo từng câu (có giải chi tiết)",
+   "url": "/luyen-de/"
+  }
+ ],
+ "de": [
+  {
+   "id": "t02-d1",
+   "ten": "Đề 1 · Đề thật kỳ 102",
+   "ngay": "2026-12-21",
+   "cau": [
+    {
+     "so": 5,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/4f193c4d4640.jpg",
+     "o": [
+      "구두",
+      "우산",
+      "자전거",
+      "선풍기"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 102 · câu 5",
+     "full": "걸을 때 발이 편하게~ / 가볍고 디자인도 예뻐요.",
+     "dich": "Khi đi bộ, chân thật êm~ Nhẹ mà kiểu dáng cũng đẹp.",
+     "gt": "Các lựa chọn: ① 구두 (giày da) · ② 우산 (cái ô) · ③ 자전거 (xe đạp) · ④ 선풍기 (quạt máy)<br><b>Đọc 4 lựa chọn trước:</b> Lựa chọn: 구두 · 우산 · 자전거 · 선풍기. Xem chúng cùng nhóm hay khác nhóm để biết cần tìm “động từ” hay “danh từ nguyên liệu”.<br><b>Gạch chữ mồi:</b> Chữ đẹp chung (편하다, 깨끗하다, 가볍다…) đồ vật nào cũng dùng được nên bỏ qua.<br><b>Tìm chữ quyết định:</b> Trong quảng cáo: <b>걸을 때 발</b> (khi đi bộ, chân) → đồ vật mang ở chân.<br><b>Loại trừ:</b> Kiểm tra từng đáp án xem có hợp với chữ quyết định không (bảng dưới).<br>⚠️ Bẫy: Bẫy 자전거: “nhẹ, đẹp, đi đường”. Cần nhìn vào 걸을 때 발.<br>💡 Bộ phận cơ thể (발) + động từ chuyển động (걷다) thì tìm đồ vật mang vào bộ phận đó."
+    },
+    {
+     "so": 6,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/46d0e6d2950c.jpg",
+     "o": [
+      "은행",
+      "시장",
+      "세탁소",
+      "가구점"
+     ],
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 102 · câu 6",
+     "full": "더러워진 옷을 새 옷처럼! / 두꺼운 이불도 맡겨 주세요.",
+     "dich": "Quần áo bẩn thành như mới! Chăn dày cũng cứ gửi chúng tôi nhé.",
+     "gt": "Các lựa chọn: ① 은행 (ngân hàng) · ② 시장 (chợ) · ③ 세탁소 (tiệm giặt là) · ④ 가구점 (cửa hàng nội thất)<br><b>Đọc 4 lựa chọn:</b> 4 nơi chốn → tìm việc làm ở đó.<br><b>Tìm chữ quyết định:</b> 더러워진 옷 → 새 옷처럼 + 이불 맡겨 주세요 = giặt đồ.<br><b>Chọn:</b> ③ 세탁소.<br>⚠️ Bẫy: ① 은행 cũng hay đi với 맡기다 (돈을 맡기다).<br>💡 맡기다 (gửi đồ cho người khác xử lý) hay đi với 세탁소, 은행 (gửi tiền), 보관함. Ghép với <b>더러워진 옷</b> mới chốt được."
+    },
+    {
+     "so": 7,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/0c1527051257.jpg",
+     "o": [
+      "전기 절약",
+      "건강 관리",
+      "생활 예절",
+      "환경 보호"
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 102 · câu 7",
+     "full": "달리기, 지금 바로 시작하세요. / 활기찬 내일이 기다립니다.",
+     "dich": "Chạy bộ — hãy bắt đầu ngay bây giờ. Một ngày mai tràn đầy sức sống đang chờ bạn.",
+     "gt": "Các lựa chọn: ① 전기 절약 (tiết kiệm điện) · ② 건강 관리 (chăm sóc sức khỏe) · ③ 생활 예절 (phép lịch sự trong sinh hoạt) · ④ 환경 보호 (bảo vệ môi trường)<br><b>Đọc 4 lựa chọn:</b> 4 chủ đề vận động xã hội.<br><b>Tìm chữ quyết định:</b> 달리기 시작하세요 + 활기찬 내일 → tập thể dục để khỏe.<br><b>Chọn:</b> ② 건강 관리.<br>⚠️ Bẫy: ④ 환경 보호 vì hình nền có cây xanh.<br>💡 Hình nền (cây, mây) có thể gây nhiễu — luôn dựa vào <b>chữ</b> của biển."
+    },
+    {
+     "so": 8,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/db81e7267657.jpg",
+     "o": [
+      "예매 방법",
+      "행사 소개",
+      "등록 문의",
+      "교환 순서"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 102 · câu 8",
+     "full": "공연 날짜, 인원을 선택하고 [다음] 버튼을 누르세요. / 원하는 좌석을 선택한 후 결제하세요.",
+     "dich": "1. Chọn ngày biểu diễn, số người rồi bấm nút [Tiếp theo]. 2. Chọn chỗ ngồi mong muốn rồi thanh toán.",
+     "gt": "Các lựa chọn: ① 예매 방법 (cách đặt vé trước) · ② 행사 소개 (giới thiệu sự kiện) · ③ 등록 문의 (hỏi về đăng ký) · ④ 교환 순서 (thứ tự đổi hàng)<br><b>Đọc 4 lựa chọn:</b> 예매 방법 · 행사 소개 · 등록 문의 · 교환 순서.<br><b>Tìm chữ quyết định:</b> 공연 날짜, 인원, 좌석, 결제 → mua vé xem biểu diễn qua mạng.<br><b>Chọn:</b> ① 예매 방법.<br>⚠️ Bẫy: ④ 교환 순서 cũng có “thứ tự” giống dạng 1. 2., nhưng nội dung là đặt vé.<br>💡 Biển có <b>1. 2. 3.</b> = hướng dẫn cách làm (방법 / 순서) → xem là cách làm <b>việc gì</b>."
+    }
+   ]
+  },
+  {
+   "id": "t02-d2",
+   "ten": "Đề 2 · Đề thật kỳ 96",
+   "ngay": "2026-12-22",
+   "cau": [
+    {
+     "so": 5,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/2482c7e42016.jpg",
+     "o": [
+      "장갑",
+      "이불",
+      "화장품",
+      "손수건"
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 96 · câu 5",
+     "full": "덮자마자 꿈나라로~ / 아침까지 포근하고 따뜻하게!",
+     "dich": "Vừa đắp vào là chìm vào giấc ngủ~ Êm ấm đến tận sáng!",
+     "gt": "Các lựa chọn: ① 장갑 (găng tay) · ② 이불 (chăn) · ③ 화장품 (mỹ phẩm) · ④ 손수건 (khăn tay)<br><b>Gạch chữ khóa:</b> 덮자마자 · 꿈나라 · 아침까지 · 포근하고 따뜻하게.<br><b>Ghép:</b> Đắp + ngủ + ấm đến sáng = chăn.<br><b>Chọn:</b> ②.<br>⚠️ Bẫy: ① 장갑 có nghĩa “ấm” (따뜻하게) nhưng không có 덮다, 꿈나라.<br>💡 Câu 5–8: tìm <b>động từ đặc trưng</b> (덮다 → 이불, 찍다 → 사진관…)."
+    },
+    {
+     "so": 6,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/472dd3113d25.jpg",
+     "o": [
+      "서점",
+      "은행",
+      "빨래방",
+      "사진관"
+     ],
+     "dap": 3,
+     "nguon": "Đề thật TOPIK II kỳ 96 · câu 6",
+     "full": "오늘의 추억을 한 장에 / 아름다운 모습 그대로 남기세요.",
+     "dich": "Kỷ niệm hôm nay vào một tấm (ảnh) Hãy lưu lại nguyên vẹn hình ảnh đẹp đẽ.",
+     "gt": "Các lựa chọn: ① 서점 (hiệu sách) · ② 은행 (ngân hàng) · ③ 빨래방 (tiệm giặt) · ④ 사진관 (tiệm chụp ảnh)<br><b>Gạch chữ khóa:</b> 추억 · 한 장 · 모습 그대로 남기세요.<br><b>Ghép:</b> Lưu hình ảnh vào một tấm = ảnh.<br><b>Chọn:</b> ④.<br>⚠️ Bẫy: ① 서점 — 장 cũng dùng cho trang giấy, nhưng 모습 그대로 chỉ hợp với ảnh.<br>💡 Đơn vị đếm là manh mối: <b>장</b> (tấm) → ảnh, giấy, vé."
+    },
+    {
+     "so": 7,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/ea9a33ad8ba0.jpg",
+     "o": [
+      "안전 운전",
+      "건강 관리",
+      "전기 절약",
+      "환경 보호"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 96 · câu 7",
+     "full": "학교 앞 천천히! / 아이들이 있는지 한 번 더 살피세요.",
+     "dich": "Trước cổng trường, đi chậm! Hãy quan sát thêm một lần xem có trẻ em không.",
+     "gt": "Các lựa chọn: ① 안전 운전 (lái xe an toàn) · ② 건강 관리 (chăm sóc sức khỏe) · ③ 전기 절약 (tiết kiệm điện) · ④ 환경 보호 (bảo vệ môi trường)<br><b>Gạch chữ khóa:</b> 학교 앞 · 천천히 · 아이들 · 살피세요.<br><b>Ghép:</b> Đi chậm, để ý trẻ em gần trường = lái xe an toàn.<br><b>Chọn:</b> ①.<br>⚠️ Bẫy: Không có bẫy từ lặp; các lựa chọn khác lạc chủ đề.<br>💡 Biểu ngữ có <b>천천히, 조심, 살피세요</b> → an toàn (giao thông / phòng tai nạn)."
+    },
+    {
+     "so": 8,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/1d70533980f7.jpg",
+     "o": [
+      "예약 방법",
+      "일정 문의",
+      "이용 후기",
+      "제품 소개"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 96 · câu 8",
+     "full": "식사를 원하는 날짜와 시간, 인원수를 선택하십시오. / 연락 받을 분의 성함과 연락처를 입력하십시오.",
+     "dich": "① Chọn ngày, giờ và số người muốn dùng bữa. ② Nhập họ tên và số liên lạc của người nhận liên lạc.",
+     "gt": "Các lựa chọn: ① 예약 방법 (cách đặt chỗ) · ② 일정 문의 (hỏi lịch trình) · ③ 이용 후기 (đánh giá sau khi dùng) · ④ 제품 소개 (giới thiệu sản phẩm)<br><b>Gạch chữ khóa:</b> 날짜 · 시간 · 인원수 · 선택 · 성함 · 연락처 · 입력.<br><b>Ghép:</b> Các bước chọn ngày giờ, số người, nhập thông tin = cách đặt chỗ.<br><b>Chọn:</b> ①.<br>⚠️ Bẫy: ② 일정 — có 날짜, 시간 nhưng là để chọn khi đặt, không phải hỏi lịch.<br>💡 Có <b>① ② + -(으)십시오</b> → lựa chọn chứa <b>방법</b> (cách làm)."
+    }
+   ]
+  },
+  {
+   "id": "t02-d3",
+   "ten": "Đề 3 · Đề thật kỳ 91",
+   "ngay": "2026-12-23",
+   "cau": [
+    {
+     "so": 5,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/cd9f3894eda0.jpg",
+     "o": [
+      "비누",
+      "칫솔",
+      "안경",
+      "수건"
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 91 · câu 5",
+     "full": "입속 치아 사이사이를 깨끗이! / 부드럽게 잘 닦여요~",
+     "dich": "Sạch từng kẽ răng trong miệng! Chải mềm mà sạch~",
+     "gt": "Các lựa chọn: ① 비누 (xà phòng) · ② 칫솔 (bàn chải đánh răng) · ③ 안경 (kính mắt) · ④ 수건 (khăn)<br><b>Gạch chữ khóa:</b> 입속 · 치아 사이사이 · 닦여요.<br><b>Ghép:</b> Răng + chải = bàn chải.<br><b>Chọn:</b> ②.<br>⚠️ Bẫy: ① ④ — 깨끗이, 닦다 cũng dùng cho xà phòng, khăn.<br>💡 Câu 5–8: tìm <b>danh từ chỉ bộ phận / nơi</b> (치아 → răng)."
+    },
+    {
+     "so": 6,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/3075e244a465.jpg",
+     "o": [
+      "은행",
+      "서점",
+      "유치원",
+      "우체국"
+     ],
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 91 · câu 6",
+     "full": "아이들의 예쁜 꿈과 희망을 키워 주는 곳 / 부모의 마음으로 보살핍니다.",
+     "dich": "Nơi nuôi lớn ước mơ và hy vọng đẹp của trẻ. Chăm sóc bằng tấm lòng cha mẹ.",
+     "gt": "Các lựa chọn: ① 은행 (ngân hàng) · ② 서점 (hiệu sách) · ③ 유치원 (trường mẫu giáo) · ④ 우체국 (bưu điện)<br><b>Gạch chữ khóa:</b> 아이들 · 꿈과 희망 · 키워 주는 곳 · 보살핍니다.<br><b>Ghép:</b> Nơi chăm sóc trẻ = mẫu giáo.<br><b>Chọn:</b> ③.<br>⚠️ Bẫy: ② — “ước mơ, hy vọng” dễ nghĩ đến sách.<br>💡 Quảng cáo nơi chốn: tìm <b>đối tượng</b> (아이들) + <b>việc làm</b> (보살피다)."
+    },
+    {
+     "so": 7,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/20c8a21636bc.jpg",
+     "o": [
+      "건강 관리",
+      "안전 운전",
+      "전화 예절",
+      "절약 습관"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 91 · câu 7",
+     "full": "계단으로 다니기! 하루 30분 운동하기! / 우리 몸을 위해 실천하세요.",
+     "dich": "Đi cầu thang! Tập thể dục 30 phút mỗi ngày! Hãy thực hành vì cơ thể chúng ta.",
+     "gt": "Các lựa chọn: ① 건강 관리 (chăm sóc sức khỏe) · ② 안전 운전 (lái xe an toàn) · ③ 전화 예절 (phép lịch sự khi gọi điện) · ④ 절약 습관 (thói quen tiết kiệm)<br><b>Gạch chữ khóa:</b> 계단 · 운동하기 · 몸을 위해.<br><b>Ghép:</b> Vận động vì cơ thể = sức khỏe.<br><b>Chọn:</b> ①.<br>⚠️ Bẫy: ④ — đi cầu thang thay thang máy dễ nghĩ đến tiết kiệm điện.<br>💡 Câu kết (<b>N을 위해</b>) cho biết mục đích → chủ đề."
+    },
+    {
+     "so": 8,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/2365a8a7d414.jpg",
+     "o": [
+      "관람 규칙",
+      "제품 소개",
+      "사용 방법",
+      "예약 문의"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 91 · câu 8",
+     "full": "공연장 내에서는 사진 촬영을 금지합니다. / 휴대 전화는 전원을 끄거나 진동으로 해 주십시오.",
+     "dich": "Cấm chụp ảnh trong nhà hát. Xin tắt điện thoại hoặc để chế độ rung.",
+     "gt": "Các lựa chọn: ① 관람 규칙 (quy tắc khi xem) · ② 제품 소개 (giới thiệu sản phẩm) · ③ 사용 방법 (cách sử dụng) · ④ 예약 문의 (hỏi đặt chỗ)<br><b>Gạch chữ khóa:</b> 공연장 · 금지합니다 · 해 주십시오.<br><b>Ghép:</b> Cấm / yêu cầu trong nhà hát = quy tắc xem.<br><b>Chọn:</b> ①.<br>⚠️ Bẫy: ③ — 전원, 진동 là chữ của cách dùng điện thoại.<br>💡 <b>금지합니다 / -아/어 주십시오</b> → quy tắc, lưu ý."
+    }
+   ]
+  },
+  {
+   "id": "t02-d4",
+   "ten": "Đề 4 · Đề thật kỳ 83",
+   "ngay": "2026-12-24",
+   "cau": [
+    {
+     "so": 5,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/1b71c4db06e9.jpg",
+     "o": [
+      "안경",
+      "침대",
+      "운동화",
+      "노트북"
+     ],
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 83 · câu 5",
+     "full": "가벼움을 신다! / 어떤 길에서도 편한 세상을 경험해 보세요.",
+     "dich": "Mang sự nhẹ nhàng vào chân! Hãy trải nghiệm sự thoải mái trên mọi con đường.",
+     "gt": "Các lựa chọn: ① 안경 (kính mắt) · ② 침대 (giường) · ③ 운동화 (giày thể thao) · ④ 노트북 (máy tính xách tay)<br><b>Gạch chữ khóa:</b> 신다 · 길 · 가벼움.<br><b>Ghép:</b> Mang vào chân + đi đường + nhẹ = giày.<br><b>Chọn:</b> ③.<br>⚠️ Bẫy: ④ 노트북 cũng quảng cáo “nhẹ” — phải dựa vào 신다.<br>💡 Câu 5–8: tìm <b>động từ đi kèm đồ vật</b> (신다 giày, 쓰다 kính/mũ, 입다 áo)."
+    },
+    {
+     "so": 6,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/f76f624ce47c.jpg",
+     "o": [
+      "공원",
+      "식당",
+      "꽃집",
+      "서점"
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 83 · câu 6",
+     "full": "매일 정성을 담아 더 맛있게~ / 자연에서 얻은 신선한 재료만을 사용합니다.",
+     "dich": "Mỗi ngày tận tâm để ngon hơn~ Chỉ dùng nguyên liệu tươi từ thiên nhiên.",
+     "gt": "Các lựa chọn: ① 공원 (công viên) · ② 식당 (quán ăn) · ③ 꽃집 (tiệm hoa) · ④ 서점 (hiệu sách)<br><b>Gạch chữ khóa:</b> 맛있게 · 신선한 재료.<br><b>Ghép:</b> Ngon + nguyên liệu tươi = quán ăn.<br><b>Chọn:</b> ②.<br>⚠️ Bẫy: ① ③ — 자연, 신선한 gợi công viên, hoa nhưng 맛있게 quyết định.<br>💡 Gặp <b>맛 / 재료 / 요리</b> → quán ăn, đồ ăn."
+    },
+    {
+     "so": 7,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/e8b79fb952ca.jpg",
+     "o": [
+      "환경 보호",
+      "생활 예절",
+      "건강 관리",
+      "봉사 활동"
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 83 · câu 7",
+     "full": "웃는 얼굴, 밝은 인사 / 모두가 기분 좋은 하루의 시작입니다.",
+     "dich": "Gương mặt tươi cười, lời chào vui vẻ Là khởi đầu một ngày vui cho mọi người.",
+     "gt": "Các lựa chọn: ① 환경 보호 (bảo vệ môi trường) · ② 생활 예절 (phép lịch sự trong sinh hoạt) · ③ 건강 관리 (quản lý sức khỏe) · ④ 봉사 활동 (hoạt động tình nguyện)<br><b>Gạch chữ khóa:</b> 웃는 얼굴 · 밝은 인사.<br><b>Ghép:</b> Chào hỏi vui vẻ = phép lịch sự.<br><b>Chọn:</b> ②.<br>⚠️ Bẫy: ③ 건강 — “cười” dễ gợi sức khỏe.<br>💡 Câu 7: khẩu hiệu có <b>인사, 질서, 차례</b> → 예절 / 질서."
+    },
+    {
+     "so": 8,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/d756382c8c46.jpg",
+     "o": [
+      "안전 규칙",
+      "신청 방법",
+      "사용 순서",
+      "교환 안내"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 83 · câu 8",
+     "full": "승강장에서 뛰지 마세요. / 출입문이 닫힐 때는 무리하게 타지 마세요.",
+     "dich": "Đừng chạy ở sân ga. Khi cửa đang đóng, đừng cố lên tàu.",
+     "gt": "Các lựa chọn: ① 안전 규칙 (quy tắc an toàn) · ② 신청 방법 (cách đăng ký) · ③ 사용 순서 (thứ tự sử dụng) · ④ 교환 안내 (hướng dẫn đổi hàng)<br><b>Gạch chữ khóa:</b> 뛰지 마세요 · 무리하게 타지 마세요.<br><b>Ghép:</b> Hai lời cấm để tránh tai nạn = quy tắc an toàn.<br><b>Chọn:</b> ①.<br>⚠️ Bẫy: ③ — thấy ❶ ❷ dễ nghĩ là “thứ tự sử dụng”.<br>💡 Nhiều <b>-지 마세요</b> ở nơi công cộng (ga, bể bơi, thang máy) → 안전 규칙."
+    }
+   ]
+  },
+  {
+   "id": "t02-d5",
+   "ten": "Đề 5 · Đề thật kỳ 64",
+   "ngay": "2026-12-25",
+   "cau": [
+    {
+     "so": 5,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/d98d9b9403a9.jpg",
+     "o": [
+      "에어컨",
+      "청소기",
+      "냉장고",
+      "세탁기"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 64 · câu 5",
+     "full": "더위를 싹~ 자연 바람을 선물합니다.",
+     "dich": "Xua tan cái nóng~ Tặng bạn làn gió tự nhiên.",
+     "gt": "Các lựa chọn: ① 에어컨 (máy điều hòa) · ② 청소기 (máy hút bụi) · ③ 냉장고 (tủ lạnh) · ④ 세탁기 (máy giặt)<br><b>Tìm từ khóa:</b> 더위 (nóng) · 바람 (gió).<br><b>Ghép đồ vật:</b> Làm mát bằng gió → máy điều hòa.<br><b>Chọn:</b> ①.<br>⚠️ Bẫy: ③ 냉장고 — cũng “mát” nhưng không có gió.<br>💡 Câu 5: tìm <b>2 từ khóa</b> (vấn đề + công dụng) rồi ghép đồ vật."
+    },
+    {
+     "so": 6,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/124e5127b877.jpg",
+     "o": [
+      "병원",
+      "은행",
+      "여행사",
+      "체육관"
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 64 · câu 6",
+     "full": "똑똑하게 모으자! 매일매일 쌓여 가는 행복한 미래",
+     "dich": "Hãy tích góp thông minh! Tương lai hạnh phúc tích lũy từng ngày.",
+     "gt": "Các lựa chọn: ① 병원 (bệnh viện) · ② 은행 (ngân hàng) · ③ 여행사 (công ty du lịch) · ④ 체육관 (nhà thi đấu)<br><b>Tìm từ khóa:</b> 모으다 (gom) · 쌓여 가는 (tích lại) · 미래.<br><b>Ghép nơi chốn:</b> Tích góp cho tương lai = gửi tiết kiệm.<br><b>Chọn:</b> ②.<br>⚠️ Bẫy: ④ — “행복한 미래” mơ hồ, có thể gợi sức khỏe, nhưng 모으다 là chìa khóa.<br>💡 Quảng cáo không nói thẳng “tiền” → đoán qua động từ <b>모으다, 쌓이다, 미래</b>."
+    },
+    {
+     "so": 7,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/37e98e08f43c.jpg",
+     "o": [
+      "건강 관리",
+      "화재 예방",
+      "이웃 사랑",
+      "환경 보호"
+     ],
+     "dap": 3,
+     "nguon": "Đề thật TOPIK II kỳ 64 · câu 7",
+     "full": "추억은 마음속에, 쓰레기는 가방 안에 건강한 산, 함께 만들어요.",
+     "dich": "Kỷ niệm để trong tim, rác để trong túi. Cùng nhau làm nên ngọn núi khỏe mạnh.",
+     "gt": "Các lựa chọn: ① 건강 관리 (chăm sóc sức khỏe) · ② 화재 예방 (phòng cháy) · ③ 이웃 사랑 (yêu thương hàng xóm) · ④ 환경 보호 (bảo vệ môi trường)<br><b>Tìm từ khóa:</b> 쓰레기 · 산.<br><b>Hiểu thông điệp:</b> Không vứt rác trên núi → giữ thiên nhiên sạch.<br><b>Chọn:</b> ④.<br>⚠️ Bẫy: ① — chữ 건강 xuất hiện nhưng nói về núi.<br>💡 Biểu ngữ có <b>쓰레기 / 일회용품 / 물·전기 아끼기</b> → 환경 보호."
+    },
+    {
+     "so": 8,
+     "loai": "5-8",
+     "de": "다음은 무엇에 대한 글인지 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/88c74fc028f1.jpg",
+     "o": [
+      "이용 안내",
+      "구입 문의",
+      "사용 순서",
+      "교환 방법"
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 64 · câu 8",
+     "full": "자료실은 평일 오전 9시부터 오후 6시까지 문을 엽니다. 책은 1인당 10권, 한 달 동안 빌릴 수 있습니다.",
+     "dich": "Phòng tư liệu mở cửa ngày thường từ 9 giờ sáng đến 6 giờ chiều. Mỗi người được mượn 10 cuốn trong một tháng.",
+     "gt": "Các lựa chọn: ① 이용 안내 (hướng dẫn sử dụng) · ② 구입 문의 (hỏi mua) · ③ 사용 순서 (thứ tự sử dụng) · ④ 교환 방법 (cách đổi)<br><b>Đọc nội dung:</b> giờ mở cửa · số sách · thời hạn mượn.<br><b>Khái quát:</b> Quy định dùng phòng tư liệu.<br><b>Chọn:</b> ①.<br>⚠️ Bẫy: ③ — hai dấu chấm đầu dòng trông như các bước, nhưng là thông tin chứ không phải trình tự.<br>💡 Thông báo có <b>giờ, số lượng, thời hạn</b> → 이용 안내; có <b>①②③ bước</b> → 사용 순서/방법."
+    }
+   ]
+  }
+ ]
+}

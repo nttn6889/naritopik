@@ -53,6 +53,7 @@
 .gold h3 { margin: 0 0 10px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; background: #fff8e6; border: 1px solid #f0dfae; border-radius: 99px; padding: 4px 12px 4px 4px; font-size: .92rem; }
+.qimg { display: block; max-width: 100%; max-height: 420px; margin: 8px 0 4px; border: 1px solid #e3def3; border-radius: 10px; background: #fff; }
 .chip img, .chip .av { width: 26px; height: 26px; border-radius: 50%; background: var(--gold); color: #fff; display: inline-grid; place-items: center; font-weight: 700; font-size: .8rem; }
 .chip.me { border-color: var(--brand); background: #f3f1fb; }
 .rank { width: 100%; border-collapse: collapse; font-size: .95rem; }
@@ -165,7 +166,8 @@ function renderQuiz() {
     ${cur.cau.map((q, i) => `${locked && i === FREE ? gateHtml() : ""}
       <div class="q ${locked && i >= FREE ? "locked" : ""}">
         ${q.nguon ? `<div class="src">📌 ${esc(q.nguon)}</div>` : ""}<div class="de">[${q.loai}] ${blank(esc(q.de))}</div>
-        <p class="cau"><b class="n">${i + 1}.</b>${blank(q.cau)}${showResult ? (chosen[i] === q.dap ? `<span class="mark ok">✓</span>` : `<span class="mark no">✗</span>`) : ""}</p>
+        ${q.anh ? `<img class="qimg" src="${esc(q.anh)}" alt="Đề câu ${q.so}" loading="lazy">` : ""}
+        <p class="cau"><b class="n">${i + 1}.</b>${q.cau ? blank(q.cau) : `Câu ${q.so} trong đề`}${showResult ? (chosen[i] === q.dap ? `<span class="mark ok">✓</span>` : `<span class="mark no">✗</span>`) : ""}</p>
         <div class="opts">${q.o.map((t, k) => {
           let cls = "";
           if (showResult) { if (k === q.dap) cls = "right"; else if (k === chosen[i]) cls = "wrongpick"; }

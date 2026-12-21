@@ -104,7 +104,7 @@ function setCard(s, list) {
 }
 
 const plain = (h) => h.replace(/<[^>]+>/g, "");
-const zaloCau = (q) => plain(q.cau).replace(/\(\s*\)/, "(............)");
+const zaloCau = (q) => q.cau ? plain(q.cau).replace(/\(\s*\)/, "(............)") : `(${q.nguon || "Câu " + q.so} — xem ảnh đề trong link)`;
 
 function postText(s) {
   return `📝 ${W.zalo_tieu_de || "THỬ THÁCH TOPIK MỖI NGÀY"} · ${s.ten.toUpperCase()} (${dmy(s.ngay)})
