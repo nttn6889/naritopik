@@ -31,6 +31,10 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
   **Lịch tại Việt Nam** (cô 29/11): `tools/lich_thi_vn.py` đọc API IIG Việt Nam `online.iigvietnam.com/api/content/topik-schedule` → `data/lich-thi-vn.json` (giờ thi `gio_thi` chép tay, script giữ nguyên); cùng workflow mỗi ngày. **Giữ lịch cũ** (cô 29/11): cả hai script không xóa kỳ đã có, kỳ mới ghi ngày phát hiện `them`.
   **Ô “📢 Tin mới · Lịch đăng ký”** (`tin_moi()` trong `build.py`): các kỳ đang / sắp mở đăng ký (Việt Nam trước), nhãn MỚI 14 ngày, đếm ngày bằng JS, kỳ Hàn chưa có ở IIG ghi “IIG chưa công bố”; đầu trang lịch thi (cô 29/11: bỏ dải ở trang chủ, chỉ để nổi bật ở trang lịch thi).
 
+## Lộ trình tự học TOPIK 3·4·5 `/lo-trinh-topik/` (cô 21/12)
+- Trang chủ tự học (ảnh nền cô gửi, kỳ thi gần nhất đọc `data/lich-thi.json`, 3 thẻ lộ trình, Sắp mở khóa; trong từng cấp: Lộ trình tuần · Dạng câu · Từ vựng · Làm thử 4 câu đề 102). **Sinh từ kho giaoan**: bản chính `nari-giaoan/trang-chu-tu-hoc/` → `python3 tools/trang_chu_tu_hoc_web.py <kho naritopik>` (ở kho giaoan). Không sửa tay ở đây.
+- Đang để `noindex` (chưa vào sitemap), chưa thay trang chủ — chờ cô chốt.
+
 ## Tài liệu PDF miễn phí `/tai-lieu/` (cô 11/12 — phễu kéo học sinh nhắn Zalo)
 - Trang `noi-dung/13-tai-lieu.html`; file trong `tai-lieu/` (PDF + ảnh bìa `anh/`). Menu trên cùng có mục riêng “Tài liệu PDF” (cô 11/12: để thẳng trên menu cho dễ tìm, không giấu trong ▾), thẻ dưới khu 3 thẻ đầu trang chủ, chân trang, hộp “Bản PDF để in” trên `/ngu-phap-topik/cau-1-2|cau-3-4/`.
 - PDF sinh bằng `tools/tai_lieu/` (xem README): khung viền tím dải sáng, nền trắng, logo mờ + “HÀN NGỮ NARI · Zalo 0399 214 554” in chéo, đầu trang web + Zalo, chân trang QR Zalo. Cô chốt: ghi “Lưu ý” (không “Cô Ngân lưu ý”), chân trang không ghi link luyện đề, lời mời Zalo chỉ ở trang cuối.
