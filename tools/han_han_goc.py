@@ -585,6 +585,123 @@ GOC = {
   am_list=[('물 VẬT','vật, đồ, sinh vật, nhân vật','vat'),('물 VẬT (chớ)','chỉ có 물론 = tất nhiên',''),('물 (thuần Hàn)','NƯỚC — không phải gốc Hán','')],
   meo='Từ có 물 nói về <b>đồ, con vật, cây, người</b> → gốc VẬT (동물, 선물, 건물). Từ nói về <b>nước</b> → thuần Hàn (눈물, 물고기). Mẹo âm: ㅁ đầu thường ứng với “v”: 물 vật · 무 vô · 문 văn · 미 vị.',
 ),
+'kien-viec': dict(
+  so=56, am='건', hv='KIỆN', ngan='cái, vụ việc', app='%E4%BB%B6',
+  intro='Gốc <b>건 (kiện)</b> nghĩa là “cái, món, vụ việc”. Tiếng Việt có “sự kiện, điều kiện, bưu kiện” cùng gốc này.',
+  vidu=('물건', '물 (vật) + 건 (kiện = cái, món)', 'món đồ → <b>đồ vật, hàng hóa</b>'),
+  nghia=[
+   ('CÁI, MÓN ĐỒ', 'Một món, một thứ cụ thể.', [
+    ('물건','vật kiện','đồ vật, hàng hóa','물 vật + 건 kiện'),
+    ('인건비','nhân kiện phí','chi phí nhân công','인건 (người làm) + 비 phí'),
+   ]),
+   ('VỤ VIỆC, VIỆC', 'Một việc, một vụ xảy ra.', [
+    ('사건','sự kiện','VỤ VIỆC, vụ án ⚠️ (“sự kiện, lễ hội” là 행사)','사 sự + 건 kiện'),
+    ('용건','dụng kiện','việc cần (nói, làm)','용 dụng + 건 kiện'),
+    ('안건','án kiện','vấn đề đưa ra bàn (trong cuộc họp)','안 án (đề án) + 건 kiện'),
+    ('건수','kiện số','số vụ, số lượng (vụ việc)','건 kiện + 수 số'),
+   ]),
+   ('ĐIỀU KIỆN', 'Những thứ cần có để một việc xảy ra.', [
+    ('조건','điều kiện','điều kiện','조 điều + 건 kiện'),
+    ('무조건','vô điều kiện','nhất định, bằng mọi giá','무 vô (không) + 조건'),
+    ('여건','dữ kiện','điều kiện, hoàn cảnh','여 dữ (cho sẵn) + 건 kiện'),
+    ('요건','yếu kiện','điều kiện cần, yêu cầu','요 yếu (cần) + 건 kiện'),
+   ]),
+  ],
+  bay=[('건','','','Âm 건 còn vài gốc ít gặp. Chỉ cần biết từ:', [
+    ('수건','thủ cân','khăn (khăn tay, khăn tắm)','수 thủ (tay) + 건 cân (khăn)'),
+    ('관건','quan kiện','then chốt, mấu chốt','관 quan (cửa ải) + 건 kiện (chìa khóa)'),
+    ('건반','kiện bàn','phím đàn','건 kiện (phím) + 반 bàn'),
+  ], '⚠️ Âm 건 còn vài gốc ít gặp'),
+  ('건','','','Mấy từ bắt đầu bằng 건 là <b>từ thuần Hàn</b>, không có gốc Hán:', [
+    ('건너다','—','băng qua, đi qua (đường, cầu)','từ thuần Hàn'),
+    ('건네다','—','đưa cho, trao','từ thuần Hàn'),
+    ('건더기','—','phần cái (trong canh)','từ thuần Hàn'),
+  ], '⚠️ Không phải 건 nào cũng là gốc Hán!')], am_list=[('건 KIỆN (việc)','cái, vụ việc, điều kiện','kien-viec'),('건 KIỆN (khỏe)','khỏe mạnh, lành mạnh','kien-khoe'),('건 KIẾN','xây dựng, dựng lên','kien-xay'),('건 CAN','khô','can-kho'),('건 (gốc khác)','cân (khăn), kiện (then chốt, phím đàn)','')],
+  meo='Thấy 건 nói về <b>món đồ, vụ việc, điều kiện</b> → gốc KIỆN (cái). Âm 건 có 4 gốc hay gặp: <b>kiện</b> (cái, việc: 물건) · <b>kiện</b> (khỏe: 건강) · <b>kiến</b> (xây: 건물) · <b>can</b> (khô: 건조). Đoán theo nghĩa của cả từ là phân biệt được.',
+),
+'kien-khoe': dict(
+  so=57, am='건', hv='KIỆN', ngan='khỏe mạnh', app='%E5%81%A5',
+  intro='Gốc <b>건 (kiện)</b> này nghĩa là “khỏe, mạnh mẽ, vững chắc”. Tiếng Việt có “kiện khang, tráng kiện, kiện toàn”. Cùng đọc kiện nhưng khác gốc 건 (cái, vụ việc).',
+  vidu=('건강', '건 (kiện = khỏe) + 강 (khang = yên ổn)', '→ <b>sức khỏe, khỏe mạnh</b>'),
+  nghia=[
+   ('KHỎE MẠNH', 'Cơ thể khỏe, không bệnh.', [
+    ('건강','kiện khang','sức khỏe','건 kiện + 강 khang'),
+    ('건강하다','kiện khang + 하다','khỏe mạnh','건강 + 하다'),
+    ('건강식품','kiện khang thực phẩm','thực phẩm tốt cho sức khỏe','건강 + 식품 thực phẩm'),
+    ('보건','bảo kiện','y tế, giữ gìn sức khỏe','보 bảo (giữ) + 건 kiện'),
+    ('보건소','bảo kiện sở','trạm y tế','보건 + 소 sở (nơi)'),
+   ]),
+   ('LÀNH MẠNH, VỮNG CHẮC', 'Không chỉ cơ thể mà cả lối sống, công việc “khỏe”.', [
+    ('건전하다','kiện toàn + 하다','lành mạnh (lối sống, giải trí)','건 kiện + 전 toàn (trọn vẹn)'),
+    ('건실하다','kiện thực + 하다','vững vàng, chắc chắn','건 kiện + 실 thực (thật)'),
+   ]),
+  ],
+  bay=[('건','','','Âm 건 còn vài gốc ít gặp. Chỉ cần biết từ:', [
+    ('수건','thủ cân','khăn (khăn tay, khăn tắm)','수 thủ (tay) + 건 cân (khăn)'),
+    ('관건','quan kiện','then chốt, mấu chốt','관 quan (cửa ải) + 건 kiện (chìa khóa)'),
+    ('건반','kiện bàn','phím đàn','건 kiện (phím) + 반 bàn'),
+  ], '⚠️ Âm 건 còn vài gốc ít gặp'),
+  ('건','','','Mấy từ bắt đầu bằng 건 là <b>từ thuần Hàn</b>, không có gốc Hán:', [
+    ('건너다','—','băng qua, đi qua (đường, cầu)','từ thuần Hàn'),
+    ('건네다','—','đưa cho, trao','từ thuần Hàn'),
+    ('건더기','—','phần cái (trong canh)','từ thuần Hàn'),
+  ], '⚠️ Không phải 건 nào cũng là gốc Hán!')], am_list=[('건 KIỆN (việc)','cái, vụ việc, điều kiện','kien-viec'),('건 KIỆN (khỏe)','khỏe mạnh, lành mạnh','kien-khoe'),('건 KIẾN','xây dựng, dựng lên','kien-xay'),('건 CAN','khô','can-kho'),('건 (gốc khác)','cân (khăn), kiện (then chốt, phím đàn)','')],
+  meo='Thấy 건 đi với <b>sức khỏe, lành mạnh</b> (건강, 보건소) → gốc KIỆN (khỏe). Âm 건 có 4 gốc hay gặp: <b>kiện</b> (cái, việc: 물건) · <b>kiện</b> (khỏe: 건강) · <b>kiến</b> (xây: 건물) · <b>can</b> (khô: 건조). Đoán theo nghĩa của cả từ là phân biệt được.',
+),
+'kien-xay': dict(
+  so=58, am='건', hv='KIẾN', ngan='xây dựng', app='%E5%BB%BA',
+  intro='Gốc <b>건 (kiến)</b> nghĩa là “xây, dựng lên”. Tiếng Việt có “kiến trúc, kiến thiết, kiến nghị” cùng gốc này.',
+  vidu=('건물', '건 (kiến = xây) + 물 (vật)', 'vật được xây lên → <b>tòa nhà</b>'),
+  nghia=[
+   ('XÂY DỰNG', 'Xây nhà, xây công trình.', [
+    ('건물','kiến vật','tòa nhà','건 kiến + 물 vật'),
+    ('건축','kiến trúc','kiến trúc, xây dựng (nhà cửa)','건 kiến + 축 trúc (xây)'),
+    ('건축가','kiến trúc gia','kiến trúc sư','건축 + 가 gia (người chuyên)'),
+    ('건설','kiến thiết','xây dựng (đường, cầu, công trình lớn)','건 kiến + 설 thiết (lập)'),
+    ('건립','kiến lập','dựng (tượng đài, công trình)','건 kiến + 립 lập (dựng)'),
+   ]),
+   ('DỰNG LÊN (ý kiến, đất nước)', 'Dựng lên những thứ không phải nhà cửa.', [
+    ('건국','kiến quốc','lập nước, dựng nước','건 kiến + 국 quốc (nước)'),
+    ('건의','kiến nghị','kiến nghị, đề xuất','건 kiến + 의 nghị (bàn)'),
+   ]),
+  ],
+  bay=[('건','','','Âm 건 còn vài gốc ít gặp. Chỉ cần biết từ:', [
+    ('수건','thủ cân','khăn (khăn tay, khăn tắm)','수 thủ (tay) + 건 cân (khăn)'),
+    ('관건','quan kiện','then chốt, mấu chốt','관 quan (cửa ải) + 건 kiện (chìa khóa)'),
+    ('건반','kiện bàn','phím đàn','건 kiện (phím) + 반 bàn'),
+  ], '⚠️ Âm 건 còn vài gốc ít gặp'),
+  ('건','','','Mấy từ bắt đầu bằng 건 là <b>từ thuần Hàn</b>, không có gốc Hán:', [
+    ('건너다','—','băng qua, đi qua (đường, cầu)','từ thuần Hàn'),
+    ('건네다','—','đưa cho, trao','từ thuần Hàn'),
+    ('건더기','—','phần cái (trong canh)','từ thuần Hàn'),
+  ], '⚠️ Không phải 건 nào cũng là gốc Hán!')], am_list=[('건 KIỆN (việc)','cái, vụ việc, điều kiện','kien-viec'),('건 KIỆN (khỏe)','khỏe mạnh, lành mạnh','kien-khoe'),('건 KIẾN','xây dựng, dựng lên','kien-xay'),('건 CAN','khô','can-kho'),('건 (gốc khác)','cân (khăn), kiện (then chốt, phím đàn)','')],
+  meo='Thấy 건 nói về <b>nhà cửa, công trình, đề xuất</b> → gốc KIẾN (xây). Âm 건 có 4 gốc hay gặp: <b>kiện</b> (cái, việc: 물건) · <b>kiện</b> (khỏe: 건강) · <b>kiến</b> (xây: 건물) · <b>can</b> (khô: 건조). Đoán theo nghĩa của cả từ là phân biệt được.',
+),
+'can-kho': dict(
+  so=59, am='건', hv='CAN', ngan='khô', app='%E4%B9%BE',
+  intro='Gốc <b>건 (can)</b> nghĩa là “khô, ráo”. Tiếng Việt có “can thủy (cạn nước)”, “can khô” cùng gốc này.',
+  vidu=('건조', '건 (can = khô) + 조 (táo = khô hanh)', '→ <b>khô, hanh khô</b>'),
+  nghia=[
+   ('KHÔ, RÁO', 'Không có nước, đã làm cho khô.', [
+    ('건조','can táo','sự khô; sấy khô','건 can + 조 táo (khô hanh)'),
+    ('건조하다','can táo + 하다','khô, hanh khô (thời tiết, da)','건조 + 하다'),
+    ('건조기','can táo cơ','máy sấy (quần áo)','건조 + 기 cơ (máy)'),
+    ('건전지','can điện trì','pin (pin khô)','건 can + 전지 điện trì (pin)'),
+    ('건어물','can ngư vật','hải sản khô (mực khô, cá khô)','건 can + 어물 ngư vật (đồ cá)'),
+   ]),
+  ],
+  bay=[('건','','','Âm 건 còn vài gốc ít gặp. Chỉ cần biết từ:', [
+    ('수건','thủ cân','khăn (khăn tay, khăn tắm)','수 thủ (tay) + 건 cân (khăn)'),
+    ('관건','quan kiện','then chốt, mấu chốt','관 quan (cửa ải) + 건 kiện (chìa khóa)'),
+    ('건반','kiện bàn','phím đàn','건 kiện (phím) + 반 bàn'),
+  ], '⚠️ Âm 건 còn vài gốc ít gặp'),
+  ('건','','','Mấy từ bắt đầu bằng 건 là <b>từ thuần Hàn</b>, không có gốc Hán:', [
+    ('건너다','—','băng qua, đi qua (đường, cầu)','từ thuần Hàn'),
+    ('건네다','—','đưa cho, trao','từ thuần Hàn'),
+    ('건더기','—','phần cái (trong canh)','từ thuần Hàn'),
+  ], '⚠️ Không phải 건 nào cũng là gốc Hán!')], am_list=[('건 KIỆN (việc)','cái, vụ việc, điều kiện','kien-viec'),('건 KIỆN (khỏe)','khỏe mạnh, lành mạnh','kien-khoe'),('건 KIẾN','xây dựng, dựng lên','kien-xay'),('건 CAN','khô','can-kho'),('건 (gốc khác)','cân (khăn), kiện (then chốt, phím đàn)','')],
+  meo='Thấy 건 nói về <b>khô, sấy, pin</b> → gốc CAN (khô). Âm 건 có 4 gốc hay gặp: <b>kiện</b> (cái, việc: 물건) · <b>kiện</b> (khỏe: 건강) · <b>kiến</b> (xây: 건물) · <b>can</b> (khô: 건조). Đoán theo nghĩa của cả từ là phân biệt được.',
+),
 }
 
 CSS = '''<style>.gk .w{font-size:1.25em;font-weight:700;color:var(--pur,#53468F)}.gk .hv{display:block;font-size:.85em;color:var(--muted,#5f5a78)}
