@@ -212,7 +212,25 @@ footer{background:var(--tim-dam);color:#d8d3ef;margin-top:30px;padding:28px 0;fo
 .tuan .buoi button.chk{width:26px;height:26px;border-radius:8px;border:2px solid var(--nari-lavender);background:#fff;color:#fff;font-weight:800;flex:none;padding:0}
 .tuan .buoi button.chk.xong{background:var(--nari-primary);border-color:var(--nari-primary)}
 .tuan .buoi a{margin-left:auto;color:var(--nari-primary);font-weight:700;text-decoration:none;white-space:nowrap;font-size:14px}
-.tuan .buoi .nhieu{margin-left:auto;display:grid;grid-template-columns:auto auto;gap:4px 14px}
+.tuan .buoi .di{margin-left:auto;border:0;background:none;color:var(--nari-primary);font-weight:700;white-space:nowrap;font-size:14px;padding:8px 0}
+.hoctuan{border-top:1px dashed var(--nari-border);padding:14px 16px 6px}
+.hoctuan .chon{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.hoctuan .chon button{border:1.5px solid var(--nari-border);background:#fff;color:var(--nari-text);border-radius:99px;padding:7px 14px;font-weight:700;font-size:14.5px}
+.hoctuan .chon button.on{border-color:var(--nari-primary);color:var(--nari-primary);background:var(--nari-bg-soft)}
+.hoctuan .hai{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#F2EDFC;border-radius:14px;padding:4px;margin-bottom:14px}
+.hoctuan .hai button{border:0;background:none;border-radius:11px;padding:11px 6px;font-weight:700;font-size:15px;color:var(--nari-text)}
+.hoctuan .hai button.on{background:var(--nari-primary);color:#fff}
+.gtd h5{margin:14px 0 5px;font-size:15px;color:var(--nari-primary)}.gtd h5:first-child{margin-top:0}
+.gtd .hoi{background:var(--nari-bg-soft);border-radius:10px;padding:10px 12px;font-size:15px;margin-bottom:6px}
+.gtd ul,.gtd ol{margin:0;padding-left:20px}.gtd .btn{margin:16px 0 8px}.gtd a{color:var(--nari-primary);font-weight:700}
+.cau.mau{border:0;padding:0;margin-bottom:8px;border-radius:0}
+.cau.mau .p{white-space:pre-line}.cau.mau audio{width:100%;margin-bottom:12px}
+.cau.mau .o button small i{font-style:normal;color:var(--nari-text)}
+.cau.mau>.btn{margin-top:12px}
+.cau.mau .kb{margin-top:10px;background:var(--nari-bg-soft);border-radius:10px;padding:10px 14px}.kb summary{font-weight:700;color:var(--nari-primary);cursor:pointer}.kb p{margin:8px 0 0}.kb small{color:var(--nari-muted)}
+.cau.mau .ov{display:flex;align-items:center;gap:10px;font-weight:700;margin-top:10px}
+.cau.mau .ov input{flex:1;min-width:0;border:1.5px solid var(--nari-lavender);border-radius:10px;padding:10px 12px;font-size:16px}
+.cau.mau .dapv{background:#E7F6EE;border-radius:10px;padding:10px 14px;margin-top:8px;font-size:15px}.dapv small{display:block;color:var(--nari-muted)}.dapv ul{margin:6px 0 0;padding-left:18px}
 .xemhet{display:block;margin:18px auto 0;border:1.5px solid var(--nari-lavender);background:#fff;color:var(--nari-primary);border-radius:999px;padding:11px 34px;font-weight:800;font-size:16px}
 
 .np{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
@@ -377,12 +395,13 @@ footer{background:var(--tim-dam);color:#d8d3ef;margin-top:30px;padding:28px 0;fo
 <script src="dang-cau.js"></script>
 <script src="data.js"></script>
 <script src="np.js"></script>
+<script src="mau-cau.js"></script>
 <script>
 /* ===== Cấu hình lộ trình (đề xuất — chờ cô chốt) ===== */
 var CAP = {
  '3': {so:3, mau:'#2463D1', nen:'linear-gradient(135deg,#EEF5FF,#DCEBFF)', vien:'#BFD7FB', icon:'🎯', den:149, mo:'Củng cố nền tảng, làm quen dạng đề và đạt TOPIK 3.', diem:120, tuan:17, chia:[45,45,30], ten:'Nền vững, chắc câu dễ',
    muc:['Chắc Nghe 1–20 · Đọc 1–20','Viết 51–52 đủ ý','Từ vựng cốt lõi tầng 1'],
-   /* mỗi tuần 1 dạng câu, riêng Đọc 1–4 và 5–8 gộp 1 tuần (cô 24/12); phần tử 3 = mã dạng (hoặc mảng mã) để Buổi 1 mở thẳng giới thiệu, hoặc link */
+   /* mỗi tuần 1 dạng câu, riêng Đọc 1–4 và 5–8 gộp 1 tuần (cô 24/12); phần tử 3 = mã dạng (hoặc mảng mã): mở tuần ra có tab Giải thích dạng câu + Làm thử 1 câu (mau-cau.js) */
    lo:[['Đọc 1–4','Ngữ pháp: điền ô trống · tương đồng',['doc1-2','doc3-4']],
        ['Nghe 1–3','Chọn tranh · biểu đồ','nghe1-3'],
        ['Nghe 4–8','Câu nói tiếp theo','nghe4-8'],
@@ -394,8 +413,8 @@ var CAP = {
        ['Nghe 17–20','Suy nghĩ chính của người nam','nghe17-20'],
        ['Đọc 16–18','Điền ô trống · đoạn ngắn','doc16-18'],
        ['Đọc 19–20','Phó từ nối · chủ đề','doc19-20'],
-       ['Viết 51','Điền câu vào thông báo, tin nhắn','https://naritopik.com/viet-topik/cau-51/'],
-       ['Viết 52','Điền câu vào đoạn giải thích','https://naritopik.com/viet-topik/cau-52/'],
+       ['Viết 51','Điền câu vào thông báo, tin nhắn','viet51'],
+       ['Viết 52','Điền câu vào đoạn giải thích','viet52'],
        ['Nghe 21–22','Hội thoại công việc','nghe21-22'],
        ['Nghe 23–24','Người nam đang làm gì','nghe23-24'],
        ['Nghe 25–26','Phỏng vấn · ý chính','nghe25-26'],
@@ -562,18 +581,60 @@ function tabLo(c){ var k=CAP[c], d=lay(c), dang=0; while(dang<k.lo.length&&soBuo
   var it=Math.min(k.lo.length,Math.max(3,dang+2)), n=xemHetTuan?k.lo.length:it; /* luôn thấy tuần đang học */
   return '<div class="ghichu-tuan"><span class="dh">◷</span><div>Mỗi tuần 3 buổi × 45 phút.<br>Tuần sau mở khi xong tuần trước.</div><span class="lich">🗓️</span></div><div class="tuan">'+
    k.lo.slice(0,n).map(function(l,i){var kh=i>0&&soBuoi(d,i-1)<3, x=soBuoi(d,i), b=(d.buoi&&d.buoi[i])||[0,0,0];
-     return '<div class="t'+(kh?' khoa':'')+(moTuan===i&&!kh?' mo-ra':'')+'"><button class="dong" onclick="moTuan=(moTuan==='+i+'?-1:'+i+');ve()"'+(kh?' disabled':'')+'>'+
+     return '<div class="t'+(kh?' khoa':'')+(moTuan===i&&!kh?' mo-ra':'')+'"><button class="dong" aria-expanded="'+(moTuan===i&&!kh)+'" onclick="moTuanN(\''+c+'\','+i+')"'+(kh?' disabled':'')+'>'+
      '<span class="so"><span><small>Tuần</small><b>'+(i+1)+'</b></span></span><span><h4>'+l[0]+'</h4><p>'+l[1]+'</p><span class="bar"><span><i style="width:'+(x/3*100)+'%"></i></span>'+x+'/3 buổi</span></span>'+
      '<span class="mui">'+(kh?'🔒':'›')+'</span></button>'+
-     '<div class="buoi">'+BUOI.map(function(bu,j){return '<div><button class="chk'+(b[j]?' xong':'')+'" onclick="danhBuoi(\''+c+'\','+i+','+j+')" aria-label="Đánh dấu đã học">✓</button><span><b>Buổi '+(j+1)+'</b> · '+bu[0]+'</span>'+linkBuoi(c,l,j)+'</div>'}).join('')+'</div></div>'}).join('')+
+     (moTuan===i&&!kh&&l[2]?hocTuan(c,l,d):'')+'<div class="buoi">'+BUOI.map(function(bu,j){return '<div><button class="chk'+(b[j]?' xong':'')+'" onclick="danhBuoi(\''+c+'\','+i+','+j+')" aria-label="Đánh dấu đã học">✓</button><span><b>Buổi '+(j+1)+'</b> · '+bu[0]+'</span>'+linkBuoi(c,l,j)+'</div>'}).join('')+'</div></div>'}).join('')+
    '</div>'+(k.lo.length>it?'<button class="xemhet" onclick="xemHetTuan=!xemHetTuan;ve()">'+(xemHetTuan?'Thu gọn ⌃':'Xem toàn bộ '+k.lo.length+' tuần ⌄')+'</button>':'');
 }
-function linkBuoi(c,l,j){ var m=j==0&&l[2], h='#cap='+c+'&t='+BUOI[j][1];
-  function mo(ma,chu){ var x=ma.match(/^(nghe|doc)(.+)$/); return '<a href="'+h+'" onclick="moDang(\''+c+'\',\''+x[1]+'\',\''+x[2]+'\');return false">'+(chu||'Câu '+x[2].replace('-','–'))+' →</a>'; }
-  if(m&&m.map) return '<span class="nhieu">'+m.map(function(a){return mo(a)}).join('')+'</span>';
-  if(m&&m.indexOf('http')!=0) return mo(m,'Vào học');
-  return '<a href="'+(m||h)+'">Vào học →</a>'; }
-function danhBuoi(c,i,j){var d=lay(c);d.buoi=d.buoi||{};var b=d.buoi[i]||[0,0,0];b[j]=b[j]?0:1;d.buoi[i]=b;luu(c,d);ve()}
+function linkBuoi(c,l,j){
+  if(l[2]&&j!=1) return '<button class="di" onclick="tuanTab(\''+c+'\','+(j?1:0)+',1)">'+(j?'Làm thử':'Xem')+' ↑</button>';
+  return '<a href="#cap='+c+'&t='+BUOI[j][1]+'">Vào học →</a>'; }
+
+/* ===== Trong một tuần: Giải thích dạng câu | Làm thử 1 câu ===== */
+var tuanDang=0, tuanT=0; /* dạng thứ mấy trong tuần gộp · 0 = giải thích, 1 = làm thử */
+var VIETG={ /* Viết 51 · 52 không có trong dang-cau.js; tóm từ bài Viết 51–52 đã đăng */
+ viet51:{c:'51', cho:'Thư, email, tin nhắn hoặc thông báo có 2 ô trống ㉠ ㉡. Mỗi ô 5 điểm, cả câu 10 điểm.',
+  hoi:[['51','다음 글의 ㉠과 ㉡에 알맞은 말을 각각 쓰시오.','Viết nội dung thích hợp vào ㉠ và ㉡.']],
+  can:['Đuôi trang trọng như cả bài: <span class="ko">-ㅂ니다 / -습니다</span>','Mẫu hay gặp: <span class="ko">-고 싶습니다 · -(으)ㄹ 수 있습니까? · -아/어 주십시오 · -기 전에</span>'],
+  lam:['Đọc <b>tiêu đề</b>: biết thư viết để làm gì','Nhìn <b>chữ ngay sau ô</b>: dấu chấm → hết câu; dấu ? → câu hỏi; còn chữ → đuôi nối','<b>Mượn động từ</b> có sẵn trong tiêu đề hoặc câu bên cạnh, rồi chia đuôi'],
+  bay:['Viết đuôi <span class="ko">-다</span> hoặc <span class="ko">-아요</span> khi cả bài dùng <span class="ko">-습니다</span>','Quên kính ngữ khi viết cho thầy cô, khách hàng']},
+ viet52:{c:'52', cho:'Đoạn văn ngắn (giải thích, khoa học, lời khuyên) có 2 ô trống ㉠ ㉡. Mỗi ô 5 điểm, cả câu 10 điểm.',
+  hoi:[['52','다음 글의 ㉠과 ㉡에 알맞은 말을 각각 쓰시오.','Viết nội dung thích hợp vào ㉠ và ㉡.']],
+  can:['Đuôi văn viết: <span class="ko">-ㄴ다 / -는다 / -다</span>','Từ nối gọi đuôi: <span class="ko">따라서 → -아/어야 한다 · 왜냐하면 → -기 때문이다</span>'],
+  lam:['Nhìn <b>từ nối trước ô</b> và <b>chữ ngay sau ô</b> → chọn đuôi','Tìm ý ở câu ngay trước, ngay sau: <b>chép</b> lại ý hay <b>lật</b> ngược ý','Chép đúng chính tả từ trong bài, chia lại đuôi'],
+  bay:['Viết <span class="ko">-아요 / -습니다</span>','Chia tính từ như động từ: ✗ <span class="ko">필요한다</span> → <span class="ko">필요하다</span>']}};
+function maTuan(l){return l[2].map?l[2]:[l[2]]}
+function dangMa(ma){ if(VIETG[ma]) return VIETG[ma]; var x=ma.match(/^(nghe|doc)(.+)$/); return NHOM[x[1]].dang.filter(function(y){return y.id==x[2]})[0]; }
+function daXem(c,i){ var l=CAP[c].lo[i]; if(!l||!l[2]) return; var ma=maTuan(l)[tuanDang]; if(VIETG[ma]) return; var d=lay(c); d.dang[ma]=1; luu(c,d); }
+function moTuanN(c,i){ moTuan=moTuan===i?-1:i; tuanDang=0; tuanT=0; if(moTuan>=0) daXem(c,i); ve(); }
+function tuanTab(c,t,cuon){ giuViet(c); tuanT=t; daXem(c,moTuan); ve(); if(cuon){var e=document.querySelector('.hoctuan'); scrollTo(0,e.getBoundingClientRect().top+scrollY-130);} }
+function tuanChon(c,k){ giuViet(c); tuanDang=k; daXem(c,moTuan); ve(); }
+function hocTuan(c,l,d){ var M=maTuan(l), ma=M[tuanDang]||M[0], g=dangMa(ma);
+  return '<div class="hoctuan">'+(M.length>1?'<div class="chon">'+M.map(function(m,k){return '<button class="'+(m==ma?'on':'')+'" onclick="tuanChon(\''+c+'\','+k+')">Câu '+dangMa(m).c+'</button>'}).join('')+'</div>':'')+
+   '<div class="hai" role="tablist">'+['Giải thích dạng câu','Làm thử 1 câu'].map(function(x,k){return '<button role="tab" aria-selected="'+(tuanT==k)+'" class="'+(tuanT==k?'on':'')+'" onclick="tuanTab(\''+c+'\','+k+')">'+x+'</button>'}).join('')+'</div>'+
+   (tuanT==0?'<div class="gtd">'+giaiDang(g)+(VIETG[ma]?'<p><a href="https://naritopik.com/viet-topik/cau-'+g.c+'/">Đọc bài đầy đủ về câu '+g.c+' →</a></p>':'')+
+     '<button class="btn chinh" onclick="tuanTab(\''+c+'\',1,1)">Làm thử 1 câu →</button></div>':cauMau(c,ma,d))+'</div>'; }
+function cauMau(c,ma,d){ var q=MAUCAU[ma], r=(d.mau||{})[ma]; if(q.viet) return cauViet(c,ma,q,r||{});
+  var x=r!=null, N='①②③④';
+  return '<div class="cau mau'+(x?' xong':'')+'"><div class="dau2"><span>'+(q.au?'Nghe':'Đọc')+' câu '+q.n+' · đề '+q.ky+'</span><span>Đề thật</span></div>'+
+   '<div class="g ko">'+q.g+'</div>'+(q.au?'<audio controls preload="none" src="'+q.au+'"></audio>':'')+(q.img?'<img src="'+q.img+'" alt="Đề câu '+q.n+'">':'')+
+   (q.p?'<div class="p ko">'+q.p+'</div>':'')+(q.s?'<div class="s ko">'+q.s+'</div>':'')+
+   '<div class="o">'+q.o.map(function(o,j){return '<button class="ko '+(!x?'':j==q.a?'dung':j==r?'sai':'')+'" '+(x?'disabled':'')+' onclick="chonMau(\''+c+'\',\''+ma+'\','+j+')">'+(/^Tranh/.test(o)?o:N[j]+' '+o)+(x?'<small>'+(q.ov[j]&&q.ov[j]!=q.o[j]?q.ov[j]+'<br>':'')+'<i>'+(j==q.a?'✓ ':'✗ ')+q.why[j]+'</i></small>':'')+'</button>'}).join('')+'</div>'+
+   (x?'<div class="gt"><b>'+(r==q.a?'✅ Đúng!':'❌ Đáp án đúng: '+N[q.a])+'</b>'+(q.meo?'<br>💡 '+q.meo:'')+'</div>'+
+     (q.k?'<details class="kb"><summary>Lời bài nghe + dịch</summary>'+q.k.map(function(k){return '<p><b class="ko">'+k[0]+'</b> <span class="ko">'+k[1]+'</span><br><small>'+k[2]+'</small></p>'}).join('')+'</details>':'')+
+     '<button class="btn phu" onclick="lamLaiMau(\''+c+'\',\''+ma+'\')">Làm lại</button>':'')+'</div>'; }
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+function cauViet(c,ma,q,r){ return '<div class="cau mau'+(r.xem?' xong':'')+'"><div class="dau2"><span>Viết câu '+q.n+' · đề '+q.ky+'</span><span>Đề thật</span></div>'+
+   '<div class="g ko">'+q.g+'</div><div class="p ko">'+q.p+'</div>'+
+   ['㉠','㉡'].map(function(k,j){return '<label class="ov">'+k+' <input class="ko" id="oV'+j+'" data-ma="'+ma+'" lang="ko" autocomplete="off" placeholder="Viết vào đây" value="'+esc(r[j])+'"'+(r.xem?' readonly':'')+'></label>'+
+     (r.xem?'<div class="dapv"><b class="ko">'+q.dap[j].join(' / ')+'</b><small>Mẫu: <span class="ko">'+q.mau[j]+'</span></small><ul>'+q.goi[j].map(function(g){return '<li>'+esc(g)+'</li>'}).join('')+'</ul></div>':'')}).join('')+
+   (r.xem?'<button class="btn phu" onclick="lamLaiMau(\''+c+'\',\''+ma+'\')">Làm lại</button>':'<button class="btn chinh" onclick="xemViet(\''+c+'\',\''+ma+'\')">Xem đáp án + gợi ý</button>')+'</div>'; }
+function giuViet(c){ var a=document.getElementById('oV0'); if(!a||a.readOnly) return; var d=lay(c); d.mau=d.mau||{}; d.mau[a.dataset.ma]={0:a.value,1:document.getElementById('oV1').value}; luu(c,d); }
+function xemViet(c,ma){ giuViet(c); var d=lay(c); d.mau[ma].xem=1; luu(c,d); ve(); }
+function chonMau(c,ma,j){ var d=lay(c); d.mau=d.mau||{}; d.mau[ma]=j; luu(c,d); ve(); }
+function lamLaiMau(c,ma){ var d=lay(c); if(d.mau) delete d.mau[ma]; luu(c,d); ve(); }
+function danhBuoi(c,i,j){giuViet(c);var d=lay(c);d.buoi=d.buoi||{};var b=d.buoi[i]||[0,0,0];b[j]=b[j]?0:1;d.buoi[i]=b;luu(c,d);ve()}
 function tabNp(c){ var L=NP[c]||[], d=lay(c); d.np=d.np||{}; var xong=Object.keys(d.np).length;
   return '<p class="phu">'+L.length+' mẫu ngữ pháp đã ra trong câu đề thật '+(c=='3'?'câu 1–4':c=='4'?'câu 16–31':'câu 32–50')+' (kỳ 64–102), xếp theo số lần gặp. Đã học '+xong+'/'+L.length+' · bấm “Đã học” để lưu.</p><div class="np">'+
    L.map(function(g,i){var x=d.np[i];return '<div class="the'+(x?' xong':'')+'"><button onclick="danhNp(\''+c+'\','+i+')">'+(x?'✓ Đã học':'Đã học?')+'</button>'+
@@ -590,12 +651,12 @@ function tabDang(c){ var ds=dangCua(c), d=lay(c);
      return '<h3 style="margin:18px 0 10px">'+NHOM[nk].ten+' <span class="ko" style="color:var(--mo);font-weight:400">'+NHOM[nk].ko+'</span> <small style="color:var(--mo);font-weight:400">· '+NHOM[nk].bia+'</small></h3><div class="dang">'+
      L.map(function(x){var key=nk+x.d.id;return '<button class="d'+(d.dang[key]?' xem':'')+'" onclick="moDang(\''+c+'\',\''+nk+'\',\''+x.d.id+'\')"><span class="m '+x.m+'">'+NHAN[x.m]+'</span><span class="c">Câu '+x.d.c+'</span><span class="ten">'+x.d.ten+'</span><span class="cap2">'+x.d.cap+(d.dang[key]?' · ✓ đã xem':'')+'</span></button>'}).join('')+'</div>'}).join('');
 }
-function moDang(c,nk,id){ var d=NHOM[nk].dang.filter(function(x){return x.id==id})[0], s=lay(c); s.dang[nk+id]=1; luu(c,s);
-  function li(a){return (a||[]).map(function(x){return '<li>'+x+'</li>'}).join('')}
-  ctN.innerHTML='<h3>'+NHOM[nk].ten+' câu '+d.c+' · '+d.ten+'</h3><div style="color:var(--mo);font-size:14px">'+d.cap+' · '+d.so+' câu trong đề</div>'+
-   '<h5>Đề cho gì</h5><div>'+d.cho+'</div>'+
+function giaiDang(d){ function li(a){return (a||[]).map(function(x){return '<li>'+x+'</li>'}).join('')}
+  return '<h5>Đề cho gì</h5><div>'+d.cho+'</div>'+
    '<h5>Câu hỏi trong đề</h5>'+(d.hoi||[]).map(function(h){return '<div class="hoi"><span class="ko">'+h[1]+'</span><br><small>'+h[2]+'</small></div>'}).join('')+
-   '<h5>Cần biết</h5><ul>'+li(d.can)+'</ul><h5>Cách làm</h5><ol>'+li(d.lam)+'</ol><h5>Bẫy hay gặp</h5><ul>'+li(d.bay)+'</ul>'+
+   '<h5>Cần biết</h5><ul>'+li(d.can)+'</ul><h5>Cách làm</h5><ol>'+li(d.lam)+'</ol><h5>Bẫy hay gặp</h5><ul>'+li(d.bay)+'</ul>'; }
+function moDang(c,nk,id){ var d=NHOM[nk].dang.filter(function(x){return x.id==id})[0], s=lay(c); s.dang[nk+id]=1; luu(c,s);
+  ctN.innerHTML='<h3>'+NHOM[nk].ten+' câu '+d.c+' · '+d.ten+'</h3><div style="color:var(--mo);font-size:14px">'+d.cap+' · '+d.so+' câu trong đề</div>'+giaiDang(d)+
    '<div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn chinh" href="#cap='+c+'&t=de" onclick="dongCT()">Làm thử câu đề →</a><a class="btn phu" href="#cap='+c+'&t=tu" onclick="dongCT()">Học từ vựng</a></div>';
   ct.classList.add('on'); }
 function dongCT(){ct.classList.remove('on');ve()}
@@ -661,7 +722,7 @@ function ve(){ var h=location.hash.slice(1), q={}; h.split('&').forEach(function
   var on=document.querySelector('.tabs button.on'); if(on) on.scrollIntoView({block:'nearest',inline:'center'});
 }
 var cu='';
-window.addEventListener('hashchange',function(){var n=location.hash;tuLat=false;if(cu.split('&')[0]!=n.split('&')[0]){moTuan=0;xemHetTuan=false}ve();if(n.indexOf('cap=')<0||cu.split('&')[0]!=n.split('&')[0])scrollTo(0,0);else scrollTo(0,Math.min(scrollY,document.querySelector('.capdau').offsetHeight-10));cu=n;});
+window.addEventListener('hashchange',function(){var n=location.hash;tuLat=false;if(cu.split('&')[0]!=n.split('&')[0]){moTuan=0;tuanDang=0;tuanT=0;xemHetTuan=false}ve();if(n.indexOf('cap=')<0||cu.split('&')[0]!=n.split('&')[0])scrollTo(0,0);else scrollTo(0,Math.min(scrollY,document.querySelector('.capdau').offsetHeight-10));cu=n;});
 document.addEventListener('keydown',function(e){ if(e.key=='Escape')dongCT(); if(e.key==' '&&/t=tu/.test(location.hash)&&!tuLat&&e.target.tagName!='INPUT'){e.preventDefault();tuLat=true;ve()} });
 ct.addEventListener('click',function(e){if(e.target===ct)dongCT()});
 ve();
