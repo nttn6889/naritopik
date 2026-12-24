@@ -212,6 +212,7 @@ footer{background:var(--tim-dam);color:#d8d3ef;margin-top:30px;padding:28px 0;fo
 .tuan .buoi button.chk{width:26px;height:26px;border-radius:8px;border:2px solid var(--nari-lavender);background:#fff;color:#fff;font-weight:800;flex:none;padding:0}
 .tuan .buoi button.chk.xong{background:var(--nari-primary);border-color:var(--nari-primary)}
 .tuan .buoi a{margin-left:auto;color:var(--nari-primary);font-weight:700;text-decoration:none;white-space:nowrap;font-size:14px}
+.tuan .buoi .nhieu{margin-left:auto;display:grid;grid-template-columns:auto auto;gap:4px 14px}
 .xemhet{display:block;margin:18px auto 0;border:1.5px solid var(--nari-lavender);background:#fff;color:var(--nari-primary);border-radius:999px;padding:11px 34px;font-weight:800;font-size:16px}
 
 .np{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
@@ -379,17 +380,13 @@ footer{background:var(--tim-dam);color:#d8d3ef;margin-top:30px;padding:28px 0;fo
 <script>
 /* ===== Cấu hình lộ trình (đề xuất — chờ cô chốt) ===== */
 var CAP = {
- '3': {so:3, mau:'#2463D1', nen:'linear-gradient(135deg,#EEF5FF,#DCEBFF)', vien:'#BFD7FB', icon:'🎯', den:149, mo:'Củng cố nền tảng, làm quen dạng đề và đạt TOPIK 3.', diem:120, tuan:21, chia:[45,45,30], ten:'Nền vững, chắc câu dễ',
+ '3': {so:3, mau:'#2463D1', nen:'linear-gradient(135deg,#EEF5FF,#DCEBFF)', vien:'#BFD7FB', icon:'🎯', den:149, mo:'Củng cố nền tảng, làm quen dạng đề và đạt TOPIK 3.', diem:120, tuan:17, chia:[45,45,30], ten:'Nền vững, chắc câu dễ',
    muc:['Chắc Nghe 1–20 · Đọc 1–20','Viết 51–52 đủ ý','Từ vựng cốt lõi tầng 1'],
-   /* mỗi tuần đúng 1 dạng câu (cô 24/12); phần tử 3 = mã dạng để Buổi 1 mở thẳng giới thiệu, hoặc link */
-   lo:[['Đọc 1–2','Ngữ pháp · điền ô trống','doc1-2'],
-       ['Đọc 3–4','Ngữ pháp tương đồng','doc3-4'],
+   /* mỗi tuần 1 dạng câu, riêng Đọc 1–4 và 5–8 gộp 1 tuần (cô 24/12); phần tử 3 = mã dạng (hoặc mảng mã) để Buổi 1 mở thẳng giới thiệu, hoặc link */
+   lo:[['Đọc 1–4','Ngữ pháp: điền ô trống · tương đồng',['doc1-2','doc3-4']],
        ['Nghe 1–3','Chọn tranh · biểu đồ','nghe1-3'],
        ['Nghe 4–8','Câu nói tiếp theo','nghe4-8'],
-       ['Đọc 5','Quảng cáo sản phẩm → đồ vật','doc5'],
-       ['Đọc 6','Quảng cáo nơi chốn → địa điểm','doc6'],
-       ['Đọc 7','Quảng cáo công ích → chủ đề chiến dịch','doc7'],
-       ['Đọc 8','Hướng dẫn, thông báo → loại văn bản','doc8'],
+       ['Đọc 5–8','Quảng cáo đồ vật · nơi chốn · công ích · thông báo',['doc5','doc6','doc7','doc8']],
        ['Nghe 9–12','Việc làm tiếp theo','nghe9-12'],
        ['Đọc 9–12','Nội dung giống (thông báo · biểu đồ · tin ngắn)','doc9-12'],
        ['Nghe 13–16','Nội dung giống','nghe13-16'],
@@ -423,7 +420,7 @@ var KHOA = [
 
 /* ===== Lưu tiến độ trên máy ===== */
 function lay(c){var d;try{d=JSON.parse(localStorage.getItem('nari-tuhoc-'+c))}catch(e){} d=d||{tu:{},de:{},dang:{}};
-  if(c==3&&d.lo!=2){delete d.buoi;d.lo=2} /* lộ trình TOPIK 3 đổi 8 → 21 tuần: dấu tick buổi cũ không còn đúng tuần */
+  if(c==3&&d.lo!=3){delete d.buoi;d.lo=3} /* lộ trình TOPIK 3 đổi 8 → 17 tuần: dấu tick buổi cũ không còn đúng tuần */
   return d}
 function luu(c,d){localStorage.setItem('nari-tuhoc-'+c,JSON.stringify(d))}
 function tienDo(c){ var d=lay(c), k=CAP[c], tu=MAU.tu[c].w.length, de=MAU.de[c].length, dg=dangCua(c).filter(function(x){return x.m=='tt'}).length, np=(window.NP&&NP[c]||[1]).length, b=0;
@@ -572,9 +569,10 @@ function tabLo(c){ var k=CAP[c], d=lay(c), dang=0; while(dang<k.lo.length&&soBuo
    '</div>'+(k.lo.length>it?'<button class="xemhet" onclick="xemHetTuan=!xemHetTuan;ve()">'+(xemHetTuan?'Thu gọn ⌃':'Xem toàn bộ '+k.lo.length+' tuần ⌄')+'</button>':'');
 }
 function linkBuoi(c,l,j){ var m=j==0&&l[2], h='#cap='+c+'&t='+BUOI[j][1];
-  if(m&&m.indexOf('http')==0) h=m;
-  else if(m){ var x=m.match(/^(nghe|doc)(.+)$/); return '<a href="'+h+'" onclick="moDang(\''+c+'\',\''+x[1]+'\',\''+x[2]+'\');return false">Vào học →</a>'; }
-  return '<a href="'+h+'">Vào học →</a>'; }
+  function mo(ma,chu){ var x=ma.match(/^(nghe|doc)(.+)$/); return '<a href="'+h+'" onclick="moDang(\''+c+'\',\''+x[1]+'\',\''+x[2]+'\');return false">'+(chu||'Câu '+x[2].replace('-','–'))+' →</a>'; }
+  if(m&&m.map) return '<span class="nhieu">'+m.map(function(a){return mo(a)}).join('')+'</span>';
+  if(m&&m.indexOf('http')!=0) return mo(m,'Vào học');
+  return '<a href="'+(m||h)+'">Vào học →</a>'; }
 function danhBuoi(c,i,j){var d=lay(c);d.buoi=d.buoi||{};var b=d.buoi[i]||[0,0,0];b[j]=b[j]?0:1;d.buoi[i]=b;luu(c,d);ve()}
 function tabNp(c){ var L=NP[c]||[], d=lay(c); d.np=d.np||{}; var xong=Object.keys(d.np).length;
   return '<p class="phu">'+L.length+' mẫu ngữ pháp đã ra trong câu đề thật '+(c=='3'?'câu 1–4':c=='4'?'câu 16–31':'câu 32–50')+' (kỳ 64–102), xếp theo số lần gặp. Đã học '+xong+'/'+L.length+' · bấm “Đã học” để lưu.</p><div class="np">'+
