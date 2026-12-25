@@ -76,6 +76,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
   Miễn phí: Luyện đề 3 câu đầu mỗi phần, Thi thử kỳ đầu danh sách (102), Từ vựng / Hán Hàn 3 bài đầu; còn lại cần VIP (chỉ chặn ở trình duyệt).
   Dữ liệu `luyen-de/thi-thu|tu-vung|han-han/` sinh bằng `python3 tools/luyen_web_them.py <kho naritopik>` ở kho **nari-giaoan** (Thi thử: đề 102, 64, 60 + file nghe; Từ vựng: nhóm “Cốt lõi · Tầng 1–4” của `thi-thu/vocab.json`; Hán Hàn: 100 gốc từ `han-han/data.js` của kho này). Không sửa tay.
   **`/nang-cap/`** (`noi-dung/06-nang-cap.html`, lớp `.nc`): landing gói Nari Luyện (gói mở khóa gì, 3 gói → `/hoc/mua.html?goi=…`, so sánh học thử / gói, 3 bước mua, câu hỏi thường gặp). Giá phải khớp `/bang-gia/` + `mua.html`.
+- **25/12: `/luyen-de/` đổi sang tông tím – trắng** giống `/de-cong-khai/` (`#6D28D9` · `#9333EA` · `#F3E8FF` · viền `#C4B5FD` · chữ `#24104F`): số đáp án khoanh tròn, điện thoại đáp án một cột, thanh giờ + Nộp bài ở cuối màn hình. Khối cuối `luyen-de/app.css`. Nút phải có màu chữ rõ (iPhone tự tô xanh dương).
 - Chưa làm: đưa bài vào 4 phần Luyện (lessons + lesson_contents); trang tĩnh cho bài học thử để Google đọc được.
 
 ## Thử thách mỗi ngày — nhóm Zalo 정복단 (cô 14/12)

@@ -10,6 +10,7 @@ const N = "①②③④", FREE = 3, UPG = "/nang-cap/";
 const md = (s) => esc(s || "").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
 const blank = (s) => esc(s || "").replace(/\(\s{2,}\)/g, '<span class="blank">(&nbsp;&nbsp;&nbsp;&nbsp;)</span>').replace(/__(.+?)__/g, "<u>$1</u>").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
 const say = (s) => `<button type="button" class="say" data-say="${esc(s)}" aria-label="Nghe phát âm">🔊</button>`;
+const nb = (i) => `<i class="nb">${i + 1}</i>`;
 const tranh = (o) => o.every((x) => /^(Tranh|Biểu đồ|Hình) ?[①-④]?$/.test(x));
 const shuf = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const KEY = { "luyen-de": "nari-ld", "thi-thu": "nari-tt", "tu-vung": "nari-tv", "han-han": "nari-hh" };
@@ -166,7 +167,7 @@ let TRY = null;
 function tryCard(o) {
   TRY = o;
   return `<div class="try"><div class="try-h"><b>${o.label}</b><span>HỌC THỬ</span></div><p class="cr">${o.cr}</p>
-   <div class="qq ko">${o.qq}</div><ol class="ops">${o.opts.map((t, i) => `<li><button type="button" class="op" data-ti="${i}"><span class="ko">${N[i]} ${esc(t)}</span></button></li>`).join("")}</ol>
+   <div class="qq ko">${o.qq}</div><ol class="ops">${o.opts.map((t, i) => `<li><button type="button" class="op" data-ti="${i}">${nb(i)}<span class="tx ko">${esc(t)}</span></button></li>`).join("")}</ol>
    <div id="tgx"></div><div class="ft"><span>${o.foot}</span><a href="${o.more}">${o.moreT} →</a></div>
    <div class="float"><b>${o.fb}</b>${o.fs}</div></div>`;
 }
@@ -253,8 +254,8 @@ function drawVo() {
     if (q.stem && one && !D.passage && /\(\s{2,}\)/.test(q.stem)) t += `<p class="de ko">${blank(q.stem)}</p>`;
     else if (q.stem) t += `<p class="qs ko">${one ? "" : q.n + ". "}${blank(q.stem)}</p>`;
     const tr = tranh(q.opts), mx = Math.max(...q.opts.map((o) => o.length));
-    t += `<div class="cau" data-q="${qi}"><ol class="ops ${tr || mx <= 4 ? "o4" : ""}">` + q.opts.map((o, i) =>
-      `<li><button type="button" class="op" data-i="${i}"><span class="ko">${N[i]} ${tr ? "" : esc(o)}</span>${q.ov[i] && !tr ? `<span class="vi">${esc(q.ov[i])}</span>` : ""}</button></li>`).join("") + `</ol><p class="kq" hidden></p></div>`;
+    t += `<div class="cau" data-q="${qi}"><ol class="ops ${tr ? "o4 tr" : mx <= 4 ? "o4" : ""}">` + q.opts.map((o, i) =>
+      `<li><button type="button" class="op" data-i="${i}"${tr ? ` aria-label="Tranh ${i + 1}"` : ""}>${nb(i)}<span class="tx">${tr ? "" : `<span class="ko">${esc(o)}</span>`}${q.ov[i] && !tr ? `<span class="vi">${esc(q.ov[i])}</span>` : ""}</span></button></li>`).join("") + `</ol><p class="kq" hidden></p></div>`;
   });
   t += `<div class="acts"><button type="button" class="bn" id="xem">Xem đáp án</button><button type="button" class="bn" id="lam">Làm lại</button></div>
    <p class="nguon">Câu đề trích từ đề thi TOPIK II do Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED) công bố, dùng để học tập. Từ vựng, ngữ pháp, dịch và giải thích do Nari TOPIK soạn.</p>`;
@@ -337,7 +338,7 @@ async function ttGo(x) {
   if (run) return ttStart(true);
   $("view").innerHTML = `<div class="intro"><span class="eb">Phòng thi · TOPIK II 제${x.ky}회</span><h2 style="margin-top:14px">${PH[x.phan]} · ${x.n} câu · ${x.phut} phút</h2>
     <ul><li>Bấm “Bắt đầu làm bài”, đồng hồ đếm ngược ${x.phut} phút. Hết giờ tự nộp bài.</li>
-    <li>Chọn đáp án ngay dưới mỗi câu; phiếu trả lời bên phải cho biết câu nào còn trống, bấm số để nhảy tới câu.</li>
+    <li>Chọn đáp án ngay dưới mỗi câu; thanh đồng hồ cho biết đã làm bao nhiêu câu (trên máy tính có phiếu trả lời bên phải, bấm số để nhảy tới câu).</li>
     ${x.phan === "nghe" ? "<li>Mỗi câu (hoặc cặp câu) có file nghe riêng. Ngày thi thật chỉ nghe một lần — hãy tự giữ luật đó.</li>" : ""}
     <li>Mỗi câu 2 điểm. ${x.n - x.cham ? `${x.n - x.cham} câu không công bố đoạn văn (bản quyền) nên không tính điểm.` : ""}</li>
     <li>Nộp bài xong xem đáp án, lọc câu sai${x.phan === "nghe" ? ", đọc kịch bản và bản dịch" : ""}.</li></ul>
@@ -366,7 +367,7 @@ function ttDraw() {
   }
   h += `<div class="tt${TT.sai ? " cl-sai" : ""}"><div class="ttp">`;
   for (const q of D.qs) {
-    if (q.group) h += `<div class="gr ko">${md(q.group.replace(/\s*\(각 ?\d점\)/, ""))}</div>`;
+    if (q.group) h += `<div class="gr ko">${blank(q.group.replace(/\s*\(각 ?\d점\)/, ""))}</div>`;
     const c = ans[q.n], ok = sub && cham(q) && c === q.a;
     h += `<div class="ttq${ok || (sub && !cham(q)) ? " dung" : ""}" id="q${q.n}">`;
     if (q.audio && q.audio !== aud) { aud = q.audio; h += `<audio controls preload="none" src="/luyen-de/thi-thu/${q.audio}"></audio>`; }
@@ -375,10 +376,10 @@ function ttDraw() {
     if (q.image) h += `<figure class="anh"><img loading="lazy" src="/luyen-de/thi-thu/${q.image}" alt="Hình câu ${q.n}"></figure>`;
     h += `<div class="qs"><span class="so">${q.n}</span><span class="ko">${blank(q.stem || "")}</span></div>`;
     const tr = tranh(q.opts), mx = Math.max(...q.opts.map((o) => o.length));
-    h += `<ol class="ops ${tr || mx <= 6 ? "o4" : mx > 16 ? "l1" : ""}">` + q.opts.map((o, i) => {
+    h += `<ol class="ops ${tr ? "o4 tr" : mx <= 6 ? "o4" : mx > 16 ? "l1" : ""}">` + q.opts.map((o, i) => {
       let k = c === i ? " chon" : "";
       if (sub && cham(q)) k = i === q.a ? " ok" : c === i ? " sai" : "";
-      return `<li><button type="button" class="op${k}" data-n="${q.n}" data-i="${i}"${sub ? " disabled" : ""}><span class="ko">${N[i]} ${tr ? "" : esc(o)}</span>${sub && q.ov?.[i] && !tr ? `<span class="vi" style="display:block">${esc(q.ov[i])}</span>` : ""}</button></li>`; }).join("") + "</ol>";
+      return `<li><button type="button" class="op${k}" data-n="${q.n}" data-i="${i}"${sub ? " disabled" : ""}${tr ? ` aria-label="Tranh ${i + 1}"` : ""}>${nb(i)}<span class="tx">${tr ? "" : `<span class="ko">${esc(o)}</span>`}${sub && q.ov?.[i] && !tr ? `<span class="vi" style="display:block">${esc(q.ov[i])}</span>` : ""}</span></button></li>`; }).join("") + "</ol>";
     if (sub) {
       if (cham(q)) h += `<p class="kq ${c === q.a ? "ok" : "sai"}">${c === q.a ? "✔ Đúng" : c === undefined ? `Bỏ trống · đáp án ${N[q.a]}` : `✘ Sai · đáp án ${N[q.a]}`}</p>`;
       if (q.qv) h += `<p class="note">Câu hỏi: ${esc(q.qv)}</p>`;
@@ -389,7 +390,7 @@ function ttDraw() {
   }
   const done = Object.keys(ans).length;
   h += `<p class="nguon">Đề thi TOPIK II do Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED) công bố, dùng để học tập.</p></div><aside class="omr">`;
-  h += sub ? `<p class="clock">${TT.kq.d}đ</p><p class="lb">Đã nộp bài · bấm số để xem câu</p>` : `<p class="clock" id="clock">--:--</p><p class="lb">Thời gian còn lại · đã làm <b id="dalam">${done}</b>/${D.qs.length}</p>`;
+  h += sub ? `<p class="clock">${TT.kq.d}đ</p><p class="lb">Đã nộp bài</p>` : `<p class="clock" id="clock">--:--</p><p class="lb">Thời gian còn lại · đã làm <b id="dalam">${done}</b>/${D.qs.length}</p>`;
   h += `<div class="bub">${D.qs.map((q) => { const c = ans[q.n]; let k = c !== undefined ? "co" : ""; if (sub) k = !cham(q) ? "kc" : c === q.a ? "ok" : "sai"; return `<button type="button" class="${k}" data-j="${q.n}">${q.n}</button>`; }).join("")}</div>`;
   h += sub ? `<button type="button" class="nv go" id="ttlai2">Làm lại đề này</button>` : `<button type="button" class="nv go" id="ttnop">Nộp bài</button><button type="button" class="nv" id="tthuy">Hủy, làm lại từ đầu</button>`;
   h += "</aside></div>";
@@ -461,7 +462,7 @@ function wlPane() {
     } else {
       const q = Q.list[Q.i];
       h = `<div class="qz"><p class="fc-dem">Câu ${Q.i + 1}/${Q.list.length} · đúng ${Q.ok}</p><div class="qw">${esc(q.r.ko)}</div><p class="qh">${q.r.hj ? esc(q.r.hj) + (Q.c !== null ? " · " + esc(q.r.hv) : "") : "Chọn nghĩa đúng"}</p>
-        <ol class="ops">${q.o.map((v, i) => `<li><button type="button" class="op${Q.c === null ? "" : i === q.a ? " ok" : i === Q.c ? " sai" : ""}" data-q="${i}"${Q.c === null ? "" : " disabled"}>${N[i]} ${esc(v)}</button></li>`).join("")}</ol>
+        <ol class="ops">${q.o.map((v, i) => `<li><button type="button" class="op${Q.c === null ? "" : i === q.a ? " ok" : i === Q.c ? " sai" : ""}" data-q="${i}"${Q.c === null ? "" : " disabled"}>${nb(i)}<span class="tx">${esc(v)}</span></button></li>`).join("")}</ol>
         ${Q.c !== null ? `${q.r.ex ? `<span class="ex" style="margin:10px 0">${blank(q.r.ex)}</span>` : ""}<div class="acts"><button type="button" class="nv go" id="qznx">Câu tiếp ›</button></div>` : ""}</div>`;
     }
   }
