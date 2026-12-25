@@ -36,6 +36,9 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - `lo-trinh-topik/` giữ ảnh + dữ liệu JS của trang chủ; `index.html` trong đó chuyển hướng về `/` (giữ `#cap=…`). Kỳ thi gần nhất đọc `data/lich-thi.json`.
 - Trang chủ cũ (landing Nari Luyện, các ghi chú “Trang chủ” bên dưới) dời sang **`/cach-hoc/`** (`noi-dung/00-cach-hoc.html`); link cũ `/#cach-hoc`, `/#goi`… tự chuyển sang.
 
+## Đề công khai câu 1–20 `/de-cong-khai/ky-<N>/` (cô 25/12)
+- Link gửi học sinh làm bài, không đăng nhập, `noindex`. Sinh từ kho giaoan: `python3 tools/de_cong_khai_web.py <kỳ> <kho naritopik>`; không sửa tay. Đã có kỳ 83.
+
 ## Tài liệu PDF miễn phí `/tai-lieu/` (cô 11/12 — phễu kéo học sinh nhắn Zalo)
 - Trang `noi-dung/13-tai-lieu.html`; file trong `tai-lieu/` (PDF + ảnh bìa `anh/`). Menu trên cùng có mục riêng “Tài liệu PDF” (cô 11/12: để thẳng trên menu cho dễ tìm, không giấu trong ▾), thẻ dưới khu 3 thẻ đầu trang chủ, chân trang, hộp “Bản PDF để in” trên `/ngu-phap-topik/cau-1-2|cau-3-4/`.
 - PDF sinh bằng `tools/tai_lieu/` (xem README): khung viền tím dải sáng, nền trắng, logo mờ + “HÀN NGỮ NARI · Zalo 0399 214 554” in chéo, đầu trang web + Zalo, chân trang QR Zalo. Cô chốt: ghi “Lưu ý” (không “Cô Ngân lưu ý”), chân trang không ghi link luyện đề, lời mời Zalo chỉ ở trang cuối.
