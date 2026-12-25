@@ -528,9 +528,13 @@ def build_lich_thi():
     write(path, layout(path, title, desc, body, 'lt', [ald, cld, faq_ld], 'article'), j['cap_nhat'])
 
 
-# Công tắc “xem giao diện máy tính trên điện thoại” (cô 25/12): chèn vào MỌI trang, kể cả trang chép từ kho khác. Chi tiết: assets/may-tinh.js
-MAY_TINH = ('<script>try{if(/[?&]may-tinh=/.test(location.search)||localStorage.getItem("nari-may-tinh"))'
+# Khung chọn giao diện điện thoại / máy tính (cô 25/12): chèn vào MỌI trang, kể cả trang chép từ kho khác. Chi tiết: assets/may-tinh.js
+MAY_TINH_V1 = ('<script>try{if(/[?&]may-tinh=/.test(location.search)||localStorage.getItem("nari-may-tinh"))'
             'document.write(\'<script src="/assets/may-tinh.js"><\\/script>\')}catch(e){}</script>')
+# Đang xem bản máy tính → tải ngay để đặt khung trước khi vẽ; điện thoại khác → tải sau (khung chọn, dòng đổi cuối trang); máy tính → không tải
+MAY_TINH = ('<script>try{(function(u){if(/[?&]may-tinh=1/.test(location.search)||(!/[?&]may-tinh=/.test(location.search)&&localStorage.getItem("nari-may-tinh")=="1"))'
+            'document.write(\'<script src="\'+u+\'"><\\/script>\');else if(Math.min(screen.width,screen.height)<600){var s=document.createElement("script");s.src=u;'
+            'document.head.appendChild(s)}})("/assets/may-tinh.js?v=2")}catch(e){}</script>')
 
 
 def chen_may_tinh():
@@ -541,7 +545,7 @@ def chen_may_tinh():
             if not f.endswith('.html'):
                 continue
             q = os.path.join(d, f)
-            t = open(q, encoding='utf-8', newline='').read()
+            t = open(q, encoding='utf-8', newline='').read().replace(MAY_TINH_V1, '')
             if MAY_TINH in t or 'http-equiv="refresh"' in t:
                 continue
             m = re.search(r'<meta[^>]*name=["\']?viewport[^>]*>', t, re.I)
@@ -577,7 +581,7 @@ def build_sitemap():
     new, rows = {}, []
     for p, m in sorted(set(PAGES)):
         f = os.path.join(ROOT, p.strip('/'), 'index.html') if p != '/' else os.path.join(ROOT, 'index.html')
-        raw = open(f, 'rb').read().replace(MAY_TINH.encode(), b'')  # công tắc máy tính không tính là đổi nội dung
+        raw = open(f, 'rb').read().replace(MAY_TINH.encode(), b'').replace(MAY_TINH_V1.encode(), b'')  # công tắc máy tính không tính là đổi nội dung
         txt = raw.decode('utf-8', 'replace')
         h = HASH.get(p) or sha_nd(txt)
         d = m or (old[p][1] if p in old and old[p][0] in {h, sha(raw)} | ma_cu(txt) else TODAY)
