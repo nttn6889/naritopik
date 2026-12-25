@@ -528,6 +528,29 @@ def build_lich_thi():
     write(path, layout(path, title, desc, body, 'lt', [ald, cld, faq_ld], 'article'), j['cap_nhat'])
 
 
+# Công tắc “xem giao diện máy tính trên điện thoại” (cô 25/12): chèn vào MỌI trang, kể cả trang chép từ kho khác. Chi tiết: assets/may-tinh.js
+MAY_TINH = ('<script>try{if(/[?&]may-tinh=/.test(location.search)||localStorage.getItem("nari-may-tinh"))'
+            'document.write(\'<script src="/assets/may-tinh.js"><\\/script>\')}catch(e){}</script>')
+
+
+def chen_may_tinh():
+    n = 0
+    for d, subs, files in os.walk(ROOT):
+        subs[:] = [x for x in subs if not x.startswith('.') and x not in ('tools', 'data', 'noi-dung', 'node_modules')]
+        for f in files:
+            if not f.endswith('.html'):
+                continue
+            q = os.path.join(d, f)
+            t = open(q, encoding='utf-8', newline='').read()
+            if MAY_TINH in t or 'http-equiv="refresh"' in t:
+                continue
+            m = re.search(r'<meta[^>]*name=["\']?viewport[^>]*>', t, re.I)
+            if m:
+                open(q, 'w', encoding='utf-8', newline='').write(t[:m.end()] + MAY_TINH + t[m.end():])
+                n += 1
+    return n
+
+
 # Trang tĩnh không do build sinh (vd. chép từ kho nari-giaoan bằng tools/han_han/chep_naritopik.sh):
 # tự quét mọi index.html còn lại, bỏ trang noindex / trang chuyển hướng / 404 — thêm thư mục mới là tự vào sitemap.
 def static_pages():
@@ -554,7 +577,7 @@ def build_sitemap():
     new, rows = {}, []
     for p, m in sorted(set(PAGES)):
         f = os.path.join(ROOT, p.strip('/'), 'index.html') if p != '/' else os.path.join(ROOT, 'index.html')
-        raw = open(f, 'rb').read()
+        raw = open(f, 'rb').read().replace(MAY_TINH.encode(), b'')  # công tắc máy tính không tính là đổi nội dung
         txt = raw.decode('utf-8', 'replace')
         h = HASH.get(p) or sha_nd(txt)
         d = m or (old[p][1] if p in old and old[p][0] in {h, sha(raw)} | ma_cu(txt) else TODAY)
@@ -572,5 +595,6 @@ if __name__ == '__main__':
     build_noi_dung()
     build_ngu_phap()
     build_lich_thi()
+    chen_may_tinh()
     build_sitemap()
     print(len(PAGES), 'trang')

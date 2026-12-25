@@ -1,9 +1,6 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<script>/* ?may-tinh=1: xem giao diện máy tính trên điện thoại (nhớ trong thẻ đang mở); ?may-tinh=0: tắt */
-(function(){var m=/[?&]may-tinh=([01])/.exec(location.search),b=m&&m[1];try{if(b)sessionStorage.setItem('nari-may-tinh',b);else b=sessionStorage.getItem('nari-may-tinh')}catch(e){}
-if(b=='1'&&screen.width<1000)document.querySelector('meta[name=viewport]').content='width=1200'})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1"><script>try{if(/[?&]may-tinh=/.test(location.search)||localStorage.getItem("nari-may-tinh"))document.write('<script src="/assets/may-tinh.js"><\/script>')}catch(e){}</script>
 <title>Nari TOPIK – Lộ trình tự học TOPIK 3 · 4 · 5</title>
 <meta name="description" content="Chọn mục tiêu TOPIK 3, 4 hoặc 5: lộ trình theo tuần, giới thiệu từng dạng câu, học thử từ vựng và làm thử câu đề thật có giải thích. Đếm ngược kỳ thi gần nhất.">
 <link rel="canonical" href="https://naritopik.com/">

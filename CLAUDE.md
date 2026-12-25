@@ -36,6 +36,9 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - `lo-trinh-topik/` giữ ảnh + dữ liệu JS của trang chủ; `index.html` trong đó chuyển hướng về `/` (giữ `#cap=…`). Kỳ thi gần nhất đọc `data/lich-thi.json`.
 - Trang chủ cũ (landing Nari Luyện, các ghi chú “Trang chủ” bên dưới) dời sang **`/cach-hoc/`** (`noi-dung/00-cach-hoc.html`); link cũ `/#cach-hoc`, `/#goi`… tự chuyển sang.
 
+## Xem giao diện máy tính trên điện thoại (cô 25/12)
+- Mở bất kỳ link nào kèm `?may-tinh=1` → từ đó mọi trang naritopik.com trên trình duyệt ấy hiện bản máy tính (khung 1280px), có nút “Về bản điện thoại” để tắt (hoặc `?may-tinh=0`). Mã: `assets/may-tinh.js`; `chen_may_tinh()` trong `build.py` tự chèn đoạn gọi vào mọi trang `.html`, trang mới cũng tự có. Học sinh không bị ảnh hưởng.
+
 ## Đề công khai câu 1–20 `/de-cong-khai/ky-<N>/` (cô 25/12)
 - Link gửi học sinh làm bài, không đăng nhập, `noindex`. Sinh từ kho giaoan: `python3 tools/de_cong_khai_web.py <kỳ> <kho naritopik>`; không sửa tay. Đã có kỳ 83.
 
