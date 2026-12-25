@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>/* ?may-tinh=1: xem giao diện máy tính trên điện thoại (nhớ trong thẻ đang mở); ?may-tinh=0: tắt */
+(function(){var m=/[?&]may-tinh=([01])/.exec(location.search),b=m&&m[1];try{if(b)sessionStorage.setItem('nari-may-tinh',b);else b=sessionStorage.getItem('nari-may-tinh')}catch(e){}
+if(b=='1'&&screen.width<1000)document.querySelector('meta[name=viewport]').content='width=1200'})();</script>
 <title>Nari TOPIK – Lộ trình tự học TOPIK 3 · 4 · 5</title>
 <meta name="description" content="Chọn mục tiêu TOPIK 3, 4 hoặc 5: lộ trình theo tuần, giới thiệu từng dạng câu, học thử từ vựng và làm thử câu đề thật có giải thích. Đếm ngược kỳ thi gần nhất.">
 <link rel="canonical" href="https://naritopik.com/">
@@ -378,7 +381,7 @@ footer{background:var(--tim-dam);color:#d8d3ef;margin-top:30px;padding:28px 0;fo
 .tuan .t.mo-ra .buoi{padding:12px 0 14px}
 .hoctuan{border:0;padding:14px 0 0}
 .hoctuan .chon button.on{background:var(--nari-bg-purple);border-color:var(--nari-strong)}
-@media(min-width:1000px){.hoctuan .chon button{padding:9px 24px;font-size:16px}.hoctuan .chon button.on{background:var(--nari-grad);border-color:transparent;color:#fff}}
+@media(min-width:960px){.hoctuan .chon button{padding:9px 24px;font-size:16px}.hoctuan .chon button.on{background:var(--nari-grad);border-color:transparent;color:#fff}}
 .hoctuan .hai{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
 .hoctuan .hai button{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:13px 6px;font-weight:700;font-size:16px;color:var(--nari-heading);background:var(--nari-bg-purple)}
 .hoctuan .hai button.on{background:var(--nari-grad);color:#fff}
@@ -432,7 +435,7 @@ footer{background:var(--tim-dam);color:#d8d3ef;margin-top:30px;padding:28px 0;fo
 .cau .nav button.t{background:var(--nari-grad);border-color:transparent;color:#fff}
 .cau .nav button:disabled{opacity:.45;cursor:default}
 .cau .gt,.tuan .buoi div{color:var(--nari-text)}
-/* Máy tính: Giải thích | Dạng câu đề cạnh nhau (cô 25/12) — chỉ dựng khi màn hình ≥ 1000px, điện thoại giữ 2 tab */
+/* Máy tính: Giải thích | Dạng câu đề cạnh nhau (cô 25/12) — chỉ dựng khi màn hình ≥ 960px (nút “Trang web cho máy tính” trên điện thoại = 980px), điện thoại giữ 2 tab */
 .haiben{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7.6fr);gap:16px;margin-bottom:14px}
 .ben{border:1.5px solid var(--nari-vien2);border-radius:20px;background:#fff;overflow:clip;display:flex;flex-direction:column;box-shadow:0 10px 24px -18px rgba(109,40,217,.6)}
 .ben>header{display:flex;align-items:center;gap:12px;padding:13px 20px 27px;color:#fff;background:radial-gradient(circle at 88% -30%,#9333EA 0 34%,transparent 34.5%),linear-gradient(110deg,#5B1FB8,#6D28D9)}
@@ -766,7 +769,7 @@ function moTuanN(c,i){ moTuan=moTuan===i?-1:i; tuanDang=0; tuanT=0; if(moTuan>=0
 function tuanTab(c,t,cuon){ giuViet(c); tuanT=t; daXem(c,moTuan); ve(); if(cuon){var e=document.querySelector('.hoctuan'); scrollTo(0,e.getBoundingClientRect().top+scrollY-130);} }
 function tuanChon(c,k,cuon){ giuViet(c); tuanDang=k; daXem(c,moTuan); tuanTab(c,tuanT,cuon); }
 /* Máy tính: hai khung cạnh nhau, không chia tab */
-var RONG=matchMedia('(min-width:1000px)');
+var RONG=matchMedia('(min-width:960px)');
 RONG.addEventListener('change',function(){ giuViet((location.hash.match(/cap=(\d)/)||[])[1]||'3'); ve(); veCT(); });
 function haiBen(c,ma,g,d){ var K=[ma,ma+'b'].filter(function(k){return MAUCAU[k]}), G=mucGiai(g), q=MAUCAU[ma];
   if(!q) return giaiDang(g);
