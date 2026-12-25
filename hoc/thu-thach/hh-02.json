@@ -1,0 +1,464 @@
+{
+ "tuan": "hh-02",
+ "link_tuan": true,
+ "title": "Thử thách Hán Hàn mỗi ngày — Nhóm Hán Hàn · Nari TOPIK",
+ "nhom": "Nhóm học Hán Hàn · Học theo gốc chữ",
+ "tieu_de": "Thử thách Hán Hàn",
+ "ten": "Tuần 2 · 25–30/12",
+ "mo_ta": "Ôn lại gốc vừa học trong nhóm: đoán nghĩa, nhận gốc, tránh bẫy cùng âm. Làm 2–3 phút.",
+ "lop": "Lớp 1:1 và nhóm nhỏ: nền tảng, TOPIK I–II.",
+ "zalo_tieu_de": "THỬ THÁCH HÁN HÀN",
+ "zalo_dang": "4 câu siêu ngắn ôn gốc hôm nay",
+ "phut": 3,
+ "zalo_tuan_sau": "Tuần sau mình học tiếp gốc mới, các bạn nhớ làm thử thách mỗi ngày nhé!",
+ "tai_lieu": [
+  {
+   "ten": "Gốc 발 · phát (phát ra)",
+   "url": "/han-han-theo-goc/phat-phat-ra/"
+  },
+  {
+   "ten": "Gốc 발 · phát (tóc)",
+   "url": "/han-han-theo-goc/phat-toc/"
+  },
+  {
+   "ten": "Bài 1 (10 gốc đầu)",
+   "url": "/han-han/bai-01/"
+  },
+  {
+   "ten": "Bài 2",
+   "url": "/han-han/bai-02/"
+  },
+  {
+   "ten": "App tra Hán Hàn",
+   "url": "/han-han/"
+  }
+ ],
+ "de": [
+  {
+   "id": "hh02-d1",
+   "ngay": "2026-12-25",
+   "ten": "Ngày 1 · Âm 발",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "버스가 9시에 <u>출발</u>해요.",
+     "o": [
+      "đến nơi",
+      "dừng lại",
+      "khởi hành",
+      "đi vòng"
+     ],
+     "dap": 2,
+     "full": "버스가 9시에 출발해요.",
+     "dich": "Xe buýt khởi hành lúc 9 giờ.",
+     "gt": "<b>출발</b> = 출 xuất (ra) + 발 <b>phát</b> → xuất phát = <b>khởi hành</b>. Trái nghĩa: 도착 (đến nơi)."
+    },
+    {
+     "so": 2,
+     "loai": "Bẫy",
+     "de": "Từ nào là từ thuần Hàn, KHÔNG có gốc Hán?",
+     "cau": "Bốn từ đều có âm 발:",
+     "o": [
+      "신발",
+      "발음",
+      "발표",
+      "개발"
+     ],
+     "dap": 0,
+     "full": "신발",
+     "dich": "giày dép (từ thuần Hàn)",
+     "gt": "발음 phát âm · 발표 phát biểu (thuyết trình) · 개발 khai phát (phát triển) đều có gốc PHÁT. <b>신발</b> (giày) là từ thuần Hàn, vì 발 ở đây là “bàn chân”."
+    },
+    {
+     "so": 3,
+     "loai": "Gốc",
+     "de": "발 trong từ nào nghĩa là “tóc”?",
+     "cau": "Bốn từ đều có âm 발:",
+     "o": [
+      "발견",
+      "발전",
+      "출발",
+      "가발"
+     ],
+     "dap": 3,
+     "full": "가발",
+     "dich": "tóc giả",
+     "gt": "<b>가발</b> = 가 giả + 발 <b>tóc</b> → <b>tóc giả</b>. Còn 발견 (tìm thấy), 발전 (phát triển), 출발 (khởi hành) là gốc PHÁT = phát ra."
+    },
+    {
+     "so": 4,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "에디슨은 전구를 (    )했어요.",
+     "o": [
+      "발견",
+      "발명",
+      "발음",
+      "출발"
+     ],
+     "dap": 1,
+     "full": "에디슨은 전구를 발명했어요.",
+     "dich": "Edison đã phát minh ra bóng đèn.",
+     "gt": "<b>발명</b> = phát minh: làm ra thứ <b>chưa từng có</b>. ⚠️ <b>발견</b> = tìm thấy thứ <b>đã có sẵn</b> (tìm thấy ví, tìm ra hòn đảo)."
+    }
+   ]
+  },
+  {
+   "id": "hh02-d2",
+   "ngay": "2026-12-26",
+   "ten": "Ngày 2 · Âm 인",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "이 가수는 <u>인기</u>가 많아요.",
+     "o": [
+      "tiền bạc",
+      "sự nổi tiếng, được yêu thích",
+      "bạn bè",
+      "bài hát"
+     ],
+     "dap": 1,
+     "full": "이 가수는 인기가 많아요.",
+     "dich": "Ca sĩ này rất được yêu thích.",
+     "gt": "<b>인기</b> = 인 <b>nhân</b> (người) + 기 khí → <b>được nhiều người yêu thích</b>. 인기가 많다 = nổi tiếng, được hâm mộ."
+    },
+    {
+     "so": 2,
+     "loai": "Gốc",
+     "de": "인 trong từ nào nghĩa là “người”?",
+     "cau": "Bốn từ đều có âm 인:",
+     "o": [
+      "원인",
+      "할인",
+      "확인",
+      "외국인"
+     ],
+     "dap": 3,
+     "full": "외국인",
+     "dich": "người nước ngoài",
+     "gt": "<b>외국인</b> = 외국 ngoại quốc + 인 <b>nhân</b> (người). 원인 nguyên nhân (nhân = lý do) · 할인 giảm giá (인 = dẫn, kéo) · 확인 xác nhận (인 = nhận) là các gốc khác."
+    },
+    {
+     "so": 3,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "이 옷은 지금 30% (    )해요.",
+     "o": [
+      "할인",
+      "확인",
+      "인사",
+      "인쇄"
+     ],
+     "dap": 0,
+     "full": "이 옷은 지금 30% 할인해요.",
+     "dich": "Áo này đang giảm giá 30%.",
+     "gt": "<b>할인</b> = <b>giảm giá</b>. 확인 xác nhận (kiểm tra lại) · 인사 nhân sự (chào hỏi ⚠️) · 인쇄 ấn loát (in ấn)."
+    },
+    {
+     "so": 4,
+     "loai": "Bẫy",
+     "de": "인사하다 thường dùng nhất với nghĩa nào?",
+     "cau": "선생님께 <u>인사</u>했어요.",
+     "o": [
+      "xin nghỉ",
+      "hỏi bài",
+      "chào hỏi",
+      "nhờ vả"
+     ],
+     "dap": 2,
+     "full": "선생님께 인사했어요.",
+     "dich": "Tôi đã chào thầy cô.",
+     "gt": "<b>인사</b> đọc Hán Việt là “nhân sự” nhưng nghĩa hay gặp nhất là <b>chào hỏi</b> ⚠️. Ở công ty, 인사 còn là “nhân sự” (인사팀 = phòng nhân sự)."
+    }
+   ]
+  },
+  {
+   "id": "hh02-d3",
+   "ngay": "2026-12-27",
+   "ten": "Ôn tập · 운 · 물 · 건 · 발 · 인",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "저는 매일 <u>운동</u>해요.",
+     "o": [
+      "tập thể dục",
+      "lái xe",
+      "nấu ăn",
+      "dọn dẹp"
+     ],
+     "dap": 0,
+     "full": "저는 매일 운동해요.",
+     "dich": "Ngày nào tôi cũng tập thể dục.",
+     "gt": "<b>운동</b> = 운 <b>vận</b> + 동 động → vận động = <b>tập thể dục</b>. Lái xe là 운전 (vận chuyển)."
+    },
+    {
+     "so": 2,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "친구 생일에 (    )을 줬어요.",
+     "o": [
+      "건물",
+      "동물",
+      "선물",
+      "인물"
+     ],
+     "dap": 2,
+     "full": "친구 생일에 선물을 줬어요.",
+     "dich": "Tôi đã tặng quà sinh nhật bạn.",
+     "gt": "<b>선물</b> = <b>món quà</b>. 건물 (tòa nhà) · 동물 (động vật) · 인물 (nhân vật) — đều có 물 <b>vật</b>."
+    },
+    {
+     "so": 3,
+     "loai": "Bẫy",
+     "de": "Từ nào có gốc KIẾN (xây dựng)?",
+     "cau": "Bốn từ đều có âm 건:",
+     "o": [
+      "건강",
+      "건축",
+      "조건",
+      "사건"
+     ],
+     "dap": 1,
+     "full": "건축",
+     "dich": "kiến trúc, xây dựng",
+     "gt": "<b>건축</b> = kiến trúc, gốc <b>kiến</b> (xây). 건강 kiện khang (sức khỏe) · 조건 điều kiện · 사건 sự kiện (vụ việc) thuộc các gốc khác."
+    },
+    {
+     "so": 4,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "한국어 (    )이 어려워요.",
+     "o": [
+      "발명",
+      "출발",
+      "발견",
+      "발음"
+     ],
+     "dap": 3,
+     "full": "한국어 발음이 어려워요.",
+     "dich": "Phát âm tiếng Hàn khó.",
+     "gt": "<b>발음</b> = 발 phát + 음 âm → <b>phát âm</b>. 발명 phát minh · 출발 xuất phát · 발견 tìm thấy."
+    }
+   ]
+  },
+  {
+   "id": "hh02-d4",
+   "ngay": "2026-12-28",
+   "ten": "Ngày 3 · Âm 기",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "오늘은 <u>기분</u>이 좋아요.",
+     "o": [
+      "thời tiết",
+      "sức khỏe",
+      "món ăn",
+      "tâm trạng"
+     ],
+     "dap": 3,
+     "full": "오늘은 기분이 좋아요.",
+     "dich": "Hôm nay tâm trạng tôi vui.",
+     "gt": "<b>기분</b> = 기 <b>khí</b> + 분 phần → <b>tâm trạng, cảm giác</b>. Cùng gốc KHÍ: 공기 (không khí), 전기 (điện)."
+    },
+    {
+     "so": 2,
+     "loai": "Gốc",
+     "de": "기 trong từ nào nghĩa là “máy”?",
+     "cau": "Bốn từ đều có âm 기:",
+     "o": [
+      "공기",
+      "학기",
+      "세탁기",
+      "일기"
+     ],
+     "dap": 2,
+     "full": "세탁기",
+     "dich": "máy giặt",
+     "gt": "<b>세탁기</b> = 세탁 (giặt) + 기 <b>cơ</b> (máy) → <b>máy giặt</b>. 공기 không khí · 학기 học kỳ · 일기 nhật ký là các gốc khác."
+    },
+    {
+     "so": 3,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "저는 매일 밤 (    )를 써요.",
+     "o": [
+      "일기",
+      "감기",
+      "공기",
+      "비행기"
+     ],
+     "dap": 0,
+     "full": "저는 매일 밤 일기를 써요.",
+     "dich": "Tối nào tôi cũng viết nhật ký.",
+     "gt": "<b>일기</b> = 일 nhật (ngày) + 기 <b>ký</b> (ghi) → <b>nhật ký</b>. 일기를 쓰다 = viết nhật ký. 감기 (cảm cúm) · 공기 (không khí) · 비행기 (máy bay)."
+    },
+    {
+     "so": 4,
+     "loai": "Bẫy",
+     "de": "Từ nào là từ thuần Hàn, KHÔNG có gốc Hán?",
+     "cau": "Bốn từ đều bắt đầu bằng 기:",
+     "o": [
+      "기자",
+      "기다리다",
+      "기간",
+      "기억"
+     ],
+     "dap": 1,
+     "full": "기다리다",
+     "dich": "chờ đợi (từ thuần Hàn)",
+     "gt": "기자 ký giả (nhà báo) · 기간 kỳ gian (thời gian, kỳ hạn) · 기억 ký ức (nhớ) đều có gốc Hán. <b>기다리다</b> (chờ) là từ thuần Hàn."
+    }
+   ]
+  },
+  {
+   "id": "hh02-d5",
+   "ngay": "2026-12-29",
+   "ten": "Ngày 4 · Âm 고",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "컴퓨터가 <u>고장</u> 났어요.",
+     "o": [
+      "bị mất",
+      "bị hỏng",
+      "mới mua",
+      "rất đắt"
+     ],
+     "dap": 1,
+     "full": "컴퓨터가 고장 났어요.",
+     "dich": "Máy tính bị hỏng rồi.",
+     "gt": "<b>고장</b> = 고 <b>cố</b> + 장 chướng → cố chướng = <b>hỏng hóc</b>. 고장 나다 = bị hỏng. Cùng gốc CỐ: 사고 (sự cố, tai nạn), 고향 (quê hương)."
+    },
+    {
+     "so": 2,
+     "loai": "Gốc",
+     "de": "고 trong từ nào nghĩa là “cao”?",
+     "cau": "Bốn từ đều có âm 고:",
+     "o": [
+      "최고",
+      "광고",
+      "사고",
+      "고향"
+     ],
+     "dap": 0,
+     "full": "최고",
+     "dich": "tốt nhất, cao nhất",
+     "gt": "<b>최고</b> = 최 tối (nhất) + 고 <b>cao</b> → tối cao = <b>tốt nhất, đỉnh nhất</b>. 광고 quảng cáo · 사고 sự cố · 고향 cố hương là các gốc khác."
+    },
+    {
+     "so": 3,
+     "loai": "Bẫy",
+     "de": "Từ nào là từ thuần Hàn, KHÔNG có gốc Hán?",
+     "cau": "Bốn từ đều bắt đầu bằng 고:",
+     "o": [
+      "고민",
+      "고등학교",
+      "고급",
+      "고양이"
+     ],
+     "dap": 3,
+     "full": "고양이",
+     "dich": "con mèo (từ thuần Hàn)",
+     "gt": "고민 khổ muộn (lo nghĩ) · 고등학교 cao đẳng học hiệu (trường cấp 3) · 고급 cao cấp đều có gốc Hán. <b>고양이</b> (mèo) là từ thuần Hàn."
+    },
+    {
+     "so": 4,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "텔레비전에서 새 휴대폰 (    )를 봤어요.",
+     "o": [
+      "최고",
+      "사고",
+      "광고",
+      "창고"
+     ],
+     "dap": 2,
+     "full": "텔레비전에서 새 휴대폰 광고를 봤어요.",
+     "dich": "Tôi đã xem quảng cáo điện thoại mới trên tivi.",
+     "gt": "<b>광고</b> = 광 quảng (rộng) + 고 <b>cáo</b> (báo) → <b>quảng cáo</b>. 최고 (nhất) · 사고 (tai nạn) · 창고 (nhà kho)."
+    }
+   ]
+  },
+  {
+   "id": "hh02-d6",
+   "ngay": "2026-12-30",
+   "ten": "Ngày 5 · Âm 간",
+   "cau": [
+    {
+     "so": 1,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "배가 고파서 <u>간식</u>을 먹었어요.",
+     "o": [
+      "bữa sáng",
+      "thuốc",
+      "đồ ăn vặt",
+      "nước ngọt"
+     ],
+     "dap": 2,
+     "full": "배가 고파서 간식을 먹었어요.",
+     "dich": "Đói bụng nên tôi ăn đồ ăn vặt.",
+     "gt": "<b>간식</b> = 간 <b>gian</b> (khoảng giữa) + 식 thực (ăn) → ăn giữa hai bữa = <b>ăn vặt, bữa phụ</b>."
+    },
+    {
+     "so": 2,
+     "loai": "Điền từ",
+     "de": "Chọn từ điền vào chỗ trống.",
+     "cau": "이 요리는 만드는 방법이 (    )해요.",
+     "o": [
+      "간단",
+      "시간",
+      "간판",
+      "중간"
+     ],
+     "dap": 0,
+     "full": "이 요리는 만드는 방법이 간단해요.",
+     "dich": "Cách làm món này đơn giản.",
+     "gt": "<b>간단하다</b> = 간 <b>giản</b> + 단 đơn → giản đơn = <b>đơn giản</b>. 시간 (thời gian) · 간판 (biển hiệu) · 중간 (ở giữa)."
+    },
+    {
+     "so": 3,
+     "loai": "Gốc",
+     "de": "간 trong từ nào nghĩa là “trông nom, nhìn”?",
+     "cau": "Bốn từ đều có âm 간:",
+     "o": [
+      "시간",
+      "간편",
+      "인간",
+      "간호사"
+     ],
+     "dap": 3,
+     "full": "간호사",
+     "dich": "y tá",
+     "gt": "<b>간호사</b> = 간 <b>khán</b> (trông, nhìn) + 호 hộ (bảo vệ) + 사 sư → người trông nom bệnh nhân = <b>y tá, điều dưỡng</b>. 시간 thời gian · 인간 nhân gian (con người) là gốc GIAN; 간편 giản tiện là gốc GIẢN."
+    },
+    {
+     "so": 4,
+     "loai": "Nghĩa",
+     "de": "Từ gạch chân nghĩa là gì?",
+     "cau": "약속 <u>시간</u>에 늦었어요.",
+     "o": [
+      "địa điểm",
+      "thời gian, giờ",
+      "con người",
+      "lý do"
+     ],
+     "dap": 1,
+     "full": "약속 시간에 늦었어요.",
+     "dich": "Tôi đã trễ giờ hẹn.",
+     "gt": "<b>시간</b> = 시 thời + 간 <b>gian</b> → <b>thời gian, giờ</b>. Cùng gốc GIAN: 기간 (khoảng thời gian), 중간 (ở giữa)."
+    }
+   ]
+  }
+ ]
+}

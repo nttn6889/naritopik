@@ -5,6 +5,8 @@ import json, os, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
 
+AM_BAL = [('발 PHÁT (ra)','phát ra, xảy ra, tìm ra, lớn mạnh','phat-phat-ra'),('발 PHÁT (tóc)','tóc','phat-toc'),('발 (gốc khác, thuần Hàn)','bát, bạt; bàn chân','')]
+
 GOC = {
 'hanh': dict(
   so=43, am='행', hv='HÀNH', ngan='đi, làm', app='%E8%A1%8C',
@@ -701,6 +703,96 @@ GOC = {
     ('건더기','—','phần cái (trong canh)','từ thuần Hàn'),
   ], '⚠️ Không phải 건 nào cũng là gốc Hán!')], am_list=[('건 KIỆN (việc)','cái, vụ việc, điều kiện','kien-viec'),('건 KIỆN (khỏe)','khỏe mạnh, lành mạnh','kien-khoe'),('건 KIẾN','xây dựng, dựng lên','kien-xay'),('건 CAN','khô','can-kho'),('건 (gốc khác)','cân (khăn), kiện (then chốt, phím đàn)','')],
   meo='Thấy 건 nói về <b>khô, sấy, pin</b> → gốc CAN (khô). Âm 건 có 4 gốc hay gặp: <b>kiện</b> (cái, việc: 물건) · <b>kiện</b> (khỏe: 건강) · <b>kiến</b> (xây: 건물) · <b>can</b> (khô: 건조). Đoán theo nghĩa của cả từ là phân biệt được.',
+),
+'phat-phat-ra': dict(
+  so=60, am='발', hv='PHÁT', ngan='phát ra, nảy ra', app='%E7%99%BC',
+  intro='Gốc <b>발 (phát)</b> nghĩa gốc là “bắn ra, phát ra”. Từ đó sinh ra các nghĩa: xảy ra, lên đường, tìm ra, lớn mạnh. Tiếng Việt cũng dùng y như vậy: phát âm, xuất phát, phát minh, phát triển.',
+  vidu=('출발', '출 (xuất = ra) + 발 (phát = lên đường)', 'xuất phát → <b>khởi hành</b>'),
+  nghia=[
+   ('PHÁT RA, ĐƯA RA', 'Đưa một thứ từ trong ra ngoài: tiếng nói, thông tin, giấy tờ, năng lượng.', [
+    ('발음','phát âm','phát âm','발 phát + 음 âm (âm thanh)'),
+    ('발표','phát biểu','thuyết trình; công bố ⚠️','발 phát + 표 biểu (bày tỏ)'),
+    ('발표자','phát biểu giả','người thuyết trình','발표 + 자 giả (người)'),
+    ('발언','phát ngôn','phát ngôn, lời phát biểu','발 phát + 언 ngôn (lời)'),
+    ('발급','phát cấp','cấp (thẻ, giấy tờ)','발 phát + 급 cấp (cấp cho)'),
+    ('발송','phát tống','gửi đi (hàng, thư)','발 phát + 송 tống (gửi)'),
+    ('발행','phát hành','phát hành (sách, báo, tiền)','발 phát + 행 hành (đi)'),
+    ('발휘','phát huy','phát huy (năng lực)','발 phát + 휘 huy'),
+    ('발열','phát nhiệt','phát sốt, tỏa nhiệt','발 phát + 열 nhiệt (nóng)'),
+    ('발사','phát xạ','bắn, phóng (tên lửa)','발 phát + 사 xạ (bắn)'),
+    ('폭발','bộc phát','nổ, bùng nổ','폭 bộc (nổ) + 발 phát'),
+    ('발전소','phát điện sở','nhà máy điện','발 phát + 전 điện + 소 sở (nơi)'),
+   ]),
+   ('XẢY RA, NẢY SINH', 'Một chuyện hay một căn bệnh “phát ra” tức là xảy ra.', [
+    ('발생','phát sinh','sự phát sinh, xảy ra','발 phát + 생 sinh'),
+    ('발생하다','phát sinh + 하다','xảy ra, phát sinh','발생 + 하다'),
+    ('발병','phát bệnh','phát bệnh','발 phát + 병 bệnh'),
+    ('재발','tái phát','tái phát','재 tái (lại) + 발 phát'),
+    ('유발','dụ phát','gây ra, dẫn đến','유 dụ (dẫn dụ) + 발 phát'),
+   ]),
+   ('LÊN ĐƯỜNG, KHỞI HÀNH', 'Bắt đầu đi: xuất phát.', [
+    ('출발','xuất phát','xuất phát, khởi hành','출 xuất (ra) + 발 phát'),
+    ('출발하다','xuất phát + 하다','xuất phát, khởi hành','출발 + 하다'),
+    ('출발지','xuất phát địa','nơi khởi hành','출발 + 지 địa (nơi)'),
+    ('출발점','xuất phát điểm','điểm xuất phát','출발 + 점 điểm'),
+   ]),
+   ('TÌM RA, LÀM RA CÁI MỚI', 'Làm lộ ra một thứ trước đây chưa ai biết hoặc chưa có.', [
+    ('발견','phát kiến','phát hiện, tìm thấy ⚠️','발 phát + 견 kiến (thấy)'),
+    ('발명','phát minh','phát minh','발 phát + 명 minh (sáng)'),
+    ('발명품','phát minh phẩm','đồ phát minh','발명 + 품 phẩm (món đồ)'),
+    ('발명가','phát minh gia','nhà phát minh','발명 + 가 gia (chuyên gia)'),
+    ('개발','khai phát','phát triển (sản phẩm), khai thác','개 khai (mở) + 발 phát'),
+    ('개발자','khai phát giả','nhà phát triển, lập trình viên','개발 + 자 giả (người)'),
+    ('발굴','phát quật','khai quật; tìm ra (tài năng)','발 phát + 굴 quật (đào)'),
+   ]),
+   ('LỚN MẠNH', 'Nảy nở, đi lên: phát triển.', [
+    ('발전','phát triển','sự phát triển','발 phát + 전 triển (mở rộng)'),
+    ('발전하다','phát triển + 하다','phát triển','발전 + 하다'),
+    ('발달','phát đạt','phát triển (kỹ thuật, cơ thể)','발 phát + 달 đạt (đạt tới)'),
+    ('발육','phát dục','sự lớn lên của cơ thể','발 phát + 육 dục (nuôi)'),
+   ]),
+  ],
+  bay=[('발','PHÁT','tóc','Cùng đọc <b>발</b>, tiếng Việt cũng đọc “phát” nhưng là một gốc KHÁC: <b>tóc</b>. Học đủ ở trang <a href="/han-han-theo-goc/phat-toc/">gốc 발 (tóc)</a>.', [
+    ('이발소','lý phát sở','tiệm cắt tóc nam','이 lý (sửa) + 발 tóc + 소 sở (nơi)'),
+    ('가발','giả phát','tóc giả','가 giả + 발 tóc'),
+  ]),
+  ('발','','','Mấy từ này có âm 발 nhưng thuộc gốc khác nữa. Chỉ cần nhớ từ:', [
+    ('활발하다','hoạt bát + 하다','hoạt bát, sôi nổi','활 hoạt + 발 bát'),
+    ('선발','tuyển bạt','tuyển chọn','선 tuyển (chọn) + 발 bạt (nhổ, chọn ra)'),
+  ], '⚠️ 발 đọc là “bát”, “bạt”'),
+  ('발','','','<b>발</b> đứng một mình là “bàn chân”, là <b>từ thuần Hàn</b>, không có gốc Hán:', [
+    ('발','—','bàn chân','từ thuần Hàn'),
+    ('신발','—','giày dép','từ thuần Hàn'),
+    ('맨발','—','chân trần','từ thuần Hàn'),
+    ('발가락','—','ngón chân','từ thuần Hàn'),
+    ('발목','—','cổ chân','từ thuần Hàn'),
+  ], '⚠️ Bẫy lớn nhất: 발 là “bàn chân”')], am_list=AM_BAL,
+  meo='Thử đọc cả từ theo Hán Việt: ra “phát…” quen tai (phát âm, phát minh, xuất phát) → gốc PHÁT. Nói về <b>tóc</b> → gốc 발 (tóc). Nói về <b>chân, giày</b> → thuần Hàn. Hai cặp dễ nhầm: <b>발견</b> = tìm thấy thứ đã có sẵn, <b>발명</b> = làm ra thứ chưa từng có.',
+),
+'phat-toc': dict(
+  so=61, am='발', hv='PHÁT', ngan='tóc', app='%E9%AB%AE',
+  intro='Gốc <b>발 (phát)</b> này nghĩa là “tóc”. Tiếng Việt cũng đọc “phát” nhưng là gốc khác với “phát” trong phát âm, phát minh.',
+  vidu=('이발', '이 (lý = sửa sang) + 발 (phát = tóc)', 'sửa tóc → <b>cắt tóc (nam)</b>'),
+  nghia=[
+   ('TÓC', 'Cắt tóc, kiểu tóc, màu tóc.', [
+    ('이발','lý phát','cắt tóc (nam)','이 lý (sửa sang) + 발 tóc'),
+    ('이발소','lý phát sở','tiệm cắt tóc nam','이발 + 소 sở (nơi)'),
+    ('이발사','lý phát sư','thợ cắt tóc','이발 + 사 sư (thợ, thầy)'),
+    ('가발','giả phát','tóc giả','가 giả + 발 tóc'),
+    ('모발','mao phát','tóc (cách nói trang trọng)','모 mao (lông, tóc) + 발 tóc'),
+    ('두발','đầu phát','tóc trên đầu','두 đầu + 발 tóc'),
+    ('단발머리','đoạn phát + 머리','tóc ngắn (nữ, ngang cằm)','단 đoạn (cắt) + 발 tóc + 머리 (thuần Hàn)'),
+    ('장발','trường phát','tóc dài','장 trường (dài) + 발 tóc'),
+    ('금발','kim phát','tóc vàng','금 kim (vàng) + 발 tóc'),
+    ('백발','bạch phát','tóc bạc','백 bạch (trắng) + 발 tóc'),
+    ('삭발','tước phát','cạo trọc đầu','삭 tước (gọt) + 발 tóc'),
+   ]),
+  ],
+  bay=[('발','PHÁT','phát ra, nảy ra','Gốc 발 hay gặp hơn nhiều là <b>phát</b> (phát ra). Học đủ ở trang <a href="/han-han-theo-goc/phat-phat-ra/">gốc 발 (phát ra)</a>.', [
+    ('발음','phát âm','phát âm','발 phát ra + 음 âm'),
+    ('출발','xuất phát','khởi hành','출 xuất (ra) + 발 phát'),
+  ])], am_list=AM_BAL,
+  meo='Từ có 발 mà nói về <b>tóc, cắt tóc, màu tóc</b> → gốc 발 (tóc). Đa số từ có 발 <b>đứng cuối</b> (가발, 금발, 백발). Nhưng 신발 (giày) là từ thuần Hàn, không phải tóc!',
 ),
 }
 
