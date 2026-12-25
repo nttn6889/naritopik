@@ -1,0 +1,353 @@
+<!--{"path": "/cach-hoc/", "type": "page", "title": "Cách học ở Nari – Ôn TOPIK II bằng chính câu đề thật", "desc": "Tự ôn TOPIK II theo câu đề thật: học từ vựng theo từng dạng câu, theo chủ đề hay gặp, rồi học từ vựng, ngữ pháp, tách cụm và giải thích theo từng câu đề.", "nav": "ch"}-->
+<style>
+/* Trang chủ bản 3 (cô 5/12 tối): chỉ tập trung tự ôn TOPIK II — Từ vựng theo dạng câu · theo chủ đề · Luyện đề hai trang vở.
+   Mọi lớp bắt đầu bằng .nh để không đụng site.css. Bản trước lưu ở noi-dung/luu/00-trang-chu-5-12.html (không build). */
+.nh{--ink:#14112A;--nari:#53468F;--nari-d:#3D3370;--nari-l:#EFEBFA;--gold:#D4A843;--red:#D23B45;--red-l:#FDECEE;--mut:#5E5A75;--line:#E6E2F0;--soft:#F7F6FB;--ok:#1F8A5B;--ok-l:#E6F5EE;color:var(--ink)}
+.nh .in{max-width:1200px;margin:0 auto;padding:0 24px}
+.nh .ko{font-family:"Noto Sans KR",sans-serif;word-break:keep-all}
+.nh .kick{font-size:14px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.nh h2{font-size:clamp(30px,4vw,48px);line-height:1.1;letter-spacing:-.025em;margin:0 0 14px;font-weight:800}
+.nh .sub{font-size:19px;line-height:1.6;color:var(--mut);max-width:680px;margin:0 0 36px}
+.nh section{padding:88px 0}
+.nh .alt{background:var(--soft)}
+.nh .b{display:inline-flex;align-items:center;gap:8px;padding:15px 26px;border-radius:14px;font-weight:800;font-size:16.5px;text-decoration:none;border:2px solid var(--line);color:var(--ink);background:#fff;transition:transform .15s,box-shadow .15s}
+.nh .b:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(20,17,42,.08)}
+.nh .b.go{background:var(--nari);border-color:var(--nari);color:#fff;box-shadow:0 12px 26px rgba(83,70,143,.28)}
+.nh .b.go:hover{background:var(--nari-d)}
+.nh a:focus-visible,.nh button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* HERO */
+.nh .nhero{text-align:left;padding:72px 0 56px;background:radial-gradient(900px 420px at 88% 0,#F3EEDD 0,transparent 60%),linear-gradient(180deg,#fff 0,#FBFAFE 100%)}
+.nh .nhero h1{font-size:clamp(40px,6vw,74px);line-height:1.02;letter-spacing:-.035em;margin:0 0 22px;font-weight:800;max-width:15ch}
+.nh .nhero h1 em{font-style:normal;color:var(--nari)}
+.nh .nhero .sub{font-size:20px}
+.nh .acts{display:flex;gap:12px;flex-wrap:wrap}
+.nh .facts{display:flex;gap:36px;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.nh .facts b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em}
+.nh .facts span{font-size:14.5px;color:var(--mut)}
+
+/* 3 THẺ */
+.nh .ncs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.nh .nc{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:28px;padding:34px 32px 30px;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s}
+.nh .nc:hover{border-color:#CFC7EA;box-shadow:0 22px 44px rgba(61,51,112,.10);transform:translateY(-3px)}
+.nh .nc .tp{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.nh .nc .ic{width:60px;height:60px;border-radius:18px;background:var(--nari-l);display:grid;place-items:center;color:var(--nari)}
+.nh .nc .ic svg{width:30px;height:30px}
+.nh .nc .kr{font-family:"Noto Sans KR",sans-serif;font-weight:700;color:var(--red);font-size:17px}
+.nh .nc h3{font-size:26px;line-height:1.2;margin:0 0 12px;letter-spacing:-.015em}
+.nh .nc p{color:var(--mut);margin:0 0 22px;font-size:16.5px;line-height:1.7}
+.nh .nc ul{list-style:none;margin:0 0 24px;padding:0}
+.nh .nc li{position:relative;padding:6px 0 6px 32px;font-weight:700;font-size:16px}
+.nh .nc li::before{content:"";position:absolute;left:4px;top:13px;width:13px;height:7px;border-left:2.5px solid var(--ok);border-bottom:2.5px solid var(--ok);transform:rotate(-45deg)}
+.nh .nc .go{margin-top:auto;font-weight:800;color:var(--nari)}
+
+/* HAI TRANG VỞ */
+.nh .vo{display:grid;grid-template-columns:1fr 1fr;background:#FFFEFA;border:1px solid #E7E1CF;border-radius:20px;box-shadow:0 34px 70px rgba(20,17,42,.14);overflow:hidden;position:relative}
+.nh .vo::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:28px;margin-left:-14px;background:linear-gradient(90deg,transparent,rgba(0,0,0,.07) 45%,rgba(0,0,0,.10) 50%,rgba(0,0,0,.07) 55%,transparent);pointer-events:none}
+.nh .pg{padding:34px 38px 38px;min-height:560px;background-image:repeating-linear-gradient(180deg,transparent 0,transparent 33px,#ECE6D3 33px,#ECE6D3 34px);background-position:0 70px}
+.nh .pg-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:13.5px;color:var(--mut);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:26px;background:#FFFEFA}
+.nh .pg-h b{color:var(--red)}
+.nh .de-g{font-size:17px;font-weight:700;margin:0 0 22px;background:#FFFEFA}
+.nh .de-s{font-size:22px;line-height:1.7;margin:0 0 26px;background:#FFFEFA;padding:6px 0}
+.nh .de-s .blank{display:inline-block;min-width:110px;border-bottom:2.5px solid var(--nari);text-align:center;color:var(--nari);font-weight:700}
+.nh .opts{display:grid;gap:10px}
+.nh .opt{display:flex;flex-direction:column;align-items:flex-start;text-align:left;font:inherit;font-size:18.5px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;cursor:pointer;transition:border-color .15s,background .15s}
+.nh .opt:hover{border-color:var(--nari)}
+.nh .opt .vi{display:none;font-family:"Be Vietnam Pro",sans-serif;font-size:14.5px;color:var(--mut);margin-top:4px}
+.nh .opt .why{display:none;font-family:"Be Vietnam Pro",sans-serif;font-size:14.5px;line-height:1.6;margin-top:6px;color:var(--ink)}
+.nh .done .opt .vi,.nh .done .opt .why{display:block}
+.nh .opt.ok{border-color:var(--ok);background:var(--ok-l)}
+.nh .opt.no{border-color:var(--red);background:var(--red-l)}
+.nh .hint{margin-top:18px;font-size:14.5px;color:var(--mut);background:#FFFEFA}
+.nh .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:-4px 0 22px;background:#FFFEFA}
+.nh .tabs button{font:inherit;font-weight:800;font-size:15px;border:1.5px solid var(--line);background:#fff;color:var(--mut);border-radius:999px;padding:8px 16px;cursor:pointer}
+.nh .tabs button.on{background:var(--nari);border-color:var(--nari);color:#fff}
+.nh .pane{background:#FFFEFA}
+.nh .tv{display:grid;grid-template-columns:auto 1fr;gap:0 18px;font-size:16px}
+.nh .tv>div{padding:9px 0;border-bottom:1px dashed #E5DFCB}
+.nh .tv .w{font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:18px}
+.nh .tv .m small{display:block;color:var(--mut);font-size:13.5px;line-height:1.5}
+.nh .np{border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:0 0 20px}
+.nh .np h4{margin:0 0 6px;font-size:19px;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif}
+.nh .np p{margin:0 0 6px;font-size:15.5px;line-height:1.65}
+.nh .np .exs{font-size:15px;color:var(--mut)}
+.nh .np .exs b{font-family:"Noto Sans KR",sans-serif;color:var(--ink);font-weight:600}
+.nh .cum{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.nh .cum span{font-family:"Noto Sans KR",sans-serif;font-size:19px;padding:6px 10px;border-radius:8px}
+.nh .cumt{width:100%;border-collapse:collapse;font-size:15.5px}
+.nh .cumt td{padding:8px 10px;border-bottom:1px dashed #E5DFCB;vertical-align:top}
+.nh .cumt td:first-child{font-family:"Noto Sans KR",sans-serif;font-weight:700;white-space:nowrap}
+.nh .cumt td:nth-child(2){color:var(--mut);font-size:13.5px}
+.nh .dich{margin-top:16px;font-weight:700;font-size:17px}
+.nh .meo{background:#FFF7E3;border:1px solid #F0DFAE;border-radius:14px;padding:14px 16px;font-size:15.5px;line-height:1.65;margin-top:18px}
+.nh .vo-note{text-align:center;color:var(--mut);font-size:14.5px;margin-top:20px}
+
+/* CÁCH HỌC */
+.nh .why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nh .why>div{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 24px 20px}
+.nh .why b{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--nari-l);color:var(--nari);font-weight:800}
+.nh .why h3{font-size:19px;margin:14px 0 6px}
+.nh .why p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.65}
+.nh .steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.nh .steps span{background:var(--nari);color:#fff;font-weight:700;border-radius:999px;padding:9px 16px;font-size:15px}
+.nh .kh .nc h3{font-size:22px}
+/* DẠNG CÂU */
+.nh .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.nh .col{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 28px 16px}
+.nh .col h3{display:flex;align-items:center;gap:12px;font-size:23px;margin:0 0 8px}
+.nh .col h3 .kr{font-family:"Noto Sans KR",sans-serif;color:var(--red);font-size:16px;font-weight:700;margin-left:auto}
+.nh .row{display:grid;grid-template-columns:78px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.nh .row .n{font-weight:800;color:var(--nari);font-size:15px;background:var(--nari-l);border-radius:10px;text-align:center;padding:6px 4px}
+.nh .row b{display:block;font-size:16.5px}
+.nh .row small{color:var(--mut);font-size:14px}
+.nh .chip{font-size:12.5px;font-weight:800;padding:5px 10px;border-radius:999px;white-space:nowrap;background:var(--soft);color:var(--mut);border:1px solid var(--line)}
+.nh .chip.co{background:var(--ok-l);color:var(--ok);border-color:#BFE3D0}
+
+/* CHỦ ĐỀ */
+.nh .topics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.nh .tpc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;transition:border-color .15s}
+.nh .tpc:hover{border-color:#CFC7EA}
+.nh .tpc .e{font-size:28px;line-height:1}
+.nh .tpc .k{display:block;font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:20px;margin:12px 0 2px}
+.nh .tpc .v{color:var(--mut);font-size:15px}
+.nh .later{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:15.5px}
+.nh .later span{background:#fff;border:1px dashed #CFC7EA;border-radius:999px;padding:6px 14px;color:var(--ink);font-weight:600}
+
+/* LUYỆN ĐỀ */
+.nh .nexams{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nh .nex{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px}
+.nh .nex h4{margin:0 0 4px;font-size:21px}
+.nh .nex .t{color:var(--mut);font-size:14.5px;margin-bottom:16px}
+.nh .bar{margin:10px 0 0;font-size:14.5px;font-weight:700;display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center}
+.nh .bar i{display:block;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.nh .bar i s{display:block;height:100%;background:var(--nari);border-radius:9px}
+.nh .bar em{font-style:normal;color:var(--mut);font-weight:600}
+.nh .nex.main{border-color:var(--nari);box-shadow:0 18px 40px rgba(83,70,143,.12)}
+
+/* GÓI */
+.nh .ngps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:960px}
+.nh .ngp{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;text-decoration:none;color:inherit;position:relative}
+.nh .ngp.hot{border:2px solid var(--nari)}
+.nh .ngp .tag{position:absolute;top:-13px;left:24px;background:var(--gold);color:#3A2C05;font-size:12.5px;font-weight:800;padding:4px 12px;border-radius:999px}
+.nh .ngp h4{margin:0 0 10px;font-size:18px;color:var(--mut)}
+.nh .ngp .p{font-size:36px;font-weight:800;letter-spacing:-.02em}
+.nh .ngp .p small{font-size:15px;color:var(--mut);font-weight:600}
+.nh .ngp del{color:var(--mut);font-size:16px;margin-left:6px}
+.nh .ngp .bt{display:block;text-align:center;margin-top:20px;padding:12px;border-radius:12px;font-weight:800;background:var(--nari-l);color:var(--nari)}
+.nh .ngp.hot .bt{background:var(--nari);color:#fff}
+.nh .ngp-note{color:var(--mut);font-size:15px;margin-top:22px}
+
+@media(max-width:980px){
+ .nh .why{grid-template-columns:1fr}
+ .nh .ncs,.nh .nexams,.nh .ngps{grid-template-columns:1fr}
+ .nh .two{grid-template-columns:1fr}
+ .nh .topics{grid-template-columns:repeat(2,1fr)}
+ .nh .vo{grid-template-columns:1fr}.nh .vo::after{display:none}
+ .nh .pg{min-height:0;padding:26px 22px}
+ .nh .pg+.pg{border-top:2px dashed #E7E1CF}
+ .nh section{padding:64px 0}
+}
+@media(max-width:560px){
+ .nh .in{padding:0 18px}
+ .nh .nhero{text-align:left;padding:44px 0 40px}
+ .nh .facts{gap:22px}
+ .nh .row{grid-template-columns:64px 1fr}.nh .row .chip{grid-column:2;justify-self:start}
+ .nh .tv{grid-template-columns:1fr}.nh .tv .w{border-bottom:0;padding-bottom:0}
+ .nh .de-s{font-size:20px}
+}
+</style>
+<div class="nh">
+
+<section class="nhero"><div class="in">
+<p class="kick">Nari TOPIK · Hiểu từng câu – Vững từng cấp</p>
+<h1>Ôn TOPIK II bằng <em>chính câu đề thật</em></h1>
+<p class="sub">Mỗi câu đề thật là một bài học: học hết từ vựng và ngữ pháp có trong câu, làm câu đề, xem tách cụm và dịch, đọc vì sao từng đáp án đúng hay sai, rồi sang câu tiếp. Kèm từ vựng theo dạng câu, theo chủ đề, và lớp học với cô khi cần người kèm.</p>
+<div class="acts"><a class="b go" href="/luyen-de/">Vào luyện đề</a><a class="b" href="#vo">Làm thử một câu ↓</a></div>
+<div class="facts">
+<div><b>12 kỳ</b><span>đề thật công khai làm gốc</span></div>
+<div><b>50 + 50</b><span>câu Nghe · câu Đọc mỗi kỳ</span></div>
+<div><b>Tiếng Việt</b><span>giải thích từng lựa chọn sai</span></div>
+</div>
+</div></section>
+
+<section style="padding-top:24px"><div class="in">
+<div class="ncs">
+<a class="nc" href="/luyen-de/">
+ <div class="tp"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1 6-1 10 1v14c-4-2-7-2-10-1z"/><path d="M22 5c-3-1-6-1-10 1v14c4-2 7-2 10-1z"/></svg></span><span class="kr">기출 문제</span></div>
+ <h3>Học từ vựng – ngữ pháp theo từng câu đề</h3>
+ <p>Mỗi câu đề thật là một bài: học từ, làm câu, xem tách cụm và giải thích, rồi bấm câu tiếp.</p>
+ <ul><li>Từ vựng · Ngữ pháp · Tách cụm</li><li>Nghĩa tiếng Việt của 4 lựa chọn</li><li>Vì sao đúng, vì sao từng câu sai</li></ul>
+ <span class="go">Vào luyện đề →</span></a>
+<a class="nc" href="#dang-cau">
+ <div class="tp"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="16" r="3"/></svg></span><span class="kr">유형별 어휘</span></div>
+ <h3>Từ vựng theo dạng câu</h3>
+ <p>Mỗi dạng câu có một bộ từ riêng. Học đúng bộ từ của dạng mình hay sai trước.</p>
+ <ul><li>Nghe 1–20 · Đọc 1–20</li><li>Từ lấy từ chính câu đề thật</li><li>Thẻ từ, luyện nghĩa, điền vào câu đề</li></ul>
+ <span class="go">Xem các dạng câu →</span></a>
+<a class="nc" href="#chu-de">
+ <div class="tp"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg></span><span class="kr">주제별 어휘</span></div>
+ <h3>Từ vựng theo chủ đề</h3>
+ <p>Bệnh viện, ngân hàng, bưu điện… Gom từ theo nơi chốn và chủ đề hay ra trong đề.</p>
+ <ul><li>12 nơi chốn hay gặp trong đề Nghe</li><li>Mỗi từ kèm câu đề thật có từ đó</li><li>Ôn lại đúng những từ mình sai</li></ul>
+ <span class="go">Xem các chủ đề →</span></a>
+</div>
+<a href="/tai-lieu/" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px;padding:16px 20px;border-radius:16px;background:linear-gradient(90deg,#2e2463,#53468F);color:#fff;text-decoration:none">
+ <span style="font-size:28px">📄</span><span style="flex:1;min-width:220px"><b style="color:#ffd77a">Tài liệu PDF miễn phí</b><br>Ngữ pháp TOPIK II câu 1–2 và câu 3–4 đồng nghĩa, bản in A4 có ví dụ, lưu ý và câu làm thử.</span>
+ <span style="background:#ffd77a;color:#2e2463;font-weight:800;border-radius:12px;padding:10px 16px;white-space:nowrap">Tải miễn phí →</span></a>
+</div></section>
+
+<section id="cach-hoc"><div class="in">
+<p class="kick">Cách học ở Nari</p>
+<h2>Vì sao học từ vựng, ngữ pháp theo từng câu đề?</h2>
+<p class="sub">Học một danh sách 500 từ rời rạc thì nhanh quên và vào phòng thi vẫn không nhận ra. Học từ ngay trong câu đề thật thì mỗi từ gắn với một tình huống, một dạng câu, một cái bẫy cụ thể.</p>
+<div class="why">
+ <div><b>1</b><h3>Từ gắn với ngữ cảnh</h3><p>Mỗi từ được học trong đúng câu đề đã dùng nó, nên nhớ lâu và nhận ra ngay khi gặp lại trong đề khác.</p></div>
+ <div><b>2</b><h3>Không sót từ nào của câu</h3><p>Lấy hết từ trong bài nghe, đoạn văn, câu hỏi và cả 4 lựa chọn. Hiểu trọn câu, không phải đoán.</p></div>
+ <div><b>3</b><h3>Ngữ pháp học đúng chỗ ra đề</h3><p>Mỗi ngữ pháp kèm dấu hiệu nhận biết và cặp hô ứng, ví dụ thấy 점점 thì nghĩ ngay tới -아/어 가다.</p></div>
+ <div><b>4</b><h3>Tách cụm để đọc nhanh hơn</h3><p>Câu dài được tách thành từng cụm tô màu và dịch theo thứ tự tiếng Việt. Quen tay thì đọc đoạn văn nhanh hơn hẳn.</p></div>
+ <div><b>5</b><h3>Biết vì sao mình sai</h3><p>Mỗi lựa chọn sai đều có lý do bằng tiếng Việt. Sửa đúng lỗi của mình chứ không chỉ biết đáp án.</p></div>
+ <div><b>6</b><h3>Học liền mạch từng câu</h3><p>Làm xong bấm câu tiếp, theo đúng thứ tự đề thi. Câu đã làm được đánh dấu, lần sau học tiếp từ chỗ dừng.</p></div>
+</div>
+<div class="steps"><span>① Học từ vựng của câu</span><span>② Làm câu đề</span><span>③ Tách cụm · dịch</span><span>④ Đọc giải thích</span><span>⑤ Sang câu tiếp</span></div>
+</div></section>
+
+<section class="alt" id="vo"><div class="in">
+<p class="kick">Làm thử · không cần đăng nhập</p>
+<h2>Làm thử một câu đề thật</h2>
+<p class="sub">Câu 2 phần Đọc, đề TOPIK II kỳ 102. Chọn một đáp án ở trang trái, trang phải sẽ giải thích.</p>
+<div class="vo" id="voBox">
+ <div class="pg" id="trai">
+  <div class="pg-h"><span>Đề gốc · <b>TOPIK II kỳ 102</b></span><span>읽기 · 2번</span></div>
+  <p class="de-g ko" id="deG"></p>
+  <p class="de-s ko" id="deS"></p>
+  <div class="opts" id="opts"></div>
+  <p class="hint" id="hint">Chọn một đáp án để mở phần giải thích.</p>
+ </div>
+ <div class="pg" id="phai">
+  <div class="pg-h"><span>Trang học · <b>câu 2</b></span><span>Nari TOPIK</span></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="pane" id="pane"></div>
+ </div>
+</div>
+<div class="acts" style="justify-content:center;margin-top:28px"><a class="b go" href="/luyen-de/">Học tiếp các câu khác →</a></div>
+<p class="vo-note">Đề thật lấy từ đề công khai của Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED). Phần giải thích do Nari TOPIK soạn.</p>
+</div></section>
+
+<section id="dang-cau"><div class="in">
+<p class="kick">유형별 어휘 · Từ vựng theo dạng câu</p>
+<h2>Sai dạng nào, học từ của dạng đó</h2>
+<p class="sub">Mỗi dạng câu hỏi một kiểu từ khác nhau: câu quảng cáo hỏi đồ vật và công dụng, câu nghe hành động hỏi động từ việc làm. Từ của từng dạng được lọc ra từ chính các câu đề thật.</p>
+<div class="two">
+ <div class="col"><h3>Nghe <span class="kr">듣기</span></h3>
+  <div class="row"><span class="n">1–3</span><div><b>Chọn tranh · biểu đồ</b><small>Từ chỉ xu hướng, thứ hạng, số liệu</small></div><span class="chip">Đang soạn</span></div>
+  <div class="row"><span class="n">4–8</span><div><b>Chọn câu nói tiếp theo</b><small>Cụm giao tiếp hằng ngày, đuôi câu hội thoại</small></div><span class="chip">Đang soạn</span></div>
+  <div class="row"><span class="n">9–12</span><div><b>Hành động tiếp theo</b><small>Động từ việc làm ở nơi chốn quen thuộc</small></div><span class="chip">Đang soạn</span></div>
+  <div class="row"><span class="n">13–16</span><div><b>Nội dung giống</b><small>Thông báo, bản tin, phỏng vấn ngắn</small></div><span class="chip">Đang soạn</span></div>
+  <div class="row"><span class="n">17–20</span><div><b>Suy nghĩ chính của người nói</b><small>Từ nêu ý kiến, khuyên, phản đối</small></div><span class="chip">Đang soạn</span></div>
+ </div>
+ <div class="col"><h3>Đọc <span class="kr">읽기</span></h3>
+  <div class="row"><span class="n">1–4</span><div><b>Ngữ pháp điền · tương đồng</b><small>Đuôi câu, phó từ hô ứng (점점, 하마터면…)</small></div><span class="chip">Đang soạn</span></div>
+  <div class="row"><span class="n">5–8</span><div><b>Quảng cáo · biển báo</b><small>Đồ vật, cửa hàng, công dụng, lời nhắc</small></div><span class="chip">Đang soạn</span></div>
+  <div class="row"><span class="n">9–12</span><div><b>Biểu đồ · thông báo · bài báo ngắn</b><small>Từ chỉ số liệu, thời gian, điều kiện</small></div><span class="chip">Đang soạn</span></div>
+  <div class="row"><span class="n">13–15</span><div><b>Sắp xếp câu</b><small>Từ nối, từ chỉ thứ tự</small></div><span class="chip">Đang soạn</span></div>
+  <div class="row"><span class="n">16–20</span><div><b>Điền vào đoạn văn</b><small>Phó từ, cụm từ, quán ngữ hay gặp</small></div><span class="chip">Đang soạn</span></div>
+ </div>
+</div>
+</div></section>
+
+<section class="alt" id="chu-de"><div class="in">
+<p class="kick">주제별 어휘 · Từ vựng theo chủ đề</p>
+<h2>12 nơi chốn đề Nghe hay đưa vào</h2>
+<p class="sub">Mỗi nơi chốn khoảng 30–40 từ, chia bài 10 từ: xem thẻ, luyện Hàn → Việt, Việt → Hàn, rồi điền từ vào câu đề thật có từ đó.</p>
+<div class="topics">
+ <div class="tpc"><span class="e">🏥</span><span class="k">약국 · 병원</span><span class="v">Nhà thuốc · Bệnh viện</span></div>
+ <div class="tpc"><span class="e">🏦</span><span class="k">은행</span><span class="v">Ngân hàng</span></div>
+ <div class="tpc"><span class="e">📮</span><span class="k">우체국</span><span class="v">Bưu điện</span></div>
+ <div class="tpc"><span class="e">✈️</span><span class="k">공항</span><span class="v">Sân bay</span></div>
+ <div class="tpc"><span class="e">📚</span><span class="k">도서관</span><span class="v">Thư viện</span></div>
+ <div class="tpc"><span class="e">🏨</span><span class="k">호텔</span><span class="v">Khách sạn</span></div>
+ <div class="tpc"><span class="e">☎️</span><span class="k">고객 센터</span><span class="v">Chăm sóc khách hàng</span></div>
+ <div class="tpc"><span class="e">🔧</span><span class="k">수리 센터</span><span class="v">Sửa chữa · bảo hành</span></div>
+ <div class="tpc"><span class="e">💇</span><span class="k">미용실</span><span class="v">Tiệm làm tóc</span></div>
+ <div class="tpc"><span class="e">👔</span><span class="k">세탁소</span><span class="v">Tiệm giặt ủi</span></div>
+ <div class="tpc"><span class="e">🏠</span><span class="k">부동산</span><span class="v">Văn phòng nhà đất</span></div>
+ <div class="tpc"><span class="e">🎒</span><span class="k">분실물 보관소</span><span class="v">Giữ đồ thất lạc</span></div>
+</div>
+<div class="later">Chủ đề Đọc đang soạn: <span>Môi trường</span><span>Kinh tế · tiêu dùng</span><span>Sức khỏe</span><span>Văn hóa · nghệ thuật</span><span>Khoa học · công nghệ</span></div>
+</div></section>
+
+<section id="tu-on"><div class="in" id="luyen-de">
+<p class="kick">기출 문제 · Luyện đề thật</p>
+<h2>Luyện từng câu, từng kỳ đề thật</h2>
+<p class="sub">Mỗi câu đề có một trang học như câu làm thử ở trên. Các câu đang được soạn lần lượt theo từng kỳ, bắt đầu từ kỳ gần nhất.</p>
+<div class="nexams">
+ <div class="nex main"><h4>Kỳ 102</h4><div class="t">Đang soạn · có trước</div>
+  <div class="bar"><span>Nghe</span><i><s style="width:48%"></s></i><em>24/50</em></div>
+  <div class="bar"><span>Đọc</span><i><s style="width:4%"></s></i><em>2/50</em></div></div>
+ <div class="nex"><h4>Kỳ 96</h4><div class="t">Soạn tiếp theo</div>
+  <div class="bar"><span>Nghe</span><i><s style="width:0"></s></i><em>0/50</em></div>
+  <div class="bar"><span>Đọc</span><i><s style="width:0"></s></i><em>0/50</em></div></div>
+ <div class="nex"><h4>Kỳ 91</h4><div class="t">Đã có câu mẫu</div>
+  <div class="bar"><span>Nghe</span><i><s style="width:0"></s></i><em>0/50</em></div>
+  <div class="bar"><span>Đọc</span><i><s style="width:4%"></s></i><em>2/50</em></div></div>
+</div>
+<div class="acts" style="margin-top:24px"><a class="b go" href="/luyen-de/">Vào luyện đề</a></div>
+<div class="later">Sau đó: <span>Kỳ 83</span><span>Kỳ 64</span><span>Kỳ 60</span><span>Kỳ 52</span><span>Kỳ 47</span><span>Kỳ 41</span><span>Kỳ 35–37</span></div>
+</div></section>
+
+<section id="khoa-hoc"><div class="in">
+<p class="kick">Khóa học · Thi thử</p>
+<h2>Cần người kèm thì học với cô</h2>
+<p class="sub">Tự ôn được phần lớn. Phần viết 53–54 và lộ trình riêng thì nên có người sửa bài.</p>
+<div class="ncs kh">
+ <a class="nc" href="/khoa-hoc/bieu-do/"><h3>Khóa Biểu đồ</h3><p>Nghe câu 3 · Đọc câu 10 · Viết câu 53 trong 5 buổi, nhóm nhỏ.</p><span class="go">Xem khóa →</span></a>
+ <a class="nc" href="/bang-gia/hoc-theo-tiet/"><h3>Học với cô theo tiết</h3><p>Zoom 40 phút một tiết, 1:1 hoặc nhóm, cô sửa bài viết và theo lộ trình riêng.</p><span class="go">Xem cách học →</span></a>
+ <a class="nc" href="/thi-thu/"><h3>Phòng thi thử</h3><p>Làm đề trọn bộ theo giờ như thi thật để biết mình đang ở cấp nào.</p><span class="go">Vào thi thử →</span></a>
+</div>
+</div></section>
+
+<section class="alt" id="goi"><div class="in">
+<p class="kick">Gói tự ôn · Nari Luyện</p>
+<h2>Một gói mở cả ba phần</h2>
+<p class="sub">Học theo từng câu đề, từ vựng theo dạng câu và theo chủ đề dùng chung một gói. Mỗi phần luyện đề mở sẵn 3 câu đầu để học thử. Thanh toán bằng mã QR, gói tự mở sau khoảng một phút, không tự gia hạn.</p>
+<div class="ngps">
+ <a class="ngp" href="/hoc/mua.html?goi=vip-1m"><h4>1 tháng</h4><div class="p">99.000đ</div><span class="bt">Chọn gói</span></a>
+ <a class="ngp hot" href="/hoc/mua.html?goi=vip-3m"><span class="tag">Khai trương</span><h4>3 tháng</h4><div class="p">149.000đ<del>199.000đ</del></div><span class="bt">Chọn gói</span></a>
+ <a class="ngp" href="/hoc/mua.html?goi=vip-6m"><h4>6 tháng</h4><div class="p">299.000đ</div><span class="bt">Chọn gói</span></a>
+</div>
+<p class="plan-note">Bài đang được mở dần. Xem chi tiết quyền lợi ở <a href="/bang-gia/">Bảng giá</a>.</p>
+</div></section>
+
+</div>
+<script>
+(function(){
+var D={"group": "[1~2] (    )에 들어갈 가장 알맞은 것을 고르십시오.", "stem": "가을이 되면서 나뭇잎 색이 점점 붉게 (    ).", "opts": ["변해 간다", "변할 뻔했다", "변한 척했다", "변하면 된다"], "a": 0, "tv": [["가을", "danh từ", "mùa thu", "Mùa: 봄 xuân · 여름 hạ · 가을 thu · 겨울 đông"], ["되다", "động từ", "trở thành; (mùa, thời điểm) đến", "가을이 되다 = mùa thu đến"], ["나뭇잎", "danh từ", "lá cây", "나무 (cây) + 잎 (lá); chữ ㅅ giữa hai từ chỉ là âm nối, đọc [나문닙]"], ["색", "danh từ", "màu sắc", "Hán tự 色 — Hán Việt “sắc”: 색깔 = màu"], ["점점", "phó từ", "dần dần, càng ngày càng", "Dấu hiệu quan trọng nhất của câu: đi với -아/어 가다, -아/어지다, -(으)ㄹ수록"], ["붉다", "tính từ", "đỏ", "붉게 = (một cách) đỏ → “sang màu đỏ”. Gần nghĩa: 빨갛다 (đỏ tươi)"], ["변하다", "động từ", "biến đổi, thay đổi", "Hán tự 變 — Hán Việt “biến”. 변하다 + -아/어 → 변해"], ["나무", "danh từ", "cây", "나무 + 잎 → 나뭇잎"]], "np": [{"p": "V-아/어 가다", "m": "Ngày càng…, dần dần… (một quá trình đang tiếp diễn, từ hiện tại hướng về phía trước).", "c": "Gốc động từ + 아/어 + 가다. 변하다 → 변해 가다; 늘다 → 늘어 가다; 줄다 → 줄어 가다.", "l": "Hay đi cùng 점점, 차츰, 조금씩. Có thể nói -아/어 가고 있다 với nghĩa gần như nhau. Đừng nhầm với -아/어 오다 (quá trình kéo dài từ quá khứ đến nay): 많이 변해 왔다 = đã thay đổi nhiều (cho đến giờ).", "ex": [["날씨가 점점 추워 간다.", "Thời tiết ngày càng lạnh dần."], ["한국어 실력이 조금씩 늘어 가고 있어요.", "Trình độ tiếng Hàn đang tăng dần từng chút."]]}, {"p": "-(으)면서 (nghĩa “cùng với việc…”)", "m": "Đi cùng với việc A thì B xảy ra / thay đổi theo. Ở đây: cùng với việc mùa thu đến, màu lá thay đổi.", "c": "Động từ + -(으)면서. Danh từ + 이/가 되면서 = “khi trở thành / khi đến…”.", "l": "Nghĩa quen thuộc của -(으)면서 là “vừa… vừa…” (cùng chủ ngữ). Khi vế trước nói về thời gian / thay đổi thì hai vế có thể khác chủ ngữ, như câu này (가을 ≠ 나뭇잎 색).", "ex": [["시간이 지나면서 상처가 나았다.", "Cùng với thời gian trôi qua, vết thương đã lành."], ["겨울이 되면서 해가 짧아졌다.", "Khi mùa đông đến, ngày ngắn lại."]]}, {"p": "A-게 (붉게)", "m": "Biến tính từ thành trạng từ: “một cách…, trở nên…”. 붉게 변하다 = chuyển sang màu đỏ.", "c": "Gốc tính từ + -게. 붉다 → 붉게; 길다 → 길게; 맛있다 → 맛있게.", "l": "Sau -게 thường là động từ chỉ thay đổi / hành động: 변하다, 되다, 만들다, 쓰다…", "ex": [["머리를 짧게 잘랐어요.", "Tôi đã cắt tóc ngắn."], ["얼굴이 빨갛게 변했다.", "Mặt chuyển đỏ."]]}], "tc": {"h": "Câu hoàn chỉnh (điền đáp án ①)", "c": [["가을이 되면서", "Trạng ngữ thời gian", "cùng với việc mùa thu đến"], ["나뭇잎 색이", "Chủ ngữ", "màu lá cây"], ["점점", "Phó từ", "dần dần"], ["붉게", "Bổ nghĩa vị ngữ (A-게)", "sang màu đỏ"], ["변해 간다.", "Vị ngữ", "(đang) biến đổi"]], "vi": "Khi mùa thu đến, màu lá cây dần dần chuyển sang đỏ.", "tip": "Dịch theo thứ tự tiếng Việt: Khi mùa thu đến → màu lá cây → dần dần → chuyển → sang đỏ (đưa **변해 간다** lên trước **붉게**)."}, "why": ["-아/어 가다 = đang dần thay đổi; hợp 점점. Thì hiện tại (-ㄴ다) là cách viết bình thường khi miêu tả hiện tượng tự nhiên.", "-(으)ㄹ 뻔하다 = “suýt nữa thì…” (sự việc không xảy ra). Mâu thuẫn với 점점 (đang xảy ra). Thường đi với những từ như 하마터면 (suýt chút nữa).", "-(으)ㄴ 척하다 = “giả vờ…”. Chủ thể phải là người có chủ ý; chủ ngữ ở đây là màu lá cây.", "-(으)면 되다 = “chỉ cần… là được”. Dùng để hướng dẫn, cho phép; không hợp để miêu tả cảnh mùa thu và không hô ứng với 점점."], "ov": ["(đang) dần chuyển (sang đỏ)", "suýt nữa thì chuyển", "giả vờ đã chuyển", "chỉ cần chuyển là được"], "meo": "Thấy 점점 / 차츰 / 조금씩 / 갈수록 ngay trước chỗ trống → ưu tiên đuôi chỉ sự thay đổi dần: -아/어 가다, -아/어지다, -게 되다. Đề thường để 3 đáp án nhiễu là các đuôi quen mặt (뻔하다, 척하다, -(으)면 되다) cùng gốc động từ — hãy đọc nghĩa của đuôi, đừng đọc gốc từ.", "sig": [["점점", "dần dần, ngày càng", "→ đuôi diễn tả quá trình thay đổi: -아/어 가다, -아/어지다"], ["가을이 되면서", "cùng với việc mùa thu đến", "→ sự thay đổi diễn ra theo thời gian"], ["붉게", "sang màu đỏ", "→ kết quả của sự biến đổi, hợp với 변하다"]]};
+function $(i){return document.getElementById(i)}
+function b(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')}
+var N='①②③④';
+$('deG').textContent=D.group;
+$('deS').innerHTML=b(D.stem).replace(/\(\s+\)/,'<span class="blank">(&nbsp;&nbsp;&nbsp;&nbsp;)</span>');
+var picked=-1;
+$('opts').innerHTML=D.opts.map(function(o,i){return '<button class="opt" type="button" data-i="'+i+'"><span class="ko">'+N[i]+' '+b(o)+'</span><span class="vi">'+b(D.ov[i])+'</span><span class="why">'+b(D.why[i])+'</span></button>'}).join('');
+$('opts').onclick=function(e){var t=e.target.closest('.opt');if(!t)return;picked=+t.dataset.i;
+ $('trai').classList.add('done');
+ [].forEach.call(document.querySelectorAll('#opts .opt'),function(x,i){x.classList.toggle('ok',i===D.a);x.classList.toggle('no',i===picked&&i!==D.a)});
+ var s=$('deS').querySelector('.blank');s.textContent=D.opts[D.a];
+ $('hint').innerHTML=picked===D.a?'<b style="color:var(--ok)">Đúng rồi.</b> Đọc tiếp trang bên phải để nắm chắc vì sao.':'<b style="color:var(--red)">Chưa đúng.</b> Đáp án là '+N[D.a]+'. Dưới mỗi lựa chọn có lý do.';
+ show('gt')};
+var TABS=[['tv','Từ vựng'],['np','Ngữ pháp'],['tc','Tách cụm'],['gt','Giải thích']];
+var COL=['#E8E3FA','#FCE9CF','#DDF1E6','#FBE0E3','#DDEBFA'];
+function show(k){
+ $('tabs').innerHTML=TABS.map(function(t){return '<button type="button" data-k="'+t[0]+'"'+(t[0]===k?' class="on"':'')+'>'+t[1]+'</button>'}).join('');
+ var h='';
+ if(k==='tv')h='<div class="tv">'+D.tv.map(function(w){return '<div class="w">'+b(w[0])+'</div><div class="m">'+b(w[2])+(w[3]?'<small>'+b(w[3])+'</small>':'')+'</div>'}).join('')+'</div>';
+ if(k==='np')h=D.np.map(function(g){return '<div class="np"><h4>'+b(g.p)+'</h4><p>'+b(g.m)+'</p>'+(g.ex||[]).slice(0,1).map(function(e){return '<p class="nex"><b>'+b(e[0])+'</b> · '+b(e[1])+'</p>'}).join('')+'</div>'}).join('');
+ if(k==='tc'){var c=D.tc.c;h='<div class="cum">'+c.map(function(x,i){return '<span style="background:'+COL[i%5]+'">'+b(x[0])+'</span>'}).join('')+'</div><table class="cumt">'+c.map(function(x,i){return '<tr><td><span style="background:'+COL[i%5]+';padding:2px 6px;border-radius:6px">'+b(x[0])+'</span></td><td>'+b(x[1])+'</td><td>'+b(x[2])+'</td></tr>'}).join('')+'</table><p class="dich">'+b(D.tc.vi)+'</p>'}
+ if(k==='gt'){h='<table class="cumt">'+D.sig.map(function(s){return '<tr><td>'+b(s[0])+'</td><td>'+b(s[1])+'</td><td>'+b(s[2])+'</td></tr>'}).join('')+'</table>';
+  h+=picked<0?'<p class="hint">Chọn đáp án ở trang trái để xem vì sao từng lựa chọn đúng hoặc sai.</p>':'';
+  h+='<div class="meo"><b>Mẹo:</b> '+b(D.meo)+'</div>'}
+ $('pane').innerHTML=h}
+$('tabs').onclick=function(e){var t=e.target.closest('button');if(t)show(t.dataset.k)};
+show('tv');
+})();
+</script>

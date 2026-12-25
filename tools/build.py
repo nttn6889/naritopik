@@ -32,8 +32,8 @@ NAV_FREE = [('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu t
             ('/de-thi-topik/', 'Đề thi & cấu trúc đề', 'de', 'Mỗi dạng hỏi gì, bao nhiêu điểm'),
             ('/lich-thi-topik/', 'Lịch thi TOPIK', 'lt', 'Ngày thi, ngày đăng ký tại Việt Nam'),
             ('/hoc-han-han/', 'App từ vựng Hán Hàn', 'hh', '4.963 từ Hán Hàn trong đề thật')]
-NAV_TU = [('/#dang-cau', 'Theo dạng câu', 'Nghe 1–20 · Đọc 1–20, từ lấy từ câu đề thật'),
-          ('/#chu-de', 'Theo chủ đề', '12 nơi chốn hay gặp trong đề Nghe')]
+NAV_TU = [('/cach-hoc/#dang-cau', 'Theo dạng câu', 'Nghe 1–20 · Đọc 1–20, từ lấy từ câu đề thật'),
+          ('/cach-hoc/#chu-de', 'Theo chủ đề', '12 nơi chốn hay gặp trong đề Nghe')]
 NAV_KHOA = [('/nang-cap/', 'Gói Nari Luyện', 'goi', 'Mở hết Luyện đề, Thi thử, Từ vựng, Hán Hàn'),
             ('/khoa-hoc/bieu-do/', 'Khóa Biểu đồ', 'kbd', 'Nghe 3 · Đọc 10 · Viết 53, 5 buổi'),
             ('/bang-gia/hoc-theo-tiet/', 'Học với cô theo tiết', 'htt', 'Zoom 40 phút một tiết, 1:1 hoặc nhóm')]
@@ -41,9 +41,9 @@ NAV_LUYEN_TOPIK = [('/luyen-de/#luyen-de', 'Luyện đề', 'ld', 'Từng câu �
                    ('/luyen-de/#thi-thu', 'Thi thử', 'ld', 'Đề chính thức, đồng hồ, chấm điểm ngay'),
                    ('/luyen-de/#tu-vung', 'Từ vựng', 'ld', 'Từ cốt lõi theo số đề thật có xuất hiện'),
                    ('/luyen-de/#han-han', 'Hán Hàn', 'ld', 'Học theo gốc chữ Hán, âm Hán Việt')]
-NAV_PP = [('/#cach-hoc', 'Cách học ở Nari', 'ch', 'Vì sao học theo từng câu đề thật')] + NAV_FREE
+NAV_PP = [('/cach-hoc/#cach-hoc', 'Cách học ở Nari', 'ch', 'Vì sao học theo từng câu đề thật')] + NAV_FREE
 NAV_GT = [('/ve-co/', 'Về cô Ngân', 'co', 'Người soạn bài và dạy lớp Nari'),
-          ('/#cach-hoc', 'Cách học ở Nari', 'ch', 'Vì sao học theo từng câu đề thật')]
+          ('/cach-hoc/#cach-hoc', 'Cách học ở Nari', 'ch', 'Vì sao học theo từng câu đề thật')]
 NAV_MAIN = [('/bang-gia/', 'Bảng giá', 'gia'), ('/ve-co/', 'Về cô', 'co')]
 
 
