@@ -157,3 +157,22 @@
 > 오늘은 식당이 ⟦조용하네요⟧.	Hôm nay quán ăn yên tĩnh nhỉ!	58167
 > 주말이라 그런지 백화점에 사람이 정말 ⟦많네요⟧.	Chắc tại cuối tuần nên trung tâm thương mại đông người thế!	85934
 > 가: 오늘 날씨 정말 ⟦춥네요⟧. 나: 내일은 오늘보다 더 추울 거래요.	A: Hôm nay trời lạnh thật đấy! B: Nghe nói ngày mai còn lạnh hơn hôm nay.	72146
+# 1B Bài 9
+33|của|Nối hai danh từ theo quan hệ sở hữu. Người sở hữu đứng trước, ngược với tiếng Việt.|친구 → 친구의 가방 ; 선생님 → 선생님의 책|Khi là trợ từ, 의 thường đọc là [에]. ; 나의 → 내, 저의 → 제, 너의 → 네. ; Khi nói thường bỏ 의: 친구 가방.
+> 지수는 아픈 ⟦친구의 가방⟧을 대신 들어 주었다.	Jisu xách hộ cặp của người bạn bị ốm. (văn viết)	86290
+> 승규는 ⟦여자 친구의 생일⟧을 축하해 주려고 케이크와 꽃을 샀다.	Seunggyu mua bánh kem và hoa để mừng sinh nhật của bạn gái. (văn viết)	63220
+> 가: 어제 ⟦선생님의 말씀⟧을 이해했어? 나: 아니, 사실 이해하지 못했어.	A: Hôm qua cậu có hiểu lời của thầy không? B: Không, thật ra mình không hiểu. (bạn bè)	86290
+34|giỏi / kém / không biết (làm gì)|Đánh giá khả năng làm một việc như nấu ăn, bơi, ngoại ngữ.|노래 → 노래를 잘하다 ; 수영 → 수영을 못하다|잘하다 và 못하다 viết liền. 잘 못하다 là “làm chưa tốt lắm”, nhẹ hơn 못하다. ; Khiêm tốn thì nói 잘 못해요.
+> 언니는 ⟦요리를 잘하고⟧ 싶어서 요리 학원에 다닌다.	Chị tôi muốn nấu ăn giỏi nên đang học ở trung tâm dạy nấu ăn. (văn viết)	70073
+> 언니는 ⟦공부를 잘해서⟧ 계속 장학금을 받았다.	Chị tôi học giỏi nên liên tục được học bổng. (văn viết)	70073
+> 가: 자네 아들 녀석은 공부를 좀 하는가? 나: 아니, ⟦공부를 못하는⟧ 편일세.	A: Con trai anh học hành khá không? B: Không, cháu thuộc loại học kém. (người lớn nói với nhau)	91168
+> ⟦영어를 못하는⟧ 민준이에게 외국인과 대화하는 것은 매우 힘든 일이었다.	Với Minjun, người không biết tiếng Anh, nói chuyện với người nước ngoài là việc rất vất vả. (văn viết)	91168
+35|là (kính trọng)|Nói về người lớn tuổi hay người cần kính trọng: ông bà, thầy cô, khách.|의사 → 의사세요 ; 선생님 → 선생님이세요|Không dùng cho chính mình: hỏi 학생이세요? nhưng trả lời 네, 학생이에요.
+> 이 분이 승규의 담임 ⟦선생님이세요⟧.	Vị này là giáo viên chủ nhiệm của Seunggyu.	86290
+> 가: 선생님, 저희 ⟦부모님이세요⟧. 나: 안녕하세요? 이번에 새로 부임한 승규 담임입니다.	A: Thưa thầy, đây là bố mẹ em ạ. B: Xin chào anh chị. Tôi là giáo viên chủ nhiệm mới của Seunggyu.	71231
+> 가: 고향에 계신 부모님은 자주 뵙는 ⟦편이세요⟧? 나: 바빠서 자주는 못 뵙고 시간 날 때마다 간간이 들릅니다.	A: Bạn có hay về thăm bố mẹ ở quê không? B: Tôi bận nên không về thường xuyên được, khi nào rảnh thì thỉnh thoảng ghé về.	35600
+36|kính ngữ cho chủ ngữ|Chen 시 vào động từ, tính từ để tỏ ý kính trọng người làm hành động đó.|가다 → 가세요, 가셨어요 ; 읽다 → 읽으세요, 읽으셨어요|Có từ kính ngữ riêng: 먹다 → 드시다, 자다 → 주무시다, 있다 → 계시다, 말하다 → 말씀하시다. ; Không dùng cho “tôi”.
+> 우리 할머니께서는 건강이 아주 ⟦좋으세요⟧.	Bà tôi sức khỏe rất tốt.	79033
+> 부모님께서는 언제 집에 ⟦들어오세요⟧?	Bao giờ bố mẹ bạn về nhà ạ?	86558
+> 가: 안녕히 ⟦주무셨어요⟧? 나: 그래, 잘 잤다.	A: Ông/bà ngủ ngon không ạ? B: Ừ, ngủ ngon.	28415
+> 어머니는 후식으로 사과를 깎아 ⟦주셨다⟧.	Mẹ gọt táo cho chúng tôi ăn tráng miệng. (văn viết)	66371
