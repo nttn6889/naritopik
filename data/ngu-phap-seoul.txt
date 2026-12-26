@@ -1,0 +1,20 @@
+# Ngữ pháp tiếng Hàn 1A–4B — các mẫu đã mở. Cấu trúc: xem đầu tools/ngu_phap_seoul.py
+# 1A Bài 1
+1|Lời chào hỏi|Chào khi gặp dùng 안녕하세요. Khi chia tay phải xem ai là người rời đi: người đi được chào 안녕히 가세요, người ở lại được chào 안녕히 계세요.|Gặp mặt: 안녕하세요 ; Lần đầu gặp: 만나서 반갑습니다 ; Chào người đi: 안녕히 가세요 ; Chào người ở lại: 안녕히 계세요|Họp hành, phát biểu thì chào 안녕하십니까. ; Bạn bè thân chỉ cần nói 안녕, dùng cả lúc gặp lẫn lúc về.
+> 가: ⟦안녕하세요⟧. 처음 뵙겠습니다. 나: 네, 안녕하세요. ⟦만나서 반갑습니다⟧.	A: Xin chào. Rất hân hạnh được gặp lần đầu. B: Vâng, xin chào. Rất vui được gặp bạn.	72523
+> ⟦안녕히 가세요⟧.	Tạm biệt nhé. (nói với người ra về)	28415
+> ⟦안녕히 계세요⟧.	Tạm biệt, bạn ở lại nhé. (nói với người ở lại)	28415
+> 가: ⟦안녕⟧. 잘 가. 나: 응, ⟦안녕⟧. 조심해서 들어가.	A: Tạm biệt. Về nhé. B: Ừ, tạm biệt. Về cẩn thận nhé. (bạn bè nói với nhau)	17298
+2|N là N|은/는 báo cho người nghe biết câu đang nói về ai, về cái gì. 이에요/예요 đứng cuối câu, tương đương chữ “là”.|저 → 저는 ; 동생 → 동생은 ; 의사 → 의사예요 ; 학생 → 학생이에요|Hỏi hay trả lời đều dùng một dạng, khi hỏi thì lên giọng. ; Hay viết sai 이예요: có phụ âm cuối là 이에요, không có là 예요.
+> 고향이 ⟦대전이에요⟧?	Quê bạn ở Daejeon à?	86106
+> 오늘이 무슨 ⟦날이에요⟧?	Hôm nay là ngày gì vậy?	86106
+> 지수⟦는⟧ 올해 대학에 들어간 ⟦신입생이에요⟧.	Jisu là sinh viên mới vào đại học năm nay.	86106
+> 사과⟦는⟧ 몸에 좋다고 해요.	Người ta nói táo tốt cho sức khỏe.	85851
+3|N là N (trang trọng)|Cùng nghĩa với 이에요/예요 nhưng trịnh trọng hơn: phỏng vấn, thuyết trình, tự giới thiệu ở công ty, bản tin.|의사 → 의사입니다 ; 학생 → 학생입니다 ; 학생 → 학생입니까?|입니다 đọc là [임니다]. ; Danh từ có hay không có phụ âm cuối đều gắn thẳng.
+> 저는 ⟦학생입니다⟧.	Tôi là học sinh.	85851
+> 제 이름은 ⟦한승규입니다⟧.	Tên tôi là Han Seunggyu.	86232
+> 제 나이는 스무 ⟦살입니다⟧.	Tôi hai mươi tuổi.	79397
+> 여러분에게 가장 중요한 것은 ⟦무엇입니까⟧?	Điều quan trọng nhất với các bạn là gì?	79401
+4|không phải là N|Phủ định câu “là”. Danh từ bị phủ định đi với 이/가, sau đó là 아닙니다.|의사 → 의사가 아닙니다 ; 학생 → 학생이 아닙니다|Nói chuyện hằng ngày: 이/가 아니에요. Nói với bạn: 이/가 아니야. ; Viết đúng là 아니에요, không phải 아니예요.
+> 이번이 첫 수업⟦이 아니에요⟧.	Lần này không phải là buổi học đầu tiên. (thân mật, lịch sự)	86106
+> 이것은 내가 어제 들었던 이야기⟦가 아니다⟧.	Đây không phải là câu chuyện tôi nghe hôm qua. (văn viết)	66341

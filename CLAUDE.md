@@ -40,6 +40,11 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Lần đầu vào naritopik.com bằng điện thoại (trang nào cũng vậy) hiện khung nhỏ cuối màn hình: 📱 Điện thoại | 🖥️ Máy tính; chọn xong nhớ trên trình duyệt đó (localStorage `nari-may-tinh`: `1` = máy tính, khung 1280px; `0` = điện thoại). Đổi lại: nút “Về bản điện thoại”, dòng “Xem giao diện máy tính” cuối trang, hoặc link kèm `?may-tinh=1` / `0`.
 - Mã: `assets/may-tinh.js` (sửa thì tăng `?v=` trong `MAY_TINH` của `build.py`); `chen_may_tinh()` tự chèn vào mọi trang `.html`. Đổi đoạn chèn thì giữ bản trước (`MAY_TINH_V1`…) để build gỡ. Máy tính không tải file này.
 
+## Ngữ pháp tiếng Hàn 1A–4B `/ngu-phap-tieng-han/` (cô 26/12)
+- Mục lục 273 mẫu theo thứ tự giáo trình Seoul (chỉ tên mẫu + số bài), **mở dần từng bài** (cô: làm từng bài, không làm một lúc hết). Mỗi mẫu một trang tĩnh. Sinh bằng `tools/ngu_phap_seoul.py` (build tự gọi); thêm bài = thêm dòng vào `data/ngu-phap-seoul.txt` rồi build. Đã mở: 1A Bài 1.
+- **Không chép sách Seoul**: lời giải thích tự soạn (nháp đủ 273 mẫu ở kho `nari-giaoan` `tools/ngu_phap_cong_khai/soan.txt`); câu ví dụ lấy nguyên văn 한국어기초사전 (CC BY-SA 2.0 KR), phải ghi nguồn + giữ giấy phép ở cuối bài.
+- Link vào: menu + thẻ trang chủ (sửa ở kho giaoan `tools/trang_chu_tu_hoc_web.py`), menu Phương pháp, chân trang.
+
 ## Đề công khai câu 1–20 `/de-cong-khai/ky-<N>/` (cô 25/12)
 - Link gửi học sinh làm bài, không đăng nhập, `noindex`. Sinh từ kho giaoan: `python3 tools/de_cong_khai_web.py <kỳ> <kho naritopik>`; không sửa tay. Đã có kỳ 83.
 

@@ -3,7 +3,7 @@
 - Trang ngữ pháp câu 1–2 / 3–4 sinh từ data/ngu-phap.json (lấy bằng tools/lay_du_lieu.py).
 - Ghi ra thư mục gốc repo (GitHub Pages) + sitemap.xml, robots.txt.
 Chạy: python3 tools/build.py"""
-import json, os, re, html, unicodedata, datetime
+import json, os, re, sys, html, unicodedata, datetime
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = 'https://naritopik.com'
@@ -27,7 +27,8 @@ NAV = [('/ngu-phap-topik/', 'Ngữ pháp', 'np'), ('/viet-topik/', 'Viết 51–
        ('/de-thi-topik/', 'Đề thi', 'de'), ('/lich-thi-topik/', 'Lịch thi', 'lt'), ('/bang-gia/', 'Bảng giá', 'gia'),
        ('/hoc-han-han/', 'Học Hán Hàn', 'hh'), ('/ve-co/', 'Về cô', 'co')]
 # Cô 5/12: menu gọn kiểu trang bán tự học — kiến thức miễn phí gom vào 1 mục thả xuống
-NAV_FREE = [('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu theo nhóm, có ví dụ đề thật'),
+NAV_FREE = [('/ngu-phap-tieng-han/', 'Ngữ pháp tiếng Hàn 1A–4B', 'npth', '273 mẫu theo giáo trình, mở dần từng bài'),
+            ('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu theo nhóm, có ví dụ đề thật'),
             ('/viet-topik/', 'Viết 51–54', 'viet', 'Dấu hiệu ô trống, cách tìm ý'),
             ('/de-thi-topik/', 'Đề thi & cấu trúc đề', 'de', 'Mỗi dạng hỏi gì, bao nhiêu điểm'),
             ('/lich-thi-topik/', 'Lịch thi TOPIK', 'lt', 'Ngày thi, ngày đăng ký tại Việt Nam'),
@@ -178,7 +179,7 @@ def layout(path, title, desc, body, nav='', ld=None, typ='website'):
 Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 <p>Zalo cô Ngân: <a href="{ZALO}" rel="nofollow">0399 214 554</a></p></div>
 <div><h4>Học miễn phí</h4><ul>
-<li><a href="/tai-lieu/">Tải tài liệu PDF</a></li><li><a href="/hoc-han-han/">App từ vựng Hán Hàn</a></li><li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
+<li><a href="/tai-lieu/">Tải tài liệu PDF</a></li><li><a href="/hoc-han-han/">App từ vựng Hán Hàn</a></li><li><a href="/ngu-phap-tieng-han/">Ngữ pháp tiếng Hàn 1A–4B</a></li><li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
 <li><a href="/viet-topik/cau-51/">Cách viết câu 51</a></li><li><a href="/viet-topik/cau-52/">Cách viết câu 52</a></li>
 <li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li><li><a href="/lich-thi-topik/">Lịch thi TOPIK</a></li></ul></div>
 <div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="/ve-co/">Về cô Ngân</a></li><li><a href="/viet-topik/">Viết 51–54</a></li><li><a href="/de-thi-topik/">Đề thi TOPIK</a></li>
@@ -598,6 +599,8 @@ if __name__ == '__main__':
     han_han_bai.main()  # bài /tu-vung-han-han-topik/ sinh từ han-han/data.js
     build_noi_dung()
     build_ngu_phap()
+    import ngu_phap_seoul
+    ngu_phap_seoul.build(sys.modules['__main__'])  # /ngu-phap-tieng-han/
     build_lich_thi()
     chen_may_tinh()
     build_sitemap()
