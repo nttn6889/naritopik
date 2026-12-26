@@ -18,3 +18,22 @@
 4|không phải là N|Phủ định câu “là”. Danh từ bị phủ định đi với 이/가, sau đó là 아닙니다.|의사 → 의사가 아닙니다 ; 학생 → 학생이 아닙니다|Nói chuyện hằng ngày: 이/가 아니에요. Nói với bạn: 이/가 아니야. ; Viết đúng là 아니에요, không phải 아니예요.
 > 이번이 첫 수업⟦이 아니에요⟧.	Lần này không phải là buổi học đầu tiên. (thân mật, lịch sự)	86106
 > 이것은 내가 어제 들었던 이야기⟦가 아니다⟧.	Đây không phải là câu chuyện tôi nghe hôm qua. (văn viết)	66341
+# 1A Bài 2
+5|có N / không có N|Nói mình có hay không có một thứ, một người. Thứ được nói tới đi với 이/가.|우산 → 우산이 있어요 ; 언니 → 언니가 없어요|Phủ định của 있다 là 없다, không nói 안 있어요. ; Nói nhanh thường bỏ 이/가: 시간 있어요?
+> 우리 집에는 고양이⟦가 있어요⟧.	Nhà tôi có mèo.	68797
+> 나는 아르바이트 경험⟦이 있어요⟧.	Tôi có kinh nghiệm làm thêm.	68797
+> 가: 자녀가 몇이나 됩니까? 나: 딸은 ⟦없고⟧ 아들만 둘이에요.	A: Anh chị có mấy cháu? B: Tôi không có con gái, chỉ có hai con trai.	89917
+> 가: 주말에 영화 보러 갈래? 나: 안 돼. 그럴 ⟦시간 없어⟧.	A: Cuối tuần đi xem phim không? B: Không được. Mình không có thời gian. (bạn bè, lược bỏ 이)	62841
+6|cái này / cái đó / cái kia là N|Chỉ vào đồ vật. 이거 ở gần mình, 그거 ở gần người nghe, 저거 xa cả hai.|이거 → 이거는 ; 그거 → 그거는 ; 저거 → 저거는|Dạng đầy đủ khi viết là 이것, 그것, 저것. ; Nhắc lại thứ vừa nói tới thì dùng 그거, dù không nhìn thấy.
+> ⟦이것은 책상입니다⟧.	Cái này là cái bàn. (trang trọng)	44878
+> 가: ⟦이건⟧ 뭐니? 나: 친구가 저에게 준 ⟦선물이에요⟧.	A: Cái này là gì thế? B: Là quà bạn tặng cháu ạ. (이건 là 이거는 nói gọn)	82136
+> 이것은 내 책이고, 네 옆에 있는 ⟦그것이 네 책이다⟧.	Cái này là sách của tôi, còn cái ở cạnh bạn là sách của bạn.	31953
+7|cho tôi N|Câu dùng khi gọi món, mua đồ hoặc xin ai đưa cho mình thứ gì.|물 → 물 주세요 ; 커피 → 커피 두 잔 주세요|Thêm 좀 trước 주세요 thì mềm hơn: 물 좀 주세요. ; Số lượng đứng sau tên đồ vật.
+> 가: 여기요. 자장면 한 그릇 ⟦주세요⟧. 나: 네, 알겠습니다. 잠시만 기다려 주세요.	A: Cho tôi gọi món. Cho tôi một bát mì tương đen. B: Vâng ạ. Xin đợi một lát.	31674
+> 가: 엄마. 저 물 ⟦주세요⟧. 나: 냉장고에 보면 물병이 있단다.	A: Mẹ ơi, cho con nước. B: Con nhìn trong tủ lạnh có bình nước đấy.	17596
+> 가: 아줌마, 여기 메뉴 좀 ⟦주세요⟧. 나: 여기 있습니다.	A: Cô ơi, cho cháu xin thực đơn. B: Đây ạ.	57299
+8|N và N|Nối hai danh từ. 하고 dùng khi nói chuyện, 과/와 hợp với văn viết và nói trang trọng.|빵 → 빵하고 우유 ; 우유 → 우유와 빵 ; 빵 → 빵과 우유|과/와 ngược với phần lớn trợ từ khác: có phụ âm cuối dùng 과, không có dùng 와. ; Còn có nghĩa “cùng với”: 친구하고 가요.
+> 나는 애완동물로 개⟦하고⟧ 고양이를 기르고 있다.	Tôi nuôi chó và mèo làm thú cưng.	78635
+> 가: 민준아. 나가서 양파⟦하고⟧ 두부 좀 사오렴. 나: 네, 엄마.	A: Minjun à, ra ngoài mua giúp mẹ hành tây và đậu phụ nhé. B: Vâng, mẹ.	78635
+> 나는 백화점에 가 바지⟦와⟧ 양말을 샀다.	Tôi đến trung tâm thương mại mua quần và tất.	78628
+> 승규는 가방에 책⟦과⟧ 노트를 정리해 넣었다.	Seunggyu xếp sách và vở vào cặp.	78624
