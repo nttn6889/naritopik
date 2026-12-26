@@ -431,3 +431,24 @@
 > 차 소리가 들리는 걸 보니 아버지께서 ⟦오신 것 같아요⟧.	Nghe có tiếng xe, hình như bố đã về rồi.	71832
 > 가: 여기에 둔 신문 못 봤니? 나: 어머니께서 ⟦치우신 것 같아요⟧.	A: Con có thấy tờ báo để ở đây không? B: Hình như mẹ dọn đi rồi ạ.	71832
 > 이만하면 처음 낚시치고는 많이 ⟦잡은 것 같아요⟧.	Lần đầu đi câu mà thế này thì có lẽ là câu được nhiều rồi.	71830
+# 2A Bài 7
+89|chắc sẽ, có lẽ|Đoán việc chưa xảy ra, hoặc nêu ý kiến khéo léo.|오다 → 올 것 같아요 ; 맛있다 → 맛있을 것 같아요 ; 덥다 → 더울 것 같아요|Từ chối khéo: 못 갈 것 같아요 nghe nhẹ hơn 못 가요.
+> 밤에는 날씨가 좀 ⟦시원해질 것 같다⟧.	Buổi tối chắc trời sẽ mát hơn một chút.	71833
+> 하늘에 별이 많이 보이는 걸 보니 내일은 날씨가 ⟦맑을 것 같다⟧.	Trên trời thấy nhiều sao, chắc mai trời sẽ đẹp.	71828
+> 승규는 성격이 좋아서 친구들에게 인기가 ⟦많을 것 같다⟧.	Seunggyu tốt tính nên chắc là được nhiều bạn quý.	71828
+> 가: 지수의 생일 선물로 옷을 사는 게 어때? 나: 지수에게는 노란 원피스가 잘 ⟦어울릴 것 같으니⟧ 이걸로 사자.	A: Mua quần áo làm quà sinh nhật cho Jisu thì sao? B: Váy liền màu vàng chắc sẽ hợp với Jisu nên mua cái này đi. (bạn bè)	71833
+90|biết / không biết là…|Lồng một câu hỏi vào trong câu 알다, 모르다.|가다 → 어디 가는지 ; 학생 → 학생인지 ; 왔다 → 왜 왔는지|Hay đi với từ để hỏi 누구, 어디, 왜, 어떻게. ; Tính từ dùng -(으)ㄴ지: 얼마나 큰지.
+> 가: 갈비찜을 어떻게 ⟦만드는지 아세요⟧? 나: 갈비를 양념해서 고기가 익을 때까지 푹 끓이면 돼요.	A: Anh/chị có biết làm món sườn hầm thế nào không? B: Ướp sườn rồi ninh kỹ đến khi thịt chín là được.	14739
+> 가: 지금 몇 ⟦시인지 아니⟧? 나: 응, 지금은 오후 한 시 정각이야.	A: Cậu có biết bây giờ là mấy giờ không? B: Ừ, bây giờ là đúng một giờ chiều. (bạn bè)	89445
+> 지금 승규가 어디에서 ⟦사는지 아는⟧ 사람은 아무도 없다.	Không ai biết bây giờ Seunggyu sống ở đâu. (văn viết)	62523
+> 네 말은 앞과 뒤가 맞지 않아 무슨 ⟦말인지 잘 모르겠다⟧.	Lời cậu nói trước sau không khớp nên mình không hiểu là ý gì. (bạn bè)	78624
+91|nếu muốn… thì|Nêu mục tiêu rồi nói cần làm gì để đạt.|가다 → 가려면 ; 읽다 → 읽으려면 ; 만들다 → 만들려면|Vế sau thường là -아야/어야 하다, -(으)세요, -(으)면 되다. ; Thân từ có ㄹ cuối thì gắn 려면, không thêm 으: 만들려면.
+> 시청에 ⟦가려면⟧ 몇 번 버스를 타야 되나요?	Muốn đến tòa thị chính thì phải đi xe buýt số mấy ạ?	80311
+> 좋은 물건을 싸게 ⟦사려면⟧ 여러 가게를 둘러봐야지.	Muốn mua đồ tốt giá rẻ thì phải xem qua nhiều cửa hàng chứ.	80311
+> 밥을 맛있게 ⟦지으려면⟧ 물을 맞추는 게 중요하다.	Muốn nấu cơm ngon thì quan trọng là cho nước vừa đủ. (văn viết, 짓다)	80312
+> 가: 귀찮은데 준비 운동을 꼭 해야 돼요? 나: 운동 중에 다치지 ⟦않으려면⟧ 준비 운동을 충분히 해야 돼.	A: Ngại quá, có nhất thiết phải khởi động không ạ? B: Muốn không bị thương khi tập thì phải khởi động cho kỹ.	80312
+92|đang… thì chuyển sang|Đang làm dở một việc thì dừng lại hoặc có việc khác chen vào.|자다 → 자다가 ; 먹다 → 먹다가 ; 가다 → 가다가|Hai vế thường cùng chủ ngữ. ; 가다가 là đang trên đường đi. 갔다가 là đã đến nơi rồi mới làm việc khác. ; Khi nói có thể rút thành 다.
+> 우리는 밥을 ⟦먹다가⟧ 차를 마셨다.	Chúng tôi đang ăn cơm thì chuyển sang uống trà. (văn viết)	85740
+> 기차를 타고 ⟦가다가⟧ 친구를 만났다.	Tôi đang đi tàu thì gặp bạn. (văn viết)	85740
+> 잠을 ⟦자다가⟧ 무서운 꿈을 꾸었다.	Đang ngủ thì tôi mơ thấy ác mộng. (văn viết)	85740
+> 가: 승규야, 왜 책상 위에 엎드려서 자고 있어? 나: 공부를 ⟦하다가⟧ 잠이 들어 버렸어요.	A: Seunggyu à, sao lại gục trên bàn ngủ thế? B: Em đang học thì ngủ quên mất ạ.	85740
