@@ -388,3 +388,22 @@
 > 가: 내일이 소풍인데 비가 너무 많이 와. 나: 그러게. 내일은 날씨가 ⟦맑았으면 좋겠네⟧.	A: Mai đi dã ngoại mà mưa to quá. B: Ừ nhỉ. Mong là ngày mai trời nắng đẹp. (bạn bè)	86270
 > 우리 아들 감기가 빨리 ⟦나았으면 좋겠는데⟧.	Mong sao con trai tôi mau khỏi cảm.	86270
 > 제가 조금이라도 도움이 ⟦되었으면 좋겠습니다⟧.	Tôi mong mình giúp được dù chỉ một chút. (trang trọng)	86271
+# 2A Bài 5
+80|liệu… không nhỉ?|Hỏi người nghe đoán giúp một việc chưa rõ.|춥다 → 추울까요? ; 오다 → 올까요? ; 갔다 → 갔을까요?|Chủ ngữ là người khác, sự việc khác thì là hỏi phỏng đoán. Chủ ngữ là “chúng ta” thì là lời rủ.
+> 내일도 비가 ⟦올까요⟧?	Liệu ngày mai có mưa nữa không nhỉ?	82350
+> 지수가 우리 모임에 ⟦나올까요⟧?	Liệu Jisu có đến buổi gặp mặt của chúng ta không nhỉ?	82350
+> 가: 밖은 좀 ⟦추울까요⟧? 나: 해가 지면 기온이 떨어지니까 좀 추울 거예요.	A: Bên ngoài liệu có hơi lạnh không nhỉ? B: Mặt trời lặn thì nhiệt độ giảm nên chắc sẽ hơi lạnh đấy.	82348
+> 승규가 인도 음식을 ⟦먹을까요⟧?	Liệu Seunggyu có ăn món Ấn Độ không nhỉ?	82348
+81|chắc là, có lẽ sẽ|Đoán về người khác hay sự việc khác.|맛있다 → 맛있을 거예요 ; 오다 → 올 거예요 ; 도착했다 → 도착했을 거예요|Hay đi cùng 아마. ; Chủ ngữ là “tôi” thì lại là dự định.
+> 가: 오늘도 고속 도로가 많이 막힐까요? 나: 연휴가 끝났으니까 ⟦괜찮을 거예요⟧.	A: Hôm nay đường cao tốc liệu có tắc lắm không nhỉ? B: Kỳ nghỉ hết rồi nên chắc là ổn thôi.	82350
+> 가: 테니스를 잘 쳤으면 좋겠어. 나: 계속 노력하고 있으니 곧 잘하게 ⟦될 거예요⟧.	A: Ước gì tôi chơi tennis giỏi. B: Anh/chị vẫn đang cố gắng nên chắc sẽ sớm giỏi thôi.	86271
+> 가: 지금 몇 시나 되었나요? 나: 세 시쯤 ⟦되었을 거야⟧.	A: Bây giờ khoảng mấy giờ rồi ạ? B: Chắc khoảng ba giờ rồi.	89218
+82|vì… nên… (lý do để bảo, rủ)|Nêu lý do. Vế sau có thể là lời bảo, lời rủ.|춥다 → 추우니까 ; 먹다 → 먹으니까 ; 살다 → 사니까 ; 주말 → 주말이니까|Kết hợp được với quá khứ: 왔으니까. ; Khi xin lỗi, cảm ơn thì dùng -아서/어서, dùng 니까 nghe như đổ lỗi.
+> 가: 어떡해. 늦겠다. 나: 시간이 ⟦없으니까⟧ 택시를 타자.	A: Làm sao đây. Muộn mất. B: Không có thời gian nên mình đi taxi đi. (bạn bè)	80137
+> 날씨가 많이 ⟦추우니까⟧ 옷을 따뜻하게 입고 가렴.	Trời lạnh lắm nên con mặc ấm rồi hãy đi. (người lớn nói với trẻ)	80139
+> 너는 ⟦학생이니까⟧ 공부를 열심히 해야 한다.	Con là học sinh nên phải học hành chăm chỉ.	80139
+> 실컷 ⟦놀았으니까⟧ 이제 숙제를 해야지.	Chơi thỏa thích rồi thì giờ phải làm bài tập chứ.	80137
+83|xong rồi mới|Nhấn mạnh việc trước đã xong hẳn mới tới việc sau.|먹다 → 먹고 나서 ; 끝내다 → 끝내고 나서|Rõ trình tự hơn -고. ; Không thêm 았/었 trước 고: 먹고 나서, không nói 먹었고 나서. ; Có thể nói -고 나면 (xong thì), -고 나니까 (xong rồi mới thấy).
+> 가: 숙제는 다 ⟦하고 나서⟧ 놀아라. 나: 벌써 다 했어요! 저 놀다 올게요!	A: Làm bài tập xong hết rồi hãy chơi. B: Con làm xong hết rồi! Con đi chơi đây ạ!	73990
+> 경기는 비가 ⟦그치고 나서⟧ 다시 시작하겠습니다.	Trận đấu sẽ bắt đầu lại sau khi tạnh mưa. (trang trọng)	78583
+> 우리는 바닥에 묻은 물기를 깨끗하게 ⟦씻고 나서⟧ 바닥에 광을 냈다.	Chúng tôi lau sạch nước dính trên sàn rồi mới đánh bóng sàn. (văn viết)	17191
