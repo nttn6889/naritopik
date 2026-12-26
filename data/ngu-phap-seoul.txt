@@ -407,3 +407,27 @@
 > 가: 숙제는 다 ⟦하고 나서⟧ 놀아라. 나: 벌써 다 했어요! 저 놀다 올게요!	A: Làm bài tập xong hết rồi hãy chơi. B: Con làm xong hết rồi! Con đi chơi đây ạ!	73990
 > 경기는 비가 ⟦그치고 나서⟧ 다시 시작하겠습니다.	Trận đấu sẽ bắt đầu lại sau khi tạnh mưa. (trang trọng)	78583
 > 우리는 바닥에 묻은 물기를 깨끗하게 ⟦씻고 나서⟧ 바닥에 광을 냈다.	Chúng tôi lau sạch nước dính trên sàn rồi mới đánh bóng sàn. (văn viết)	17191
+# 2A Bài 6
+84|bằng (phương tiện, công cụ)|Nêu thứ dùng để làm việc gì hoặc phương tiện để đi.|버스 → 버스로 ; 젓가락 → 젓가락으로 ; 연필 → 연필로|Danh từ có phụ âm cuối ㄹ thì gắn 로, không gắn 으로: 연필로, 지하철로. ; Đi bộ là 걸어서, không nói 발로. ; Ngôn ngữ cũng vậy: 한국어로 말하세요.
+> 승규는 회사가 가까워 ⟦자전거로⟧ 출퇴근을 한다.	Seunggyu ở gần công ty nên đi làm bằng xe đạp. (văn viết)	85761
+> 복잡한 계산은 ⟦계산기로⟧ 하면 정확하다.	Phép tính phức tạp mà làm bằng máy tính thì sẽ chính xác. (văn viết)	85761
+> 아이는 ⟦가위로⟧ 종이를 오려 꽃과 나무를 만들었다.	Đứa bé cắt giấy bằng kéo để làm hoa và cây. (văn viết)	85761
+> 나는 공책에 필기를 할 때 중요한 내용은 파란 ⟦볼펜으로⟧ 쓴다.	Khi ghi bài vào vở, tôi viết nội dung quan trọng bằng bút bi xanh. (văn viết)	59469
+85|vì là N|Lý do nằm ở danh từ: vì là cuối tuần, vì là học sinh.|주말 → 주말이라서 ; 휴가 → 휴가라서|Có thể bỏ 서: 주말이라. ; Phủ định: N이/가 아니라서. ; Vế sau không dùng câu bảo hay câu rủ. Muốn bảo, rủ thì dùng (이)니까.
+> 가: 갑자기 케이크는 왜 만들어? 나: 내일이 친구 ⟦생일이라서⟧ 선물로 주려고 만드는 거야.	A: Sao tự dưng lại làm bánh kem thế? B: Mai là sinh nhật bạn mình nên mình làm để tặng. (bạn bè)	80211
+> 나는 내향적인 ⟦성격이라서⟧ 혼자 있는 게 더 편할 때가 많다.	Tôi là người hướng nội nên nhiều khi ở một mình lại thấy thoải mái hơn. (văn viết)	80211
+> 나는 항상 짐이 많은 ⟦편이라서⟧ 가벼운 가방을 선호한다.	Tôi lúc nào cũng hay mang nhiều đồ nên thích túi nhẹ. (văn viết)	80211
+86|bất quy tắc 르|Thân từ kết thúc bằng 르, gặp 아/어 thì bỏ ㅡ và thêm một ㄹ lên âm trước.|빠르다 → 빨라요 ; 모르다 → 몰라요 ; 부르다 → 불러요|Trước phụ âm giữ nguyên: 빠르고. Trước -(으)면 cũng giữ nguyên: 모르면. ; 들르다, 따르다 chỉ bỏ ㅡ: 들러요, 따라요.
+> 가: 네 말이 너무 ⟦빨라서⟧ 무슨 말인지 하나도 못 알아듣겠어. 나: 그럼 좀 천천히 말할게.	A: Cậu nói nhanh quá nên mình chẳng hiểu gì cả. B: Vậy mình sẽ nói chậm lại. (bạn bè, 빠르다)	68755
+> 가: 벌써 시간이 이렇게 늦었네요. 나: 대화가 너무 즐거워서 시간이 가는지도 ⟦몰랐어요⟧.	A: Đã muộn thế này rồi cơ à. B: Nói chuyện vui quá nên tôi không để ý thời gian trôi. (모르다)	29712
+> 과일 가게 주인은 잘 익은 사과만을 ⟦골라서⟧ 손님에게 건넸다.	Chủ tiệm hoa quả chọn riêng những quả táo chín rồi đưa cho khách. (văn viết, 고르다)	19935
+> 이 대리는 술에 취한 김 과장을 위해 택시를 ⟦불렀다⟧.	Trợ lý Lee gọi taxi cho trưởng phòng Kim đang say rượu. (văn viết, 부르다)	57304
+87|chỉ cần… là được|Nêu cách làm đơn giản, đủ để giải quyết việc.|누르다 → 누르면 돼요 ; 먹다 → 먹으면 돼요|Hỏi đường, hỏi cách làm rất hay dùng: 어떻게 가면 돼요? ; Hay đi với 만 “chỉ”: 이것만 하면 돼요.
+> 시청에 가고 싶은데 몇 번 버스를 ⟦타면 되나요⟧?	Tôi muốn đến tòa thị chính thì đi xe buýt số mấy ạ?	84763
+> 시청에 가시려면 그냥 이 길을 따라 쭉 ⟦걸으면 돼요⟧.	Muốn đến tòa thị chính thì cứ đi bộ thẳng theo đường này là được.	84762
+> 이 서류에 본인 이름과 주소만 ⟦적으면 됩니다⟧.	Anh/chị chỉ cần ghi tên và địa chỉ của mình vào giấy này là được. (trang trọng)	84762
+> 가: 검사는 언제까지 하나요? 나: 이제 다 끝났으니 조금만 ⟦참으면 돼요⟧.	A: Kiểm tra đến bao giờ mới xong ạ? B: Sắp xong hết rồi, chỉ cần chịu khó thêm một chút thôi.	84762
+88|hình như đã|Đoán một việc đã xảy ra nhờ dấu vết còn lại.|오다 → 온 것 같아요 ; 먹다 → 먹은 것 같아요 ; 만들다 → 만든 것 같아요|Cùng gắn -(으)ㄴ nhưng với tính từ là hiện tại, với động từ là quá khứ.
+> 차 소리가 들리는 걸 보니 아버지께서 ⟦오신 것 같아요⟧.	Nghe có tiếng xe, hình như bố đã về rồi.	71832
+> 가: 여기에 둔 신문 못 봤니? 나: 어머니께서 ⟦치우신 것 같아요⟧.	A: Con có thấy tờ báo để ở đây không? B: Hình như mẹ dọn đi rồi ạ.	71832
+> 이만하면 처음 낚시치고는 많이 ⟦잡은 것 같아요⟧.	Lần đầu đi câu mà thế này thì có lẽ là câu được nhiều rồi.	71830
