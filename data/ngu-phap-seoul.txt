@@ -195,3 +195,23 @@
 > 가: 다음 달에 한국에 ⟦갈 거예요⟧. 나: 어머, 그럼 우리 오랜만에 얼굴 보겠네요?	A: Tháng sau tôi sẽ sang Hàn Quốc. B: Ôi, vậy lâu lắm rồi mình mới lại được gặp nhau nhỉ?	85934
 > 가: 그 책은 누구를 ⟦줄 거예요⟧? 나: 형을 줄까 생각 중이에요.	A: Quyển sách đó bạn sẽ cho ai? B: Tôi đang nghĩ hay là cho anh tôi.	86355
 > 그 많은 짐을 등에다 지고 ⟦갈 거예요⟧?	Bạn định cõng cả đống đồ đó trên lưng mà đi à?	86355
+# 1B Bài 11
+41|lược âm ㅡ|Thân từ kết thúc bằng ㅡ, gặp 아/어 thì ㅡ biến mất. Chọn 아 hay 어 thì nhìn nguyên âm đứng trước đó.|바쁘다 → 바빠요 ; 예쁘다 → 예뻐요 ; 쓰다 → 써요 ; 끄다 → 꺼요|Trước ㅡ là ㅏ, ㅗ thì chọn 아, còn lại chọn 어. ; Từ một âm tiết như 쓰다, 크다 luôn chọn 어.
+> 나는 머리가 ⟦아파서⟧ 약국에서 두통약을 사 먹었다.	Tôi đau đầu nên mua thuốc đau đầu ở hiệu thuốc uống. (văn viết)	28647
+> 지수는 키도 크고 ⟦예뻐서⟧ 인기가 많다.	Jisu vừa cao vừa xinh nên được nhiều người thích. (văn viết)	78583
+> 이 책은 글씨가 ⟦커서⟧ 어르신들이 읽기에 좋다.	Quyển sách này chữ to nên người lớn tuổi dễ đọc. (văn viết)	79033
+> 지수는 이번 달이 몇 월인지도 모를 만큼 ⟦바빴다⟧.	Jisu bận đến mức không biết tháng này là tháng mấy. (văn viết)	69603
+42|đừng|Bảo người khác không làm việc gì.|가다 → 가지 마세요 ; 먹다 → 먹지 마세요|Nói với bạn: 가지 마. ; Biển báo hay viết -지 마십시오. ; Ghép hai vế “đừng A mà hãy B”: A-지 말고 B.
+> 잔디밭에 함부로 ⟦들어가지 마세요⟧.	Xin đừng tự tiện đi vào bãi cỏ.	72580
+> 날씨가 덥다고 아이스크림을 너무 많이 ⟦먹지 마라⟧.	Trời nóng cũng đừng ăn nhiều kem quá. (nói với người dưới)	72580
+> 가: 저것 좀 봐. 불이 났나 봐. 나: 위험하니까 가까이 ⟦가지 마⟧.	A: Nhìn kìa. Hình như có cháy. B: Nguy hiểm đấy, đừng lại gần. (bạn bè)	31952
+43|chỉ|Giới hạn đúng một thứ, không tính thứ khác.|물 → 물만 ; 하나 → 하나만 ; 집에서 → 집에서만|만 thay được chỗ 이/가, 을/를. ; Đi được với cả câu khẳng định và phủ định. Khác với 밖에 chỉ đi với phủ định.
+> 가: 십 분⟦만⟧ 기다려 줘. 나: 약속 장소에 있을 테니까 빨리 와.	A: Đợi mình mười phút thôi. B: Mình ở chỗ hẹn rồi, cậu đến nhanh nhé. (bạn bè)	62264
+> 나는 휴일에 침대에서 잠⟦만⟧ 잤다.	Ngày nghỉ tôi chỉ nằm trên giường ngủ. (văn viết)	69511
+> 식당 안에는 주인 한 사람⟦만⟧ 있었다.	Trong quán ăn chỉ có mỗi một người là chủ quán. (văn viết)	68797
+> 내 동생은 아침은 굶고 하루에 점심, 저녁 두 끼⟦만⟧ 먹는다.	Em tôi nhịn bữa sáng, mỗi ngày chỉ ăn hai bữa trưa và tối. (văn viết)	27368
+44|phải|Việc bắt buộc hoặc cần thiết phải làm.|가다 → 가야 돼요 ; 먹다 → 먹어야 돼요 ; 공부하다 → 공부해야 돼요|-아야/어야 하다 nghĩa như nhau, hơi trang trọng hơn. ; Viết đúng: 돼요 (되어요), không phải 되요.
+> 지하철역까지 얼마를 더 ⟦가야 됩니까⟧?	Phải đi bao xa nữa mới đến ga tàu điện ngầm ạ? (trang trọng)	29750
+> 내가 그 동네는 처음 가 보는데 몇 번 버스 타고 ⟦가야 돼⟧?	Khu đó mình đi lần đầu, phải đi xe buýt số mấy? (bạn bè)	62417
+> 가: 얘, 이 주스 한 잔만 마시고 가렴. 나: 엄마, 늦어서 지금 빨리 나가 ⟦봐야 돼요⟧.	A: Con ơi, uống cốc nước ép này rồi hẵng đi. B: Mẹ ơi, con muộn rồi, giờ phải đi nhanh ạ.	26899
+> 다음 주에 회사 일로 출장을 ⟦가야 해요⟧.	Tuần sau tôi phải đi công tác vì việc công ty.	86355
