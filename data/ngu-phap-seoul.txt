@@ -334,3 +334,22 @@
 > 날도 더우니까 ⟦냉면이나⟧ 국수를 먹자.	Trời cũng nóng nên mình ăn mì lạnh hoặc mì nước đi. (bạn bè)	89214
 > 가: 출출한데 간식으로 ⟦케이크나⟧ 빵 같은 거 먹을래? 나: 케이크가 좋겠다.	A: Hơi đói rồi, ăn vặt bánh kem hoặc bánh mì gì đó không? B: Bánh kem đi. (bạn bè)	89218
 > 날씨가 더우니 ⟦산이나⟧ 바다로 여행을 가고 싶다.	Trời nóng nên tôi muốn đi du lịch lên núi hoặc ra biển.	89214
+# 2A Bài 2
+69|việc (làm gì)|Biến động từ thành danh từ để làm chủ ngữ hoặc tân ngữ.|보다 → 보는 것 ; 읽다 → 읽는 것 ; 만들다 → 만드는 것|Khi nói: 것이 → 게, 것을 → 걸, 것은 → 건. ; Sở thích hay nói: 제 취미는 … 는 거예요.
+> 저는 노래 ⟦부르는 것⟧을 좋아해요.	Tôi thích hát.	71360
+> 출퇴근 시간에는 지하철을 ⟦타는 것⟧이 편리하다.	Giờ đi làm và tan làm thì đi tàu điện ngầm tiện hơn. (văn viết)	71360
+> 건강식품이나 약은 꼼꼼히 따져 보고 ⟦구입하는 것⟧이 좋다.	Thực phẩm chức năng hay thuốc thì nên xem xét kỹ rồi hãy mua. (văn viết)	76444
+70|biết cách / không biết cách|Nói mình có biết một kỹ năng đã học hay không.|운전하다 → 운전할 줄 알아요 ; 읽다 → 읽을 줄 몰라요 ; 만들다 → 만들 줄 알아요|Chỉ nói về kỹ năng. Còn vì hoàn cảnh mà làm được hay không thì dùng -(으)ㄹ 수 있다.
+> 가: 일본어를 ⟦할 줄 아세요⟧? 나: 네, 일본어로 간단한 의사소통은 할 수 있어요.	A: Anh/chị có biết tiếng Nhật không ạ? B: Có, tôi có thể giao tiếp đơn giản bằng tiếng Nhật.	89445
+> 가: 너 ⟦수영할 줄 아니⟧? 나: 아니. 난 물을 무서워해서 수영을 못해.	A: Cậu biết bơi không? B: Không. Mình sợ nước nên không bơi được. (bạn bè)	86673
+> 우리 아이는 아직 글을 ⟦쓸 줄 몰라요⟧.	Con tôi vẫn chưa biết viết chữ.	86673
+71|N (đã) V|Bổ nghĩa cho danh từ bằng hành động đã xảy ra.|보다 → 본 영화 ; 먹다 → 먹은 음식 ; 만들다 → 만든 케이크 ; 듣다 → 들은 노래|Cùng hình thức nhưng gắn vào tính từ thì là hiện tại: 작은 방.
+> 어제 ⟦본 영화⟧는 정말 감동적이었다.	Bộ phim xem hôm qua thật sự rất cảm động. (văn viết)	78634
+> 이 스웨터는 내가 털실로 직접 ⟦짠 것⟧이다.	Chiếc áo len này là do chính tay tôi đan. (văn viết)	78634
+> 가: 이 책, 재미있는데 빌려줄까? 나: 벌써 ⟦읽은 거⟧야. 다른 책 없어?	A: Cuốn này hay lắm, mình cho mượn nhé? B: Cuốn này mình đọc rồi. Không có cuốn khác à? (bạn bè)	80344
+> 가: 이 옷은 처음 보는데 새로 샀니? 나: 아니. 작년에 ⟦산 건데⟧ 아껴서 가끔씩만 입었거든.	A: Áo này lần đầu mình thấy, mới mua à? B: Không. Mua năm ngoái rồi nhưng mình giữ gìn, thỉnh thoảng mới mặc. (bạn bè)	78634
+72|không (cách nói dài)|Phủ định động từ, tính từ, hay gặp trong văn viết hơn 안.|가다 → 가지 않아요 ; 춥다 → 춥지 않아요|Từ dài như 아름답다, 필요하다 dùng mẫu này nghe tự nhiên hơn 안. ; Muốn nói “không làm được” thì dùng -지 못하다.
+> 가: 지금 추우세요? 창문을 좀 닫을까요? 나: 아니요. 별로 ⟦춥지 않아요⟧. 창문을 열어 놓아도 괜찮습니다.	A: Anh/chị có lạnh không? Tôi đóng cửa sổ nhé? B: Không, không lạnh lắm. Cứ để mở cửa sổ cũng được ạ.	71583
+> 가: 간식을 좀 만들었는데 먹어 볼래? 나: 지금은 배가 ⟦고프지 않아요⟧. 조금 이따 먹을게요.	A: Tôi có làm ít đồ ăn vặt, ăn thử không? B: Bây giờ em không đói. Lát nữa em ăn ạ.	72587
+> 다른 사람들은 모두 도착했는데 아직 승규만 ⟦오지 않았다⟧.	Mọi người khác đều đến rồi mà chỉ còn Seunggyu chưa đến. (văn viết)	72587
+> 쿠키 만들기는 ⟦어렵지 않아서⟧ 초보자도 금방 배울 수 있다.	Làm bánh quy không khó nên người mới cũng học được ngay. (văn viết)	72587
