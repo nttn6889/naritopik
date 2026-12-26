@@ -255,3 +255,23 @@
 > 지금 학교에서 ⟦집으로⟧ 가는 길이야.	Mình đang trên đường từ trường về nhà. (bạn bè)	68853
 > 가: 이 근처에 은행이 어디 있어요? 나: 바로 저 건물 앞에서 ⟦오른쪽으로⟧ 가세요.	A: Gần đây có ngân hàng ở đâu ạ? B: Đến ngay trước tòa nhà kia thì rẽ phải ạ.	64744
 > 선생님은 교과서를 챙겨 ⟦교실로⟧ 들어갔다.	Thầy cầm sách giáo khoa rồi đi vào lớp. (văn viết)	85761
+# 1B Bài 14
+53|lược âm ㄹ|Thân từ có phụ âm cuối ㄹ, gặp ㄴ, ㅂ, ㅅ thì ㄹ biến mất.|살다 → 사세요 ; 만들다 → 만듭니다 ; 알다 → 아네요 ; 살다 → 사는 곳|Trước ㄱ, ㄷ, ㅈ và nguyên âm thì giữ nguyên: 살고, 살아요. ; Không thêm 으 như các phụ âm cuối khác: 놀다 → 놀면, không phải 놀으면.
+> 가: 일본어를 할 줄 ⟦아세요⟧? 나: 네, 일본어로 간단한 의사소통은 할 수 있어요.	A: Anh/chị có biết tiếng Nhật không? B: Có, tôi giao tiếp đơn giản bằng tiếng Nhật được.	89445
+> 가: 큰아들과 함께 ⟦사시나요⟧? 나: 작년에 큰아들이 유학을 떠나서 지금은 작은아들과 함께 ⟦삽니다⟧.	A: Bác sống cùng con trai cả ạ? B: Năm ngoái con cả đi du học nên giờ tôi sống với con trai thứ.	24829
+> 내가 ⟦사는⟧ 기숙사 식당에서는 아침 식사로 빵과 우유를 준다.	Nhà ăn ở ký túc xá tôi sống cho bánh mì và sữa vào bữa sáng. (văn viết)	36693
+> 지수는 옷을 ⟦만드는⟧ 솜씨가 좋다.	Jisu khéo tay may quần áo. (văn viết)	79033
+54|N (có tính chất) A|Đặt tính từ trước danh từ để miêu tả danh từ đó.|예쁘다 → 예쁜 꽃 ; 작다 → 작은 방 ; 맛있다 → 맛있는 음식 ; 춥다 → 추운 날씨|Tính từ đuôi 있다, 없다 dùng 는. ; Trật tự ngược tiếng Việt: 예쁜 꽃 là “hoa đẹp”.
+> 길가에 ⟦예쁜 꽃⟧들이 줄지어 피어 있다.	Bên đường, những bông hoa đẹp nở thành hàng. (văn viết)	89697
+> 가: 나 ⟦시원한 물⟧ 한 잔만 줘. 나: 냉장고에서 마음대로 꺼내 마셔.	A: Cho mình xin một cốc nước mát. B: Cậu cứ tự lấy trong tủ lạnh mà uống. (bạn bè)	31524
+> 나는 편지에 ⟦작은 사진⟧을 함께 넣어서 친구에게 보냈다.	Tôi bỏ kèm một tấm ảnh nhỏ vào thư rồi gửi cho bạn. (văn viết)	80215
+> ⟦맛있는 한국 음식⟧을 먹고 싶어요.	Tôi muốn ăn món Hàn ngon.	85853
+55|cho, với (ai)|Đánh dấu người nhận: cho ai, gọi điện cho ai, nói với ai.|친구 → 친구한테 ; 선생님 → 선생님께|에게 cùng nghĩa, hợp văn viết. ; Dùng 께 với người trên, khi đó động từ 주다 đổi thành 드리다. ; Nhận từ ai: 한테서.
+> 민준이는 여자 ⟦친구한테⟧ 줄 선물을 골랐다.	Minjun chọn quà để tặng bạn gái. (văn viết)	69714
+> 가: 학교 끝나고 시내에 놀러 가자. 나: 그래? ⟦엄마한테⟧ 전화해서 물어보고.	A: Tan học bọn mình vào trung tâm chơi đi. B: Thế à? Để mình gọi điện hỏi mẹ đã. (bạn bè)	69714
+> 나는 첫 월급을 받은 기념으로 ⟦부모님께⟧ 선물을 드렸다.	Tôi tặng quà bố mẹ nhân dịp nhận tháng lương đầu tiên. (văn viết)	69701
+> ⟦너한테⟧ 할 말이 있는데 시간 있니?	Mình có chuyện muốn nói với cậu, cậu có thời gian không? (bạn bè)	69714
+56|hãy thử…|Khuyên người khác làm thử một việc.|입다 → 입어 보세요 ; 가다 → 가 보세요 ; 먹다 → 드셔 보세요|Người bán hàng hay nói: 입어 보세요, 드셔 보세요.
+> 손님, 그 원피스가 마음에 드시면 한번 ⟦입어 보세요⟧.	Quý khách thích chiếc váy đó thì mặc thử xem ạ.	76444
+> 가: 싸고 예쁜 물건을 사고 싶은데 어디에 가면 좋을까요? 나: 동대문 시장에 ⟦가 보세요⟧.	A: Tôi muốn mua đồ vừa rẻ vừa đẹp thì nên đi đâu ạ? B: Anh/chị thử đến chợ Dongdaemun xem.	60319
+> 이 약을 일주일만 ⟦먹어 보세요⟧. 그럼 병이 나을 거예요.	Anh/chị thử uống thuốc này một tuần xem. Bệnh sẽ khỏi thôi.	60346
