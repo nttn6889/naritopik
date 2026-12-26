@@ -315,3 +315,22 @@
 > 나는 커피 향기를 ⟦맡으면서⟧ 카페에 앉아 있었다.	Tôi ngồi trong quán, vừa ngồi vừa tận hưởng hương cà phê. (văn viết)	80267
 > 나는 거울을 ⟦보면서⟧ 머리를 가다듬었다.	Tôi vừa soi gương vừa chỉnh lại tóc. (văn viết)	61190
 > 지수는 거리를 ⟦돌아다니면서⟧ 쇼핑도 하고 구경도 했다.	Jisu vừa dạo phố vừa mua sắm, ngắm nghía. (văn viết)	85764
+# 2A Bài 1
+65|gọi là, tên là|Nói tên gọi của người, của đồ vật. Hay dùng khi tự giới thiệu hoặc khi cho biết một thứ tiếng Hàn gọi là gì.|김민수 → 김민수라고 해요 ; 떡볶이 → 떡볶이라고 해요 ; 비빔밥 → 비빔밥이라고 해요|Hỏi từ mới rất tiện: 이거 한국어로 뭐라고 해요? ; Muốn nói “gọi ai là…” thì thay 하다 bằng 부르다: (이)라고 부르다.
+> 처음 뵙겠습니다. 제 이름은 ⟦김민준이라고 합니다⟧.	Rất hân hạnh được gặp lần đầu. Tên tôi là Kim Minjun.	70075
+> 가: 아빠, 이 꽃은 이름이 뭐예요? 나: 응. 이 꽃은 ⟦백합이라고 하는⟧ 꽃이야.	A: Bố ơi, hoa này tên là gì ạ? B: Ừ, hoa này gọi là hoa loa kèn (bách hợp).	70075
+> 지수가 너보다 두 살이 많으니 ⟦언니라고 불러라⟧.	Jisu hơn con hai tuổi nên con hãy gọi là chị. (người lớn nói với bé gái, dùng 부르다)	70060
+66|để|Nêu mục đích của việc làm ở vế sau.|배우다 → 배우려고 ; 읽다 → 읽으려고 ; 만들다 → 만들려고|Vế sau không dùng câu bảo, câu rủ. ; Khác -(으)러: vế sau dùng được mọi động từ, không chỉ 가다, 오다.
+> 나는 질문을 ⟦하려고⟧ 손을 들었다.	Tôi giơ tay để đặt câu hỏi. (văn viết)	68846
+> 일찍 ⟦일어나려고⟧ 일찍 잤다.	Tôi đi ngủ sớm để dậy sớm. (văn viết)	68846
+> 할머니는 책을 ⟦읽으려고⟧ 안경을 찾고 계신다.	Bà đang tìm kính để đọc sách. (văn viết)	69067
+> 가: 뭘 그렇게 찾고 있어? 나: 전화를 ⟦걸려고⟧ 핸드폰을 찾는 중이야.	A: Cậu tìm gì mà kỹ thế? B: Mình đang tìm điện thoại để gọi điện. (bạn bè)	68846
+67|hoặc (làm)|Chọn một trong các việc hay tình huống.|보다 → 보거나 ; 읽다 → 읽거나|Danh từ thì dùng (이)나. ; Hay dùng để kể thói quen: 주말에는 자거나 책을 읽어요.
+> 민준은 주말에 보통 친구를 ⟦만나거나⟧ 영화를 본다.	Cuối tuần Minjun thường gặp bạn hoặc xem phim. (văn viết)	66346
+> 여유 있는 주말에는 주로 텔레비전을 ⟦보거나⟧ 해요.	Cuối tuần rảnh rỗi thì tôi chủ yếu xem tivi hay làm gì đó đại loại vậy.	66346
+> 가: 막내가 집에 있을 텐데 왜 전화를 안 받지? 나: 밖에 ⟦나갔거나⟧ 자고 ⟦있거나⟧ 둘 중 하나지, 뭐.	A: Chắc em út đang ở nhà mà sao không nghe máy nhỉ? B: Thì hoặc là ra ngoài rồi, hoặc là đang ngủ, một trong hai thôi.	66346
+68|hoặc (danh từ)|Chọn một trong hai danh từ.|커피 → 커피나 차 ; 빵 → 빵이나 과자|Khi viết trang trọng có thể dùng 또는. ; Nối hai động từ thì dùng -거나.
+> 가: 승규 생일 선물로 뭘 살까? 나: ⟦책이나⟧ 옷 같은 걸 사자.	A: Mua gì làm quà sinh nhật cho Seunggyu nhỉ? B: Mua sách hoặc quần áo gì đó đi. (bạn bè)	89214
+> 날도 더우니까 ⟦냉면이나⟧ 국수를 먹자.	Trời cũng nóng nên mình ăn mì lạnh hoặc mì nước đi. (bạn bè)	89214
+> 가: 출출한데 간식으로 ⟦케이크나⟧ 빵 같은 거 먹을래? 나: 케이크가 좋겠다.	A: Hơi đói rồi, ăn vặt bánh kem hoặc bánh mì gì đó không? B: Bánh kem đi. (bạn bè)	89218
+> 날씨가 더우니 ⟦산이나⟧ 바다로 여행을 가고 싶다.	Trời nóng nên tôi muốn đi du lịch lên núi hoặc ra biển.	89214
