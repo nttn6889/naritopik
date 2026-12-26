@@ -117,3 +117,22 @@
 > 그곳에는 학생⟦도⟧ 있고 회사원⟦도⟧ 있었어요.	Ở đó có cả học sinh và cả nhân viên công ty.	86258
 > 가: 올해부터 담배를 끊기로 했어. 나: 큰 결심을 하셨네요. 저⟦도⟧ 응원할게요.	A: Từ năm nay tôi quyết định bỏ thuốc lá. B: Quyết tâm lớn quá. Em cũng sẽ ủng hộ ạ.	66586
 > 아이스크림이 없으면 얼음물⟦도⟧ 괜찮아요.	Nếu không có kem thì nước đá cũng được.	86258
+# 1A Bài 7
+25|bất quy tắc ㅂ|Thân từ kết thúc bằng ㅂ, gặp đuôi bắt đầu bằng nguyên âm thì ㅂ đổi thành 우.|덥다 → 더워요 ; 맵다 → 매워요 ; 쉽다 → 쉬워요 ; 돕다 → 도와요|돕다, 곱다 đổi thành 오 khi gặp 아: 도와요. ; Các từ chia bình thường: 입다 → 입어요, 잡다 → 잡아요, 좁다 → 좁아요.
+> 한국어는 정말 ⟦어려워요⟧.	Tiếng Hàn khó thật đấy.	62232
+> 동생에게 언제나 ⟦고마워요⟧.	Lúc nào tôi cũng biết ơn em mình.	20041
+> 가: 시험 잘 봤어? 나: 응, 문제가 ⟦쉬워서⟧ 잘 본 것 같아.	A: Cậu thi tốt không? B: Ừ, đề dễ nên chắc là mình làm tốt. (bạn bè)	66314
+> 지수는 아버지를 ⟦도와⟧ 집안 청소를 했다.	Jisu giúp bố dọn dẹp nhà cửa. (văn viết)	85764
+26|nhưng|Nối hai ý trái ngược nhau.|비싸다 → 비싸지만 ; 맛있다 → 맛있지만 ; 갔다 → 갔지만|Danh từ thì dùng (이)지만: 학생이지만. ; Hay gặp trong lời mở đầu lịch sự: 미안하지만, 실례지만.
+> 가방이 마음에 ⟦들었지만⟧ 비싸서 사지 못했다.	Tôi thích cái túi nhưng đắt nên không mua được. (văn viết)	66318
+> 한국 사람들은 주식으로 밥을 ⟦먹지만⟧ 서양 사람들은 빵을 먹는다.	Người Hàn ăn cơm là món chính, nhưng người phương Tây thì ăn bánh mì. (văn viết)	23402
+> 회사 앞 레스토랑은 분위기도 좋고 음식도 ⟦맛있지만⟧ 가격이 좀 비싼 편이다.	Nhà hàng trước công ty không khí đẹp, món ăn cũng ngon, nhưng giá hơi đắt. (văn viết)	66318
+27|đuôi câu trang trọng|Dùng trong bản tin, thông báo, thuyết trình, quân đội, nơi làm việc, hoặc gặp khách hàng.|가다 → 갑니다 ; 먹다 → 먹습니다 ; 만들다 → 만듭니다|Câu hỏi: -습니까/ㅂ니까. ; Âm ㅂ trước ㄴ đọc thành [ㅁ]: 갑니다 [감니다].
+> 날씨가 많이 ⟦덥습니다⟧.	Trời rất nóng ạ.	79398
+> 오늘은 비가 많이 ⟦옵니다⟧.	Hôm nay mưa nhiều ạ.	79397
+> 지수는 지금 집에 ⟦없습니다⟧.	Jisu bây giờ không có nhà ạ.	79398
+> 민준이는 일찍 자고 일찍 ⟦일어납니다⟧.	Minjun ngủ sớm và dậy sớm.	79397
+28|và|Liệt kê đặc điểm hoặc sự việc ngang hàng nhau, không nói trước sau.|싸다 → 싸고 ; 맛있다 → 맛있고 ; 넓다 → 넓고|Đổi chỗ hai vế nghĩa vẫn vậy. Đây là chỗ khác với -고 chỉ trình tự. ; Hai vế nên cùng kiểu: hai điểm tốt hoặc hai điểm xấu.
+> 이것도 ⟦맛있고⟧ 저것도 맛있다.	Món này cũng ngon và món kia cũng ngon.	86258
+> 비가 몹시 ⟦내리고⟧ 바람도 심하게 분다.	Mưa rất to và gió cũng thổi mạnh. (văn viết)	78583
+> 가: 집에 아무도 없니? 나: 네. 아버지는 회사에 ⟦가시고⟧ 누나는 학교에 갔어요.	A: Nhà không có ai à? B: Vâng. Bố cháu đi làm, còn chị cháu đi học rồi ạ.	78583
