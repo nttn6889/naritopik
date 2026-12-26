@@ -473,3 +473,23 @@
 > 가: 밖에 비 와요? 나: 응, ⟦나갈 때⟧ 우산 쓰고 가거라.	A: Ngoài trời mưa ạ? B: Ừ, lúc ra ngoài thì che ô nhé. (người lớn nói với con cháu)	65173
 > 지수는 ⟦어렸을 때⟧부터 참 예뻤다.	Jisu xinh từ hồi còn nhỏ. (văn viết)	68719
 > ⟦크리스마스 때⟧ 남편은 나에게 따뜻한 목도리를 선물해 줬다.	Dịp Giáng sinh, chồng tặng tôi một chiếc khăn quàng ấm. (văn viết)	77245
+# 2A Bài 9
+97|…mà, …đấy ạ|Nói rồi bỏ lửng để chờ người nghe phản ứng, hoặc nhẹ nhàng phản đối. Cũng dùng khi thấy điều hơi bất ngờ.|좋다 → 좋은데요 ; 가다 → 가는데요 ; 학생 → 학생인데요|Trả lời điện thoại hay gặp: 전데요. ; Thái độ mềm hơn câu khẳng định thẳng. ; 있다, 없다 và quá khứ dùng 는데요: 있는데요, 갔는데요.
+> 저, 궁금한 게 ⟦있는데요⟧.	Dạ, em có điều muốn hỏi ạ.	85753
+> 가: 사장님 사무실에 계신가? 나: 방금 ⟦퇴근하셨는데요⟧.	A: Giám đốc có trong văn phòng không? B: Giám đốc vừa về rồi ạ.	85753
+> 저는 커피보다는 주스가 ⟦좋은데요⟧.	Tôi thì thích nước ép hơn cà phê ạ.	86130
+> 가: 내일 잠시 날 도와줄 시간이 있나? 나: 내일은 어머니 ⟦생신인데요⟧.	A: Mai có thời gian giúp tôi một lát không? B: Mai là sinh nhật mẹ em ạ.	85636
+98|đang (giữa lúc)|Đang ở giữa một việc.|먹다 → 먹는 중이에요 ; 회의 → 회의 중이에요|Hợp để báo bận: 운전 중이에요. ; Không dùng với tính từ, cũng không dùng cho trạng thái như 살다.
+> 가: 승규 씨, 하던 일은 다 됐어요? 나: 네, 잠깐만요. 지금 ⟦마무리하는 중이에요⟧.	A: Seunggyu ơi, việc đang làm xong chưa? B: Vâng, chờ tôi chút. Tôi đang làm nốt đây.	73752
+> 가: 뭘 그렇게 찾고 있어? 나: 전화를 걸려고 핸드폰을 ⟦찾는 중이야⟧.	A: Cậu tìm gì mà kỹ thế? B: Mình đang tìm điện thoại để gọi. (bạn bè)	68846
+> 가: 박 선생님 자리에 계신가요? 나: 지금 ⟦회의 중인데⟧ 곧 끝나니까 조금만 기다려 주세요.	A: Thầy/cô Park có ở chỗ không ạ? B: Thầy/cô đang họp nhưng sắp xong rồi, anh/chị chờ một chút nhé.	79404
+> 가: 부모님께서는 지금 집에 계시니? 나: 아니요. ⟦외출 중이라⟧ 지금 집에 안 계세요.	A: Bố mẹ cháu có nhà không? B: Không ạ. Bố mẹ cháu đang ra ngoài nên giờ không có nhà.	71372
+99|…ạ? (hỏi nhẹ nhàng)|Câu hỏi mềm và lịch sự hơn -아요/어요?|가다 → 가나요? ; 크다 → 큰가요? ; 학생 → 학생인가요? ; 왔다 → 왔나요?|Hợp khi hỏi người lạ hoặc hỏi thông tin: 어디에서 사나요? ; 있다, 없다 dùng 나요: 있나요?
+> 저녁을 ⟦먹었나요⟧?	Bạn ăn tối chưa ạ?	87438
+> 가: 의사 선생님, 제 팔이 이제 ⟦괜찮은가요⟧? 나: 네. 이제 내일 병원에 오셔서 이 깁스를 풀면 되겠네요.	A: Bác sĩ ơi, tay tôi giờ ổn rồi ạ? B: Vâng. Mai anh/chị đến viện tháo bột là được.	26412
+> 가: 이 배는 ⟦얼마인가요⟧? 나: 두 개에 오천 원이에요.	A: Lê này bao nhiêu tiền ạ? B: Hai quả năm nghìn won.	86572
+> 가: 지수는 아직 ⟦고등학생인가요⟧? 나: 아니요. 이번에 수능을 보았고 곧 대학생이 됩니다.	A: Jisu vẫn là học sinh cấp ba ạ? B: Không. Em ấy vừa thi đại học xong, sắp thành sinh viên rồi.	79397
+100|chỉ (còn)…, không… ngoài N|Ngoài N ra không còn gì khác. Vị ngữ luôn mang nghĩa phủ định: 없다, 안, 못, 모르다.|하나 → 하나밖에 없어요 ; 물 → 물밖에 안 마셔요|만 và 밖에 cùng dịch là “chỉ” nhưng 밖에 cho cảm giác ít, không đủ. ; Không ghép với câu khẳng định: 하나만 있어요 hoặc 하나밖에 없어요.
+> 가: 전 ⟦닭고기밖에 못⟧ 먹어요. 나: 그럼 치킨 시켜 먹자.	A: Em chỉ ăn được thịt gà thôi ạ. B: Vậy gọi gà rán ăn đi.	80595
+> 가: 어떡해. 입장권은 만 원인데 지금 칠천 ⟦원밖에 없어⟧. 나: 내가 삼천 원은 빌려줄게.	A: Làm sao đây. Vé vào cửa mười nghìn won mà mình chỉ có bảy nghìn. B: Mình cho cậu vay ba nghìn. (bạn bè)	70070
+> 승규는 숙제를 ⟦조금밖에 못했다⟧.	Seunggyu chỉ làm được một ít bài tập. (văn viết)	70070
