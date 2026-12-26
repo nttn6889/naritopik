@@ -96,3 +96,24 @@
 > 밥 먹을 거니까 손을 ⟦씻고⟧ 오너라.	Sắp ăn cơm rồi, con rửa tay rồi vào đây.	78583
 > 가: 지수야, 숙제는 ⟦하고⟧ 자야지. 나: 졸린데 그냥 자면 안 돼요?	A: Jisu à, phải làm bài tập rồi mới ngủ chứ. B: Con buồn ngủ, cứ thế đi ngủ không được ạ?	78583
 > 그는 고등학교를 ⟦졸업하고⟧ 고향을 떠났다.	Anh ấy tốt nghiệp cấp ba rồi rời quê. (văn viết)	86355
+# 1A Bài 6
+21|hãy…, mời…|Mời, nhờ hoặc bảo người khác làm việc gì một cách lịch sự.|가다 → 가세요 ; 앉다 → 앉으세요 ; 만들다 → 만드세요|먹다/마시다 đổi thành 드세요, 자다 thành 주무세요. ; Trang trọng hơn: -(으)십시오. ; Cũng dùng khi hỏi, kể về người lớn tuổi để tỏ ý kính trọng: 어디 가세요?
+> 이쪽으로 와서 ⟦앉으세요⟧.	Mời bạn lại đây ngồi.	86609
+> 그곳으로 한 번에 가시려면 버스를 ⟦타세요⟧.	Nếu muốn đi thẳng một chuyến đến đó thì bạn hãy đi xe buýt.	86558
+> 제 뒤로 줄을 ⟦서세요⟧.	Xin hãy xếp hàng sau tôi.	67477
+> 점심을 못 드셔서 허기지실 텐데 이거라도 ⟦드세요⟧.	Bác chưa ăn trưa chắc đói rồi, bác ăn tạm cái này đi ạ.	86558
+22|đơn vị đếm|Tiếng Hàn đếm theo thứ tự: đồ vật, số thuần Hàn, đơn vị. Mỗi loại đồ có đơn vị riêng.|사과 한 개 ; 맥주 두 병 ; 커피 세 잔 ; 냉면 네 그릇|하나, 둘, 셋, 넷, 스물 đổi thành 한, 두, 세, 네, 스무 khi đứng trước đơn vị. ; Thêm vài đơn vị hay gặp: 명 người, 권 quyển, 장 tờ, 마리 con.
+> 승규는 야구 중계를 보며 맥주 두 ⟦병⟧을 마셨다.	Seunggyu vừa xem truyền hình bóng chày vừa uống hai chai bia.	62777
+> 남자는 커피숍에 들어가 커피 두 ⟦잔⟧을 주문했다.	Người đàn ông vào quán cà phê và gọi hai cốc cà phê.	17371
+> 우리는 포장마차에 가서 우동 두 ⟦그릇⟧을 시켜 먹었다.	Chúng tôi ra quán vỉa hè gọi hai bát mì udon ăn.	31674
+> 가: 형. 나 과자 한 ⟦개⟧만 주라. 나: 하나는 너무 적으니까 세 ⟦개⟧ 줄게.	A: Anh ơi, cho em một cái bánh thôi. B: Một cái thì ít quá, anh cho em ba cái.	22784
+23|N thì… (tả trạng thái)|Tả tính chất, trạng thái của người hay vật. Tính từ tiếng Hàn tự làm vị ngữ, không cần chữ “là”.|좋다 → 좋아요 ; 크다 → 커요 ; 맛있다 → 맛있어요 ; 조용하다 → 조용해요|Không ghép 이에요 vào tính từ: nói 예뻐요, không nói 예쁘이에요.
+> 음악이 아주 ⟦좋아요⟧.	Nhạc hay lắm.	79033
+> 지수는 얼굴이 정말 ⟦예뻐요⟧.	Jisu có gương mặt thật xinh.	89697
+> 가: 자, 이거 건강에 좋은 거니까 좀 먹어. 나: 이게 뭔데요? 맛이 너무 ⟦써요⟧.	A: Này, cái này tốt cho sức khỏe, ăn một chút đi. B: Cái gì đây ạ? Vị đắng quá.	79033
+> 이 약은 건강에 아주 ⟦좋아요⟧.	Thuốc này rất tốt cho sức khỏe.	79033
+24|cũng|Thêm một người, một vật cùng chung điều vừa nói.|저 → 저도 ; 동생 → 동생도 ; 학교에서 → 학교에서도|도 thay chỗ của 은/는, 이/가, 을/를, không đứng cạnh nhau. ; Trong câu phủ định nghĩa là “cũng không”: 저도 몰라요.
+> 이것⟦도⟧ 괜찮으시다면 좀 드세요.	Nếu được thì mời bác dùng thử cả món này nữa.	86258
+> 그곳에는 학생⟦도⟧ 있고 회사원⟦도⟧ 있었어요.	Ở đó có cả học sinh và cả nhân viên công ty.	86258
+> 가: 올해부터 담배를 끊기로 했어. 나: 큰 결심을 하셨네요. 저⟦도⟧ 응원할게요.	A: Từ năm nay tôi quyết định bỏ thuốc lá. B: Quyết tâm lớn quá. Em cũng sẽ ủng hộ ạ.	66586
+> 아이스크림이 없으면 얼음물⟦도⟧ 괜찮아요.	Nếu không có kem thì nước đá cũng được.	86258
