@@ -215,3 +215,22 @@
 > 내가 그 동네는 처음 가 보는데 몇 번 버스 타고 ⟦가야 돼⟧?	Khu đó mình đi lần đầu, phải đi xe buýt số mấy? (bạn bè)	62417
 > 가: 얘, 이 주스 한 잔만 마시고 가렴. 나: 엄마, 늦어서 지금 빨리 나가 ⟦봐야 돼요⟧.	A: Con ơi, uống cốc nước ép này rồi hẵng đi. B: Mẹ ơi, con muộn rồi, giờ phải đi nhanh ạ.	26899
 > 다음 주에 회사 일로 출장을 ⟦가야 해요⟧.	Tuần sau tôi phải đi công tác vì việc công ty.	86355
+# 1B Bài 12
+45|…phải không? / …nhỉ?|Hỏi lại điều mình gần như đã chắc, mong người nghe đồng tình.|춥다 → 춥지요? ; 가다 → 가지요? ; 학생 → 학생이지요?|Khi nói thường rút gọn thành 죠: 맞죠? ; Quá khứ: 갔지요?
+> 보세요, 제 말이 ⟦맞지요⟧?	Đấy, tôi nói đúng mà, phải không?	85770
+> 어제는 눈이 정말 많이 ⟦왔지요⟧?	Hôm qua tuyết rơi nhiều thật, phải không ạ?	85770
+> 가: 에어컨 틀었어? 나: 네. 이제 좀 ⟦시원하지요⟧?	A: Con bật điều hòa rồi à? B: Vâng. Giờ mát hơn rồi phải không ạ?	85770
+> 가: 승규가 ⟦초등학생이지요⟧? 나: 아니요, 올해 여섯 살이니까 다다음 해에 초등학생이 돼요.	A: Seunggyu là học sinh tiểu học phải không ạ? B: Không, năm nay cháu sáu tuổi nên năm sau nữa mới vào tiểu học.	24432
+46|đang|Hành động đang diễn ra, hoặc đang kéo dài trong thời gian này.|먹다 → 먹고 있어요 ; 살다 → 살고 있어요 ; 공부하다 → 공부하고 있어요|Kính ngữ: -고 계시다. ; Với 입다, 쓰다, 신다 thường có nghĩa “đang mặc, đội, đi (giày)”.
+> 학생들은 지금 교실에서 수업을 ⟦듣고 있다⟧.	Các học sinh hiện đang nghe giảng trong lớp. (văn viết)	62523
+> 가: 뭘 그렇게 ⟦찾고 있어⟧? 나: 전화를 걸려고 핸드폰을 찾는 중이야.	A: Cậu đang tìm gì mà kỹ thế? B: Mình đang tìm điện thoại để gọi. (bạn bè)	68846
+> 가: 요즘 별일 없으시지요? 나: 네, 아무 일 없이 잘 ⟦지내고 있습니다⟧.	A: Dạo này anh/chị vẫn ổn chứ ạ? B: Vâng, tôi vẫn đang sống tốt, không có chuyện gì cả. (trang trọng)	89917
+47|không thể, không… được|Muốn làm nhưng không làm được, do khả năng hoặc hoàn cảnh.|가다 → 못 가요 ; 먹다 → 못 먹어요 ; 운전하다 → 운전 못 해요|안 là không làm, 못 là không làm được. ; Chú ý biến âm: 못 가요 [몯까요], 못 먹어요 [몬머거요].
+> 지수는 시간이 없어서 식사도 ⟦못 했다⟧.	Jisu không có thời gian nên cả cơm cũng không ăn được. (văn viết)	80215
+> 내일 비가 온다고 하니 소풍은 ⟦못 가겠네요⟧?	Nghe nói mai mưa, vậy là không đi dã ngoại được rồi nhỉ?	85934
+> 가: 전 닭고기밖에 ⟦못 먹어요⟧. 나: 그럼 치킨 시켜 먹자.	A: Em chỉ ăn được thịt gà thôi ạ. B: Vậy mình gọi gà rán ăn đi.	80595
+48|vì… nên…|Nêu lý do dẫn đến kết quả.|바쁘다 → 바빠서 ; 늦다 → 늦어서 ; 피곤하다 → 피곤해서|Vế sau không dùng câu bảo, rủ (-세요, -ㅂ시다). Khi đó đổi sang -(으)니까. ; Không chia quá khứ trước 서. ; Xin lỗi, cảm ơn dùng mẫu này: 늦어서 죄송합니다.
+> 나는 이번 방학에 고향에 갈 수 ⟦있어서⟧ 너무 기쁘다.	Kỳ nghỉ này được về quê nên tôi vui lắm. (văn viết)	68797
+> 지수는 어제 잠을 못 ⟦자서⟧ 하루 종일 피곤했다.	Hôm qua Jisu không ngủ được nên mệt cả ngày. (văn viết)	80220
+> 나는 운동 후에 목이 ⟦말라서⟧ 시원한 물을 마셨다.	Sau khi tập thể dục, tôi khát nên đã uống nước mát. (văn viết)	17596
+> 가: 이곳 생활은 좀 어떠십니까? 나: 네, 공기도 좋고 ⟦조용해서⟧ 좋아요.	A: Cuộc sống ở đây thế nào ạ? B: Vâng, không khí trong lành lại yên tĩnh nên tôi thích lắm.	71130
