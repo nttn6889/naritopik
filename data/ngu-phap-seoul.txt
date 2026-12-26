@@ -76,3 +76,23 @@
 > 우리 가게는 지하철역 바로 ⟦옆에⟧ 있다.	Cửa hàng của tôi ở ngay cạnh ga tàu điện ngầm.	68797
 > 나는 친구들과 극장 ⟦앞에서⟧ 만나기로 하였다.	Tôi hẹn gặp các bạn ở trước rạp.	78624
 > 가: 유민아, 우리 오늘 어디로 운동하러 갈까? 나: 학교 ⟦뒤에⟧ 있는 산으로 가자.	A: Yumin à, hôm nay mình đi tập thể dục ở đâu nhỉ? B: Đi lên ngọn núi ở sau trường đi.	67477
+# 1A Bài 5
+17|ngày tháng và thứ|Đọc theo thứ tự năm, tháng, ngày, thứ, bằng số Hán Hàn.|3/5 → 삼월 오일 ; thứ hai → 월요일 ; ngày mấy → 며칠|Hai tháng đọc khác: tháng 6 là 유월, tháng 10 là 시월. ; Hỏi thứ: 무슨 요일이에요? Hỏi ngày: 며칠이에요?
+> 가: 다음 회의는 며칠입니까? 나: ⟦5월 4일⟧입니다.	A: Cuộc họp tới là ngày mấy ạ? B: Ngày 4 tháng 5 ạ.	36676
+> 가: 오늘이 ⟦몇 월 며칠⟧이지? 나: 그러게, 나도 기억이 안 나네. 달력 좀 보자.	A: Hôm nay là ngày mấy tháng mấy nhỉ? B: Ừ nhỉ, mình cũng không nhớ. Xem lịch đi.	69603
+> 가: 오늘 ⟦일요일⟧인데 회사에 가요? 나: 네, 일이 많아서 주말에도 회사에 가야 돼요.	A: Hôm nay Chủ nhật mà bạn đi làm à? B: Vâng, nhiều việc nên cuối tuần tôi cũng phải đến công ty.	30198
+> 가: 그럼 다음에 언제 만날까요? 나: 음, 이번 주 ⟦목요일⟧은 어때요?	A: Vậy lần tới khi nào mình gặp nhau? B: Ừm, thứ Năm tuần này thế nào?	55874
+18|vào (lúc)|Gắn sau từ chỉ thời gian để nói việc xảy ra khi nào.|주말 → 주말에 ; 세 시 → 세 시에 ; 월요일 → 월요일에|Không gắn 에 sau 오늘, 어제, 내일, 지금. ; Hai từ thời gian liền nhau thì chỉ gắn 에 một lần ở cuối: 토요일 아침에.
+> 우리 여섯 시⟦에⟧ 만나서 같이 저녁을 먹어요.	Chúng ta gặp nhau lúc sáu giờ rồi cùng ăn tối nhé.	86572
+> 가: 무슨 요일⟦에⟧ 테니스를 쳐요? 나: 화요일과 목요일⟦에⟧ 테니스를 쳐요.	A: Bạn chơi tennis vào thứ mấy? B: Tôi chơi tennis vào thứ Ba và thứ Năm.	67865
+> 가: 토요일⟦에⟧도 병원 문 여나요? 나: 네, 그런데 토요일⟦에⟧는 한 시⟦에⟧ 진료가 끝나요.	A: Thứ Bảy bệnh viện cũng mở cửa ạ? B: Vâng, nhưng thứ Bảy thì một giờ là hết giờ khám.	30214
+> 가: 주말⟦에⟧ 보통 뭘 해요? 나: 저는 집에서 게임을 해요.	A: Cuối tuần bạn thường làm gì? B: Tôi chơi game ở nhà.	86355
+19|đã (thì quá khứ)|Chen giữa thân từ và đuôi câu để nói việc đã xảy ra.|가다 → 갔어요 ; 먹다 → 먹었어요 ; 공부하다 → 공부했어요 ; 마시다 → 마셨어요|Sau 았/었 luôn là 어요: 갔어요, không phải 갔아요. ; Danh từ: 학생이었어요, 의사였어요.
+> 우리는 그날 처음 ⟦만났어요⟧.	Chúng tôi gặp nhau lần đầu vào ngày hôm đó.	86571
+> 민준이는 우산 가지고 ⟦갔어요⟧?	Minjun có mang ô đi không?	85851
+> 가족과 함께 경주로 여행을 ⟦왔어요⟧.	Tôi đi du lịch Gyeongju cùng gia đình.	86355
+> 가: 민준 씨, 보고서를 어디에 ⟦뒀어요⟧? 나: 책장에 꽂아 ⟦놓았어요⟧.	A: Minjun ơi, bạn để bản báo cáo ở đâu rồi? B: Tôi cất trên giá sách rồi.	86572
+20|rồi (làm việc tiếp theo)|Nối hai hành động theo thứ tự trước sau. Việc trước xong thì đến việc sau.|씻다 → 씻고 ; 먹다 → 먹고 ; 숙제하다 → 숙제하고|Thì quá khứ chỉ chia ở động từ cuối: 밥을 먹고 잤어요. ; Hai việc độc lập nhau. Nếu việc sau dựa vào việc trước thì dùng -아서/어서.
+> 밥 먹을 거니까 손을 ⟦씻고⟧ 오너라.	Sắp ăn cơm rồi, con rửa tay rồi vào đây.	78583
+> 가: 지수야, 숙제는 ⟦하고⟧ 자야지. 나: 졸린데 그냥 자면 안 돼요?	A: Jisu à, phải làm bài tập rồi mới ngủ chứ. B: Con buồn ngủ, cứ thế đi ngủ không được ạ?	78583
+> 그는 고등학교를 ⟦졸업하고⟧ 고향을 떠났다.	Anh ấy tốt nghiệp cấp ba rồi rời quê. (văn viết)	86355
