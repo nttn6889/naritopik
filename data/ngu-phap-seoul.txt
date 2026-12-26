@@ -493,3 +493,24 @@
 > 가: 전 ⟦닭고기밖에 못⟧ 먹어요. 나: 그럼 치킨 시켜 먹자.	A: Em chỉ ăn được thịt gà thôi ạ. B: Vậy gọi gà rán ăn đi.	80595
 > 가: 어떡해. 입장권은 만 원인데 지금 칠천 ⟦원밖에 없어⟧. 나: 내가 삼천 원은 빌려줄게.	A: Làm sao đây. Vé vào cửa mười nghìn won mà mình chỉ có bảy nghìn. B: Mình cho cậu vay ba nghìn. (bạn bè)	70070
 > 승규는 숙제를 ⟦조금밖에 못했다⟧.	Seunggyu chỉ làm được một ít bài tập. (văn viết)	70070
+# 2B Bài 10
+101|trong số N|Chọn một trong một nhóm.|과일 → 과일 중에서 ; 친구들 → 친구들 중에|Hay đi với 제일, 가장. ; Nhóm là nơi chốn thì dùng 에서: 한국에서 제일 높은 산.
+> 언니는 ⟦과일 중에⟧ 사과를 제일 좋아한다.	Chị tôi thích táo nhất trong các loại quả. (văn viết)	66371
+> 가: 너희 쌍둥이구나. ⟦둘 중에⟧ 누가 동생이니? 나: 십 분 늦게 태어나서 제가 동생이에요.	A: Hai cháu là sinh đôi à. Trong hai đứa ai là em? B: Cháu sinh sau mười phút nên cháu là em ạ.	70748
+> 유민이는 여러 개의 ⟦모자 중에서⟧ 무엇을 쓸까 고민했다.	Yumin phân vân không biết đội cái nào trong mấy chiếc mũ. (văn viết)	22784
+> 나는 요즘 상영하는 ⟦영화 중에⟧ 이 영화만 보고 싶어.	Trong các phim đang chiếu dạo này, mình chỉ muốn xem phim này thôi. (bạn bè)	86554
+102|cách nói thân mật|Nói với bạn bè, người nhỏ tuổi hơn hoặc người nhà.|가요 → 가 ; 먹었어요 → 먹었어 ; 학생이에요 → 학생이야 ; 친구예요 → 친구야 ; 가세요 → 가|Đổi cả đại từ và câu đáp: 저 → 나, 네 → 응. ; Rủ thì dùng -자: 먹자. ; Chưa thân mà nói 반말 là thất lễ, nên hỏi trước: 말 놓아도 돼요?
+> 가: 너는 취미가 ⟦뭐야⟧? 나: 내 취미는 낚시와 ⟦운동이야⟧.	A: Sở thích của cậu là gì? B: Sở thích của mình là câu cá và thể thao. (bạn bè)	78628
+> 가: 너 어디 ⟦가⟧? 나: ⟦응⟧. 도서관에 책 빌리러 ⟦가⟧.	A: Cậu đi đâu đấy? B: Ừ. Mình đến thư viện mượn sách. (bạn bè)	80300
+> 가: 어제 보러 간 영화는 ⟦재미있었어⟧? 나: ⟦응⟧. 정말 ⟦괜찮았어⟧.	A: Phim hôm qua cậu đi xem có hay không? B: Ừ. Hay lắm. (bạn bè)	66954
+> 가: 점심에 뭘 ⟦먹지⟧? 나: 라면 끓여서 국물에 밥 말아 ⟦먹자⟧.	A: Trưa ăn gì nhỉ? B: Nấu mì rồi chan nước mì với cơm ăn đi. (bạn bè)	62270
+103|(tôi) sẽ, (bạn)… không?|Nói điều mình chọn, mình thích làm, hoặc hỏi ý người nghe.|가다 → 갈래요 ; 먹다 → 먹을래요 ; 만들다 → 만들래요|Chỉ dùng với người gần gũi, không dùng trong tình huống trang trọng. ; 안 할래요 là từ chối khá thẳng.
+> 저는 집에서 ⟦쉴래요⟧.	Em sẽ nghỉ ở nhà ạ.	88112
+> 내일 산에 갈 때 몇 시에 ⟦출발할래요⟧?	Mai đi núi thì bạn muốn xuất phát lúc mấy giờ?	88112
+> 다리가 아파 보이는데 여기에 ⟦앉을래요⟧?	Trông bạn có vẻ đau chân, bạn ngồi đây không?	86749
+> 가: 피자가 맛있는데 좀 ⟦먹을래요⟧? 나: 안 그래도 출출하던 참인데 잘됐네요.	A: Pizza ngon lắm, bạn ăn một chút không? B: Tôi cũng đang hơi đói, may quá.	86749
+104|nhưng, còn… thì (đối lập)|Đặt hai điều khác nhau cạnh nhau.|비싸다 → 비싼데 ; 먹다 → 먹는데 ; 부자 → 부자인데|Thường gắn 은/는 vào hai thứ đem so. ; Nhẹ và mềm hơn -지만. ; Quá khứ dùng 았는데/었는데 cho cả động từ, tính từ.
+> 어제는 날씨가 ⟦맑았는데⟧ 오늘은 비가 내린다.	Hôm qua trời nắng đẹp còn hôm nay thì mưa. (văn viết)	67075
+> 가: 밖에 바람이 많이 불어요? 나: 아침에는 많이 ⟦불었는데⟧ 지금은 괜찮아요.	A: Ngoài trời gió to không ạ? B: Buổi sáng gió to nhưng giờ thì ổn rồi.	85851
+> 이 옷은 ⟦예쁜데⟧ 얇아서 날이 따뜻할 때 입어야겠다.	Áo này đẹp nhưng mỏng, chắc phải đợi trời ấm mới mặc.	85132
+> 다른 사람들은 모두 ⟦도착했는데⟧ 아직 승규만 오지 않았다.	Mọi người đến đủ cả rồi mà mỗi Seunggyu vẫn chưa đến. (văn viết)	72587
