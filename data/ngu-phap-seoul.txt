@@ -452,3 +452,24 @@
 > 기차를 타고 ⟦가다가⟧ 친구를 만났다.	Tôi đang đi tàu thì gặp bạn. (văn viết)	85740
 > 잠을 ⟦자다가⟧ 무서운 꿈을 꾸었다.	Đang ngủ thì tôi mơ thấy ác mộng. (văn viết)	85740
 > 가: 승규야, 왜 책상 위에 엎드려서 자고 있어? 나: 공부를 ⟦하다가⟧ 잠이 들어 버렸어요.	A: Seunggyu à, sao lại gục trên bàn ngủ thế? B: Em đang học thì ngủ quên mất ạ.	85740
+# 2A Bài 8
+93|chắc là… nhỉ / hẳn là|Đoán ngay từ điều vừa nghe, vừa thấy.|맛있다 → 맛있겠어요 ; 힘들다 → 힘들겠어요 ; 피곤했다 → 피곤했겠어요|Nghe chuyện người khác rồi chia sẻ: 힘들겠어요, 좋겠어요. ; Chủ ngữ là “tôi” và đi với động từ thì 겠 thường là ý chí: 제가 하겠습니다.
+> 가: 이게 뭐야? ⟦맛있겠다⟧. 나: 새우, 오징어 등 각종 해물이 들어간 해물 볶음밥이야!	A: Cái gì đây? Trông ngon thế. B: Cơm rang hải sản có tôm, mực và đủ loại hải sản đấy! (bạn bè)	59933
+> 가: 고갯길이 좁고 구불구불해. 나: 그러게. 고개를 넘으려면 꽤 ⟦힘들겠어⟧.	A: Đường đèo vừa hẹp vừa ngoằn ngoèo. B: Ừ nhỉ. Vượt đèo chắc là vất vả lắm. (bạn bè)	28006
+> 지금 출발하면 약속 시간에 조금 ⟦늦겠구나⟧.	Bây giờ mới đi thì chắc sẽ trễ hẹn một chút đấy.	90137
+> 수업이 벌써 ⟦끝났겠다⟧.	Chắc là lớp học tan rồi.	90137
+94|vì N, tại N|Danh từ là nguyên nhân gây ra việc gì, thường là việc không hay.|비 → 비 때문에 ; 감기 → 감기 때문에|Nguyên nhân tốt thì nên dùng 덕분에. ; 학생 때문에 là “tại học sinh”, khác với 학생이기 때문에 “vì là học sinh”. ; Vế sau không dùng câu bảo hay câu rủ.
+> 밤새 쌓인 ⟦눈 때문에⟧ 길이 막혔다.	Vì tuyết phủ suốt đêm nên đường bị tắc. (văn viết)	78634
+> ⟦몸살 때문에⟧ 지금 몸이 너무 추워.	Mình bị cảm mỏi người nên giờ thấy lạnh lắm. (bạn bè)	72146
+> 오늘 아침에 와서야 ⟦비 때문에⟧ 소풍이 취소되었다고 연락이 왔다.	Mãi đến sáng nay mới có tin báo là buổi dã ngoại bị hủy vì mưa. (văn viết)	69514
+> 가: 아이 학교가 집에서 꽤 멀다면서요? 나: 네, 아이 ⟦학교 때문에⟧ 이사를 생각하고 있어요.	A: Nghe nói trường của cháu khá xa nhà phải không ạ? B: Vâng, vì trường của cháu nên tôi đang tính chuyển nhà.	64555
+95|mất rồi / xong hẳn|Việc đã xong hoàn toàn, kèm cảm giác tiếc hoặc nhẹ người.|먹다 → 먹어 버렸어요 ; 가다 → 가 버렸어요 ; 잊다 → 잊어버렸어요|Tiếc hay nhẹ người thì phải nhìn vào ngữ cảnh. ; 잊어버리다, 잃어버리다 là một từ nên viết liền.
+> 승규는 배가 고파 동생 몫까지 다 ⟦먹어 버렸다⟧.	Seunggyu đói bụng nên ăn hết sạch cả phần của em. (văn viết)	73417
+> 나는 지하철에서 졸다가 그만 내릴 역을 ⟦지나쳐 버렸다⟧.	Tôi ngủ gật trên tàu điện ngầm nên đi quá mất ga cần xuống. (văn viết)	73417
+> 가: 아침 시간 동안 뭘 했니? 나: 청소하고 빨래 좀 했더니 다 ⟦가 버렸네⟧.	A: Buổi sáng cậu làm gì? B: Dọn dẹp với giặt giũ một chút là hết veo cả buổi rồi. (bạn bè)	62841
+> 친구가 내 볼펜을 자기 것으로 잘못 알고서 ⟦가져가 버렸다⟧.	Bạn tôi tưởng nhầm bút bi của tôi là của mình nên cầm đi mất rồi. (văn viết)	89445
+96|khi, lúc|Thời điểm một việc hay trạng thái diễn ra.|가다 → 갈 때 ; 먹다 → 먹을 때 ; 덥다 → 더울 때|Danh từ gắn thẳng: 방학 때, 휴가 때. Không nói 오전 때 hay 월요일 때. ; Việc đã xong hoặc đã qua thì dùng -았을/었을 때: 어렸을 때.
+> 한국에서는 집 안으로 ⟦들어갈 때⟧ 신발을 벗고 들어간다.	Ở Hàn Quốc, khi vào nhà người ta cởi giày ra. (văn viết)	30213
+> 가: 밖에 비 와요? 나: 응, ⟦나갈 때⟧ 우산 쓰고 가거라.	A: Ngoài trời mưa ạ? B: Ừ, lúc ra ngoài thì che ô nhé. (người lớn nói với con cháu)	65173
+> 지수는 ⟦어렸을 때⟧부터 참 예뻤다.	Jisu xinh từ hồi còn nhỏ. (văn viết)	68719
+> ⟦크리스마스 때⟧ 남편은 나에게 따뜻한 목도리를 선물해 줬다.	Dịp Giáng sinh, chồng tặng tôi một chiếc khăn quàng ấm. (văn viết)	77245
