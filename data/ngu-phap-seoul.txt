@@ -373,3 +373,18 @@
 > 나는 휴가 때 책을 ⟦읽을 계획⟧이다.	Tôi dự định đọc sách vào kỳ nghỉ. (văn viết)	69058
 > 가: 너 다음 주에 휴가라며? 나: 응. 여행을 ⟦갈 생각⟧을 하니 벌써부터 무척 설레.	A: Nghe nói tuần sau cậu nghỉ phép hả? B: Ừ. Nghĩ đến chuyện sắp đi du lịch là mình đã háo hức lắm rồi. (bạn bè)	69057
 > 가: 어떡해! 노트북을 잃어버렸어. 나: 너무 걱정하지 마. ⟦찾을 방법⟧이 있을 거야.	A: Làm sao đây! Mình làm mất laptop rồi. B: Đừng lo quá. Sẽ có cách tìm lại thôi. (bạn bè)	69058
+# 2A Bài 4
+77|hình như, có vẻ|Đoán về hiện tại dựa vào điều đang thấy, hoặc nói ý kiến cho mềm.|바쁘다 → 바쁜 것 같아요 ; 오다 → 오는 것 같아요 ; 학생 → 학생인 것 같아요|Người Hàn hay dùng để tránh nói quá chắc: 맛있는 것 같아요. ; 있다, 없다 dùng 는: 있는 것 같아요, 없는 것 같아요.
+> 가: 밖에 비는 그쳤니? 나: 아니요. 아직 ⟦오는 것 같아요⟧.	A: Ngoài trời tạnh mưa chưa? B: Chưa ạ. Hình như vẫn đang mưa.	71831
+> 집에 누군가 ⟦있는 것 같아요⟧.	Hình như có ai đó ở nhà.	71831
+> 승규가 기분이 ⟦좋은 것 같은데⟧ 무슨 좋은 일이 있나?	Seunggyu có vẻ đang vui, có chuyện gì tốt à?	71830
+> 가: 우리 이제 어디로 가야 해? 나: 지도를 보니까 이쪽이 맞는 ⟦길인 것 같아⟧.	A: Giờ mình phải đi đường nào? B: Xem bản đồ thì hình như đường này đúng. (bạn bè)	71694
+78|hơn (so với)|Đặt sau thứ đem ra làm mốc so sánh.|어제 → 어제보다 ; 동생 → 동생보다|Thường thêm 더: 어제보다 더 추워요. ; “A hơn B” trong tiếng Hàn là “A가 B보다…”, 보다 đi với B.
+> ⟦기차보다⟧ 비행기가 빠르지만 요금이 비싸다.	Máy bay nhanh hơn tàu hỏa nhưng giá vé đắt. (văn viết)	70060
+> 지수가 ⟦너보다⟧ 두 살이 많으니 언니라고 불러라.	Jisu hơn con hai tuổi nên con hãy gọi là chị. (người lớn nói với bé gái)	70060
+> 가: 선생님 말씀대로 보고서를 수정했어요. 나: 그래. ⟦처음보다⟧ 훨씬 나아졌구나.	A: Em đã sửa báo cáo theo lời thầy/cô rồi ạ. B: Ừ. Tốt hơn hẳn lúc đầu đấy.	70060
+79|ước gì, mong là|Bày tỏ điều mình mong.|크다 → 컸으면 좋겠어요 ; 오다 → 왔으면 좋겠어요 ; 있다 → 있었으면 좋겠어요|Có 았/었 nhưng không phải quá khứ, mà là mong ước. ; -(으)면 좋겠다 cũng dùng được, nhẹ hơn.
+> 이번 크리스마스에는 눈이 ⟦왔으면 좋겠어⟧!	Ước gì Giáng sinh này có tuyết rơi!	86270
+> 가: 내일이 소풍인데 비가 너무 많이 와. 나: 그러게. 내일은 날씨가 ⟦맑았으면 좋겠네⟧.	A: Mai đi dã ngoại mà mưa to quá. B: Ừ nhỉ. Mong là ngày mai trời nắng đẹp. (bạn bè)	86270
+> 우리 아들 감기가 빨리 ⟦나았으면 좋겠는데⟧.	Mong sao con trai tôi mau khỏi cảm.	86270
+> 제가 조금이라도 도움이 ⟦되었으면 좋겠습니다⟧.	Tôi mong mình giúp được dù chỉ một chút. (trang trọng)	86271
