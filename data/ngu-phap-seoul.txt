@@ -37,3 +37,22 @@
 > 가: 민준아. 나가서 양파⟦하고⟧ 두부 좀 사오렴. 나: 네, 엄마.	A: Minjun à, ra ngoài mua giúp mẹ hành tây và đậu phụ nhé. B: Vâng, mẹ.	78635
 > 나는 백화점에 가 바지⟦와⟧ 양말을 샀다.	Tôi đến trung tâm thương mại mua quần và tất.	78628
 > 승규는 가방에 책⟦과⟧ 노트를 정리해 넣었다.	Seunggyu xếp sách và vở vào cặp.	78624
+# 1A Bài 3
+9|đuôi câu lịch sự thân mật (hiện tại)|Đuôi câu dùng nhiều nhất trong đời sống. Kể việc đang làm, việc hay làm, hoặc hỏi người khác.|가다 → 가요 ; 먹다 → 먹어요 ; 공부하다 → 공부해요 ; 마시다 → 마셔요|Nguyên âm cuối là ㅏ hoặc ㅗ thì gắn 아요, còn lại gắn 어요, 하다 thành 해요. ; Tùy ngữ điệu, một câu có thể là kể, hỏi hoặc rủ.
+> 날씨가 정말 ⟦좋아요⟧.	Thời tiết đẹp thật đấy.	86568
+> 그 사람은 어디에 ⟦살아요⟧?	Người đó sống ở đâu?	86568
+> 가: 지금 밖에 날씨가 어때요? 나: 흐리고 바람이 많이 ⟦불어요⟧.	A: Bây giờ thời tiết bên ngoài thế nào? B: Trời âm u và gió thổi nhiều.	86571
+> 가: 버스만 기다리다가는 늦겠는데? 나: 그럼 우리 택시를 ⟦타요⟧.	A: Cứ đợi xe buýt thì muộn mất. B: Vậy chúng ta đi taxi đi. (dùng để rủ)	86568
+10|trợ từ tân ngữ|Đánh dấu thứ chịu tác động của động từ: ăn cái gì, xem cái gì, gặp ai.|커피 → 커피를 ; 밥 → 밥을|Động từ 만나다 (gặp), 타다 (đi xe) cũng dùng 을/를: 친구를 만나요, 버스를 타요. ; Khi nói hay được lược bỏ.
+> 가: 주말에 보통 ⟦뭘⟧ 해요? 나: 저는 집에서 게임⟦을⟧ 해요.	A: Cuối tuần bạn thường làm gì? B: Tôi chơi game ở nhà. (뭘 là 무엇을 nói gọn)	86355
+> 우리 여섯 시에 만나서 같이 저녁⟦을⟧ 먹어요.	Chúng ta gặp nhau lúc sáu giờ rồi cùng ăn tối nhé.	86572
+> 지수는 수요일에 친구들하고 영화⟦를⟧ 봤다.	Jisu đã xem phim với các bạn vào thứ Tư.	28236
+> 가: 무슨 요일에 테니스⟦를⟧ 쳐요? 나: 화요일과 목요일에 테니스⟦를⟧ 쳐요.	A: Bạn chơi tennis vào thứ mấy? B: Tôi chơi tennis vào thứ Ba và thứ Năm.	67865
+11|ở, tại (nơi diễn ra hành động)|Đứng sau nơi chốn, cho biết hành động được làm ở đó.|집 → 집에서 ; 학교 → 학교에서|Có hành động thì dùng 에서 (집에서 자요), chỉ có mặt thì dùng 에 (집에 있어요). ; Còn nghĩa “từ” khi đi với 오다: 베트남에서 왔어요.
+> 거기⟦에서⟧ 조금만 기다려 주세요.	Xin hãy đợi ở đó một chút.	62258
+> 우리는 주말에 놀이공원⟦에서⟧ 만나기로 했다.	Chúng tôi hẹn cuối tuần gặp nhau ở công viên giải trí.	68853
+> 가: 일 끝나고 회사 앞⟦에서⟧ 만나. 나: 그래, 회사 정문⟦에서⟧ 기다릴게.	A: Xong việc thì gặp nhau trước công ty nhé. B: Ừ, mình sẽ đợi ở cổng chính công ty.	88648
+12|không (làm gì)|Đặt trước động từ, tính từ để phủ định. Mang ý không làm vì không muốn hoặc sự thật là không.|가다 → 안 가요 ; 먹다 → 안 먹어요 ; 운동하다 → 운동 안 해요|Động từ dạng danh từ + 하다 thì 안 chen vào giữa. ; 있다, 알다 có từ phủ định riêng là 없다, 모르다.
+> 가: 여권 만드는 데 오래 걸려요? 나: 아니요, 며칠 ⟦안 걸려요⟧.	A: Làm hộ chiếu có lâu không? B: Không, không mất mấy ngày đâu.	36676
+> 가: 부모님께서는 지금 집에 계시니? 나: 아니요. 외출 중이라 지금 집에 ⟦안 계세요⟧.	A: Bố mẹ cháu bây giờ có nhà không? B: Không ạ. Bố mẹ cháu đang đi ra ngoài nên không có nhà ạ.	71372
+> 가: 점심 식사 ⟦안 하세요⟧? 나: 아침을 늦게 먹어서 밥 생각이 없네.	A: Anh không ăn trưa ạ? B: Tôi ăn sáng muộn nên không muốn ăn cơm.	62683
