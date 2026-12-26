@@ -275,3 +275,22 @@
 > 손님, 그 원피스가 마음에 드시면 한번 ⟦입어 보세요⟧.	Quý khách thích chiếc váy đó thì mặc thử xem ạ.	76444
 > 가: 싸고 예쁜 물건을 사고 싶은데 어디에 가면 좋을까요? 나: 동대문 시장에 ⟦가 보세요⟧.	A: Tôi muốn mua đồ vừa rẻ vừa đẹp thì nên đi đâu ạ? B: Anh/chị thử đến chợ Dongdaemun xem.	60319
 > 이 약을 일주일만 ⟦먹어 보세요⟧. 그럼 병이 나을 거예요.	Anh/chị thử uống thuốc này một tuần xem. Bệnh sẽ khỏi thôi.	60346
+# 1B Bài 15
+57|nếu, khi nào|Nêu điều kiện hay giả định cho vế sau.|가다 → 가면 ; 먹다 → 먹으면 ; 덥다 → 더우면 ; 살다 → 살면|Danh từ: (이)면. ; Muốn nhấn ý giả sử thì thêm 만약 ở đầu câu.
+> 가: 나는 어디 좀 들렀다가 학교로 갈게. 나: 그래. 학교에 ⟦도착하면⟧ 전화해.	A: Mình ghé qua chỗ này một lát rồi đến trường nhé. B: Ừ. Đến trường thì gọi cho mình. (bạn bè)	60319
+> 지금 ⟦출발하면⟧ 약속 시간에 늦을까요?	Nếu bây giờ xuất phát thì có muộn giờ hẹn không nhỉ?	82348
+> 좋은 사람 ⟦있으면⟧ 나에게 좀 소개해 줘.	Nếu có ai tốt thì giới thiệu cho mình với. (bạn bè)	80262
+> 봄이 빨리 ⟦오면⟧ 좋겠다.	Giá mà mùa xuân đến nhanh thì tốt.	80259
+58|N (đang / hay) V|Dùng động từ để bổ nghĩa cho danh từ, nói việc hiện tại hoặc thường xuyên.|가다 → 가는 사람 ; 먹다 → 먹는 음식 ; 살다 → 사는 곳|Chủ ngữ bên trong cụm này dùng 이/가: 제가 좋아하는 노래. ; Việc đã qua dùng -(으)ㄴ, việc sắp tới dùng -(으)ㄹ.
+> 여기가 제가 ⟦다니는 학교⟧예요.	Đây là trường tôi đang học.	85853
+> 조사 결과 직장인들이 가장 ⟦좋아하는 요일⟧은 금요일이었다.	Theo kết quả khảo sát, ngày người đi làm thích nhất trong tuần là thứ Sáu. (văn viết)	67865
+> 요즘에는 스스로 만든 노래를 ⟦부르는 가수⟧가 많다.	Dạo này có nhiều ca sĩ hát bài do chính mình sáng tác. (văn viết)	60317
+59|muốn|Nói điều mình muốn làm, hoặc hỏi người nghe muốn gì.|가다 → 가고 싶어요 ; 먹다 → 먹고 싶어요|Thường chỉ dùng cho “tôi” và khi hỏi “bạn”. Người thứ ba thì dùng -고 싶어 하다. ; Muốn có vật gì: N이/가 갖고 싶어요.
+> 가: 너는 꿈이 뭐야? 나: 저는 커서 의사가 ⟦되고 싶어요⟧.	A: Ước mơ của cháu là gì? B: Lớn lên cháu muốn làm bác sĩ ạ.	66341
+> 추우니까 따뜻한 커피가 ⟦마시고 싶다⟧.	Trời lạnh nên tôi muốn uống cà phê nóng.	78583
+> 나는 영화가 ⟦보고 싶어서⟧ 혼자 영화관에 갔다.	Tôi muốn xem phim nên đã đến rạp một mình. (văn viết)	75269
+> 이번 생일에 ⟦받고 싶은⟧ 선물이 있으면 말해 봐.	Sinh nhật này muốn được tặng quà gì thì nói đi. (bạn bè)	75269
+60|(người khác) muốn|Kể mong muốn của người thứ ba.|가다 → 가고 싶어 해요 ; 배우다 → 배우고 싶어 해요|Tiếng Việt đều là “muốn” nên hay nhầm. Mẹo: nói hộ người khác thì thêm 어 하다.
+> 승규는 많이 피곤한지 혼자 ⟦쉬고 싶어 했다⟧.	Chắc Seunggyu mệt lắm nên muốn nghỉ ngơi một mình. (văn viết)	75270
+> 유민이는 진취적이라 항상 새로운 일을 ⟦하고 싶어 한다⟧.	Yumin là người cầu tiến nên lúc nào cũng muốn làm việc mới. (văn viết)	75270
+> 가: 지수가 자꾸 컴퓨터를 새로 사 달라고 해요. 나: 그렇게 ⟦갖고 싶어 하는데⟧ 하나 사 줘요.	A: Jisu cứ đòi mua máy tính mới. B: Con muốn có đến thế thì mua cho con một cái đi.	75270
