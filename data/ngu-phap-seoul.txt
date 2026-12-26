@@ -353,3 +353,23 @@
 > 가: 간식을 좀 만들었는데 먹어 볼래? 나: 지금은 배가 ⟦고프지 않아요⟧. 조금 이따 먹을게요.	A: Tôi có làm ít đồ ăn vặt, ăn thử không? B: Bây giờ em không đói. Lát nữa em ăn ạ.	72587
 > 다른 사람들은 모두 도착했는데 아직 승규만 ⟦오지 않았다⟧.	Mọi người khác đều đến rồi mà chỉ còn Seunggyu chưa đến. (văn viết)	72587
 > 쿠키 만들기는 ⟦어렵지 않아서⟧ 초보자도 금방 배울 수 있다.	Làm bánh quy không khó nên người mới cũng học được ngay. (văn viết)	72587
+# 2A Bài 3
+73|thử / đã từng|Làm thử để biết ra sao, hoặc kể kinh nghiệm đã có.|먹다 → 먹어 봤어요 ; 가다 → 가 봤어요 ; 입다 → 입어 볼게요|Quá khứ 봤어요 thường nghĩa là “đã từng”. ; Riêng động từ 보다 (xem) thì không nói 봐 봤어요, muốn kể “đã từng xem” thì nói 본 적이 있어요.
+> 가: 새로 나온 라면 ⟦먹어 봤어⟧? 나: 응. 맛있다고 소문이 나서 사 먹었는데 생각보다 별로였어.	A: Cậu ăn thử loại mì mới ra chưa? B: Rồi. Nghe đồn ngon nên mình mua ăn, mà không ngon như mình nghĩ. (bạn bè)	76444
+> 나는 작년에 부산에 ⟦가 보았다⟧.	Tôi đã từng đi Busan hồi năm ngoái. (văn viết)	76444
+> 나는 셰익스피어를 좋아해 그의 책은 다 ⟦읽어 봤다⟧.	Tôi thích Shakespeare nên đã đọc hết sách của ông. (văn viết)	76444
+> 지수는 찌개가 간이 알맞은지 ⟦먹어 보았다⟧.	Jisu nếm thử xem món canh đã vừa miệng chưa. (văn viết)	76444
+74|trong (suốt)|Khoảng thời gian một việc kéo dài.|방학 → 방학 동안 ; 한 달 → 한 달 동안|Đếm ngày hay dùng từ thuần Hàn: 하루, 이틀, 사흘. ; Đi với động từ thì dùng -는 동안(에).
+> 지수는 팀원들과 ⟦일 년 동안⟧ 함께 일하면서 많이 친해졌다.	Jisu làm việc cùng cả nhóm suốt một năm nên đã thân nhau hơn nhiều. (văn viết)	70749
+> ⟦세 시간 동안⟧ 쉬지 않고 계속 책을 봤더니 눈이 아프다.	Tôi đọc sách liền ba tiếng không nghỉ nên đau mắt.	62239
+> 형님 덕분에 저희 가족들이 ⟦한 달 동안⟧ 편히 쉴 수 있었습니다.	Nhờ anh mà gia đình em được nghỉ ngơi thoải mái suốt một tháng ạ.	71231
+> 가: 올해 추석 연휴는 ⟦얼마 동안⟧인가요? 나: 이번에는 주말이랑 겹쳐서 ⟦5일 동안⟧이에요.	A: Năm nay nghỉ Trung thu bao lâu ạ? B: Lần này trùng cuối tuần nên được 5 ngày.	70749
+75|…, (nên / thì)… (nêu bối cảnh)|Nói trước hoàn cảnh để người nghe dễ hiểu, rồi mới hỏi, rủ, nhờ.|비싸다 → 비싼데 ; 가다 → 가는데 ; 학생 → 학생인데 ; 먹었다 → 먹었는데|Rất hay đi trước lời rủ: 날씨가 좋은데 산책할까요? ; Ở mẫu này chưa mang nghĩa “nhưng”, chỉ là dẫn chuyện. ; 있다, 없다 dùng 는데: 있는데, 없는데.
+> 날씨가 ⟦좋은데⟧ 공원에 갑시다.	Trời đẹp, mình ra công viên đi.	85633
+> 우리 조금 ⟦출출한데⟧ 간단한 음식이라도 먹을까?	Mình hơi đói rồi, ăn món gì nhẹ nhẹ nhé? (bạn bè)	85132
+> 가: 나한테 마침 영화 표가 두 장 ⟦있는데⟧ 영화 보러 가지 않을래? 나: 나야 좋지.	A: Mình vừa hay có hai vé xem phim, cậu đi xem không? B: Mình thì thích quá rồi. (bạn bè)	85135
+> 식사 시간이 ⟦되었는데⟧ 괜찮다면 같이 밥 먹을래?	Đến giờ ăn rồi, nếu được thì ăn cùng mình không? (bạn bè)	85135
+76|N (sẽ) V|Bổ nghĩa cho danh từ bằng việc chưa xảy ra.|가다 → 갈 곳 ; 먹다 → 먹을 음식 ; 만들다 → 만들 요리|Hay đi với 일, 것, 시간, 계획: 할 일이 많아요.
+> 나는 휴가 때 책을 ⟦읽을 계획⟧이다.	Tôi dự định đọc sách vào kỳ nghỉ. (văn viết)	69058
+> 가: 너 다음 주에 휴가라며? 나: 응. 여행을 ⟦갈 생각⟧을 하니 벌써부터 무척 설레.	A: Nghe nói tuần sau cậu nghỉ phép hả? B: Ừ. Nghĩ đến chuyện sắp đi du lịch là mình đã háo hức lắm rồi. (bạn bè)	69057
+> 가: 어떡해! 노트북을 잃어버렸어. 나: 너무 걱정하지 마. ⟦찾을 방법⟧이 있을 거야.	A: Làm sao đây! Mình làm mất laptop rồi. B: Đừng lo quá. Sẽ có cách tìm lại thôi. (bạn bè)	69058
