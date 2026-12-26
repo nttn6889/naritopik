@@ -294,3 +294,24 @@
 > 승규는 많이 피곤한지 혼자 ⟦쉬고 싶어 했다⟧.	Chắc Seunggyu mệt lắm nên muốn nghỉ ngơi một mình. (văn viết)	75270
 > 유민이는 진취적이라 항상 새로운 일을 ⟦하고 싶어 한다⟧.	Yumin là người cầu tiến nên lúc nào cũng muốn làm việc mới. (văn viết)	75270
 > 가: 지수가 자꾸 컴퓨터를 새로 사 달라고 해요. 나: 그렇게 ⟦갖고 싶어 하는데⟧ 하나 사 줘요.	A: Jisu cứ đòi mua máy tính mới. B: Con muốn có đến thế thì mua cho con một cái đi.	75270
+# 1B Bài 16
+61|có thể / không thể|Có khả năng làm, hoặc hoàn cảnh cho phép.|가다 → 갈 수 있어요 ; 먹다 → 먹을 수 없어요 ; 만들다 → 만들 수 있어요|수 viết cách: 갈 수 있다. ; -(으)ㄹ 수 없다 gần nghĩa với 못, nghe khách quan hơn.
+> 월급날에는 돈을 마음껏 ⟦쓸 수 있어요⟧.	Ngày lĩnh lương thì có thể tiêu tiền thoải mái.	68797
+> 요즘은 외국의 많은 학교에서 한국어를 ⟦배울 수 있다⟧.	Ngày nay có thể học tiếng Hàn ở nhiều trường học nước ngoài. (văn viết)	73276
+> 이 일은 매우 쉬워서 누구든지 금방 ⟦할 수 있다⟧.	Việc này rất dễ nên ai cũng làm được ngay. (văn viết)	62078
+> 빵만으로 ⟦살 수 없다⟧.	Không thể sống chỉ bằng bánh mì. (văn viết)	23402
+62|(tôi) sẽ… nhé|Hứa hoặc báo cho người nghe biết việc mình sẽ làm, có để ý đến họ.|가다 → 갈게요 ; 먹다 → 먹을게요 ; 만들다 → 만들게요|Chỉ dùng cho “tôi”, không dùng trong câu hỏi. ; Đọc [께요] nhưng viết 게요. ; -(으)ㄹ 거예요 chỉ báo dự định, không mang ý hứa.
+> 앞으로는 약속을 잘 ⟦지킬게요⟧.	Từ giờ em sẽ giữ đúng lời hứa ạ.	82347
+> 이제부터 제시간에 밥 ⟦먹을게요⟧.	Từ giờ con sẽ ăn cơm đúng giờ ạ.	82345
+> 가: 식사를 주문하려고 하는데, 뭘 드실래요? 나: 저는 된장찌개로 ⟦할게요⟧.	A: Tôi định gọi món, anh/chị dùng gì ạ? B: Tôi lấy canh tương đậu nhé.	68846
+> 가: 수학 여행 잘 ⟦다녀올게요⟧. 나: 거기 도착하면 바로 집에 연락해.	A: Con đi tham quan với trường đây ạ. B: Đến nơi thì gọi về nhà ngay nhé.	64744
+63|đi / đến để|Mục đích của việc di chuyển.|보다 → 보러 가요 ; 먹다 → 먹으러 와요 ; 놀다 → 놀러 가요|Sau 러 chỉ dùng động từ di chuyển: 가다, 오다, 다니다. ; Động từ khác thì dùng -(으)려고.
+> 점심시간에 칼국수 ⟦먹으러 갈⟧ 건데 같이 가실래요?	Giờ trưa tôi đi ăn mì kalguksu, anh/chị đi cùng không?	80303
+> 가: 너 어디 가? 나: 응. 도서관에 책 ⟦빌리러 가⟧.	A: Cậu đi đâu đấy? B: Ừ, mình đến thư viện mượn sách. (bạn bè)	80300
+> 갑자기 친구들이 집에 ⟦놀러 왔다⟧.	Bỗng nhiên các bạn đến nhà tôi chơi. (văn viết)	80300
+> 가: 특별히 찾는 물건이 있으세요? 나: 아니에요. 그냥 ⟦둘러보러 왔어요⟧.	A: Anh/chị có tìm món gì cụ thể không ạ? B: Không ạ. Tôi chỉ đến xem qua thôi.	86106
+64|vừa… vừa…|Một người làm hai việc cùng lúc.|보다 → 보면서 ; 듣다 → 들으면서 ; 만들다 → 만들면서|Hai vế cùng chủ ngữ. ; Cũng dùng để nói hai mặt trái ngược: 알면서 모르는 척해요.
+> 나는 비를 ⟦맞으면서⟧ 집까지 걸었다.	Tôi vừa dầm mưa vừa đi bộ về nhà. (văn viết)	80267
+> 나는 커피 향기를 ⟦맡으면서⟧ 카페에 앉아 있었다.	Tôi ngồi trong quán, vừa ngồi vừa tận hưởng hương cà phê. (văn viết)	80267
+> 나는 거울을 ⟦보면서⟧ 머리를 가다듬었다.	Tôi vừa soi gương vừa chỉnh lại tóc. (văn viết)	61190
+> 지수는 거리를 ⟦돌아다니면서⟧ 쇼핑도 하고 구경도 했다.	Jisu vừa dạo phố vừa mua sắm, ngắm nghía. (văn viết)	85764
