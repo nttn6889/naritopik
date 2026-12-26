@@ -136,3 +136,24 @@
 > 이것도 ⟦맛있고⟧ 저것도 맛있다.	Món này cũng ngon và món kia cũng ngon.	86258
 > 비가 몹시 ⟦내리고⟧ 바람도 심하게 분다.	Mưa rất to và gió cũng thổi mạnh. (văn viết)	78583
 > 가: 집에 아무도 없니? 나: 네. 아버지는 회사에 ⟦가시고⟧ 누나는 학교에 갔어요.	A: Nhà không có ai à? B: Vâng. Bố cháu đi làm, còn chị cháu đi học rồi ạ.	78583
+# 1A Bài 8
+29|…nhé? / mình… không?|Rủ người nghe cùng làm, hoặc hỏi ý xem mình có nên làm không.|가다 → 갈까요? ; 먹다 → 먹을까요? ; 만들다 → 만들까요?|Trả lời đồng ý thường là -아요/어요 hoặc -(으)ㅂ시다. ; Nói với bạn thì bỏ 요: 갈까?
+> 우리 여기에 ⟦앉을까요⟧?	Mình ngồi ở đây nhé?	82348
+> 가: 내일 어디에서 ⟦만날까요⟧? 나: 지하철역에서 만납시다.	A: Ngày mai mình gặp nhau ở đâu nhỉ? B: Gặp ở ga tàu điện ngầm đi.	60319
+> 가: 같이 음악 ⟦들을까요⟧? 나: 좋아요. 음악 들으면서 좀 쉬어요.	A: Mình cùng nghe nhạc nhé? B: Hay đấy. Vừa nghe nhạc vừa nghỉ một chút đi.	82348
+> 가: 토요일에 영화를 ⟦볼까요⟧? 나: 좋아요. 그런데 토요일에는 영화관에 사람이 많으니까 일찍 만나요.	A: Thứ Bảy mình xem phim nhé? B: Được đấy. Nhưng thứ Bảy rạp đông người nên mình gặp sớm đi.	30214
+30|bất quy tắc ㄷ|Một số động từ có phụ âm cuối ㄷ, gặp nguyên âm thì ㄷ đổi thành ㄹ.|듣다 → 들어요 ; 걷다 → 걸어요 ; 묻다 → 물어요|Trước phụ âm thì giữ nguyên: 듣고, 듣습니다. ; Chia bình thường: 받다 → 받아요, 닫다 → 닫아요, 믿다 → 믿어요.
+> 지금부터 하는 말을 잘 ⟦들으세요⟧.	Từ bây giờ hãy nghe kỹ lời tôi nói nhé.	86609
+> 하루 종일 ⟦걸었더니⟧ 무척 피곤하다.	Đi bộ cả ngày nên mệt quá. (văn viết)	68719
+> 학생들은 선생님의 설명을 집중해서 ⟦들었다⟧.	Học sinh tập trung nghe thầy cô giảng. (văn viết)	74104
+> 지수는 나에게 부모님의 건강에 대해 ⟦물었다⟧.	Jisu hỏi tôi về sức khỏe của bố mẹ. (văn viết)	69471
+31|N này / đó / kia|이, 그, 저 đứng trước danh từ để chỉ rõ đang nói tới người hay vật nào.|사람 → 이 사람 ; 책 → 그 책 ; 건물 → 저 건물|Không đứng một mình, sau nó phải có danh từ. ; Thứ không có mặt nhưng cả hai cùng biết thì dùng 그: 그 영화.
+> ⟦이 가방⟧ 얼마예요?	Cái túi này bao nhiêu tiền ạ?	29750
+> 나는 ⟦이 드라마⟧가 정말 좋아요.	Tôi rất thích bộ phim này.	79033
+> ⟦그 사람⟧은 성격이 참 좋아요.	Người đó tính tình rất tốt.	79033
+> 나는 ⟦이 책⟧뿐만 아니라 ⟦저 책⟧도 좋아한다.	Tôi không chỉ thích quyển sách này mà còn thích cả quyển sách kia. (văn viết)	86258
+32|…nhỉ!, …thế!|Bật ra khi vừa thấy, vừa biết điều gì và hơi ngạc nhiên hoặc tán thưởng.|예쁘다 → 예쁘네요 ; 많다 → 많네요 ; 만들다 → 만드네요|Nói về điều vừa nhận ra ngay lúc đó, không dùng cho điều đã biết từ lâu. ; Danh từ: (이)네요.
+> 오늘은 날씨가 정말 ⟦좋네요⟧.	Hôm nay thời tiết đẹp thật đấy!	85934
+> 오늘은 식당이 ⟦조용하네요⟧.	Hôm nay quán ăn yên tĩnh nhỉ!	58167
+> 주말이라 그런지 백화점에 사람이 정말 ⟦많네요⟧.	Chắc tại cuối tuần nên trung tâm thương mại đông người thế!	85934
+> 가: 오늘 날씨 정말 ⟦춥네요⟧. 나: 내일은 오늘보다 더 추울 거래요.	A: Hôm nay trời lạnh thật đấy! B: Nghe nói ngày mai còn lạnh hơn hôm nay.	72146
