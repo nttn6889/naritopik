@@ -106,3 +106,8 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 ## Đọc truyện tranh `/truyen-tieng-han/` (cô 27/12)
 - `noi-dung/80-truyen-cong-chua-ngu-1.html` (잠자는 왕녀, 방정환 1922, phần 1/6): tranh từng câu + nguyên văn + bản dịch (nút Che bản dịch), nghe đọc bằng giọng máy của trình duyệt (không có giọng Hàn thì ẩn nút), 4 câu đọc hiểu, từ vựng, bảng lời xưa ↔ bây giờ, ngữ pháp, nguồn.
 - Tranh `assets/truyen/cong-chua-ngu/p<phần>-<số>.webp` sinh từ kho `nari-fb`: `python3 tools/fb_truyen_tranh.py web <thư mục>`. Kế hoạch 6 phần: `nari-fb/fb/doc-truyen/README.md`. Trang mới đẩy nhánh `claude/truyen-…`, cô duyệt mới lên `main`.
+
+## Tủ sách `/sach-tieng-han/` (cô 28/12)
+- Trang danh sách + mỗi cuốn một trang chi tiết. Sinh bằng `python3 tools/sach.py` (ghi `noi-dung/80-sach-danh-sach.html`, `81-sach-*.html`) rồi `python3 tools/build.py`; không sửa tay file sinh ra. Dữ liệu ở `tools/sach.py`: `SACH` (thông tin), `GT` (giới thiệu), `ML`/`CD` (mục lục tóm tắt), `XEM` (link trang nhà xuất bản).
+- Link affiliate: điền `mua='…'` cho từng cuốn; trống thì nút mua và dòng “link tiếp thị” tự ẩn. Ảnh bìa: đặt `assets/sach/<slug>.jpg` (ảnh cô chụp hoặc đã được phép), tự thay bìa minh họa.
+- Giới thiệu, mục lục viết lại bằng tiếng Việt, không chép nguyên văn. Mở thêm bài ngữ pháp Seoul thì chạy lại `tools/sach.py` để cập nhật link.
