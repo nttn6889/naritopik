@@ -514,3 +514,24 @@
 > 가: 밖에 바람이 많이 불어요? 나: 아침에는 많이 ⟦불었는데⟧ 지금은 괜찮아요.	A: Ngoài trời gió to không ạ? B: Buổi sáng gió to nhưng giờ thì ổn rồi.	85851
 > 이 옷은 ⟦예쁜데⟧ 얇아서 날이 따뜻할 때 입어야겠다.	Áo này đẹp nhưng mỏng, chắc phải đợi trời ấm mới mặc.	85132
 > 다른 사람들은 모두 ⟦도착했는데⟧ 아직 승규만 오지 않았다.	Mọi người đến đủ cả rồi mà mỗi Seunggyu vẫn chưa đến. (văn viết)	72587
+# 2B Bài 11
+105|bất quy tắc ㅅ|Một số từ có phụ âm cuối ㅅ, gặp nguyên âm thì ㅅ mất.|낫다 → 나아요 ; 짓다 → 지어요 ; 붓다 → 부어요|Mất ㅅ rồi không rút gọn nữa: 나아요, không viết 나요. ; Chia bình thường: 웃다 → 웃어요, 씻다 → 씻어요, 벗다 → 벗어요.
+> 가: 승규하고 민준이 중에 누가 컴퓨터를 더 잘하니? 나: 승규가 훨씬 ⟦나아요⟧.	A: Seunggyu với Minjun thì ai giỏi máy tính hơn? B: Seunggyu giỏi hơn hẳn ạ.	38524
+> 가: 몸은 좀 어때? 괜찮아? 나: 가벼운 감기였는지 금방 ⟦나았어⟧.	A: Người thế nào rồi? Ổn chưa? B: Chắc chỉ cảm nhẹ nên mình khỏi ngay rồi. (bạn bè)	62354
+> 가: 우리 집에 강아지가 새로 왔으니 이름을 ⟦지어⟧ 주자. 나: 엄마. 가을에 왔으니까 가을이로 ⟦지어요⟧.	A: Nhà mình có cún con mới về, đặt tên cho nó đi. B: Mẹ ơi, nó về vào mùa thu nên mình đặt là Gaeul (Mùa Thu) đi ạ.	66585
+> 가: 엄마, 쌀 다 씻었는데 이제 어떻게 해? 나: 그럼 그 쌀을 솥에다 ⟦부어⟧ 넣어야지.	A: Mẹ ơi, con vo gạo xong rồi, giờ làm thế nào ạ? B: Thế thì con đổ gạo vào nồi đi.	62054
+106|mỗi, …nào cũng|Lặp lại đều đặn, hoặc từng cái một không trừ cái nào.|날 → 날마다 ; 주말 → 주말마다 ; 사람 → 사람마다|Khoảng cách lặp lại: 10분마다 버스가 와요. ; 매일 đã là “mỗi ngày” nên nói 매일 hoặc 날마다, không cần 매일마다.
+> ⟦사람마다⟧ 생각이 다르다.	Mỗi người một suy nghĩ khác nhau. (văn viết)	70331
+> ⟦날마다⟧ 한국 드라마를 본다.	Ngày nào tôi cũng xem phim Hàn Quốc. (văn viết)	70331
+> 가: 지하철 방금 지나갔어요? 나: 출퇴근 시간에는 보통 ⟦3분마다⟧ 오니까 곧 올 거예요.	A: Tàu điện vừa đi qua ạ? B: Giờ cao điểm thường cứ 3 phút có một chuyến nên sắp tới thôi.	70331
+> 버스는 ⟦정류장마다⟧ 정차해서 사람들을 태웠다.	Xe buýt dừng ở từng trạm để đón khách. (văn viết)	62519
+107|…thì sao?, thử… xem|Gợi ý hoặc khuyên nhẹ.|쉬다 → 쉬는 게 어때요? ; 먹다 → 먹는 게 어때요?|Khuyên “thử làm xem” thì nói -아/어 보는 게 어때요?
+> 가: 오늘 점심에는 뭐 먹을까? 나: 오랜만에 불고기를 ⟦먹는 게 어때⟧?	A: Trưa nay ăn gì nhỉ? B: Lâu rồi không ăn, hay mình ăn bulgogi đi? (bạn bè)	85764
+> 가: 점심 먹은 후에 계속 속이 답답해요. 나: 체한 것 같은데 약국에 ⟦가 보는 게 어때요⟧?	A: Ăn trưa xong bụng tôi cứ thấy đầy khó chịu. B: Chắc bị đầy bụng rồi, anh/chị thử ra hiệu thuốc xem?	71832
+> 가: 우리 민준이는 동생이 없어서 그런지 양보할 줄을 몰라 큰일이에요. 나: 그럼, 어린이집에 ⟦보내 보는 게 어때요⟧?	A: Minjun nhà tôi chắc vì không có em nên chẳng biết nhường, lo quá. B: Vậy thử cho cháu đi nhà trẻ xem sao?	29712
+> 방 안이 더우니 창문을 ⟦여는 게 어떨까요⟧?	Trong phòng nóng, hay mình mở cửa sổ ra nhé?	44484
+108|quyết định, hẹn sẽ|Nói điều đã quyết hoặc đã hẹn với ai.|만나다 → 만나기로 했어요 ; 끊다 → 끊기로 했어요|Thường ở quá khứ 했어요 vì việc quyết đã xong. ; Quyết không làm: 안 …기로 하다 hoặc …지 않기로 하다.
+> 나는 이번 방학 때 수영을 ⟦배우기로 했다⟧.	Tôi quyết định kỳ nghỉ này sẽ học bơi. (văn viết)	78337
+> 우리는 주말에 놀이공원에서 ⟦만나기로 했다⟧.	Chúng tôi hẹn cuối tuần gặp nhau ở công viên giải trí. (văn viết)	68853
+> 가: 너 내일 뭐하니? 나: 나 내일 유민이하고 유원지 놀러 ⟦가기로 했는데⟧ 왜?	A: Mai cậu làm gì? B: Mai mình hẹn đi khu vui chơi với Yumin rồi, sao thế? (bạn bè)	78635
+> 가: 오늘 불고기를 먹으면 어때요? 나: 좋아요. 그럼 저녁에 ⟦먹기로 해요⟧.	A: Hôm nay ăn bulgogi thì sao? B: Hay đấy. Vậy tối mình ăn nhé.	78337
