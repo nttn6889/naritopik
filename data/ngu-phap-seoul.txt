@@ -1307,3 +1307,20 @@
 > 민준이는 ⟦부지런하므로⟧ 어디서나 신뢰를 받는다.	Minjun chăm chỉ nên ở đâu cũng được tin tưởng. (văn viết)	80268
 > 전기 제품에 물이 닿으면 위험할 수 ⟦있으므로⟧ 조심해야 한다.	Đồ điện dính nước có thể nguy hiểm nên phải cẩn thận. (văn viết)	80270
 > 최근에 산 책을 재미있게 ⟦읽었으므로⟧ 소개하고자 합니다.	Tôi đọc cuốn sách mới mua gần đây thấy hay nên muốn giới thiệu với mọi người.	80270
+# 4B Bài 16
+264|nói là… thì đúng hơn là|Chỉnh lại cách nói cho chính xác: không hẳn là vế trước, mà là vế sau.|어렵다 → 어렵다기보다는 ; 싫어하다 → 싫어한다기보다는 ; 끝났다 → 끝났다기보다는|Danh từ: (이)라기보다는. ; Vế sau là cách diễn đạt đúng hơn. ; Hay đi với 그냥, 오히려.
+> 가: 어제 교수님께 혼났다며? 나: ⟦혼났다기보다는⟧ 나의 단점에 대해 충언해 주셨어.	A: Nghe nói hôm qua cậu bị giáo sư mắng à? B: Nói là bị mắng thì không hẳn, đúng hơn là thầy góp ý thẳng về điểm yếu của tớ.	78849
+> 가: 여기가 문화의 거리야? ⟦그렇다기보다는⟧ 그냥 유흥가 같은데. 나: 처음에는 문화의 거리라고 만든 건데 지금은 그 이미지가 퇴색했어.	A: Đây là phố văn hóa à? Trông giống khu ăn chơi hơn là phố văn hóa. B: Ban đầu người ta làm ra để thành phố văn hóa, nhưng giờ hình ảnh đó phai nhạt rồi.	82130
+> 그녀의 짙은 화장과 강렬한 옷은 ⟦화려하다기보다는⟧ 야한 쪽이었다.	Lớp trang điểm đậm và bộ đồ nổi bật của cô ấy, nói là lộng lẫy thì không hẳn, đúng hơn là lòe loẹt. (văn viết)	14291
+265|lẽ nào… sao?|Không tin là chuyện đó sẽ xảy ra.|모르다 → 설마 모르겠어요? ; 잊었다 → 설마 잊었겠어요?|설마 còn đứng một mình: 설마! (không đời nào!). ; Hay gặp: 설마 …(으)ㄹ 리가 있겠어요? (lẽ nào lại có chuyện… được?).
+> 가: 집 근처 가게에 잠깐 다녀올 테니까 집 잘 보고 있거라. 나: 걱정 마세요. ⟦설마⟧ 고사이에 무슨 일이 ⟦있겠어요⟧?	A: Bố ra cửa hàng gần nhà một lát, con trông nhà cẩn thận nhé. B: Bố đừng lo. Có một lúc thì lẽ nào lại xảy ra chuyện gì được ạ?	89792
+> 가: 내 처지가 어려워지니까 친구들이 나를 냉대하는 것 같아. 나: ⟦설마⟧ 친했던 사람들이 갑자기 너를 차갑게 대할 리가 ⟦있겠니⟧?	A: Từ khi tớ gặp khó khăn, hình như bạn bè lạnh nhạt với tớ. B: Lẽ nào những người từng thân lại tự dưng lạnh lùng với cậu được?	41183
+266|từ N (nguồn, điểm gốc)|Nơi bắt đầu hoặc người đưa tới, hay dùng trong văn viết.|친구 → 친구로부터 ; 부모님 → 부모님으로부터|Khi nói chuyện, nhận từ ai thì dùng 에게서, 한테서. ; Tính thời gian: 지금으로부터 일 년 전 (cách đây một năm).
+> 유학을 간 ⟦친구로부터⟧ 편지가 오니 무척이나 반가웠다.	Nhận được thư từ người bạn đi du học, tôi mừng vô cùng. (văn viết)	80332
+> 승규는 ⟦선생님으로부터⟧ 뜻밖의 선물을 받았다.	Seunggyu nhận được món quà bất ngờ từ thầy giáo. (văn viết)	80331
+> 환경 보호는 작은 ⟦실천으로부터⟧ 시작된다.	Bảo vệ môi trường bắt đầu từ những việc làm nhỏ. (văn viết)	80331
+> ⟦지금으로부터⟧ 일 년 전에 나는 아직 학생이었다.	Cách đây một năm, tôi vẫn còn là học sinh. (văn viết)	80331
+267|bởi N, do N|Nêu ai hoặc cái gì gây ra việc đó, thường đi với bị động.|법 → 법에 의해서 ; 사람들 → 사람들에 의해|Trước danh từ: N에 의한. ; 에 의하면 lại là “theo N” (nguồn tin).
+> 입에서 입으로 전해지는 이야기는 여러 ⟦사람들에 의해⟧ 끊임없이 개작된다.	Những câu chuyện truyền miệng liên tục được nhiều người sửa lại. (văn viết)	18528
+> 나는 다른 사람이나 ⟦상황에 의해⟧ 설계된 삶보다 내가 계획한 삶을 살고 싶다.	Tôi muốn sống cuộc đời do mình vạch ra hơn là cuộc đời do người khác hay hoàn cảnh sắp đặt. (văn viết)	62285
+> 가: 오늘 공연이 정말 훌륭했는데 비결이 무엇인가요? 나: 철저한 ⟦연습에 의한⟧ 성과라고 생각합니다.	A: Buổi diễn hôm nay tuyệt lắm, bí quyết là gì vậy ạ? B: Tôi nghĩ đó là thành quả do luyện tập kỹ lưỡng mà có.	71122
