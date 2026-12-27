@@ -64,7 +64,7 @@ LOGO_V2 = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
 # Cô 2/12: dùng đúng logo ngang chính thức (biểu tượng + Nari TOPIK + slogan) to như trang học liệu (cao 92px)
 LOGO = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
         '<img class="logo-ngang" src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK – Hiểu từng câu, Vững từng cấp" width="272" height="92"></a>')
-CSS_CU, CSS = '/assets/site.css"', '/assets/site.css?v=6"'  # ?v= để trình duyệt tải CSS mới
+CSS_CU, CSS = '/assets/site.css"', '/assets/site.css?v=7"'  # ?v= để trình duyệt tải CSS mới
 
 
 # Cô 5/12: tập trung bán tự luyện → menu có "Nari Luyện", nút chính dẫn vào /hoc/, nút Đăng nhập trên mọi trang

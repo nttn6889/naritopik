@@ -148,6 +148,17 @@ td.n{text-align:center;white-space:nowrap;font-weight:700}
 .goi li.ko{color:var(--muted)}.goi li.ko::before{content:"–";background:#ece9f4;color:var(--muted)}
 .goi-g s{color:var(--muted)}.goi-g .km{display:inline-block;background:#FFE26B;color:#4a3600;border-radius:14px;padding:2px 12px;font-size:14px;font-weight:700}
 .goi-p{border:1.5px solid var(--v);border-radius:14px;background:#fff;padding:10px 12px;margin:0 0 10px}.goi-p b{color:#2f1c78}.goi-p span{display:block;font-size:14.5px;line-height:1.45;color:var(--muted)}.goi-p p{margin:4px 0 0;font-size:15px}.goi-p p b{font-size:19px}
+.kh4{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:24px;text-align:left}
+.kh{--m:#5B2BC4;--v:#a68be6;border:2px solid var(--v);border-radius:26px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 8px 22px rgba(83,70,143,.08)}
+.kh.nhom{--m:#15803d;--v:#86cfa9}.kh.bieudo{--m:#8a5a00;--v:#F0C04A}.kh.nen{--m:#1f5fae;--v:#9cc0f0}
+.kh>img{display:block;width:100%;height:auto}.kh-k{padding:18px 22px 22px;display:flex;flex-direction:column;flex:1}
+.kh-tt{align-self:flex-start;border-radius:14px;padding:3px 12px;font-size:14px;font-weight:700;color:var(--m);border:1.5px solid var(--v)}
+.kh h3{margin:10px 0 2px;font-size:23px;color:#2f1c78}.kh p{margin:0;color:var(--muted);font-size:16px}
+.kh ul{list-style:none;margin:12px 0 14px;padding:0;font-size:16px;line-height:1.45}.kh li{position:relative;padding-left:30px;margin:8px 0}
+.kh li::before{content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--m);color:#fff;font-size:13px;font-weight:800;line-height:21px;text-align:center}
+.kh .kh-g{margin-top:auto;font-size:16px}.kh-g b{color:#2f1c78;font-size:19px}
+.kh a.kh-n{margin-top:14px;min-height:50px;border-radius:27px;background:var(--m);border:2px solid var(--m);color:#fff;text-decoration:none;font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center}.kh.sap a.kh-n{background:#fff;color:var(--m)}
+@media(max-width:700px){.kh4{grid-template-columns:1fr}}
 .goi-s{text-align:center;margin:16px 0 0}
 @media(max-width:860px){.goi-c{grid-template-columns:1fr;gap:26px;max-width:420px;margin:0 auto}.goi>img{width:70%}}
 .upsell{margin:40px 0 10px;border-radius:20px;padding:24px;background:linear-gradient(135deg,var(--pur),#6b5bb5);color:#fff}
