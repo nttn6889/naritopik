@@ -4,6 +4,7 @@
 - data/ngu-phap-seoul.txt      : nội dung các mẫu ĐÃ MỞ. Mẫu nào có trong file này thì mục lục mới có link và có trang riêng.
     số|nghĩa ngắn|cách dùng|cách chia (" ; ")|lưu ý (" ; ")      ← lời giải thích tự soạn, KHÔNG chép sách Seoul
     > câu Hàn (⟦…⟧ = chỗ tô) <TAB> câu Việt <TAB> mã mục 한국어기초사전      ← câu ví dụ, giữ nguyên văn từ điển
+    > câu Hàn <TAB> câu Việt <TAB> tự soạn      ← từ điển không có câu nào thì Nari tự soạn (cô 27/12); trang ghi rõ, không ghi nguồn từ điển
 - Nguồn câu ví dụ: 한국어기초사전 (국립국어원), CC BY-SA 2.0 KR: phải ghi nguồn + giữ cùng giấy phép (khung NGUON cuối bài).
 - Bản nháp lời giải thích đủ 273 mẫu: kho nari-giaoan tools/ngu_phap_cong_khai/soan.txt.
 """
@@ -17,6 +18,16 @@ SV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1
 NGUON = ('<p class="nguon">Câu ví dụ tiếng Hàn: <a href="https://krdict.korean.go.kr/" rel="noopener">한국어기초사전</a>, Viện Quốc ngữ Hàn Quốc (국립국어원), '
          'giấy phép <a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" rel="license noopener">CC BY-SA 2.0 KR</a>. '
          'Nari TOPIK dịch sang tiếng Việt và tô màu phần ngữ pháp; bản dịch câu ví dụ dùng cùng giấy phép này.</p>')
+TU = 'tự soạn'
+NGUON_TU = '<p class="nguon">Câu ví dụ trong bài này do Nari TOPIK tự soạn.</p>'
+NGUON_LAN = '<p class="nguon">Câu có ghi “Nari soạn” do Nari TOPIK tự soạn, không lấy từ từ điển.</p>'
+
+
+def nguon(ex):
+    t = [x[2] == TU for x in ex]
+    return NGUON_TU if t and all(t) else NGUON + (NGUON_LAN if any(t) else '')
+
+
 CSS = '''<style>
 .ns{--v:#6a27ae;--vd:#331573;--so:#1f43a3;max-width:1180px;margin:22px auto 44px;background:#fff;border-radius:22px;box-shadow:0 4px 26px rgba(76,40,150,.12);overflow:hidden}
 body{background:#f1effc}
@@ -99,11 +110,11 @@ def hai(n):
     return f'{n:02d}'
 
 
-def cau(ko, vi):
+def cau(ko, vi, ma=''):
     noi = escape(re.sub(r'[⟦⟧]|(가|나): ', '', ko))
     h = re.sub(r'⟦(.*?)⟧', r'<mark>\1</mark>', escape(ko)).replace(' 나: ', '<i>나: ', 1)
     h += '</i>' if '<i>' in h else ''
-    v = escape(vi).replace(' B: ', '<br>B: ', 1)
+    v = escape(vi).replace(' B: ', '<br>B: ', 1) + (' (Nari soạn)' if ma == TU else '')
     return f'<li><span class="k ko" lang="ko"><button class="say" data-say="{noi}" aria-label="Nghe">🔊</button>{h}</span><span class="d">{v}</span></li>'
 
 
@@ -144,8 +155,8 @@ def build(B):
 <div class="than"><div class="tb"><span class="so">{hai(n)}</span><div><h1 class="ko" lang="ko">{tl(t)}</h1><span>{escape(g["nghia"])}</span></div><span class="tr">{b} · Bài {l}</span></div>
 <h2><span class="ko">설명</span> Cách dùng</h2><p class="giai">{escape(g["dung"])}</p>
 <h2><span class="ko">활용</span> Cách chia, cách ghép</h2><ul class="chia">{chia}</ul>
-<h2><span class="ko">예문</span> Câu ví dụ</h2><p style="margin:0"><button class="nut" data-hd>Mở dịch câu ví dụ</button></p><ul class="vd">{"".join(cau(x[0], x[1]) for x in g["ex"])}</ul>
+<h2><span class="ko">예문</span> Câu ví dụ</h2><p style="margin:0"><button class="nut" data-hd>Mở dịch câu ví dụ</button></p><ul class="vd">{"".join(cau(*x) for x in g["ex"])}</ul>
 <h2><span class="ko">주의</span> Lưu ý</h2><ul class="luu">{"".join(f"<li>{escape(x)}</li>" for x in g["luu"])}</ul>
-{NGUON}
+{nguon(g["ex"])}
 <div class="bn">{nav(ds[k - 1], "← ", "") if k else "<span></span>"}<a class="nut" href="{GOC}">Mục lục</a>{nav(ds[k + 1], "", " →") if k + 1 < len(ds) else "<span></span>"}</div></div></div>{JS}'''
         B.write(url[n], B.layout(url[n], ti, de, body, 'npth', [ld], 'article'))

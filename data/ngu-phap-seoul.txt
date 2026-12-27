@@ -955,3 +955,22 @@
 > 학교 ⟦가는 길에⟧ 지수 집에 들러서 같이 갔다.	Trên đường đến trường, tôi ghé nhà Jisu rồi hai đứa cùng đi. (văn viết)	90136
 > 민준이는 지수를 만나러 ⟦가는 길에⟧ 꽃집에서 장미를 샀다.	Trên đường đi gặp Jisu, Minjun mua hoa hồng ở tiệm hoa. (văn viết)	90136
 > 가: 나 지금 마트에 가려고 하는데 혹시 필요한 거 있니? 나: 그럼 ⟦오는 길에⟧ 휴지 좀 사다 줄래?	A: Giờ tớ định đi siêu thị, cậu có cần gì không? B: Vậy tiện đường về mua giúp tớ ít giấy ăn nhé?	75265
+# 3B Bài 16
+194|to bằng N|So kích thước với một vật quen.|주먹 → 주먹만 하다 ; 손톱 → 손톱만 하다|Trước danh từ: 주먹만 한 빵. ; 만 gắn liền danh từ, 하다 viết cách.
+> 유민이는 얼굴이 ⟦주먹만 하다⟧.	Yumin có khuôn mặt nhỏ bằng nắm tay. (văn viết)	86554
+> 나무에는 ⟦주먹만 한⟧ 복숭아가 주렁주렁 열려 있었다.	Trên cây, những quả đào to bằng nắm tay sai trĩu trịt. (văn viết)	14543
+> 가: 밤이 아주 크네. 나: 응. ⟦왕방울만 한⟧ 게 아주 실해서 먹을 게 많겠어.	A: Hạt dẻ to thật. B: Ừ. To bằng cái chuông lớn, mẩy thế này chắc ăn đã lắm.	68000
+195|không dám nghĩ tới việc|Hoàn cảnh không cho phép, đến nghĩ tới việc đó cũng không dám.|쉬다 → 쉴 생각도 못 해요 ; 사다 → 살 생각도 못 해요 ; 먹다 → 먹을 생각도 못 해요|Vế trước thường nêu lý do bằng -아서/어서. ; Việc đã qua: 쉴 생각도 못 했어요. ; Có thể nói 쉴 생각도 못 하고 rồi nối tiếp vế sau.
+> 가: 그 노트북 새로 샀어요? 나: 아니요, 친구 거예요. 저는 너무 비싸서 ⟦살 생각도 못 해요⟧.	A: Bạn mới mua cái laptop đó à? B: Không, của bạn tôi đấy. Đắt quá nên tôi không dám nghĩ tới chuyện mua.	tự soạn
+> 아이가 아직 어려서 둘이 영화를 보러 ⟦갈 생각도 못 해요⟧.	Con còn nhỏ nên hai vợ chồng không dám nghĩ tới chuyện đi xem phim.	tự soạn
+> 어제는 너무 피곤해서 저녁을 ⟦만들 생각도 못 하고⟧ 바로 잤어요.	Hôm qua mệt quá, tôi chẳng nghĩ nổi tới chuyện nấu bữa tối mà đi ngủ luôn.	tự soạn
+196|đáng để, cũng tạm|Đáng làm, hoặc ở mức chấp nhận được.|보다 → 볼 만해요 ; 먹다 → 먹을 만해요 ; 읽다 → 읽을 만해요|만하다 viết liền, cách động từ: 볼 만하다. ; Hỏi giới thiệu: 가 볼 만한 곳이 있어요?
+> 가: 이번 여름휴가에 가 ⟦볼 만한⟧ 관광지로는 어디가 있을까요? 나: 제주도는 어때요?	A: Kỳ nghỉ hè này có điểm du lịch nào đáng đi không? B: Đảo Jeju thì sao?	22397
+> 가: 새로 나온 책 중에서 ⟦읽을 만한⟧ 소설책 좀 추천해 줘. 나: 마침 재미있는 소설책을 샀는데 빌려줄까?	A: Trong mấy cuốn mới ra, giới thiệu cho tớ cuốn tiểu thuyết nào đáng đọc đi. B: Tớ vừa mua một cuốn hay lắm, cho cậu mượn nhé?	76470
+> 가: 이거 제가 직접 만든 김밥인데 맛이 어떠세요? 나: 그럭저럭 ⟦먹을 만하구나⟧.	A: Đây là kimbap con tự làm, bác thấy vị thế nào ạ? B: Cũng tạm ăn được đấy.	53017
+> 가: 감기가 심하다며 몸은 좀 어떠니? 나: 열이 좀 있기는 한데 ⟦참을 만해⟧.	A: Nghe nói cậu cảm nặng, người thế nào rồi? B: Hơi sốt nhưng vẫn chịu được.	76470
+197|nổi tiếng về|Nêu lý do được nhiều người biết đến.|맛있다 → 맛있기로 유명해요 ; 김치 → 김치로 유명해요|Danh từ chỉ thứ nổi tiếng đi với (으)로. ; Nổi tiếng với tư cách là gì cũng dùng (으)로: 관광지로 유명하다.
+> 이 음식점은 갈비찜이 ⟦맛있기로 유명하다⟧.	Quán này nổi tiếng vì món sườn rim ngon. (văn viết)	14739
+> 우리 마을은 벚꽃이 ⟦아름답기로 유명하다⟧.	Làng tôi nổi tiếng vì hoa anh đào đẹp. (văn viết)	29716
+> 우리 학교 졸업 시험은 통과하기 ⟦어렵기로 유명하다⟧.	Kỳ thi tốt nghiệp trường tôi nổi tiếng là khó đỗ. (văn viết)	62232
+> 우리 마을은 주변 경관이 매우 뛰어나고 해수욕장이 있어 ⟦관광지로 유명하다⟧.	Làng tôi cảnh quan xung quanh rất đẹp, lại có bãi tắm nên nổi tiếng là điểm du lịch. (văn viết)	22397
