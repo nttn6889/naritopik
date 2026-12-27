@@ -659,3 +659,19 @@
 > 길가에 예쁜 꽃들이 줄지어 ⟦피어 있다⟧.	Bên đường, hoa đẹp nở thành hàng. (văn viết)	89697
 > 상 위에 컵이 ⟦놓여 있다⟧.	Trên bàn có đặt một chiếc cốc. (văn viết)	86572
 > 가: 잃어버린 지갑 찾았다면서? 나: 응. 돈은 없어졌는데 다행히 카드하고 신분증은 그대로 ⟦들어 있었어⟧.	A: Nghe nói cậu tìm được ví rồi à? B: Ừ. Tiền thì mất nhưng may là thẻ với giấy tờ vẫn còn nguyên trong đó. (bạn bè)	31502
+# 2B Bài 18
+133|đã được (bao lâu) từ khi|Tính thời gian trôi qua từ một mốc.|오다 → 온 지 ; 먹다 → 먹은 지 ; 살다 → 산 지|지 viết cách, sau đó là khoảng thời gian + 되다 (hoặc 지나다, 넘다): 한국에 온 지 1년 됐어요.
+> 이 회사에서 ⟦일한 지⟧ 세 달 됐습니다.	Tôi làm ở công ty này được ba tháng rồi ạ. (trang trọng)	89041
+> 가: 저는 한국에 ⟦온 지⟧ 일 년쯤 됐어요. 나: 일 년밖에 안 됐는데도 한국어를 정말 잘하시네요.	A: Tôi đến Hàn Quốc được khoảng một năm rồi. B: Mới một năm mà bạn nói tiếng Hàn giỏi thật đấy.	89041
+> 가: 이리 와서 케이크 좀 먹어. 나: 괜찮아요. 밥 ⟦먹은 지⟧ 얼마 안 돼서 배가 안 고파요.	A: Lại đây ăn bánh kem đi. B: Không sao đâu ạ. Em vừa ăn cơm chưa được bao lâu nên không đói.	89040
+> 그 책을 ⟦읽은 지⟧ 오래돼서 내용이 잘 기억나지 않는다.	Đọc cuốn sách đó lâu rồi nên tôi không nhớ rõ nội dung. (văn viết)	89040
+134|những, đến tận (số lượng)|Ngạc nhiên vì số lượng nhiều.|열 개 → 열 개나 ; 다섯 시간 → 다섯 시간이나|Ngược lại là 밖에: 한 개밖에 (có mỗi một). ; Cùng số lượng, chọn 이나 hay 밖에 là tùy cảm nhận.
+> 민준이는 배고프다며 자장면을 세 ⟦그릇이나⟧ 먹었다.	Minjun kêu đói rồi ăn tận ba bát mì tương đen. (văn viết)	89214
+> 가: 넌 똑같은 옷을 왜 세 ⟦개나⟧ 샀니? 나: 색깔이 다 다르잖아.	A: Sao cậu mua tận ba cái áo giống hệt nhau thế? B: Màu khác nhau hết mà. (bạn bè)	89218
+> 차가 막히는 바람에 서울에서 부산까지 열 ⟦시간이나⟧ 걸렸다.	Vì tắc đường nên đi từ Seoul tới Busan mất tận mười tiếng. (văn viết)	89214
+> 이번 시험을 위해서 전공 책을 열 ⟦번이나⟧ 봤다.	Để chuẩn bị cho kỳ thi này, tôi đã đọc sách chuyên ngành tới mười lần. (văn viết)	61190
+135|đuôi câu văn viết|Dùng trong báo, sách, nhật ký, bài thi viết.|가다 → 간다 ; 먹다 → 먹는다 ; 크다 → 크다 ; 학생 → 학생이다|Bài viết TOPIK câu 53, 54 phải dùng đuôi này. ; Tính từ giữ nguyên dạng gốc, động từ thêm ㄴ다/는다.
+> 우리 가족은 아파트에서 ⟦산다⟧.	Gia đình tôi sống ở chung cư.	85033
+> 어제부터 계속 비가 ⟦온다⟧.	Trời mưa suốt từ hôm qua.	85033
+> 하늘이 ⟦파랗다⟧.	Bầu trời xanh. (tính từ giữ nguyên)	71306
+> 이것은 내 책이고, 네 옆에 있는 그것이 ⟦네 책이다⟧.	Cái này là sách của tôi, còn cái ở cạnh bạn là sách của bạn. (danh từ + 이다)	31953
