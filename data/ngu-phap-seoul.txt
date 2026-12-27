@@ -576,3 +576,24 @@
 > 이곳은 교통이 편리하고 편의 시설이 많아서 ⟦생활하기가 좋다⟧.	Chỗ này giao thông thuận tiện, nhiều tiện ích nên sống rất thoải mái. (văn viết)	79033
 > 가: 한쪽 다리가 불편해 보이네요? 나: 어제 넘어졌는데 발목이 아파서 ⟦걷기가 힘들어요⟧.	A: Trông một bên chân của bạn có vẻ khó chịu? B: Hôm qua tôi bị ngã, đau cổ chân nên đi lại khó quá.	62239
 > 가: 나물 반찬은 은근히 손이 많이 가는 음식인 것 같아요. 나: 그러니까요. ⟦만들기가 쉽지 않더라고요⟧.	A: Món rau trộn hóa ra khá tốn công nhỉ. B: Đúng thế. Làm không dễ chút nào.	27500
+# 2B Bài 14
+117|đã từng / chưa từng|Kể một kinh nghiệm trong đời.|가다 → 간 적이 있어요 ; 먹다 → 먹은 적이 없어요 ; 만들다 → 만든 적이 있어요|Không dùng cho việc hằng ngày hay việc vừa xảy ra. ; Thường gặp với 보다: 가 본 적이 있어요.
+> 저는 중국에 ⟦가 본 적이 있습니다⟧.	Tôi đã từng đến Trung Quốc.	73971
+> 가: 이 책이 재미있다고 해서 샀는데, 읽어 보셨어요? 나: 예전에 ⟦읽은 적이 있는데⟧ 내용은 기억이 안 나요.	A: Nghe nói cuốn này hay nên tôi mua, bạn đọc chưa? B: Trước đây tôi từng đọc rồi mà không nhớ nội dung nữa.	73972
+> 너는 이 수업에 ⟦결석한 적이 있니⟧?	Em đã từng nghỉ buổi nào của lớp này chưa?	73971
+> 가: 너 정말 저 사람을 몰라? 나: 응, 한 번도 ⟦본 적이 없는⟧ 사람이야.	A: Cậu thật sự không biết người kia à? B: Ừ, mình chưa gặp người đó lần nào. (bạn bè)	89917
+118|khi đã|Một việc đã hoàn tất hoặc ở quá khứ tại thời điểm nói tới.|도착하다 → 도착했을 때 ; 어리다 → 어렸을 때|갈 때 là lúc đang đi, 갔을 때 là lúc đã tới nơi.
+> 가: 우리 ⟦어렸을 때⟧ 같이 놀던 거 생각나? 나: 그럼, 그때 일들이 아직도 내 가슴 속에 생생히 살아 있는걸.	A: Cậu có nhớ hồi nhỏ bọn mình chơi với nhau không? B: Có chứ, chuyện hồi đó vẫn còn sống động trong lòng mình. (bạn bè)	69579
+> 동생이 처음으로 ⟦걸었을 때⟧ 우리 가족은 박수를 치며 기뻐했다.	Khi em tôi bước đi lần đầu tiên, cả nhà vỗ tay vui mừng. (văn viết)	29667
+> 내가 거짓말을 ⟦했을 때⟧ 어머니는 크게 화를 내셨다.	Khi tôi nói dối, mẹ đã rất giận. (văn viết)	69058
+> 우리가 이곳에 ⟦도착했을 때는⟧ 이미 해가 저문 뒤였다.	Lúc chúng tôi đến nơi này thì mặt trời đã lặn rồi. (văn viết)	71130
+119|…cũng được, được phép|Xin phép hoặc cho phép.|앉다 → 앉아도 돼요 ; 가다 → 가도 돼요 ; 사진을 찍다 → 사진을 찍어도 돼요|Không cần làm cũng được: 안 …아도/어도 돼요.
+> 여기 ⟦앉아도 되나요⟧?	Tôi ngồi đây được không ạ?	86318
+> 교실 안이 더운데 창문을 ⟦열어도 되나요⟧?	Trong lớp nóng quá, em mở cửa sổ được không ạ?	86319
+> 가: 엄마, 제 생일날 친구들을 집에 ⟦불러도 돼요⟧? 나: 그럼, 물론이지. 네 생일에 엄마가 맛있는 것 많이 해 줄게.	A: Mẹ ơi, sinh nhật con, con mời bạn về nhà được không ạ? B: Tất nhiên rồi. Sinh nhật con mẹ sẽ làm nhiều món ngon.	57304
+> 가: 이 옷 ⟦입어 봐도 되죠⟧? 나: 그럼요, 손님. 탈의실은 이쪽입니다.	A: Tôi mặc thử áo này được chứ ạ? B: Vâng, tất nhiên ạ. Phòng thử đồ ở bên này.	86318
+120|không được (làm)|Cấm, hoặc nói điều trái quy định.|들어가다 → 들어가면 안 돼요 ; 먹다 → 먹으면 안 돼요|Từ chối khi ai đó xin phép: 아니요, …(으)면 안 돼요. ; Phủ định hai lần thành nghĩa “phải”: 안 가면 안 돼요.
+> 건물 안에서는 담배를 ⟦피우면 안 됩니다⟧.	Trong tòa nhà không được hút thuốc ạ.	84767
+> 미술관 안에서는 사진을 ⟦찍으면 안 된다⟧.	Trong bảo tàng mỹ thuật không được chụp ảnh. (văn viết)	84766
+> 가: 다음부터는 수업 시간에 ⟦떠들면 안 돼⟧. 나: 네, 선생님. 다음부터는 절대 떠들지 않을게요.	A: Từ lần sau trong giờ học không được nói chuyện ồn ào nhé. B: Vâng ạ. Lần sau em nhất định không làm ồn nữa.	84767
+> 가: 가방이 더러워졌는데 어떻게 해야 하지? 나: 이 가방은 소가죽으로 만든 거라 물로 ⟦빨면 안 돼⟧.	A: Túi bẩn rồi, làm thế nào nhỉ? B: Túi này làm bằng da bò nên không được giặt bằng nước đâu. (bạn bè)	85784
