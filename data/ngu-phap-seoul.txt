@@ -1247,3 +1247,24 @@
 > ⟦단골손님들마저⟧ 끊기면 우리 가게는 정말 끝나는 거다.	Nếu đến cả khách quen cũng không tới nữa thì cửa hàng của chúng tôi coi như hết thật. (văn viết)	34734
 > 가: 이번에도 실패라니 한 가닥의 ⟦기대마저⟧ 사라져 버렸어요. 나: 이번이 마지막이라고 생각하지 말게. 포기하면 안 되네.	A: Lần này cũng thất bại, đến cả chút hy vọng cuối cùng cũng tan mất rồi. B: Đừng nghĩ đây là lần cuối. Không được bỏ cuộc.	28118
 > 가: 이제 좀 괜찮아요? 나: 네. ⟦당신마저⟧ 그 음식을 먹었더라면 큰일이 날 뻔했어요.	A: Giờ mình đỡ hơn chưa? B: Rồi. Đến cả mình mà cũng ăn món đó thì suýt nữa to chuyện rồi.	86322
+# 4B Bài 13
+252|N nào cũng (giỏi, tốt)|Kể vài ví dụ để khen rằng mặt nào cũng tốt, cũng đủ.|노래 → 노래면 노래, 춤 → 춤이면 춤 ; 공부 → 공부면 공부, 운동 → 운동이면 운동|Thường kết bằng 못하는 게 없다, 빠지는 게 없다. ; Danh từ được nhắc lại hai lần: 노래면 노래.
+> 승규는 ⟦운동이면 운동, 공부면 공부⟧ 못하는 게 없다.	Seunggyu thể thao cũng giỏi, học cũng giỏi, chẳng có gì là không làm được. (văn viết)	80265
+> 이 식당 음식은 ⟦맛이면 맛, 양이면 양⟧, 어느 것 하나 부족한 게 없다.	Đồ ăn quán này ngon có ngon, nhiều có nhiều, chẳng thiếu mặt nào. (văn viết)	80264
+> 가: 그 배우가 왜 좋아? 나: 그는 ⟦연기면 연기, 노래면 노래⟧, 못하는 게 없거든.	A: Sao cậu thích diễn viên đó? B: Vì anh ấy diễn cũng hay, hát cũng hay, cái gì cũng giỏi mà.	80264
+> 가: 이 집은 ⟦교통이면 교통, 전망이면 전망⟧ 뭐든 다 갖췄네요. 나: 그러게요. 정말 탐나는 집이네요.	A: Nhà này đi lại cũng tiện, tầm nhìn cũng đẹp, có đủ cả nhỉ. B: Đúng thế. Nhà này thích thật đấy.	80265
+253|nhân tiện|Nhân đang làm (hoặc đã làm) việc này thì làm luôn việc kia.|가다 → 가는 김에 ; 청소하다 → 청소하는 김에 ; 왔다 → 온 김에|Việc trước đã xong thì dùng -(으)ㄴ 김에: 온 김에, 만난 김에. ; Việc sau là việc làm thêm, không phải mục đích ban đầu.
+> 가: 보내실 우편물이 있으면 제게로 주십시오. 나: 그럼, 우체국 ⟦가시는 김에⟧ 이것도 좀 부탁드릴게요.	A: Có thư từ gì cần gửi thì anh cứ đưa tôi. B: Vậy tiện thể anh ra bưu điện, cho tôi nhờ gửi cả cái này nhé.	66970
+> 가: 오랜만에 고향에 다녀오려고 해요. 나: 고향에 ⟦간 김에⟧ 겸사로 며칠 푹 쉬다 오세요.	A: Lâu rồi tôi mới định về quê một chuyến. B: Đã về quê thì nhân tiện nghỉ ngơi cho thoải mái vài ngày rồi hãy lên.	30416
+> 가: 이렇게 다 같이 만나는 게 얼마 만이니? 나: 그러게요. 가족이 다 ⟦모인 김에⟧ 가족사진을 찍읍시다.	A: Bao lâu rồi cả nhà mới gặp nhau đông đủ thế này nhỉ? B: Vâng. Nhân lúc cả nhà có mặt, mình chụp ảnh gia đình đi.	601296
+> 어머니는 병원에 ⟦온 김에⟧ 겸사겸사 건강 검진도 받아 보기로 하셨다.	Mẹ quyết định nhân tiện đến bệnh viện thì khám sức khỏe tổng quát luôn. (văn viết)	30418
+254|thà… còn hơn|Cả hai đều không thích, nhưng chọn cái ở vế sau.|기다리다 → 기다리느니 차라리 ; 먹다 → 먹느니 차라리|Việc đứng trước -느니 là việc bị loại, việc đứng sau mới là việc được chọn. ; Có thể bỏ 차라리. ; Cuối câu hay dùng -겠다, -는 게 낫다.
+> 이렇게 정신 못 차리는 네 꼴을 ⟦보느니 차라리⟧ 집에 돌아가겠어.	Thà tôi về nhà còn hơn nhìn cái bộ dạng chẳng chịu tỉnh ra của cậu thế này.	85722
+> 민준은 우매한 사람들과 ⟦이야기하느니 차라리⟧ 입을 다무는 편이 낫겠다고 생각했다.	Minjun nghĩ thà im lặng còn hơn nói chuyện với những người không hiểu biết. (văn viết)	70414
+> 아까운 공간을 ⟦놀리느니⟧ 다른 사람들이 쓸 수 있게 하는 게 낫겠다.	Thà để người khác dùng còn hơn bỏ không một chỗ đáng tiếc thế này.	85722
+> 가: 우리 모두 이렇게 어색하게 앉아 ⟦있느니⟧ 서로 자기소개라도 하는 게 어떨까요? 나: 좋은 생각이네요.	A: Thay vì cứ ngồi ngượng ngùng thế này, hay là mình tự giới thiệu với nhau đi? B: Ý hay đấy.	85722
+255|khác với N|Nêu điểm khác nhau giữa hai người, hai việc.|언니 → 언니와 달리 ; 예상 → 예상과 달리|Nhấn mạnh thì thêm 는: 평소와는 달리. ; Câu 53, 54 hay dùng: 이와 달리 (khác với điều này).
+> 지난 ⟦시험과 달리⟧ 이번 시험은 잘 봐서 기분이 좋다.	Khác với lần thi trước, lần này tôi làm bài tốt nên thấy vui. (văn viết)	28387
+> 가: 오늘따라 민준이가 좀 이상하지? 나: 응, ⟦평소와는 달리⟧ 말도 없고 웃지도 않네.	A: Hôm nay Minjun hơi lạ nhỉ? B: Ừ, khác với mọi khi, chẳng nói cũng chẳng cười.	28387
+> 경기 결과를 보니 ⟦예상과 달리⟧ 질 것 같았던 팀이 승리를 하였다.	Xem kết quả trận đấu thì khác với dự đoán, đội tưởng sẽ thua lại thắng. (văn viết)	28387
+> 가: 승규야, 네가 걱정하던 ⟦것과는 달리⟧ 성적이 아주 잘 나왔던데. 나: 이번에 운이 좋았나 봐.	A: Seunggyu à, khác với điều em lo, điểm của em cao lắm đấy. B: Chắc lần này em gặp may ạ.	85634
