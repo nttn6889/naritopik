@@ -1167,3 +1167,24 @@
 > 호텔의 객실은 현대적이고 ⟦깨끗하며⟧ 최신 설비를 갖추고 있어 편리했다.	Phòng khách sạn hiện đại, sạch sẽ và có thiết bị mới nhất nên rất tiện. (văn viết)	62595
 > 내일 날씨는 대체로 ⟦맑겠으며⟧ 내륙 지방에는 안개가 끼는 곳이 많겠습니다.	Ngày mai trời nhìn chung quang đãng, và nhiều nơi trong đất liền sẽ có sương mù.	80257
 > 지수는 친구들에게 ⟦웃으며⟧ 인사했다.	Jisu vừa cười vừa chào các bạn. (văn viết)	80257
+# 4A Bài 9
+236|nếu (gặp trường hợp đó) thì hãy|Đặt điều kiện cho lời dặn, lời nhờ.|오다 → 오거든 ; 아프다 → 아프거든 ; 있다 → 있거든|Vế sau là câu bảo, rủ, nhờ hoặc ý định của mình. ; Khác 거든요 ở cuối câu dùng để nêu lý do.
+> 가: 공항에 ⟦도착하거든⟧ 전화해라. 나: 네. 걱정하지 마세요.	A: Đến sân bay thì gọi điện nhé. B: Vâng. Bố mẹ đừng lo ạ.	66501
+> 아이가 ⟦아프거든⟧ 빨리 병원에 데리고 가세요.	Nếu bé ốm thì hãy đưa đi bệnh viện ngay nhé.	66501
+> 시험 날짜가 ⟦정해지거든⟧ 시험 때까지 같이 도서관에서 공부하자.	Khi nào có ngày thi thì bọn mình cùng học ở thư viện tới lúc thi nhé. (bạn bè)	66501
+> 먹어 보고 ⟦맛있거든⟧ 우리도 그 집 쌀을 사 먹어야겠어요.	Ăn thử mà ngon thì nhà mình cũng phải mua gạo của nhà đó mới được.	66501
+237|giá mà lúc đó… thì đã|Giả định ngược với chuyện đã qua.|가다 → 갔더라면 ; 알다 → 알았더라면 ; 공부하다 → 공부했더라면|Vế sau thường là -았/었을 거예요, -았/었을 텐데, -(으)ㄹ 뻔했어요.
+> 일주일만 일찍 ⟦왔더라면⟧ 활짝 핀 벚꽃을 볼 수 있었을 텐데.	Giá mà đến sớm một tuần thì đã được ngắm hoa anh đào nở rộ rồi.	86321
+> 조금만 ⟦늦었더라면⟧ 비행기를 놓칠 뻔했다.	Chỉ cần muộn chút nữa là tôi đã lỡ máy bay. (văn viết)	86322
+> 가: 어떡해. 영화가 벌써 매진이래. 나: 미리 ⟦예매했더라면⟧ 이런 일이 없었을 텐데 아쉽네.	A: Làm sao đây. Phim hết vé mất rồi. B: Giá mà đặt vé trước thì đã không thế này, tiếc thật.	86323
+> 가: 오늘 정말 즐거웠어. 나: 응. 날씨만 ⟦도와줬더라면⟧ 더 좋았을 텐데.	A: Hôm nay vui thật. B: Ừ. Giá mà thời tiết ủng hộ nữa thì còn vui hơn.	86322
+238|việc…, sự…|Biến động từ, tính từ, cả câu thành danh từ. Dùng trong văn viết và khi ghi chú, thông báo.|있다 → 있음 ; 없다 → 없음 ; 가다 → 감 ; 만들다 → 만듦|Ghi chú, biển báo thì kết câu luôn bằng -(으)ㅁ: 출입을 금함, 주차할 수 없음. ; Quá khứ: 했음, 왔음.
+> 따뜻한 바람을 맞으며 나는 겨울이 가고 봄이 ⟦왔음⟧을 느꼈다.	Đón làn gió ấm, tôi cảm nhận được mùa đông đã qua và mùa xuân đã về. (văn viết)	78528
+> 저는 여러분이 이번 일에 최선을 ⟦다했음⟧을 믿어 의심치 않습니다.	Tôi hoàn toàn tin rằng các bạn đã cố gắng hết sức trong việc lần này.	78528
+> 통신이 ⟦발전함⟧에 따라 이제는 외국에 있는 사람과도 쉽게 연락할 수 있다.	Nhờ viễn thông phát triển, giờ đây có thể dễ dàng liên lạc cả với người ở nước ngoài. (văn viết)	78527
+> 목소리를 들어 보니 전화를 건 사람은 ⟦어린아이임⟧이 틀림없었다.	Nghe giọng thì chắc chắn người gọi điện là trẻ con. (văn viết)	78527
+239|dường như|Phỏng đoán, văn viết.|바쁘다 → 바쁜 듯하다 ; 오다 → 오는 듯하다 ; 왔다 → 온 듯하다|Tương lai: -(으)ㄹ 듯하다. ; Danh từ: 인 듯하다. ; Khi nói thì hay dùng 것 같다.
+> 김 씨의 얼굴이 노랗고 늘 피곤해하는 걸 보면 간이 안 ⟦좋은 듯하다⟧.	Thấy anh Kim mặt vàng và lúc nào cũng mệt, dường như gan anh ấy không tốt. (văn viết)	49988
+> 다들 ⟦주무시는 듯해서⟧ 저는 조용히 집으로 돌아갔어요.	Dường như mọi người đang ngủ cả nên tôi lặng lẽ về nhà.	49988
+> 오늘은 날이 하루 종일 꾸물거리는 것이 소나기라도 ⟦올 듯하다⟧.	Hôm nay trời âm u cả ngày, dường như sắp có mưa rào. (văn viết)	49988
+> 가: 임신 축하해! 아기는 아들이야, 딸이야? 나: 아직 모르겠는데 아기가 활기찬 걸 보면 ⟦아들인 듯해⟧.	A: Chúc mừng cậu có em bé! Con trai hay con gái thế? B: Tớ chưa biết, nhưng thấy bé hiếu động thì chắc là con trai.	49988
