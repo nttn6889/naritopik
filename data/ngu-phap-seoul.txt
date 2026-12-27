@@ -974,3 +974,22 @@
 > 우리 마을은 벚꽃이 ⟦아름답기로 유명하다⟧.	Làng tôi nổi tiếng vì hoa anh đào đẹp. (văn viết)	29716
 > 우리 학교 졸업 시험은 통과하기 ⟦어렵기로 유명하다⟧.	Kỳ thi tốt nghiệp trường tôi nổi tiếng là khó đỗ. (văn viết)	62232
 > 우리 마을은 주변 경관이 매우 뛰어나고 해수욕장이 있어 ⟦관광지로 유명하다⟧.	Làng tôi cảnh quan xung quanh rất đẹp, lại có bãi tắm nên nổi tiếng là điểm du lịch. (văn viết)	22397
+# 3B Bài 17
+198|làm rồi mới biết|Trước khi làm không hay, làm xong mới vỡ lẽ.|알다 → 알고 보니 ; 사다 → 사고 보니 ; 듣다 → 듣고 보니|알고 보니 (hóa ra) dùng rất nhiều. ; Vế sau là điều mới nhận ra, không phải việc định làm.
+> 극장에 ⟦도착하고 보니⟧ 벌써 공연이 시작된 후였다.	Đến rạp rồi mới biết buổi diễn đã bắt đầu. (văn viết)	62171
+> 음식점에서 밥을 ⟦먹고 보니⟧ 지갑이 없어 승규는 몹시 당황했다.	Ăn cơm ở quán xong mới thấy không có ví, Seunggyu rất bối rối. (văn viết)	75165
+> 가: 아까 큰 거 낚는 거 같던데 뭐였어? 나: 처음에는 메기인줄 알았는데, ⟦낚고 보니⟧ 가물치였어요.	A: Lúc nãy hình như anh câu được con to, con gì thế? B: Lúc đầu tôi tưởng cá trê, câu lên mới biết là cá quả.	14934
+> 이 목걸이는 ⟦알고 보니⟧ 순금이 아니라 겉에 금을 입힌 거더군요.	Hóa ra dây chuyền này không phải vàng nguyên chất mà chỉ mạ vàng bên ngoài.	24743
+199|giả vờ|Làm ra vẻ không đúng sự thật.|자다 → 자는 척해요 ; 바쁘다 → 바쁜 척해요 ; 먹었다 → 먹은 척해요|Cùng nghĩa: -는 체하다. ; Danh từ: 학생인 척하다. ; 잘난 척하다 là “ra vẻ ta đây”.
+> 지수는 피곤한 나머지 남편이 말을 걸어도 무시하고 ⟦자는 척했다⟧.	Jisu mệt quá nên chồng bắt chuyện cũng lờ đi, giả vờ ngủ. (văn viết)	72234
+> 아이는 엄마가 부르는 소리를 못 ⟦들은 척했다⟧.	Đứa bé giả vờ không nghe thấy tiếng mẹ gọi. (văn viết)	57304
+> 가: 유민이가 승규를 짝사랑하고 있대. 나: 어머, 정말? 승규한테 관심 ⟦없는 척하더니⟧ 순 거짓말이었네.	A: Nghe nói Yumin yêu thầm Seunggyu đấy. B: Ôi, thật à? Thế mà cứ giả vờ không quan tâm đến Seunggyu, hóa ra toàn nói dối.	72226
+> 가: 추워? 내 옷을 벗어 줄까? 나: 괜찮아. 너도 추위를 많이 타는데 괜히 ⟦멋있는 척하지⟧ 않아도 돼.	A: Lạnh à? Tớ cởi áo cho cậu nhé? B: Không sao. Cậu cũng sợ lạnh mà, không cần tỏ ra ngầu đâu.	72234
+200|… ư, … sao|Ngạc nhiên, khó tin trước một chuyện.|가다 → 가다니 ; 비싸다 → 비싸다니 ; 학생 → 학생이라니|Sau đó thường là lời cảm thán: 벌써 끝나다니 믿을 수 없어요. ; Thêm 요 để lặp lại lời người kia và phản bác lịch sự: 비싸다니요?
+> 그 많은 일을 이렇게 빨리도 ⟦끝내다니⟧!	Ngần ấy việc mà làm xong nhanh thế này cơ à!	86258
+> 가: 아무도 안 가지고 가는 우산, 그냥 버릴까? 나: ⟦버리다니⟧? 네가 가져가.	A: Cái ô chẳng ai lấy này, vứt đi nhé? B: Sao lại vứt? Cậu mang về đi.	74141
+> 가: 벌써 ⟦유월이라니⟧ 시간이 참 빠른 것 같아. 나: 그러게. 눈 깜짝할 새에 올해가 반이나 지나갔네.	A: Đã tháng sáu rồi cơ à, thời gian nhanh thật. B: Ừ nhỉ. Chớp mắt đã hết nửa năm rồi.	89214
+> 가: 누추한 집이지만 편하게 들어오세요. 나: ⟦누추하다니요⟧. 아주 멋진데요.	A: Nhà cửa tồi tàn, mời anh cứ tự nhiên vào. B: Tồi tàn gì đâu ạ. Nhà đẹp lắm.	85636
+201|không phải cứ… là|Bác một suy nghĩ vơ đũa cả nắm.|비싸다 → 비싸다고 해서 다 좋은 것은 아니다 ; 한국 사람 → 한국 사람이라고 다 … 것은 아니다|Có thể bỏ 해서: 비싸다고 다 좋은 것은 아니다. ; Rất tiện cho bài viết 54 khi nêu ý phản biện.
+> 가: 빵이 중요하지만 인간에게는 그 이상이 필요합니다. 나: 맞습니다. 굶주림이 ⟦해결된다고⟧ 마음까지 ⟦해결되는 것은 아니죠⟧.	A: Bánh mì quan trọng, nhưng con người cần nhiều hơn thế. B: Đúng vậy. Không phải cứ hết đói là lòng cũng được yên.	23402
+> 가: 학생이라면 공부하는 것이 당연한 일이거든 너희는 학생이 아니냐? 나: ⟦학생이라고⟧ 일 년 내내 공부만 해야 ⟦되는 것은 아니지⟧ 않습니까?	A: Là học sinh thì học là chuyện đương nhiên, các em không phải học sinh à? B: Đâu phải cứ là học sinh thì phải học suốt cả năm ạ?	66501
