@@ -1228,3 +1228,22 @@
 > 일기 ⟦예보에 의하면⟧ 초대형 태풍이 북상하고 있다고 한다.	Theo dự báo thời tiết, một cơn bão cực lớn đang di chuyển lên phía bắc. (văn viết)	72207
 > 가: 태풍이 언제쯤 올라올 예정이랍니까? 나: 기상대 관계자의 ⟦말에 의하면⟧ 내일 오전 중에 태풍이 온다고 해요.	A: Bao giờ bão tới vậy ạ? B: Theo lời người bên đài khí tượng thì trong sáng mai bão sẽ tới.	23665
 > ⟦전설에 의하면⟧ 은하수가 뜨는 칠월 칠석에 두 남녀가 만날 수 있도록 까막까치가 다리를 놓는다고 한다.	Theo truyền thuyết, vào đêm Thất tịch khi dải Ngân Hà hiện lên, quạ và chim khách bắc cầu cho đôi nam nữ gặp nhau. (văn viết)	38367
+# 4B Bài 12
+248|định… nhưng (lại thôi)|Có ý làm nhưng đổi ý hoặc bị chen ngang.|가다 → 가려다가 ; 먹다 → 먹으려다가 ; 사다 → 사려다가|가 có thể bỏ: 가려다. ; Hai vế cùng chủ ngữ.
+> 슈퍼마켓에 ⟦가려다가⟧ 시장에 갔다.	Tôi định đi siêu thị nhưng rồi lại ra chợ. (văn viết)	86699
+> 비빔밥을 ⟦만들려다가⟧ 볶음밥을 만들었다.	Tôi định làm cơm trộn nhưng rồi lại làm cơm rang. (văn viết)	86699
+> 아이스크림을 혼자 ⟦먹으려다가⟧ 동생에게 들켰어요.	Tôi định ăn kem một mình nhưng bị em bắt gặp.	86729
+> 가: 메일을 ⟦보내려다가⟧ 직접 뵙고 말씀드리려고 찾아왔습니다. 나: 잘 오셨어요. 이쪽으로 앉으세요.	A: Tôi định gửi mail nhưng rồi đến đây để gặp và thưa chuyện trực tiếp ạ. B: Anh đến là tốt rồi. Mời anh ngồi đây.	86699
+249|biết đâu, có khi|Có khả năng nhưng không chắc.|오다 → 올지도 몰라요 ; 늦다 → 늦을지도 몰라요 ; 갔다 → 갔을지도 몰라요|Khả năng thấp hơn -(으)ㄹ 거예요. ; Hay đi với 어쩌면.
+> 오늘은 원래 길이 안 막히는 날이지만 비가 와서 ⟦막힐지도 모른다⟧.	Hôm nay vốn là ngày không tắc đường, nhưng trời mưa nên biết đâu lại tắc. (văn viết)	29712
+> 가: 언니, 조금만 더 놀다 집에 가면 안돼? 나: 안돼, 늦게 가면 엄마가 ⟦화내실지도 몰라⟧.	A: Chị ơi, chơi thêm chút nữa rồi về không được ạ? B: Không được, về muộn có khi mẹ giận đấy.	29712
+> 가: 좀 더 빨리 갈 수 없니? 너무 급해서 그래. 나: 여기에서 속도를 더 내면 ⟦사고 날지도 몰라⟧.	A: Không đi nhanh hơn được à? Tớ đang gấp lắm. B: Chỗ này mà tăng tốc nữa thì có khi gặp tai nạn đấy.	68853
+250|… chăng? (văn viết)|Đặt câu hỏi trong bài viết, sách báo.|가다 → 가는가? ; 크다 → 큰가? ; 무엇 → 무엇인가?|Đề bài câu 54 thường hỏi bằng đuôi này: 왜 필요한가? ; 있다, 없다 dùng -는가. ; Khi nói, người lớn tuổi dùng để hỏi người dưới: 사실인가?
+> 법이란 무엇이며 왜 법을 ⟦지켜야 하는가⟧?	Luật pháp là gì và vì sao phải tuân thủ luật pháp? (văn viết)	80253
+> 자네가 그 상황이라면 어떻게 하는 것이 ⟦옳은가⟧?	Nếu cậu ở hoàn cảnh đó thì làm thế nào mới đúng?	86125
+> 회사를 그만둔다는 것이 ⟦사실인가⟧?	Chuyện cậu nghỉ việc ở công ty có thật không?	80961
+251|đến cả N cũng|Cái cuối cùng cũng không còn, tình hình càng xấu.|너 → 너마저 ; 희망 → 희망마저|Mức độ nặng dần: 까지, 조차, 마저. ; Chỉ dùng cho chuyện buồn, chuyện xấu.
+> 가뜩이나 어려운 집안 형편에 ⟦아버지마저⟧ 실직을 하셔서 살기가 더 힘들어졌다.	Nhà vốn đã khó khăn, đến cả bố cũng mất việc nên cuộc sống càng vất vả hơn. (văn viết)	14842
+> ⟦단골손님들마저⟧ 끊기면 우리 가게는 정말 끝나는 거다.	Nếu đến cả khách quen cũng không tới nữa thì cửa hàng của chúng tôi coi như hết thật. (văn viết)	34734
+> 가: 이번에도 실패라니 한 가닥의 ⟦기대마저⟧ 사라져 버렸어요. 나: 이번이 마지막이라고 생각하지 말게. 포기하면 안 되네.	A: Lần này cũng thất bại, đến cả chút hy vọng cuối cùng cũng tan mất rồi. B: Đừng nghĩ đây là lần cuối. Không được bỏ cuộc.	28118
+> 가: 이제 좀 괜찮아요? 나: 네. ⟦당신마저⟧ 그 음식을 먹었더라면 큰일이 날 뻔했어요.	A: Giờ mình đỡ hơn chưa? B: Rồi. Đến cả mình mà cũng ăn món đó thì suýt nữa to chuyện rồi.	86322
