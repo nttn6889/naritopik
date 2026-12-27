@@ -900,3 +900,21 @@
 > 내일은 지하철을 타고 가니 평소보다 일찍 ⟦일어나야⟧ 지각하지 않을 수 있다.	Mai đi tàu điện ngầm nên phải dậy sớm hơn mọi khi thì mới không bị muộn. (văn viết)	80222
 > 가: 언제 만날까? 나: 여섯 시는 ⟦되어야⟧ 퇴근할 수 있으니까 여섯 시 반 이후에 만나자.	A: Khi nào mình gặp nhau? B: Phải sáu giờ tớ mới tan làm được nên gặp sau sáu rưỡi nhé.	80224
 > 변화는 항상 더 나은 ⟦것이어야만⟧ 의미가 있다.	Thay đổi phải luôn theo hướng tốt hơn thì mới có ý nghĩa. (văn viết)	80233
+# 3B Bài 13
+182|sợ rằng|Lo một điều không hay nên làm gì đó phòng trước.|늦다 → 늦을까 봐 ; 비가 오다 → 비가 올까 봐 ; 가다 → 갔을까 봐 (lo việc đã xảy ra)|Vế sau không dùng câu bảo, rủ. ; Có thể kết thúc bằng 걱정이에요. ; Đứng cuối câu, nói về mình thì lại là “chắc tôi sẽ…”: 일찍 잘까 봐.
+> 가: 이번 경기에서 ⟦질까 봐⟧ 떨려. 나: 너무 걱정하지 마. 경기마다 최선을 다하는 게 중요하지.	A: Tớ run quá, sợ trận này thua. B: Đừng lo quá. Quan trọng là trận nào cũng cố hết sức mà.	70331
+> 가: 우와, 이 과자 정말 맛있겠다. 나: 너 주려고 만든 건데 민준이가 ⟦먹을까 봐⟧ 몰래 감춰 두었어.	A: Ôi, bánh này trông ngon quá. B: Tớ làm cho cậu đấy, sợ Minjun ăn mất nên tớ giấu đi.	15990
+> 지수는 숙제를 안 해 와서 선생님께 야단을 ⟦맞을까 봐⟧ 무서웠다.	Jisu không làm bài tập nên sợ bị thầy cô mắng. (văn viết)	76471
+> 나는 혹시 메일이 안 ⟦갔을까 봐⟧ 한 번 더 똑같은 메일을 보냈다.	Tôi sợ lỡ mail chưa gửi đi nên đã gửi lại y như thế một lần nữa. (văn viết)	76471
+183|đang mặc, đeo, đội|Tả trang phục trên người.|입다 → 입고 있다 ; 신다 → 신고 있다 ; 쓰다 → 쓰고 있다 ; 매다 → 매고 있다|Mỗi món đi với một động từ: 옷을 입다, 신발을 신다, 모자/안경을 쓰다, 넥타이를 매다, 반지/장갑을 끼다. ; Trước danh từ có thể nói 안경을 쓴 사람.
+> 그는 검정 바지에 하얀 와이셔츠를 ⟦입고 있었다⟧.	Anh ấy mặc áo sơ mi trắng với quần đen. (văn viết)	17174
+> 가: 지수는 아직 고등학생인가? 나: 교복을 ⟦입고 있는⟧ 걸 보니 아직 학생인가 봐.	A: Jisu vẫn là học sinh cấp ba à? B: Thấy bạn ấy mặc đồng phục thì chắc vẫn là học sinh.	62595
+> 날씨가 추웠지만 그는 장갑을 ⟦끼고 있어서⟧ 견딜 만했다.	Trời lạnh nhưng anh ấy đeo găng tay nên vẫn chịu được. (văn viết)	61097
+184|đáng lẽ phải (mà không)|Tiếc hoặc tự trách.|가다 → 갔어야 했는데 ; 공부하다 → 공부했어야 했는데|Lẽ ra không nên: -지 말았어야 했는데. ; Kết câu bằng 했다 cũng được: 갔어야 했다.
+> 가: 이번에 네가 쓴 기사가 논란이 있는 것 같던데 괜찮아? 나: 사람들에게 말꼬리를 잡히지 않도록 신중하게 기사를 ⟦썼어야 했는데⟧ 제가 생각이 짧았어요.	A: Bài báo lần này em viết hình như đang gây tranh cãi, có sao không? B: Đáng lẽ em phải viết cẩn thận để không bị người ta bắt bẻ, em nghĩ chưa tới ạ.	70656
+> 이 일은 어제 ⟦끝냈어야 했다⟧.	Việc này đáng lẽ phải làm xong từ hôm qua. (văn viết)	67076
+185|để, sao cho|Nêu mục đích hoặc mức độ cần đạt.|보이다 → 보이도록 ; 늦지 않다 → 늦지 않도록 ; 있다 → 있도록|Hai vế có thể khác chủ ngữ. Còn -(으)려고 thì hai vế phải cùng chủ ngữ. ; 밤새도록 là “suốt đêm”.
+> 길이 미끄러우니까 넘어지지 ⟦않도록⟧ 조심하렴.	Đường trơn đấy, cẩn thận kẻo ngã con nhé.	80286
+> 약속 시간에 늦지 ⟦않도록⟧ 나는 바쁘게 움직였다.	Tôi vội vàng đi để không trễ giờ hẹn. (văn viết)	66248
+> 내가 납득이 ⟦가도록⟧ 다시 설명해 봐.	Cậu giải thích lại sao cho tớ hiểu được xem nào. (bạn bè)	80286
+> 나는 코미디 영화를 보고 허리가 ⟦아프도록⟧ 웃었다.	Tôi xem phim hài mà cười đến đau cả lưng. (văn viết)	80286
