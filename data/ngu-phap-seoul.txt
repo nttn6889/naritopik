@@ -716,3 +716,22 @@
 > 나는 점심 식사를 하고 나서 ⟦언제나⟧ 커피를 마신다.	Ăn trưa xong lúc nào tôi cũng uống cà phê. (văn viết)	67285
 > 인간은 ⟦누구나⟧ 평등하다.	Con người ai cũng bình đẳng. (văn viết)	89218
 > 그 과자는 ⟦어디서나⟧ 볼 수 있는 흔한 것이었다.	Loại bánh kẹo đó rất phổ biến, ở đâu cũng thấy. (văn viết; 어디서나 = 어디에서 + 나)	89218
+# 3A Bài 3
+144|chắc là… (nên / vậy mà)|Đoán tình hình rồi khuyên, lo hoặc tiếc.|춥다 → 추울 텐데 ; 바쁘다 → 바쁠 텐데 ; 학생 → 학생일 텐데|Đoán việc đã xảy ra: 았/었을 텐데 (힘드셨을 텐데). ; Vế sau thường là lời khuyên, lời nhờ, câu hỏi.
+> 먼 길 오시느라 ⟦힘드셨을 텐데⟧ 여기 좀 앉아서 쉬세요.	Đường xa đến đây chắc bác mệt rồi, bác ngồi nghỉ ở đây một chút ạ.	78349
+> 집에 어머니가 ⟦계실 텐데⟧ 왜 전화를 안 받지?	Chắc mẹ đang ở nhà mà, sao không nghe máy nhỉ? (tự hỏi)	78350
+> 지금까지 아무것도 못 먹어서 배가 많이 ⟦고플 텐데⟧ 많이 먹어.	Đến giờ chưa ăn được gì, chắc cậu đói lắm, ăn nhiều vào nhé. (bạn bè)	78350
+> 나는 야근을 해서 ⟦늦을 텐데⟧ 너희들끼리 먼저 저녁을 먹는 게 어때?	Mình làm thêm giờ nên chắc sẽ về muộn, các cậu ăn tối trước với nhau nhé? (bạn bè)	78349
+145|hỏi là|Thuật lại câu hỏi của người khác.|바쁘다 → 바쁘냐고 ; 가다 → 가느냐고 ; 학생 → 학생이냐고|Khi nói thường gắn thẳng 냐고: 가냐고, 먹냐고. ; Động từ cuối có thể là 하다, 묻다, 물어보다.
+> 가: 과장님이 아까 뭐라고 말씀하신 거야? 나: 퇴근 후에 ⟦바쁘냐고 물으셨어⟧.	A: Lúc nãy trưởng phòng nói gì thế? B: Sếp hỏi tan làm mình có bận không. (bạn bè)	87442
+> 친구는 나에게 전화를 해서 집에서 무엇을 ⟦하느냐고 물었다⟧.	Bạn gọi điện cho tôi, hỏi tôi đang làm gì ở nhà. (văn viết)	87443
+> 엘리베이터에서 만난 아줌마가 나보고 이 동네 ⟦주민이냐고 물었어⟧.	Cô mình gặp trong thang máy hỏi mình có phải người khu này không. (bạn bè)	87442
+> 지수가 네가 저녁을 ⟦먹었느냐고 물어보더라⟧.	Jisu hỏi cậu ăn tối chưa đấy. (bạn bè)	87443
+146|không ngờ là|Sự việc khác điều mình nghĩ.|비싸다 → 비쌀 줄 몰랐어요 ; 오다 → 올 줄 몰랐어요 ; 학생 → 학생일 줄 몰랐어요|Tưởng là: -(으)ㄹ 줄 알았어요. ; Nhấn mạnh thì thêm 은: 좋아할 줄은 몰랐어.
+> 여기에서 선생님을 ⟦만날 줄 몰랐어요⟧.	Em không ngờ lại gặp cô ở đây ạ.	86673
+> 저 사람이 ⟦여자일 줄 몰랐어요⟧.	Tôi không ngờ người kia là phụ nữ.	86673
+> 네가 네 이미지랑 다르게 이렇게 귀여운 물건도 ⟦좋아할 줄은 몰랐어⟧.	Không ngờ cậu lại thích cả đồ dễ thương thế này, khác hẳn hình ảnh của cậu. (bạn bè)	86258
+147|rủ|Thuật lại lời rủ.|가다 → 가자고 했어요 ; 먹다 → 먹자고 했어요|Rủ đừng làm: -지 말자고 하다. ; Khi nói rút gọn: 가재요.
+> 친구는 우리 회사 근처에서 모임이 있으니 거기서 ⟦만나자고 했다⟧.	Bạn tôi bảo có buổi họp mặt gần công ty tôi nên rủ gặp nhau ở đó. (văn viết)	62258
+> 가: 내일 파티에 승규도 초대했어? 나: 응. 내 생일이라서 파티를 하니까 와서 같이 ⟦놀자고 했지⟧.	A: Cậu có mời Seunggyu đến bữa tiệc ngày mai không? B: Có. Mình tổ chức tiệc sinh nhật nên rủ bạn ấy đến chơi cùng rồi. (bạn bè)	83885
+> 가: 네가 차를 ⟦마시자고 했더니⟧ 지수가 뭐라고 했어? 나: 싫다는 듯이 고개를 저었어.	A: Cậu rủ uống trà thì Jisu nói gì? B: Bạn ấy lắc đầu như thể không thích. (bạn bè)	75774
