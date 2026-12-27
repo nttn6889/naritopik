@@ -235,7 +235,7 @@ UPSELL = ('<section class="goi3" aria-label="Ba gói học của Nari TOPIK"><p 
                     ['Ngữ pháp 1A–4B và câu 1–4', 'Từ Hán Hàn, viết 51–54', 'Đọc thơ, truyện tiếng Hàn', 'Làm thử câu đề có giải thích'], '/luyen-de/', 'Bắt đầu học ngay')
           + goi_the('vip', 215, 'VIP', 'Luyện đề chuyên sâu', '<s>99.000đ</s> <b>33.000đ</b>/tháng',
                     ['Giải thích từng câu đề', 'Thi thử, chấm điểm ngay', 'Từ vựng, Hán Hàn có kiểm tra', 'Lọc câu sai, xem tiến độ'], '/nang-cap/', 'Khám phá ngay')
-          + goi_the('one', 236, 'One', 'Cô kèm riêng từ xa', '<b>499.000đ</b>/tháng',
+          + goi_the('one', 236, 'One', 'Cô kèm riêng từ xa', '<s>499.000đ</s> <b>199.000đ</b>/tháng',
                     ['Lộ trình riêng cho từng em', 'Cô chữa 2 bài viết mỗi tuần', 'Gọi điều chỉnh 2 lần/tháng', 'Đã gồm Nari VIP'], ZALO, 'Đăng ký ngay', ' rel="nofollow"')
           + '</div><p class="goi-s"><a href="/bang-gia/">Xem chi tiết 3 gói</a></p></section>')
 
