@@ -1065,3 +1065,23 @@
 > 지수는 연극이 ⟦영화에 비해⟧ 더 생동감이 있다고 생각했다.	Jisu nghĩ rằng kịch sống động hơn so với phim. (văn viết)	86572
 > 가: 김 선생님은 ⟦나이에 비해⟧ 머리숱이 많으신 것 같아. 나: 몰랐어? 저거 머리에 가발 쓴 거잖아.	A: Thầy Kim so với tuổi thì tóc có vẻ dày nhỉ. B: Cậu không biết à? Thầy đội tóc giả đấy.	65173
 > 가: 이번 여름에는 ⟦작년에 비해⟧ 비가 너무 많이 왔어요. 나: 네, 맞아요. 하지만 비가 많이 온 대신에 더위가 심하지는 않았던 것 같아요.	A: Mùa hè này mưa nhiều quá so với năm ngoái. B: Vâng, đúng thế. Nhưng bù lại mưa nhiều nên hình như trời không nóng lắm.	72705
+# 4A Bài 4
+216|nói gì đến… còn chẳng|Điều đang nói tới không có đã đành, điều dễ hơn cũng không được, hoặc còn ngược lại.|저축하다 → 저축하기는커녕 ; 밥 → 밥은커녕 ; 휴가 → 휴가는커녕|Vế sau thường có 도, 조차 và mang ý phủ định. ; 는커녕, 은커녕 viết liền.
+> 감기가 심해서 약을 먹었는데 ⟦나아지기는커녕⟧ 더 심해졌다.	Bị cảm nặng nên tôi uống thuốc, nhưng đỡ đâu chẳng thấy, lại còn nặng hơn. (văn viết)	70316
+> 요새 회사 일이 많아 ⟦휴가는커녕⟧ 주말에도 출근해야 할 정도다.	Dạo này việc công ty nhiều, nói gì đến nghỉ phép, cuối tuần còn phải đi làm. (văn viết)	70316
+> 굽이굽이 고개를 넘어 한참을 왔는데도 ⟦사람은커녕⟧ 개미도 보이지 않았다.	Vượt bao nhiêu đèo dốc quanh co, đi mãi mà nói gì đến người, một con kiến cũng chẳng thấy. (văn viết)	25639
+> 가: 민준이는 결혼은 했니? 나: 아니. ⟦결혼하기는커녕⟧ 아직 애인도 없어.	A: Minjun lấy vợ chưa? B: Chưa. Nói gì đến cưới, người yêu còn chưa có.	70316
+217|chắc chắn là (chẳng hay)|Kết quả quá dễ đoán, thường là xấu.|늦다 → 늦을 게 뻔해요 ; 실패하다 → 실패할 게 뻔해요|게 là dạng gọn của 것이. ; Đoán chuyện đã qua: 았/었을 게 뻔하다.
+> 저렇게 강한 팀이랑 붙으면 요러나조러나 우리가 ⟦질 게 뻔하다⟧.	Gặp đội mạnh thế kia thì kiểu gì mình cũng thua chắc. (văn viết)	89711
+> 이렇게 쉬지 않고 일하다가는 필경 몸살이 ⟦날 것이 뻔하다⟧.	Cứ làm không nghỉ thế này thì cuối cùng chắc chắn sẽ ốm. (văn viết)	85879
+> 가: 오늘부터 백화점 세일인데 우리 백화점에 쇼핑하러 가요. 나: 세일 기간이면 손님들로 백화점이 ⟦뒤끓을 게 뻔한데⟧ 꼭 가야겠어?	A: Từ hôm nay trung tâm thương mại giảm giá, mình đi mua sắm đi. B: Đợt giảm giá thì chắc chắn đông nghịt khách, có nhất định phải đi không?	51920
+218|trong khi, trái lại|Đặt hai mặt trái ngược cạnh nhau.|비싸다 → 비싼 반면에 ; 늘다 → 느는 반면에 ; 많다 → 많은 반면에|에 có thể bỏ. ; Hợp cho bài 53, 54 khi so sánh số liệu, ưu nhược điểm.
+> 승규가 다니는 회사는 월급이 ⟦많은 반면에⟧ 근무 시간도 길다.	Công ty Seunggyu làm lương cao nhưng trái lại giờ làm cũng dài. (văn viết)	72999
+> 승규는 수학을 ⟦잘하는 반면에⟧ 외국어는 못하는 편이다.	Seunggyu giỏi toán, trong khi ngoại ngữ thì khá kém. (văn viết)	72992
+> 집에서 회사는 ⟦먼 반면에⟧ 아이들 학교는 가까워서 다행이야.	Từ nhà đến công ty thì xa, nhưng bù lại trường của bọn trẻ gần nên cũng may. (bạn bè)	72985
+> 놀이공원은 평일에는 사람이 ⟦적은 반면에⟧ 주말에는 붐빈다.	Công viên giải trí ngày thường vắng người, trong khi cuối tuần thì đông nghịt. (văn viết)	72999
+219|đành phải, chỉ còn cách|Không còn lựa chọn nào khác.|가다 → 갈 수밖에 없어요 ; 먹다 → 먹을 수밖에 없어요 ; 비싸다 → 비쌀 수밖에 없어요|Với tính từ nghĩa là “đương nhiên là”. ; 밖에 viết liền với 수.
+> 밥이 없으니 라면을 ⟦먹을 수밖에 없다⟧.	Hết cơm rồi nên đành phải ăn mì thôi. (văn viết)	86658
+> 비가 많이 오니 집에 ⟦있을 수밖에 없었다⟧.	Mưa to quá nên tôi đành phải ở nhà. (văn viết)	86658
+> 열쇠가 없어서 어머니가 오실 때까지 밖에서 ⟦기다릴 수밖에 없었다⟧.	Không có chìa khóa nên tôi đành đợi bên ngoài đến khi mẹ về. (văn viết)	86659
+> 연말에는 백화점 직원들이 ⟦바쁠 수밖에 없다⟧.	Cuối năm thì nhân viên trung tâm thương mại đương nhiên là bận. (văn viết)	86659
