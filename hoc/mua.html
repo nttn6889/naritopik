@@ -3,36 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><script defer src="/assets/luot-xem.js?v=1"></script><script>try{(function(u){if(/[?&]may-tinh=1/.test(location.search)||(!/[?&]may-tinh=/.test(location.search)&&localStorage.getItem("nari-may-tinh")=="1"))document.write('<script src="'+u+'"><\/script>');else if(Math.min(screen.width,screen.height)<600){var s=document.createElement("script");s.src=u;document.head.appendChild(s)}})("/assets/may-tinh.js?v=2")}catch(e){}</script>
-<title>Mua gói Nari Luyện – VIP tự luyện TOPIK II | Nari TOPIK</title>
-<meta name="description" content="Gói Nari Luyện: đề TOPIK II có chấm điểm, giải thích từng đáp án sai, luyện theo dạng câu, lộ trình từ vựng. 1 tháng 99.000đ, 3 tháng 149.000đ (khai trương), 6 tháng 299.000đ. Chuyển khoản QR, mở ngay.">
+<title>Mua gói Nari VIP – tự luyện TOPIK II | Nari TOPIK</title>
+<meta name="description" content="Gói Nari VIP: đề TOPIK II có chấm điểm, giải thích từng đáp án sai, thi thử, từ vựng, Hán Hàn. Khuyến mãi 33.000đ/tháng (giá gốc 99.000đ). Chuyển khoản QR, mở ngay.">
 <link rel="icon" href="/assets/favicon-64.png">
 <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <main class="wrap">
-  <a href="/bang-gia/" class="back">← Bảng giá 3 cách học</a>
-  <span class="lv">Tầng 2 · Luyện</span>
-  <h1>Gói Nari Luyện</h1>
-  <p>Một gói mở <b>toàn bộ phần Luyện</b>: đề có chấm điểm, giải thích vì sao từng đáp án sai, luyện theo dạng câu, lộ trình từ vựng, viết 51–54 so bài mẫu.
+  <a href="/bang-gia/" class="back">← Bảng giá 3 gói</a>
+  <span class="lv">Nari VIP · Luyện đề chuyên sâu</span>
+  <h1>Gói Nari VIP</h1>
+  <p>Một gói mở <b>toàn bộ phần Luyện</b>: luyện từng câu đề có giải thích, thi thử chấm điểm, từ vựng cốt lõi, Hán Hàn.
      Chuyển khoản bằng mã QR, hệ thống <b>tự mở sau khoảng 1 phút</b>. Không tự động gia hạn.</p>
-  <div class="vipbar"><span>🛠️ Phần Luyện đang được cô soạn và <b>mở dần từng phần</b> — Luyện Đọc theo dạng, Phòng thi thử, Lộ trình từ vựng, Viết 51–54.</span></div>
+  <div class="vipbar"><span>🛠️ Phần Luyện đang được cô soạn và <b>mở dần từng phần</b>, bài mới thêm dần.</span></div>
   <div id="status"></div>
   <div class="plans3" id="plans"><p class="muted">Đang tải…</p></div>
-  <p class="muted">Đang học lớp với cô? Em được dùng Nari Luyện miễn phí — nhắn <a href="https://zalo.me/0399214554" rel="nofollow">Zalo cô</a> để được mở.
-     Đã mua VIP rồi muốn học với cô thì tiền VIP được trừ vào học phí. Xem <a href="/bang-gia/">so sánh 3 cách học</a>.</p>
+  <p class="muted">Đang học lớp với cô? Em được dùng Nari VIP miễn phí — nhắn <a href="https://zalo.me/0399214554" rel="nofollow">Zalo cô</a> để được mở.
+     Đã mua Nari VIP rồi muốn học với cô thì tiền gói được trừ vào học phí. Xem <a href="/bang-gia/">so sánh 3 gói</a>.</p>
 </main>
 <script type="module">
 import { sb, renderShell, myAccess, esc, money, fmtDate, param, $, openCheckout } from "./app.js?v=7";
 await renderShell("mua");
 
-// Giống hệt cột "Tầng 2 · Luyện" ở naritopik.com/bang-gia/ — sửa thì sửa cả hai
+// Giống hệt cột Nari VIP ở naritopik.com/bang-gia/ — sửa thì sửa cả hai
 const FEATURES = [
-  "Tất cả của Tầng 1 (kiến thức miễn phí)",
-  "Phòng thi thử: đề Đọc, Nghe có chấm điểm ngay",
-  "Giải thích vì sao đúng, vì sao từng lựa chọn sai",
-  "Luyện theo dạng câu, ôn lại câu sai",
-  "Lộ trình từ vựng mỗi ngày, ôn ngắt quãng",
-  "Viết 51–54: so bài em với bài mẫu",
+  "Tất cả của Nari Open",
+  "Luyện từng câu đề, giải thích vì sao đúng, vì sao sai",
+  "Thi thử đề Nghe, Đọc, chấm điểm ngay",
+  "Ôn lại câu sai, xem tiến độ",
+  "Từ vựng cốt lõi, Hán Hàn có bài kiểm tra",
 ];
 
 async function render() {
@@ -42,44 +41,47 @@ async function render() {
     myAccess(),
   ]);
   $("#status").innerHTML = "vip" in access
-    ? `<div class="vipbar ok"><span>⭐ Em đang dùng Nari Luyện — hạn đến <b>${fmtDate(access.vip)}</b>. Mua thêm thì thời gian được <b>cộng dồn</b>.</span></div>` : "";
+    ? `<div class="vipbar ok"><span>⭐ Em đang dùng Nari VIP — hạn đến <b>${fmtDate(access.vip)}</b>. Mua thêm thì thời gian được <b>cộng dồn</b>.</span></div>` : "";
 
-  const shown = (plans || []).filter((p) => p.id !== "thu-2k" || goi === "thu-2k");
+  // Cô 27/12: chỉ bán gói 1 tháng, khuyến mãi 33k (gốc 99k). Giá thật nằm ở Supabase (Quản trị → Khóa học & bài → vip-1m);
+  // giá hệ thống khác giá ghi trên trang thì không mở mã QR, tránh thu nhầm tiền của học sinh.
+  const GIA = 33000, GIA_GOC = 99000;
+  const shown = (plans || []).filter((p) => p.id === "vip-1m" || (p.id === "thu-2k" && goi === "thu-2k"))
+    .map((p) => p.id === "vip-1m" ? { ...p, title: "Nari VIP · 1 tháng", list_price: GIA_GOC, sai: p.price !== GIA, price: GIA } : p);
   $("#plans").innerHTML = shown.map((p) => {
-    const months = Math.round((p.duration_days || 30) / 30);
-    const perMonth = months > 1 ? `≈ ${money(Math.round(p.price / months / 1000) * 1000)}/tháng` : "";
-    const sub = { "vip-1m": "Thử trong 1 tháng", "vip-3m": "Khai trương cho 100 bạn đầu tiên", "vip-6m": "Đến kỳ thi" }[p.id] || p.description || "";
-    const best = p.id === "vip-3m";
+    const sub = p.id === "vip-1m" ? "Dùng 30 ngày · không tự gia hạn" : p.description || "";
+    const best = p.id === "vip-1m";
     return `<div class="pcard ${best ? "best" : ""}">
-      ${best ? `<span class="ribbon">Khai trương · 100 bạn đầu</span>` : ""}
+      ${best ? `<span class="ribbon">Khuyến mãi</span>` : ""}
       <h3>${esc(p.title)}</h3>
       <div class="amt">${p.list_price ? `<s>${money(p.list_price)}</s>` : ""}${money(p.price)}</div>
-      <div class="muted">${esc(sub)}${perMonth ? " · " + perMonth : ""}</div>
+      <div class="muted">${esc(sub)}</div>
       <ul>${FEATURES.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
-      <button class="btn ${best ? "primary" : ""}" data-id="${esc(p.id)}">Chọn gói này</button>
+      ${p.sai ? `<p class="muted">Giá khuyến mãi đang được cập nhật. Em nhắn cô để mua nhé.</p><a class="btn primary" href="https://zalo.me/0399214554" rel="nofollow">Nhắn Zalo cô</a>`
+        : `<button class="btn ${best ? "primary" : ""}" data-id="${esc(p.id)}">Mua gói này</button>`}
     </div>`;
   }).join("") + `
     <div class="pcard dark">
-      <span class="lv">Tầng 3 · Sửa · Học với cô</span>
+      <span class="lv">Nari One · Học cùng cô</span>
       <h3>Cố vấn đồng hành</h3>
-      <div class="amt">699.000đ<span style="font-size:1rem;font-weight:400">/tháng</span></div>
-      <div class="muted">Em tự học theo lộ trình riêng, cô chấm chữa và theo sát từ xa · đã gồm Nari Luyện</div>
-      <ul><li>Kiểm tra đầu vào, xác định điểm yếu, lộ trình riêng</li><li>Bài mỗi ngày trong app, cô theo dõi và nhắc</li><li>Cô chấm, chữa 2 bài viết/tuần</li><li>Gọi điều chỉnh 2 lần/tháng, hỏi đáp Zalo</li><li>Chuyển lên lớp: trừ 200.000đ học phí tháng đầu</li></ul>
+      <div class="amt">499.000đ<span style="font-size:1rem;font-weight:400">/tháng</span></div>
+      <div class="muted">Em tự học theo lộ trình riêng, cô chấm chữa và theo sát từ xa · đã gồm Nari VIP</div>
+      <ul><li>Kiểm tra đầu vào, xác định điểm yếu, lộ trình riêng</li><li>Bài mỗi ngày trong app, cô theo dõi và nhắc</li><li>Cô chấm, chữa 2 bài viết/tuần</li><li>Gọi điều chỉnh 2 lần/tháng, hỏi đáp Zalo</li></ul>
       <a class="btn" href="https://zalo.me/0399214554" rel="nofollow">Nhắn Zalo cô</a>
     </div>
     <div class="pcard dark">
-      <span class="lv">Tầng 3 · Sửa · Học với cô</span>
+      <span class="lv">Nari One · Học cùng cô</span>
       <h3>Lớp học với cô</h3>
       <div class="amt" style="font-size:1.5rem">Theo khóa</div>
-      <div class="muted">Cô dạy trực tiếp theo buổi · 1:1 hoặc nhóm nhỏ · online / Quỳnh Lưu · đã gồm Nari Luyện</div>
-      <ul><li>Bài giảng chiến thuật từng dạng câu</li><li>Cô sửa từng câu bài viết 53–54</li><li>Học theo tiết 40 phút, nghỉ được bù</li><li>Đã mua Nari Luyện? Tiền được trừ vào học phí</li></ul>
+      <div class="muted">Cô dạy trực tiếp theo buổi · 1:1 hoặc nhóm nhỏ · online / Quỳnh Lưu · đã gồm Nari VIP</div>
+      <ul><li>Bài giảng chiến thuật từng dạng câu</li><li>Cô sửa từng câu bài viết 53–54</li><li>Học theo tiết 40 phút, nghỉ được bù</li><li>Đã mua Nari VIP? Tiền được trừ vào học phí</li></ul>
       <a class="btn" href="/bang-gia/hoc-theo-tiet/">Xem cách học theo tiết</a>
     </div>`;
 
   const byId = Object.fromEntries(shown.map((p) => [p.id, p]));
   document.querySelectorAll("[data-id]").forEach((b) => b.onclick = () => openCheckout(byId[b.dataset.id], render));
-  // Đến từ trang Bảng giá với ?goi=vip-3m (hoặc vừa đăng nhập xong) → mở luôn hộp thanh toán
-  if (goi && byId[goi] && !window.__opened) { window.__opened = true; openCheckout(byId[goi], render); }
+  // Đến từ trang Bảng giá với ?goi=vip-1m (hoặc vừa đăng nhập xong) → mở luôn hộp thanh toán
+  if (goi && byId[goi] && !byId[goi].sai && !window.__opened) { window.__opened = true; openCheckout(byId[goi], render); }
 }
 render();
 </script>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><script defer src="/assets/luot-xem.js?v=1"></script><script>try{(function(u){if(/[?&]may-tinh=1/.test(location.search)||(!/[?&]may-tinh=/.test(location.search)&&localStorage.getItem("nari-may-tinh")=="1"))document.write('<script src="'+u+'"><\/script>');else if(Math.min(screen.width,screen.height)<600){var s=document.createElement("script");s.src=u;document.head.appendChild(s)}})("/assets/may-tinh.js?v=2")}catch(e){}</script>
 <meta name="robots" content="noindex">
-<title>Hôm nay học gì — Nari Luyện</title>
+<title>Hôm nay học gì — Nari VIP</title>
 <link rel="icon" href="/assets/favicon-64.png">
 <link rel="stylesheet" href="style.css?v=5">
 </head>
@@ -49,7 +49,7 @@ if (!user) {
     <section class="today-hero">
       <div>
         <h1>Chào ${esc(name)} 👋</h1>
-        <div class="muted">${vip ? `⭐ Nari Luyện còn hạn đến <b>${fmtDate(access.vip)}</b>` : `Em đang dùng bản miễn phí · <a href="mua.html" style="color:#D4A843">Mở Nari Luyện</a>`}</div>
+        <div class="muted">${vip ? `⭐ Nari VIP còn hạn đến <b>${fmtDate(access.vip)}</b>` : `Em đang dùng bản miễn phí · <a href="mua.html" style="color:#D4A843">Mở Nari VIP</a>`}</div>
       </div>
       ${days !== null ? `<div class="count"><b>${days}</b>ngày đến TOPIK ${ky.ky}<br><small>${fmtDate(ky.thi)} · tại Việt Nam</small></div>`
         : `<a class="count" href="/lich-thi-topik/" style="color:#fff;text-decoration:none">📅<br><small>IIG chưa công bố<br>kỳ thi tới tại Việt Nam</small></a>`}
@@ -58,7 +58,7 @@ if (!user) {
     ${next ? `<a class="next" href="lesson.html?id=${next.id}">
         <span class="ic">▶️</span>
         <span><small class="muted">Bài tiếp theo</small><br><b>${esc(next.title)}</b><br>
-        <small class="muted">${esc((courses.find((c) => c.id === next.course_id) || {}).title || "")}${open(next) ? "" : " · cần Nari Luyện"}</small></span>
+        <small class="muted">${esc((courses.find((c) => c.id === next.course_id) || {}).title || "")}${open(next) ? "" : " · cần Nari VIP"}</small></span>
         <span class="btn primary go">Học ngay</span></a>`
       : `<div class="next"><span class="ic">🛠️</span><span><b>Cô đang soạn bài cho các phần Luyện.</b><br>
          <small class="muted">Trong lúc chờ, em xem <a href="/ngu-phap-topik/">kiến thức miễn phí</a> hoặc cài <a href="/hoc-han-han/">app từ vựng Hán Hàn</a>.</small></span></div>`}

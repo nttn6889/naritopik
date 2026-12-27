@@ -156,7 +156,7 @@ async function route() {
   scrollTo({ top: 0 });
 }
 function lock(s, x) {
-  $("view").innerHTML = `<div class="vo"><div class="khoa"><div style="font-size:42px">🔒</div><h3>${esc(ten(s, x))} nằm trong gói Nari Luyện</h3>
+  $("view").innerHTML = `<div class="vo"><div class="khoa"><div style="font-size:42px">🔒</div><h3>${esc(ten(s, x))} nằm trong gói Nari VIP</h3>
    <p>${s === "thi-thu" ? "Đề kỳ " + IDX[s][0].ky + " làm miễn phí." : "Mỗi phần mở sẵn " + FREE + " bài đầu để học thử."} Mở gói để học hết ${SEC[s]} và các phần còn lại, bài mới thêm hằng tuần.</p>
    <div class="acts" style="justify-content:center">${USER ? "" : '<button class="nv" type="button" id="lg">Đăng nhập</button>'}<a class="nv go" href="${UPG}">Mở gói khóa học</a></div></div></div>`;
   if ($("lg")) $("lg").onclick = () => login(location.href);

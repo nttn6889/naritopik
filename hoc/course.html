@@ -37,8 +37,8 @@ async function render() {
       </div>
       <div class="buybox">
         ${owned
-          ? `<div class="tag ok big">✓ Em đã mở phần này</div>${"vip" in access ? `<p class="muted">Nari Luyện hạn đến ${fmtDate(access.vip)}</p>` : ""}`
-          : `<div class="tag vip big">Thuộc gói Nari Luyện</div><p class="muted">Từ 99.000đ/tháng · mở tất cả phần Luyện</p>
+          ? `<div class="tag ok big">✓ Em đã mở phần này</div>${"vip" in access ? `<p class="muted">Nari VIP hạn đến ${fmtDate(access.vip)}</p>` : ""}`
+          : `<div class="tag vip big">Thuộc gói Nari VIP</div><p class="muted">Khuyến mãi 33.000đ/tháng · mở tất cả phần Luyện</p>
              <a class="btn primary" href="mua.html">Xem gói & mở ngay</a>`}
       </div>
     </section>

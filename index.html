@@ -675,7 +675,7 @@ function veChu(){
    '</div></section>'+
 
    '<section id="mo-khoa" style="padding-top:10px"><div class="wrap"><h2 class="tieu">Học thêm cùng Nari</h2><p class="phu">Phần miễn phí vào học ngay; phần sắp ra mắt cho xem trước.</p>'+
-   '<div class="chuthich"><span style="--c:#1F8A5B">Miễn phí — vào học ngay</span><span style="--c:#D4A843">Gói Nari Luyện / Học với cô</span><span style="--c:#bbb">Sắp ra mắt</span></div><div class="khoa-luoi">'+
+   '<div class="chuthich"><span style="--c:#1F8A5B">Miễn phí — vào học ngay</span><span style="--c:#D4A843">Nari VIP / Nari One</span><span style="--c:#bbb">Sắp ra mắt</span></div><div class="khoa-luoi">'+
    KHOA.map(function(k,i){var mo=k[0]=='mo';
      mo=mo||k[0]=='mo'; var tag=k[5]?'a href="'+k[5]+'" style="text-decoration:none;color:inherit"':'div'; return '<'+tag+' class="k '+k[0]+(mo?' mo':'')+'"><div class="i">'+k[1]+'</div><h4>'+k[2]+'</h4><p>'+k[3]+'</p><span class="dk2">'+(mo&&!k[5]?'Đã mở':k[4])+'</span></'+tag.split(' ')[0]+'>'}).join('')+
    '</div></div></section>'+
@@ -879,7 +879,7 @@ function tabDe(c){ var L=MAU.de[c], d=lay(c), dung=0, xong=0;
 function chon(c,n,j){var d=lay(c);d.de[n]=j;luu(c,d);ve()}
 function lamLai(c){var d=lay(c);d.de={};luu(c,d);ve()}
 function tabViet(c){ return '<div class="khoatab"><div class="i">✍️</div><h3>Viết '+(c=='3'?'câu 51–52':c=='4'?'câu 53 · biểu đồ':'câu 54')+'</h3><p class="phu">Phần luyện viết theo khung đang soạn. Trong lúc chờ, xem cách làm và bài mẫu miễn phí:</p><a class="btn chinh" href="/viet-topik/">Viết TOPIK 51–54 →</a></div>'; }
-function tabThi(c){ return '<div class="khoatab" style="border-color:#E8D08A"><div class="i">⏱️</div><h3>Thi thử cả đề</h3><p class="phu">Phòng thi có đồng hồ (Nghe 60′ · Đọc 70′), nộp bài là có điểm, xem lại câu sai, câu Nghe có kịch bản + dịch. Đề 102 làm miễn phí; các đề khác trong gói Nari Luyện.</p><a class="btn chinh" href="/luyen-de/#thi-thu">Thi thử miễn phí đề 102 →</a> <a class="btn" style="background:var(--vang);color:#24104F" href="/nang-cap/">Xem gói Nari Luyện</a></div>'; }
+function tabThi(c){ return '<div class="khoatab" style="border-color:#E8D08A"><div class="i">⏱️</div><h3>Thi thử cả đề</h3><p class="phu">Phòng thi có đồng hồ (Nghe 60′ · Đọc 70′), nộp bài là có điểm, xem lại câu sai, câu Nghe có kịch bản + dịch. Đề 102 làm miễn phí; các đề khác trong gói Nari VIP.</p><a class="btn chinh" href="/luyen-de/#thi-thu">Thi thử miễn phí đề 102 →</a> <a class="btn" style="background:var(--vang);color:#24104F" href="/nang-cap/">Xem gói Nari Luyện</a></div>'; }
 
 /* ===== Thanh dưới cùng: Tiến độ · Ghi chú · Cá nhân ===== */
 function veTienDo(){ return '<div class="wrap" style="padding:26px 20px 40px"><h2 class="tieu">Tiến độ của bạn</h2><p class="phu">Lưu trên máy này. Đăng nhập để giữ khi đổi máy.</p>'+

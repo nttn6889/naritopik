@@ -46,7 +46,7 @@ const courseOpts = () => courses.filter((c) => c.kind !== "plan").map((c) => `<o
 const PHAN = { "": "Trang chủ", "luyen-de": "Luyện TOPIK", "hoc": "Khóa học · Tài khoản", "ngu-phap-tieng-han": "Ngữ pháp 1A–4B", "ngu-phap-topik": "Ngữ pháp TOPIK",
   "han-han": "App Hán Hàn", "hoc-han-han": "Hướng dẫn cài app Hán Hàn", "tu-vung-han-han-topik": "Từ vựng Hán Hàn TOPIK", "han-han-theo-goc": "Hán Hàn theo gốc",
   "lich-thi-topik": "Lịch thi TOPIK", "de-cong-khai": "Đề công khai", "de-thi-topik": "Đề thi TOPIK", "viet-topik": "Viết TOPIK", "tai-lieu": "Tài liệu PDF",
-  "bang-gia": "Bảng giá", "nang-cap": "Gói Nari Luyện", "ve-co": "Về cô", "cach-hoc": "Cách học", "khoa-hoc": "Khóa học (giới thiệu)", "tho-tieng-han": "Thơ tiếng Hàn",
+  "bang-gia": "Bảng giá", "nang-cap": "Gói Nari VIP", "ve-co": "Về cô", "cach-hoc": "Cách học", "khoa-hoc": "Khóa học (giới thiệu)", "tho-tieng-han": "Thơ tiếng Hàn",
   "thu-thach-topik": "Thử thách TOPIK", "kiem-tra": "Kiểm tra", "tu-vung-topik-moi-truong": "Từ vựng · Môi trường", "nghe-topik-chu-de-moi-truong": "Nghe · Môi trường" };
 const LUYEN = { "luyen-de": "Luyện đề", "thi-thu": "Thi thử", "tu-vung": "Từ vựng", "han-han": "Hán Hàn" };
 const NGUON = { "noi-bo": "Từ trang khác trong web", "truc-tiep": "Mở thẳng link / không rõ" };
@@ -167,7 +167,7 @@ const TABS = {
   async grant() {
     await loadCourses();
     pane().innerHTML = `<div class="form">
-      <p class="muted">Học viên lớp của cô dùng VIP miễn phí: chọn <b>Nari Luyện (VIP)</b>. Cũng dùng khi chuyển khoản sai nội dung. Học viên phải đăng nhập Google vào web ít nhất 1 lần trước.</p>
+      <p class="muted">Học viên lớp của cô dùng VIP miễn phí: chọn <b>Nari VIP</b>. Cũng dùng khi chuyển khoản sai nội dung. Học viên phải đăng nhập Google vào web ít nhất 1 lần trước.</p>
       <label>Email Google của học viên<input id="ge" type="email" placeholder="hocvien@gmail.com"></label>
       <label>Khóa học<select id="gc">${courseOpts()}</select></label>
       <label>Số ngày được học (để trống = trọn đời)<input id="gd" type="number" min="1" placeholder="365"></label>
