@@ -84,7 +84,9 @@ const FREE = 2; // số câu làm thử khi chưa đăng nhập
 const blank = (t) => t.replace(/\(\s*\)/g, "(" + "&nbsp;".repeat(10) + ")");
 
 // ---- Tải đề của tuần
-const tuan = param("tuan") || (await fetch("thu-thach/hien-tai.json?t=" + Date.now()).then((r) => r.json()).catch(() => ({}))).tuan || "tuan-01";
+// Link chỉ có ?de=t02-d5 (tin Zalo tuần cũ) vẫn mở đúng tuần của đề đó
+const tuanCuaDe = ((m) => m ? (m[1] === "t" ? "tuan-" : "hh-") + m[2] : "")(/^(t|hh)(\d+)-d/.exec(param("de") || ""));
+const tuan = param("tuan") || tuanCuaDe || (await fetch("thu-thach/hien-tai.json?t=" + Date.now()).then((r) => r.json()).catch(() => ({}))).tuan || "tuan-01";
 const W = await fetch(`thu-thach/${tuan}.json?t=${Date.now()}`).then((r) => r.json()).catch(() => null);
 if (!W) { $("#app").innerHTML = `<p>Chưa có đề cho tuần này. Em quay lại sau nhé!</p>`; throw 0; }
 const isOpen = (s) => isAdmin || s.ngay <= todayVN;
