@@ -555,3 +555,24 @@
 > 주위가 시끄러워 잘 들리지 않으니 ⟦크게⟧ 말씀해 주세요.	Xung quanh ồn quá nghe không rõ, anh/chị nói to lên giúp tôi ạ.	66586
 > 가: 라디오 볼륨 좀 ⟦크게⟧ 해 놓지 마. 나: 시끄러웠어? 미안해.	A: Đừng mở đài to thế chứ. B: Ồn à? Xin lỗi nhé. (bạn bè)	77326
 > 남편은 회식이 있어서 ⟦늦게⟧ 온다고 했다.	Chồng tôi bảo hôm nay có liên hoan công ty nên về muộn. (văn viết)	68797
+# 2B Bài 13
+113|không biết có… không|Lo hoặc băn khoăn về việc chưa rõ.|맞다 → 맞을지 모르겠어요 ; 오다 → 올지 모르겠어요 ; 좋아하다 → 좋아할지 모르겠어요|Tặng quà hay nói khiêm tốn: 마음에 들지 모르겠어요.
+> 가: 이 옷이 너한테 ⟦맞을지 모르겠다⟧. 나: 키랑 몸무게가 비슷하니까 잘 맞겠지. 빌려줘서 고마워.	A: Không biết cái áo này cậu mặc có vừa không. B: Mình với cậu cao và nặng gần như nhau nên chắc vừa thôi. Cảm ơn cậu cho mượn. (bạn bè)	86133
+> 내가 대학에 ⟦합격할지 모르겠다⟧.	Không biết mình có đỗ đại học không nữa.	86686
+> 가: 오빠, 여기 메뉴가 나왔는데 뭘 ⟦눌러야 할지 모르겠어⟧. 나: 첫 번째를 눌러.	A: Anh ơi, menu hiện ra rồi mà em không biết phải bấm cái nào. B: Bấm cái đầu tiên đi.	57299
+> 졸업 후에 무슨 일을 ⟦해야 할지 모르겠다⟧.	Tôi không biết tốt nghiệp xong phải làm việc gì. (văn viết)	86686
+114|thì có… nhưng|Công nhận một điều rồi nêu mặt ngược lại.|맛있다 → 맛있기는 하지만 ; 먹다 → 먹기는 하지만|Khi nói: -긴 하지만. ; Dứt câu ở đó cũng được: 비싸기는 해요 (đắt thì có đắt).
+> 굽이 높은 하이힐은 키가 커 보여서 ⟦좋기는 하지만⟧ 걷기에 매우 불편하다.	Giày cao gót trông cao hơn thì thích đấy nhưng đi lại rất bất tiện. (văn viết)	71049
+> 이 사과가 저 사과보다 ⟦비싸긴 하지만⟧ 질에 있어서는 위이다.	Táo này thì có đắt hơn táo kia thật nhưng chất lượng ngon hơn. (văn viết)	71462
+> 가: 저 어르신께서 자꾸 저한테 경어를 쓰시네요. 나: 유민 씨가 나이가 ⟦어리기는 하지만⟧ 처음 보는 사이니까 예의를 지키시는 거예요.	A: Bác kia cứ dùng kính ngữ với cháu ạ. B: Yumin tuy ít tuổi thật nhưng hai người mới gặp lần đầu nên bác ấy giữ lịch sự đấy.	30774
+> 승규는 외상을 자주 ⟦하기는 하지만⟧ 월말에는 꼭 계산을 해 주었다.	Seunggyu tuy hay mua chịu thật nhưng cuối tháng luôn trả đủ. (văn viết)	26229
+115|vì (văn viết)|Nêu lý do rõ ràng, lập luận.|바쁘다 → 바쁘기 때문에 ; 먹다 → 먹기 때문에 ; 학생 → 학생이기 때문에|Vế sau không dùng câu bảo, rủ. ; Kết hợp được với quá khứ: 왔기 때문에. ; Khác N 때문에 (tại, vì N): 비 때문에 là “tại mưa”.
+> 언니와 나는 방을 같이 ⟦쓰기 때문에⟧ 청소도 번갈아 가며 한 번씩 한다.	Chị em tôi ở chung phòng nên cũng thay phiên nhau dọn dẹp. (văn viết)	29724
+> 동창들이 모두 ⟦바쁘기 때문에⟧ 동창회 날짜를 잡기가 어렵다.	Bạn học cũ ai cũng bận nên khó chọn được ngày họp lớp. (văn viết)	64555
+> 이곳은 금연 ⟦구역이기 때문에⟧ 흡연 시에는 벌금을 물어야 한다.	Đây là khu vực cấm hút thuốc nên ai hút sẽ bị phạt tiền. (văn viết)	65108
+> 가: 엄마에게 거짓말을 한 건 엄마가 화를 낼까 봐 ⟦무서웠기 때문이지⟧? 나: 네, 잘못했어요. 이제는 거짓말을 하지 않을게요.	A: Con nói dối mẹ là vì sợ mẹ giận đúng không? B: Vâng, con sai rồi ạ. Từ giờ con sẽ không nói dối nữa.	77342
+116|(làm)… thì dễ, khó, tiện|Đánh giá một việc làm.|쓰다 → 쓰기 쉬워요 ; 읽다 → 읽기 어려워요 ; 살다 → 살기 좋아요|가 có thể bỏ. ; Hay gặp với 쉽다, 어렵다, 편하다, 불편하다, 좋다, 힘들다.
+> 선생님의 설명은 친절하고 자세해서 ⟦이해하기 쉽다⟧.	Thầy/cô giảng tận tình, kỹ càng nên dễ hiểu. (văn viết)	66314
+> 이곳은 교통이 편리하고 편의 시설이 많아서 ⟦생활하기가 좋다⟧.	Chỗ này giao thông thuận tiện, nhiều tiện ích nên sống rất thoải mái. (văn viết)	79033
+> 가: 한쪽 다리가 불편해 보이네요? 나: 어제 넘어졌는데 발목이 아파서 ⟦걷기가 힘들어요⟧.	A: Trông một bên chân của bạn có vẻ khó chịu? B: Hôm qua tôi bị ngã, đau cổ chân nên đi lại khó quá.	62239
+> 가: 나물 반찬은 은근히 손이 많이 가는 음식인 것 같아요. 나: 그러니까요. ⟦만들기가 쉽지 않더라고요⟧.	A: Món rau trộn hóa ra khá tốn công nhỉ. B: Đúng thế. Làm không dễ chút nào.	27500
