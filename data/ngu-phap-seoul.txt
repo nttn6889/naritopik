@@ -1146,3 +1146,24 @@
 > 그 아이는 ⟦있는지 없는지⟧도 모르게 얌전히 앉아 있었다.	Đứa bé ngồi ngoan đến mức chẳng ai biết nó có ở đó hay không. (văn viết)	67159
 > 가: 제가 연구하려는 분야가 장래성이 ⟦있는지 없는지⟧를 잘 모르겠어요. 나: 아직까지 많이 연구되지 않은 부분이니까 연구할 가치는 있을 것 같다.	A: Em không rõ lĩnh vực em định nghiên cứu có tương lai hay không. B: Phần này chưa được nghiên cứu nhiều nên có vẻ đáng để nghiên cứu đấy.	73387
 > 고게 ⟦사실인지 아닌지⟧는 확인해 보면 알 일이다.	Chuyện đó có thật hay không thì cứ kiểm tra là biết. (văn viết)	89008
+# 4A Bài 8
+232|… rồi đem|Lấy được thứ gì ở một nơi rồi đem sang nơi khác dùng.|사다 → 사다가 ; 만들다 → 만들어다가 ; 빌리다 → 빌려다가|Hai vế nói về cùng một vật. ; Khác -다가 “đang… thì”.
+> 책방에서 만화책을 ⟦빌려다가⟧ 집으로 가져왔다.	Tôi mượn truyện tranh ở hiệu sách đem về nhà. (văn viết)	86099
+> 영수는 승규에게 꽃씨를 ⟦얻어다가⟧ 화분에 심었다.	Yeongsu xin hạt giống hoa của Seunggyu về rồi gieo vào chậu. (văn viết)	86099
+> 할머니께서 산나물을 ⟦뜯어다가⟧ 나물 무침을 해 주셨다.	Bà hái rau rừng về rồi làm món rau trộn cho chúng tôi. (văn viết)	86099
+> 가: 색지 좀 ⟦잘라다가⟧ 학생들에게 줘. 나: 알았어. 오늘 종이접기 수업을 하는 날인가 보구나.	A: Cậu cắt giấy màu đem cho học sinh giúp tớ. B: Ừ. Chắc hôm nay có tiết gấp giấy nhỉ.	86098
+233|(tin, lời, ý nghĩ) rằng|Nêu nội dung của danh từ đứng sau.|간다 → 간다는 말 ; 좋다 → 좋다는 생각 ; 결혼하다 → 결혼한다는 소식|Danh từ: (이)라는. ; Dạng gọn của -다고 하는.
+> 유민이는 자신이 어려울 때 도와준 친구에게 ⟦고맙다는 말⟧을 전했다.	Yumin gửi lời cảm ơn tới người bạn đã giúp mình lúc khó khăn. (văn viết)	20041
+> 가: 등록금이 또 ⟦오른다는 소식⟧ 들었어? 나: 응, 들었어. 등록금을 마련하려면 아르바이트라도 해야겠어.	A: Cậu nghe tin học phí lại tăng chưa? B: Ừ, nghe rồi. Muốn có tiền học chắc tớ phải đi làm thêm thôi.	82213
+> 두 사람이 결혼을 해서 잘 사는 모습을 보니 나도 결혼하고 ⟦싶다는 생각⟧이 들었다.	Thấy hai người cưới nhau rồi sống hạnh phúc, tôi cũng nảy ra ý nghĩ muốn kết hôn. (văn viết)	69579
+> 매일 한 시간씩 책을 ⟦읽는다는 약속⟧을 지금까지 지키고 있다.	Đến giờ tôi vẫn giữ lời hứa mỗi ngày đọc sách một tiếng. (văn viết)	82214
+234|tiêu biểu là N, cùng với|Nêu một đại diện rồi mở ra cả nhóm.|서울 → 서울을 비롯해서 ; 김치 → 김치를 비롯한|비롯해서 đi với động từ, 비롯한 đi với danh từ. ; Khi viết hay dùng 비롯하여.
+> ⟦나를 비롯해서⟧ 여기 있는 모든 사람들은 그 의견에 반대합니다.	Tôi và tất cả mọi người ở đây đều phản đối ý kiến đó.	15688
+> 이번 겨울 방학엔 ⟦스페인을 비롯한⟧ 유럽 곳곳을 여행할 것이다.	Nghỉ đông này tôi sẽ đi du lịch Tây Ban Nha và nhiều nơi khác ở châu Âu. (văn viết)	15688
+> 그 전시회에는 ⟦다이아몬드를 비롯하여⟧ 수많은 보석들이 전시되어 있었다.	Triển lãm đó trưng bày kim cương cùng rất nhiều loại đá quý khác. (văn viết)	15688
+> 우리 시에 처음으로 생기는 지하철 개통식에 ⟦시장을 비롯한⟧ 여러 관계자들이 참석했다.	Thị trưởng cùng nhiều người liên quan đã dự lễ khánh thành tuyến tàu điện ngầm đầu tiên của thành phố chúng tôi. (văn viết)	18725
+235|và, đồng thời|Liệt kê trong văn viết.|크다 → 크며 ; 먹다 → 먹으며 ; 만들다 → 만들며|Cũng mang nghĩa “vừa… vừa” như -(으)면서.
+> 어머니는 나에게 친구이고 ⟦스승이며⟧ 영웅이셨다.	Với tôi, mẹ là bạn, là thầy và cũng là người hùng. (văn viết)	80253
+> 호텔의 객실은 현대적이고 ⟦깨끗하며⟧ 최신 설비를 갖추고 있어 편리했다.	Phòng khách sạn hiện đại, sạch sẽ và có thiết bị mới nhất nên rất tiện. (văn viết)	62595
+> 내일 날씨는 대체로 ⟦맑겠으며⟧ 내륙 지방에는 안개가 끼는 곳이 많겠습니다.	Ngày mai trời nhìn chung quang đãng, và nhiều nơi trong đất liền sẽ có sương mù.	80257
+> 지수는 친구들에게 ⟦웃으며⟧ 인사했다.	Jisu vừa cười vừa chào các bạn. (văn viết)	80257
