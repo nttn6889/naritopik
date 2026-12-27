@@ -1287,3 +1287,23 @@
 > 이번 외국어 시험의 합격률은 겨우 십 ⟦퍼센트에 불과했다⟧.	Tỉ lệ đỗ kỳ thi ngoại ngữ lần này chỉ vỏn vẹn mười phần trăm. (văn viết)	21149
 > 가: 이 학교 학생은 몇 명이나 됩니까? 나: 개교한 지가 얼마 안 돼서 아직 오십여 ⟦명에 불과합니다⟧.	A: Trường này có khoảng bao nhiêu học sinh ạ? B: Trường mới mở chưa lâu nên hiện mới chỉ có hơn năm mươi em.	21149
 > 이렇게 커다란 나무도 처음에는 작은 ⟦씨앗에 불과했다⟧.	Cái cây to thế này lúc đầu cũng chỉ là một hạt giống nhỏ. (văn viết)	21149
+# 4B Bài 15
+260|không bằng N|So sánh kém: cái đang nói đến kém N.|동생 → 동생만 못하다 ; 집 → 집만 못하다|못하다 ở đây viết liền và là tính từ. ; Cũng nói được là N보다 못하다. ; Hay gặp: 예전만 못하다 (không còn được như trước).
+> 동생이 ⟦언니만 못하네⟧.	Em không bằng chị nhỉ.	86554
+> 이 천의 촉감이 ⟦저것만 못하다⟧.	Loại vải này sờ không thích bằng loại kia. (văn viết)	86554
+> 그는 예전에는 노래를 잘 불렀는데 요즘에는 ⟦예전만 못한⟧ 것 같다.	Trước đây anh ấy hát hay, nhưng dạo này hình như không còn được như trước. (văn viết)	29719
+261|đừng… mà hãy|Gạt cách làm này, đề nghị cách khác tốt hơn.|기다리다 → 기다릴 게 아니라 ; 먹다 → 먹을 게 아니라|게 là dạng rút gọn của 것이: 갈 게 아니라 = 갈 것이 아니라. ; Vế sau thường là -(으)ㅂ시다, -(으)세요, -는 게 어때요?
+> 여기서 ⟦이야기할 것이 아니라⟧ 커피숍이라도 갑시다.	Mình đừng nói chuyện ở đây mà ra quán cà phê nào đó đi.	86072
+> 그냥 ⟦앉을 것이 아니라⟧ 신문이라도 깔고 앉으세요.	Đừng ngồi luôn thế, chị trải tạm tờ báo rồi hãy ngồi.	86071
+> 우리가 ⟦갈 것이 아니라⟧ 그 사람보고 이쪽으로 오라고 해요.	Mình đừng đi mà bảo người đó đến đây đi.	86072
+> 날씨도 좋은데 여기서 ⟦먹을 것이 아니라⟧ 밖에 가지고 나가죠.	Trời đẹp thế này, đừng ăn ở đây mà mang ra ngoài ăn đi.	86071
+262|với tư cách là N|Nêu vai trò, vị trí của một người.|학생 → 학생으로서 ; 부모 → 부모로서 ; 선생님 → 선생님으로서|Dễ nhầm với (으)로써 “bằng cách, bằng phương tiện”.
+> 승규는 학교 ⟦대표로서⟧ 대회에 나갔다.	Seunggyu đi thi với tư cách đại diện của trường. (văn viết)	70301
+> 나는 ⟦선생님으로서⟧ 항상 아이들의 모범이 되기 위해 노력한다.	Là một giáo viên, tôi luôn cố gắng làm gương cho bọn trẻ. (văn viết)	70300
+> ⟦오빠로서⟧ 동생을 지켜 주고 도와주는 것은 당연하지.	Là anh trai thì bảo vệ và giúp đỡ em là chuyện đương nhiên.	70301
+> 가: 민준이가 우리 팀의 주장이 되었대. 나: 민준이는 책임감도 강하고 리더십도 있어서 ⟦주장으로서⟧ 손색이 없지.	A: Nghe nói Minjun làm đội trưởng đội mình rồi. B: Minjun có trách nhiệm lại biết dẫn dắt nên làm đội trưởng thì quá xứng đáng.	70300
+263|vì… nên (văn viết)|Nêu căn cứ trong văn bản, thông báo, bài phát biểu.|있다 → 있으므로 ; 위험하다 → 위험하므로 ; 만들다 → 만들므로 ; 읽었다 → 읽었으므로|Thông báo hay viết: 위험하므로 들어가지 마십시오. ; Danh từ: 공연 중 → 공연 중이므로. ; Nói chuyện hằng ngày thì dùng -아/어서, -(으)니까.
+> 공연에 방해가 ⟦되므로⟧ 공연 중에는 입장할 수 없습니다.	Vì gây ảnh hưởng đến buổi diễn nên không được vào trong khi đang biểu diễn.	80268
+> 민준이는 ⟦부지런하므로⟧ 어디서나 신뢰를 받는다.	Minjun chăm chỉ nên ở đâu cũng được tin tưởng. (văn viết)	80268
+> 전기 제품에 물이 닿으면 위험할 수 ⟦있으므로⟧ 조심해야 한다.	Đồ điện dính nước có thể nguy hiểm nên phải cẩn thận. (văn viết)	80270
+> 최근에 산 책을 재미있게 ⟦읽었으므로⟧ 소개하고자 합니다.	Tôi đọc cuốn sách mới mua gần đây thấy hay nên muốn giới thiệu với mọi người.	80270
