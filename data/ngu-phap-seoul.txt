@@ -808,3 +808,22 @@
 > 가: 예산이 얼마 없으니 꼭 필요한 물품들만 ⟦사도록 하세요⟧. 나: 네, 과장님. 가용 금액 내에서 최대한 아껴서 ⟦쓰도록 하겠습니다⟧.	A: Ngân sách không còn nhiều, hãy chỉ mua những đồ thật cần thiết. B: Vâng, thưa trưởng phòng. Tôi sẽ chi tiêu tiết kiệm hết mức trong số tiền cho phép ạ.	16337
 > 가: 이제 너도 다 컸으니 네 일은 알아서 ⟦하도록 해라⟧. 나: 네, 아버지. 이제 제 일은 저 스스로 결정하겠습니다.	A: Giờ con lớn rồi, việc của con thì con hãy tự lo. B: Vâng, thưa bố. Từ nay việc của con con sẽ tự quyết định ạ.	89445
 > 가: 무조건 전력을 다해서 ⟦뛰도록 해⟧. 나: 네, 감독님, 최선을 다해 일 위로 들어오겠습니다.	A: Dù thế nào cũng phải chạy hết sức mình. B: Vâng, thưa huấn luyện viên, em sẽ cố hết sức để về nhất ạ.	70118
+# 3A Bài 8
+163|đang… thì (gặp chuyện)|Vì đang làm việc gì mà gặp kết quả xấu.|뛰다 → 뛰다가 ; 졸다 → 졸다가|Cùng hình thức với “đang… thì chuyển sang”, nhưng ở đây vế trước là nguyên nhân. ; Việc trước đã xong rồi mới gặp chuyện thì dùng -았다가/었다가.
+> 그는 과식을 ⟦하다가⟧ 배탈이 나고 말았다.	Anh ấy ăn quá nhiều nên cuối cùng bị đau bụng. (văn viết)	85740
+> 민준이는 멍하니 ⟦있다가⟧ 선생님 말씀을 못 들었다.	Minjun cứ ngồi ngẩn ra nên không nghe được lời thầy cô nói. (văn viết)	85740
+> 가: 승규야, 왜 책상 위에 엎드려서 자고 있어? 나: 공부를 ⟦하다가⟧ 잠이 들어 버렸어요.	A: Seunggyu, sao lại gục trên bàn ngủ thế? B: Em đang học thì ngủ quên mất ạ.	85740
+> 가: 유민아, 너 감기에 걸렸어? 나: 응. 어제 창문을 열고 ⟦잤다가⟧ 감기에 걸렸지 뭐야.	A: Yumin à, cậu bị cảm à? B: Ừ. Hôm qua tớ mở cửa sổ ngủ nên bị cảm mất rồi.	85740
+164|… á? / tôi nói là…|Hỏi lại cho chắc điều vừa nghe, hoặc nhắc lại lời mình.|가다 → 간다고요? ; 비싸다 → 비싸다고요? ; 학생 → 학생이라고요?|Lên giọng là hỏi lại, xuống giọng là nhấn lại lời mình đã nói.
+> 삼월인데 눈이 ⟦온다고요⟧?	Tháng ba rồi mà có tuyết rơi á?	82196
+> 가: 민준 씨, 제 가방과 민준 씨 가방이 바뀐 것 같아요. 나: 그럼 이 가방이 승규 씨 ⟦가방이라고요⟧?	A: Minjun ơi, hình như túi của tôi và túi của bạn bị nhầm rồi. B: Vậy cái túi này là của Seunggyu á?	82200
+> 수민이는 거기 안 살아요. 그 집에 안 ⟦산다고요⟧.	Sumin không sống ở đó. Tôi nói là bạn ấy không ở nhà đó mà.	82196
+> 가: 승규 씨, 저 좀 도와주세요. 이 상자는 정말 ⟦무겁다고요⟧. 나: 아, 그래요? 제가 도와줄게요.	A: Seunggyu ơi, giúp tôi với. Cái thùng này nặng lắm đấy. B: À, vậy à? Để tôi giúp cho.	82199
+165|dù… đến mấy cũng|Mức độ cao tới đâu thì kết quả vẫn vậy.|바쁘다 → 아무리 바빠도 ; 먹다 → 아무리 먹어도 ; 노력하다 → 아무리 노력해도|Danh từ: 아무리 부자라도.
+> 나는 일이 ⟦아무리 바빠도⟧ 저녁 식사는 가족과 함께 하는 편이다.	Dù công việc bận đến mấy, tôi thường vẫn ăn tối cùng gia đình. (văn viết)	71338
+> ⟦아무리 어려워도⟧ 계속 노력하다 보면 언젠가는 내 목표가 꼭 이루어질 것이라고 믿는다.	Tôi tin rằng dù khó đến mấy, cứ cố gắng mãi thì một ngày nào đó mục tiêu của mình nhất định sẽ thành hiện thực. (văn viết)	71690
+> 가: 김 사장은 돈이 많아서 좋겠어. 나: ⟦아무리⟧ 돈이 ⟦많아도⟧ 진정한 친구 한 명도 없는데, 뭐.	A: Giám đốc Kim nhiều tiền, thích thật đấy. B: Tiền nhiều đến mấy mà chẳng có lấy một người bạn thật sự thì có gì đâu.	71338
+166|phải… mới được (mà lo quá)|Mong điều tốt xảy ra nhưng chưa yên tâm.|합격하다 → 합격해야 할 텐데 ; 오다 → 와야 할 텐데|Có thể dừng câu ở đây: 빨리 나아야 할 텐데요.
+> 아, 제발 이번 일이 잘 ⟦해결돼야 할 텐데⟧.	Ôi, mong sao việc lần này được giải quyết ổn thỏa. (tự nói với mình)	16247
+> 비싼 수업료를 내고 학원에 다니는 만치 시험을 잘 ⟦봐야 할 텐데⟧ 걱정이다.	Đóng học phí đắt để đi học thêm thì phải thi tốt mới được, lo quá. (tự nói với mình)	53006
+> 가: 올해에도 우리 가족 모두 건강하고 농사도 ⟦잘돼야 할 텐데⟧. 나: 대보름에 지신밟기도 했으니 별 탈 없이 잘 지나갈 거야.	A: Mong năm nay cả nhà mình cũng đều khỏe mạnh, mùa màng cũng phải tốt mới được. B: Rằm tháng Giêng đã làm lễ cúng thần đất rồi nên chắc sẽ bình an cả thôi.	76844
