@@ -755,3 +755,21 @@
 > 가: 유민 씨, 어머니 음식 솜씨가 ⟦좋으시던데요⟧. 나: 저희 어머니께서 원래 음식을 잘하세요.	A: Yumin à, mẹ bạn nấu ăn khéo thật đấy. B: Mẹ tôi vốn nấu ăn giỏi ạ.	85637
 > 가: 저는 이번에 개봉한 영화가 ⟦재미있던데요⟧. 나: 그래도 원작이 더 재미있지 않나?	A: Tôi thấy phim mới chiếu lần này hay đấy. B: Nhưng nguyên tác vẫn hay hơn chứ nhỉ?	85637
 > 어제 보니까 자전거를 잘 ⟦타던데⟧ 언제 배운 거니?	Hôm qua mình thấy cậu đi xe đạp giỏi lắm, học từ bao giờ thế? (bạn bè)	85634
+# 3A Bài 5
+152|nên… hay thôi|Đang lưỡng lự.|가다 → 갈까 말까 ; 먹다 → 먹을까 말까|Hay đi với 고민하다, 생각하다, 망설이다.
+> 가: 좋아하는 여자에게 고백을 ⟦할까 말까⟧ 고민 돼. 나: 망설이지 말고 내일 당장 고백해 버려.	A: Mình đang băn khoăn có nên tỏ tình với cô gái mình thích hay thôi. B: Đừng lưỡng lự nữa, mai tỏ tình luôn đi. (bạn bè)	15921
+> 동생은 자기 때문에 화가 난 형의 방에 ⟦들어갈까 말까⟧ 몇 번이나 망설였다.	Người em lưỡng lự mấy lần, không biết có nên vào phòng anh đang giận mình hay thôi. (văn viết)	15921
+> 소년은 신발 가게 안에 ⟦들어갈까 말까⟧ 멈칫멈칫했다.	Cậu bé cứ ngập ngừng, nửa muốn vào tiệm giày nửa lại thôi. (văn viết)	89649
+153|sao không… đi|Khuyên nhẹ khi thấy người kia chưa làm việc nên làm.|쉬다 → 쉬지그래요? ; 먹다 → 먹지그래요?|Dùng với người ngang hàng hoặc thân, tránh dùng với người trên. ; Khuyên đừng làm: -지 말지그래요?
+> 피곤할 텐데 그만하고 ⟦쉬지그래⟧?	Chắc cậu mệt rồi, sao không dừng lại mà nghỉ đi? (bạn bè)	83913
+> 가: 이번엔 자네가 화를 풀고 져 ⟦주지그래⟧? 나: 다들 지는 게 이기는 것 아니냐지만 이번엔 너무 화가 나서 참을 수가 없어요.	A: Lần này sao cậu không nguôi giận mà nhường một lần đi? B: Ai cũng bảo thua tức là thắng, nhưng lần này cháu giận quá, không nhịn được ạ.	85641
+154|biết thế đã|Tiếc vì đã không làm.|가다 → 갈걸 그랬어요 ; 먹다 → 먹을걸 그랬어요|Tiếc vì đã làm: -지 말걸 그랬어요. ; Tự nói một mình thì bỏ 그랬다, chỉ cần 갈걸 như các câu dưới đây. ; Vẫn đuôi này còn có nghĩa “chắc là”: 추울걸.
+> 어제 늦더라도 할머니 얼굴을 보고 ⟦올걸⟧.	Biết thế hôm qua dù muộn cũng gặp bà rồi hãy về. (tự nói với mình)	76460
+> 에이, 그때 나도 너랑 같이 ⟦나갈걸⟧.	Ôi, biết thế lúc đó mình cũng ra ngoài cùng cậu. (bạn bè)	76460
+> 가: 민준이가 시험에 합격했대. 나: 아, 이럴 줄 알았으면 나도 계속 ⟦공부할걸⟧.	A: Nghe nói Minjun thi đỗ rồi. B: Ôi, biết thế này thì mình cũng học tiếp rồi. (bạn bè)	76460
+> 가: 너, 승규랑 싸우고 서로 말도 안 한다며? 나: 크게 화낼 일도 아니었는데 그냥 내가 ⟦참을걸⟧.	A: Nghe nói cậu cãi nhau với Seunggyu rồi không nói chuyện với nhau nữa à? B: Cũng chẳng phải chuyện đáng giận lắm, biết thế mình nhịn cho xong. (bạn bè)	76475
+155|dù chỉ N, tạm N cũng được|Không phải lựa chọn tốt nhất nhưng đành vậy.|밥 → 밥이라도 ; 커피 → 커피라도|Hay đi với 우선, 잠깐. ; Từ để hỏi + (이)라도 là “bất cứ”: 어디라도.
+> 심심한데 우리 ⟦영화라도⟧ 보러 가자.	Chán quá, bọn mình đi xem tạm bộ phim đi. (bạn bè)	78508
+> 우리 조금 출출한데 간단한 ⟦음식이라도⟧ 먹을까?	Bọn mình hơi đói rồi, ăn tạm món gì đơn giản nhé? (bạn bè)	85132
+> 도착하면 ⟦늦게라도⟧ 꼭 전화해.	Đến nơi thì dù muộn cũng nhớ gọi điện nhé. (bạn bè; 라도 gắn sau 늦게)	78508
+> 추운데 제 ⟦옷이라도⟧ 입을래요?	Trời lạnh đấy, bạn mặc tạm áo của tôi nhé?	86749
