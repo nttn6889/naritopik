@@ -64,7 +64,7 @@ LOGO_V2 = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
 # Cô 2/12: dùng đúng logo ngang chính thức (biểu tượng + Nari TOPIK + slogan) to như trang học liệu (cao 92px)
 LOGO = ('<a class="logo" href="/" aria-label="Nari TOPIK – trang chủ">'
         '<img class="logo-ngang" src="/assets/nari-topik-ngang.svg" alt="Nari TOPIK – Hiểu từng câu, Vững từng cấp" width="272" height="92"></a>')
-CSS_CU, CSS = '/assets/site.css"', '/assets/site.css?v=4"'  # ?v= để trình duyệt tải CSS mới
+CSS_CU, CSS = '/assets/site.css"', '/assets/site.css?v=5"'  # ?v= để trình duyệt tải CSS mới
 
 
 # Cô 5/12: tập trung bán tự luyện → menu có "Nari Luyện", nút chính dẫn vào /hoc/, nút Đăng nhập trên mọi trang
@@ -116,6 +116,7 @@ def ma_cu(t):
 
 def sha_nd(t):
     """Mã băm chỉ của phần nội dung: bỏ đầu trang, chân trang, CSS đầu trang, link CSS — đổi menu/giao diện không làm đổi ngày cập nhật (cô 5/12)."""
+    t = re.sub(r'<section class="goi3".*?</section>', lambda _: UPSELL_CU, t, flags=re.S)  # khung gói cuối bài
     t = re.sub(r'<header class="top">.*?</header>', '', t, flags=re.S)
     t = re.sub(r'<footer>.*?</footer>', '', t, flags=re.S)
     t = re.sub(r'<style>\.top [^<]*</style>', '', t)
@@ -215,10 +216,28 @@ def article_ld(path, title, desc):
             'dateModified': NGAY}
 
 
-UPSELL = f'''<div class="upsell"><h2>Biết rồi, giờ luyện cho quen tay</h2>
+# Cô 27/12: khung cuối bài = 3 cột gói Nari Open · Nari VIP · Nari One (tên gói cô chốt). UPSELL_CU giữ để ngày cập nhật của bài không đổi.
+UPSELL_CU = f'''<div class="upsell"><h2>Biết rồi, giờ luyện cho quen tay</h2>
 <p>Trang này là phần <b>kiến thức miễn phí</b>. Muốn làm đề có chấm điểm và giải thích từng đáp án sai thì dùng <b>VIP tự học</b>.
 Muốn được cô dạy chiến thuật từng dạng và sửa bài viết thì <b>học với cô</b> (đã gồm VIP).</p>
 <div class="btns"><a class="btn gold" href="/bang-gia/">Xem 3 cách học</a><a class="btn ghost" href="{ZALO}" rel="nofollow">Nhắn Zalo cô</a></div></div>'''
+VUONG = '<svg viewBox="0 0 48 40" aria-hidden="true"><path d="M7 33 3 11l11 8L24 5l10 14 11-8-4 22z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>'
+
+
+def goi_the(ma, cao, ten, tieu, gia, ys, href, nut, them=''):
+    return (f'<div class="goi {ma}"><img src="/assets/goi/{ma}.webp" width="520" height="{cao}" alt="" loading="lazy"><div class="goi-k">'
+            f'<div class="goi-t">{"" if ma == "open" else VUONG}<span>Nari <i>{ten}</i></span></div><h3>{tieu}</h3><p class="goi-g">{gia}</p>'
+            f'<ul>{"".join(f"<li>{y}</li>" for y in ys)}</ul><a class="goi-n" href="{href}"{them}>{nut}<b aria-hidden="true">›</b></a></div></div>')
+
+
+UPSELL = ('<section class="goi3" aria-label="Ba gói học của Nari TOPIK"><p class="goi-h">Chọn cách học hợp với em</p><div class="goi-c">'
+          + goi_the('open', 200, 'Open', 'Học kiến thức miễn phí', '<b>0đ</b>',
+                    ['Ngữ pháp 1A–4B và câu 1–4', 'Từ Hán Hàn, viết 51–54', 'Đọc thơ, truyện tiếng Hàn', 'Làm thử câu đề có giải thích'], '/luyen-de/', 'Bắt đầu học ngay')
+          + goi_the('vip', 215, 'VIP', 'Luyện đề chuyên sâu', 'Từ <b>99.000đ</b>/tháng',
+                    ['Giải thích từng câu đề', 'Thi thử, chấm điểm ngay', 'Từ vựng, Hán Hàn có kiểm tra', 'Lọc câu sai, xem tiến độ'], '/nang-cap/', 'Khám phá ngay')
+          + goi_the('one', 236, 'One', 'Học cùng cô', 'Từ <b>699.000đ</b>/tháng',
+                    ['Lộ trình riêng cho từng em', 'Cô chấm, sửa bài viết 53–54', 'Vào lớp: học chiến thuật', 'Đã gồm Nari VIP'], ZALO, 'Đăng ký ngay', ' rel="nofollow"')
+          + '</div><p class="goi-s"><a href="/bang-gia/">So sánh 3 gói và học phí</a></p></section>')
 
 
 def toc(body):

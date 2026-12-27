@@ -16,7 +16,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Site tĩnh sinh bằng `python3 tools/build.py` → ghi `index.html` các thư mục + `sitemap.xml`, `robots.txt`. **Không sửa tay file sinh ra.**
   **Sitemap tự cập nhật** (cô 29/11): `.github/workflows/build.yml` chạy build mỗi lần đẩy `main`. Trang không do build sinh được tự quét (bỏ trang `noindex` / chuyển hướng) — không còn danh sách `STATIC`. `lastmod` và dòng “Cập nhật” của bài = ngày nội dung đổi lần cuối (so mã băm trong `data/sitemap-ngay.json`), không phải ngày build. Không cần bấm “Yêu cầu lập chỉ mục” cho từng bài.
 - Bài viết tay: `noi-dung/*.html`, dòng đầu là chú thích JSON (`path`, `title` ≤ ~65 ký tự, `desc` ≤ ~160, `type: page|article`, `crumb`, `lead`, `h1`, `nav`, `related`, `ld`).
-  Bài (`article`) tự có mục lục (≥ 3 `<h2>`), khung “Biết rồi, giờ luyện” (`UPSELL`), JSON-LD Article + Breadcrumb.
+  Bài (`article`) tự có mục lục (≥ 3 `<h2>`), khung 3 cột gói **Nari Open · Nari VIP · Nari One** (`UPSELL`, tranh `assets/goi/`; cô chốt tên gói 27/12, giá khớp `/bang-gia/`), JSON-LD Article + Breadcrumb.
 - Ngữ pháp: `python3 tools/lay_du_lieu.py ../narikoreanbox` → `data/ngu-phap.json` (nhóm V01_*/V03_* của kho từ + nghĩa câu ví dụ `EXV` + nhãn nhóm `GN` từ `ngu-phap-luyen/`),
   rồi build: trang `/ngu-phap-topik/cau-1-2|cau-3-4/` + mỗi nhóm một trang.
 - `assets/site.css` giao diện chung (tím `#53468F`, vàng `#D4A843`, font Be Vietnam Pro). Logo trong `assets/`.
