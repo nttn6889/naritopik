@@ -94,6 +94,10 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Đáp án nằm trong file JSON công khai (thử thách miễn phí, chấp nhận).
 - **Thử thách Hán Hàn (cô 18/12):** cùng trang, file `hoc/thu-thach/hh-NN.json` (nhóm Zalo Hán Hàn); trường tùy chọn `nhom`, `tieu_de`, `title`, `lop`, `zalo_tieu_de`, `zalo_dang`, `phut`, `zalo_tuan_sau`, `link_tuan` (link kèm `?tuan=`). Link học sinh: `/hoc/thu-thach.html?tuan=hh-01`, quản lý `/hoc/thu-thach-admin.html?tuan=hh-01`.
 
+## Đếm lượt truy cập (cô 27/12)
+- `assets/luot-xem.js` (build tự chèn vào mọi trang, `LUOT_XEM` trong `build.py`) → Supabase bảng `luot_xem` qua hàm `ghi_luot_xem`; báo cáo ở `hoc/admin.html` → Tổng quan (hôm nay / hôm qua / 7 / 30 ngày: số người, phần, từng trang, nguồn, loại máy) qua hàm `bao_cao_truy_cap` (chỉ admin). SQL: `tools/supabase/luot-xem.sql`, chạy tay một lần trong SQL Editor.
+- Chỉ lưu mã ngẫu nhiên của trình duyệt, không lưu email / tên / IP. Máy đã mở trang Quản trị không được đếm (`nari-khong-dem`). Link quảng cáo muốn tách nguồn thì thêm `?utm_source=ten-nguon`. Thêm thư mục mới thì thêm tên vào `PHAN` trong `admin.html`.
+
 ## Việc tiếp theo
 - Search Console: đã xác minh (thuộc tính miền) + sitemap gửi 28/11 (đọc OK). 5/12: 24 trang đã lập chỉ mục, 48 trang "Đã phát hiện – chưa lập chỉ mục" (site mới, cần thời gian + liên kết ngoài). Đã yêu cầu lập chỉ mục /hoc/ và /bang-gia/.
 - Bài mới: câu 53, 54, giải đề thật, dấu hiệu từng dạng câu đọc (bản tóm tắt).
