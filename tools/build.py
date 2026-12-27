@@ -27,7 +27,7 @@ NAV = [('/ngu-phap-topik/', 'Ngữ pháp', 'np'), ('/viet-topik/', 'Viết 51–
        ('/de-thi-topik/', 'Đề thi', 'de'), ('/lich-thi-topik/', 'Lịch thi', 'lt'), ('/bang-gia/', 'Bảng giá', 'gia'),
        ('/hoc-han-han/', 'Học Hán Hàn', 'hh'), ('/ve-co/', 'Về cô', 'co')]
 # Cô 5/12: menu gọn kiểu trang bán tự học — kiến thức miễn phí gom vào 1 mục thả xuống
-NAV_FREE = [('/ngu-phap-tieng-han/', 'Ngữ pháp tiếng Hàn 1A–4B', 'npth', '273 mẫu theo giáo trình, mở dần từng bài'),
+NAV_FREE = [('/ngu-phap-tieng-han/', 'Ngữ pháp tiếng Hàn 1A–4B', 'npth', '273 mẫu theo giáo trình, có ví dụ và bản dịch'),
             ('/ngu-phap-topik/', 'Ngữ pháp câu 1–4', 'np', 'Bảng mẫu theo nhóm, có ví dụ đề thật'),
             ('/viet-topik/', 'Viết 51–54', 'viet', 'Dấu hiệu ô trống, cách tìm ý'),
             ('/de-thi-topik/', 'Đề thi & cấu trúc đề', 'de', 'Mỗi dạng hỏi gì, bao nhiêu điểm'),
