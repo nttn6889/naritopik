@@ -136,7 +136,7 @@ export async function renderShell(active = "") {
   document.body.prepend(header);
 
   const footer = document.createElement("footer");
-  footer.innerHTML = `<a href="https://naritopik.com/">naritopik.com</a> · <a href="/bang-gia/">Bảng giá</a> · © ${new Date().getFullYear()} ${esc(CONFIG.SITE_TAGLINE)} ·
+  footer.innerHTML = `<a href="https://naritopik.com/">naritopik.com</a> · <a href="/bang-gia/">Gói học</a> · © ${new Date().getFullYear()} ${esc(CONFIG.SITE_TAGLINE)} ·
     <a href="${esc(CONFIG.CONTACT.ZALO)}" target="_blank" rel="noopener">Zalo</a> ·
     <a href="${esc(CONFIG.CONTACT.FACEBOOK)}">Về cô</a>`;
   document.body.appendChild(footer);

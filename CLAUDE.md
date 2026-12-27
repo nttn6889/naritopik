@@ -6,6 +6,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - **Tầng 1 · Biết (miễn phí, trên site này):** kiến thức tóm tắt: bảng ngữ pháp câu 1–4, dấu hiệu từng dạng câu (bản tóm tắt), cấu trúc đề, giải đề thật 83/91/96/102 (đáp án + giải ngắn), danh sách từ vựng.
 - **Tầng 2 · Luyện (VIP tự học, chưa làm — cần đăng nhập + thanh toán):** đề có chấm + giải thích từng lựa chọn sai, luyện theo dạng, lộ trình từ vựng, viết 51–54 so bài mẫu.
   **Tên gói (cô chốt 27/12): Nari Open (miễn phí) · Nari VIP (tự luyện, tên cũ “Nari Luyện”) · Nari One (học cùng cô).**
+  28/12: trang `/bang-gia/` gọi là **“Gói học”** (không ghi “Bảng giá”), bỏ hết câu hỏi thường gặp; **Nari One chỉ là cố vấn đồng hành**, lớp 1:1 / nhóm / khóa ngắn là các khóa riêng.
   Giá Nari VIP (cô chốt 27/12): **chỉ gói 1 tháng**, khuyến mãi 33.000đ (gạch 99.000đ); đã bỏ gói 3 và 6 tháng. Giá thật ở Supabase `courses.vip-1m`; `mua.html` có `GIA` = 33000, lệch thì không mở QR → đổi giá phải sửa cả hai.
 - **Tầng 3 · Sửa (học với cô):** giáo án / bản trình chiếu của cô **không bao giờ** đưa lên tầng 1–2; cô chấm 53/54, lộ trình riêng, app. Học viên lớp được dùng VIP miễn phí;
   đã mua VIP thì tiền VIP trừ vào học phí. Chấm viết lẻ cho người ngoài: không bán (giữ làm quyền lợi của lớp).

@@ -183,7 +183,7 @@ Dạy trực tiếp tại Quỳnh Lưu (Nghệ An) và online toàn quốc.</p>
 <li><a href="/tai-lieu/">Tải tài liệu PDF</a></li><li><a href="/hoc-han-han/">App từ vựng Hán Hàn</a></li><li><a href="/ngu-phap-tieng-han/">Ngữ pháp tiếng Hàn 1A–4B</a></li><li><a href="/ngu-phap-topik/cau-1-2/">Ngữ pháp câu 1–2</a></li><li><a href="/ngu-phap-topik/cau-3-4/">Ngữ pháp tương đồng câu 3–4</a></li>
 <li><a href="/viet-topik/cau-51/">Cách viết câu 51</a></li><li><a href="/viet-topik/cau-52/">Cách viết câu 52</a></li>
 <li><a href="/de-thi-topik/cau-truc-de-topik-2/">Cấu trúc đề TOPIK II</a></li><li><a href="/lich-thi-topik/">Lịch thi TOPIK</a></li></ul></div>
-<div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Bảng giá</a></li><li><a href="/ve-co/">Về cô Ngân</a></li><li><a href="/viet-topik/">Viết 51–54</a></li><li><a href="/de-thi-topik/">Đề thi TOPIK</a></li>
+<div><h4>Nari TOPIK</h4><ul><li><a href="/bang-gia/">Gói học</a></li><li><a href="/ve-co/">Về cô Ngân</a></li><li><a href="/viet-topik/">Viết 51–54</a></li><li><a href="/de-thi-topik/">Đề thi TOPIK</a></li>
 <li><a href="/bang-gia/hoc-theo-tiet/">Học theo tiết 40 phút</a></li><li><a href="https://hoc.naritopik.com/hoc-cung-co/">Học cùng cô</a></li><li><a href="/luyen-de/#thi-thu">Phòng thi thử</a></li><li><a href="/nang-cap/">Gói Nari VIP</a></li></ul></div>
 </div>
 <div class="copy">© {datetime.date.today().year} Nari TOPIK · naritopik.com</div>
@@ -235,9 +235,9 @@ UPSELL = ('<section class="goi3" aria-label="Ba gói học của Nari TOPIK"><p 
                     ['Ngữ pháp 1A–4B và câu 1–4', 'Từ Hán Hàn, viết 51–54', 'Đọc thơ, truyện tiếng Hàn', 'Làm thử câu đề có giải thích'], '/luyen-de/', 'Bắt đầu học ngay')
           + goi_the('vip', 215, 'VIP', 'Luyện đề chuyên sâu', '<s>99.000đ</s> <b>33.000đ</b>/tháng',
                     ['Giải thích từng câu đề', 'Thi thử, chấm điểm ngay', 'Từ vựng, Hán Hàn có kiểm tra', 'Lọc câu sai, xem tiến độ'], '/nang-cap/', 'Khám phá ngay')
-          + goi_the('one', 236, 'One', 'Học cùng cô', 'Từ <b>499.000đ</b>/tháng',
-                    ['Lộ trình riêng cho từng em', 'Cô chấm, sửa bài viết 53–54', 'Vào lớp: học chiến thuật', 'Đã gồm Nari VIP'], ZALO, 'Đăng ký ngay', ' rel="nofollow"')
-          + '</div><p class="goi-s"><a href="/bang-gia/">So sánh 3 gói và học phí</a></p></section>')
+          + goi_the('one', 236, 'One', 'Cô kèm riêng từ xa', '<b>499.000đ</b>/tháng',
+                    ['Lộ trình riêng cho từng em', 'Cô chữa 2 bài viết mỗi tuần', 'Gọi điều chỉnh 2 lần/tháng', 'Đã gồm Nari VIP'], ZALO, 'Đăng ký ngay', ' rel="nofollow"')
+          + '</div><p class="goi-s"><a href="/bang-gia/">Xem chi tiết 3 gói</a></p></section>')
 
 
 def toc(body):
