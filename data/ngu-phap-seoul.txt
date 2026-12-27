@@ -675,3 +675,23 @@
 > 어제부터 계속 비가 ⟦온다⟧.	Trời mưa suốt từ hôm qua.	85033
 > 하늘이 ⟦파랗다⟧.	Bầu trời xanh. (tính từ giữ nguyên)	71306
 > 이것은 내 책이고, 네 옆에 있는 그것이 ⟦네 책이다⟧.	Cái này là sách của tôi, còn cái ở cạnh bạn là sách của bạn. (danh từ + 이다)	31953
+# 3A Bài 1
+136|nghe nói, (ai) nói là|Thuật lại lời kể của người khác.|바쁘다 → 바쁘다고 해요 ; 가다 → 간다고 해요 ; 학생 → 학생이라고 해요 ; 왔다 → 왔다고 해요|Lời nói ở quá khứ: 았/었다고. Ở tương lai: (으)ㄹ 거라고.
+> 한국 사람들은 설날에 떡국을 ⟦먹는다고 합니다⟧.	Nghe nói người Hàn Quốc ăn canh bánh gạo vào Tết Nguyên đán. (trang trọng)	86059
+> 다음 주부터 장마가 ⟦시작된다고 합니다⟧.	Nghe nói từ tuần sau bắt đầu mùa mưa ạ. (trang trọng)	86061
+> 사과는 몸에 ⟦좋다고 해요⟧.	Người ta nói táo tốt cho sức khỏe.	85851
+> 가: 지수는 이 행사가 ⟦마지막이라고 하는데⟧? 나: 너 누구한테 들었어? 난 마지막이 아닌 걸로 아는데.	A: Jisu bảo sự kiện này là lần cuối mà? B: Cậu nghe ai nói thế? Mình biết là không phải lần cuối đâu. (bạn bè)	86500
+137|phải… thôi|Tự nhủ là cần làm việc gì.|가다 → 가야겠어요 ; 먹다 → 먹어야겠어요 ; 공부하다 → 공부해야겠어요|Mang ý vừa quyết xong. Khác -아야 하다 chỉ nói nghĩa vụ chung.
+> 내일 일찍 일어나야 되니 이만 ⟦자야겠다⟧.	Mai phải dậy sớm nên mình phải đi ngủ thôi. (tự nói với mình)	86238
+> 올해는 정말 담배를 ⟦끊어야겠다⟧.	Năm nay nhất định phải bỏ thuốc lá thôi. (tự nói với mình)	86239
+> 가: 오늘은 비에 바람까지 부니까 추울 거야. 나: 그래? 옷을 따뜻하게 입고 ⟦나가야겠다⟧.	A: Hôm nay vừa mưa vừa gió nên chắc lạnh đấy. B: Thế à? Vậy mình phải mặc ấm rồi ra ngoài thôi. (bạn bè)	86572
+> 가: 지수랑 세 시에 학교에서 만나기로 했는데. 나: 그래? 약속을 지키려면 ⟦서둘러야겠다⟧.	A: Mình hẹn gặp Jisu ở trường lúc ba giờ. B: Thế à? Muốn đúng hẹn thì cậu phải nhanh lên thôi. (bạn bè)	80311
+138|tôi nghe nói|Truyền lại thông tin mình đã nghe được.|비싸다 → 비싸다고 들었어요 ; 온다 → 온다고 들었어요 ; 휴일 → 휴일이라고 들었어요|Có thể nêu người nói: 친구한테서 … 들었어요.
+> 가: 김 선생님, 조만간 ⟦결혼하신다고 들었는데⟧ 사실이에요? 나: 네. 저 다음 달에 결혼해요.	A: Cô Kim ơi, tôi nghe nói cô sắp kết hôn, có đúng không ạ? B: Vâng. Tháng sau tôi cưới.	74104
+> 선생님께서 저를 위해 ⟦기도하신다고 들었어요⟧.	Em nghe nói cô cầu nguyện cho em ạ.	86061
+> 선생님께서 많이 ⟦아프셨다고 들었는데⟧ 요즘은 건강이 어떻습니까?	Em nghe nói thầy ốm nặng, dạo này sức khỏe thầy thế nào ạ? (trang trọng)	70482
+139|nghe bảo|Dạng rút gọn của -다고 해요, dùng nhiều khi nói chuyện.|바쁘다 → 바쁘대요 ; 가다 → 간대요 ; 학생 → 학생이래요|Đừng nhầm với -데요 (chính mình thấy). 대요 là nghe người khác nói.
+> 가: 승규가 몸살이 났다던데 전화 좀 해 봐. 나: 아까 전화가 왔는데 지금은 ⟦괜찮대요⟧.	A: Nghe nói Seunggyu bị ốm mệt, bạn gọi điện hỏi thử đi. B: Lúc nãy bạn ấy gọi rồi, bảo giờ đỡ rồi ạ.	85758
+> 주말에 비 ⟦온대⟧.	Nghe bảo cuối tuần mưa đấy. (bạn bè)	86859
+> 가: 와, 정말 높다. 대체 몇 층이야? 나: 이 빌딩이 세계에서 가장 높은 ⟦빌딩이래⟧.	A: Ôi, cao thật. Rốt cuộc là mấy tầng vậy? B: Nghe bảo tòa này là tòa nhà cao nhất thế giới đấy. (bạn bè)	80344
+> 가: 우리 이 영화 보자. 나: 지수가 이 영화 봤는데 굉장히 ⟦슬프대⟧. 딴 거 보자.	A: Mình xem phim này đi. B: Jisu xem rồi, bảo là buồn lắm. Xem phim khác đi. (bạn bè)	85757
