@@ -1209,3 +1209,22 @@
 > 이 가방이 조금 무겁기는 ⟦하나⟧ 튼튼하다.	Chiếc túi này hơi nặng nhưng bền. (văn viết)	80176
 > 나는 아이들을 일찍 재우려고 ⟦했으나⟧ 아이들은 쉽게 자지 않았다.	Tôi định cho bọn trẻ ngủ sớm nhưng chúng mãi không chịu ngủ. (văn viết)	80160
 > 가: 앞으로 이 일을 맡아서 잘 할 수 있겠죠? 나: 제가 잘 할 수 있을지는 ⟦모르나⟧ 열심히 해 보겠습니다.	A: Từ nay anh nhận việc này sẽ làm tốt chứ? B: Tôi không biết mình có làm tốt được không nhưng sẽ cố gắng hết sức.	80176
+# 4B Bài 11
+244|(tôi thấy)… đấy|Kể cho người khác điều mới biết qua trải nghiệm của mình.|맛있다 → 맛있더라고요 ; 가다 → 가더라고요 ; 많다 → 많더라고요|Hay viết sai thành 더라구요. ; Không kể hành động có chủ ý của mình: không nói 제가 가더라고요.
+> 민준 씨는 많이 ⟦바쁘더라고요⟧.	Tôi thấy Minjun bận lắm đấy.	82330
+> 가: 집이 왜 이렇게 조용하지요? 나: 아이들은 방에서 ⟦자더라고요⟧.	A: Sao nhà yên ắng thế nhỉ? B: Tôi thấy bọn trẻ đang ngủ trong phòng đấy.	82330
+> 가: 시장에 간다더니 왜 아무것도 없어? 나: 가 봤는데 살 만한 게 ⟦없더라고요⟧.	A: Bảo đi chợ mà sao chẳng có gì thế? B: Tôi đi rồi mà thấy chẳng có gì đáng mua cả.	49419
+> 최근 이메일만 받다가 직접 만든 카드를 받은 적이 있는데 정말 기분이 ⟦좋더라고요⟧.	Dạo này tôi toàn nhận email, có lần được tặng tấm thiệp tự làm, thấy vui lắm đấy.	73972
+245|đã là N thì; so với N thì|Trong nhóm N không có ngoại lệ, hoặc so với mức thường thấy ở N.|사람 → 사람치고 ; 학생 → 학생치고|Nghĩa “không có ngoại lệ”: vế sau là câu phủ định hoặc câu hỏi ngược. ; Nghĩa “so với N”: điều nói ra khác với mức thường thấy, có thể nói 치고는.
+> 인스턴트 ⟦음식치고⟧ 건강에 좋은 것은 없다.	Đã là đồ ăn liền thì chẳng có món nào tốt cho sức khỏe. (văn viết)	73015
+> ⟦아이들치고⟧ 싸우지 않는 아이들을 본 적 있어요?	Đã là trẻ con thì bạn từng thấy đứa nào không cãi nhau chưa?	73015
+> 올해는 눈도 안 오고 바람도 많이 안 불어서 겨울 ⟦날씨치고⟧ 따뜻한 편이다.	Năm nay không có tuyết, gió cũng ít nên so với thời tiết mùa đông thì khá ấm. (văn viết)	73015
+> 가: 저 사람 정말 외국인이야? 나: 응, ⟦외국인치고⟧ 한국말을 아주 잘해서 다들 한국 사람인 줄 알아.	A: Người kia là người nước ngoài thật à? B: Ừ, so với người nước ngoài thì nói tiếng Hàn rất giỏi nên ai cũng tưởng là người Hàn.	73015
+246|có thể biết… qua N|Rút ra kết luận từ một căn cứ.|많다 → 많다는 것은 ; 늘다 → 는다는 것은 ; 표정 → 표정에서 ; 조사 결과 → 조사 결과로|Điều biết được đứng trước, căn cứ đứng sau. ; Hợp để viết nhận xét biểu đồ ở câu 53.
+> 혼자 사는 사람이 ⟦많아졌다는 것은 조사 결과로 알 수 있다⟧.	Qua kết quả khảo sát có thể biết số người sống một mình đã tăng lên. (văn viết)	tự soạn
+> 그 식당 음식이 ⟦맛있다는 것은 길게 선 줄에서 알 수 있어요⟧.	Nhìn hàng người xếp dài là biết đồ ăn quán đó ngon.	tự soạn
+> 가: 유진 씨가 새 회사를 마음에 들어 할까요? 나: 네, 회사 생활이 ⟦즐겁다는 것은 밝은 표정에서 알 수 있어요⟧.	A: Yujin có thích công ty mới không nhỉ? B: Có chứ, nhìn vẻ mặt rạng rỡ là biết đi làm vui mà.	tự soạn
+247|theo N thì|Nêu nguồn tin.|뉴스 → 뉴스에 의하면 ; 조사 → 조사에 의하면|Cuối câu hay dùng dạng thuật lại: -다고 하다. ; 에 따르면 thay được.
+> 일기 ⟦예보에 의하면⟧ 초대형 태풍이 북상하고 있다고 한다.	Theo dự báo thời tiết, một cơn bão cực lớn đang di chuyển lên phía bắc. (văn viết)	72207
+> 가: 태풍이 언제쯤 올라올 예정이랍니까? 나: 기상대 관계자의 ⟦말에 의하면⟧ 내일 오전 중에 태풍이 온다고 해요.	A: Bao giờ bão tới vậy ạ? B: Theo lời người bên đài khí tượng thì trong sáng mai bão sẽ tới.	23665
+> ⟦전설에 의하면⟧ 은하수가 뜨는 칠월 칠석에 두 남녀가 만날 수 있도록 까막까치가 다리를 놓는다고 한다.	Theo truyền thuyết, vào đêm Thất tịch khi dải Ngân Hà hiện lên, quạ và chim khách bắc cầu cho đôi nam nữ gặp nhau. (văn viết)	38367
