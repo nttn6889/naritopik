@@ -881,3 +881,22 @@
 > 내 도움이 필요하면 ⟦언제든지⟧ 말해.	Cần tôi giúp thì cứ nói bất cứ lúc nào. (bạn bè)	17860
 > ⟦무슨 일이든지⟧ 꾸준히 하다 보면 어느새 익숙해지는 법이다.	Bất cứ việc gì, cứ làm đều đặn thì rồi sẽ quen lúc nào không hay. (văn viết)	62171
 > 내 동생은 안 먹는 음식이 없이 ⟦무엇이든⟧ 다 잘 먹는다.	Em tôi không chê món nào, cái gì cũng ăn ngon lành. (văn viết)	71372
+# 3B Bài 12
+178|(tôi)… thì thấy / nên|Mình đã làm việc gì, sau đó thấy kết quả hoặc phản ứng.|먹다 → 먹었더니 ; 가다 → 갔더니 ; 말하다 → 말했더니|Vế trước là việc của “tôi”. Quan sát người khác thì dùng -더니.
+> 집에 ⟦왔더니⟧ 소포가 하나 와 있었다.	Tôi về đến nhà thì thấy có một bưu kiện đã được gửi tới. (văn viết)	86263
+> 깜빡 졸다 ⟦일어났더니⟧ 벌써 저녁이었다.	Tôi ngủ gật một lúc, dậy thì đã tối rồi. (văn viết)	86263
+> 집에 그네를 ⟦매달았더니⟧ 아이가 무척 좋아했다.	Tôi treo xích đu ở nhà, thế là con thích lắm. (văn viết)	86263
+> 가: 감기가 심하다면서 좀 괜찮아? 나: 응. 약 ⟦먹었더니⟧ 좀 괜찮아졌어.	A: Nghe nói cậu cảm nặng, đỡ chưa? B: Ừ. Uống thuốc xong tớ đỡ hơn rồi.	77252
+179|… biết bao|Nhấn mạnh mức độ, nghĩa là “rất”.|예쁘다 → 얼마나 예쁜지 몰라요 ; 먹다 → 얼마나 많이 먹는지 몰라요|Hình thức là “không biết” nhưng nghĩa là khen, nhấn mạnh. ; Quá khứ: 얼마나 울었는지 몰라요.
+> 가: 아이들한테 크리스마스 선물 주셨어요? 나: 네, 아이들이 ⟦얼마나 좋아했는지 몰라요⟧.	A: Anh chị tặng quà Giáng sinh cho bọn trẻ chưa? B: Rồi, bọn trẻ thích lắm luôn.	29712
+> 가: 아침마다 스킨, 로션 바르기가 ⟦얼마나 귀찮은지 몰라요⟧. 나: 그럼 두 기능이 겸용된 이 제품을 한번 써 보세요.	A: Sáng nào cũng phải bôi nước hoa hồng với kem dưỡng, phiền ơi là phiền. B: Vậy bạn dùng thử sản phẩm hai trong một này xem.	87216
+> 가: 할머니, 이제 글을 배우셨으니 책도 읽을 수 있으시겠지요? 나: 그럼요. 까막눈이를 면하게 되니 ⟦얼마나 좋은지 몰라요⟧.	A: Bà ơi, giờ bà học chữ rồi thì đọc được cả sách bà nhỉ? B: Tất nhiên rồi. Hết mù chữ, vui biết bao nhiêu.	38643
+180|có vẻ như|Suy ra từ tình hình nhìn thấy, nghe thấy.|바쁘다 → 바쁜 모양이에요 ; 오다 → 오는 모양이에요 ; 학생 → 학생인 모양이에요|Đoán việc đã xảy ra: V-(으)ㄴ 모양이다. Đoán việc sắp tới: -(으)ㄹ 모양이다. ; Không dùng cho cảm nhận của chính mình.
+> 아까부터 전화를 받지 않은 그는 아마도 밖에 ⟦나간 모양이다⟧.	Từ nãy anh ấy không nghe máy, có vẻ đã ra ngoài rồi. (văn viết)	62398
+> 의심스러운 눈으로 나를 바라보는 것을 보니 그는 내 말을 믿지 ⟦않는 모양이다⟧.	Nhìn ánh mắt nghi ngờ của anh ấy, có vẻ anh ấy không tin lời tôi. (văn viết)	62398
+> 가: 아무래도 일이 더 ⟦늦어질 모양이네⟧. 나: 미안해, 오늘 저녁 약속은 다음으로 미루자.	A: Có vẻ công việc sẽ còn muộn nữa nhỉ. B: Xin lỗi nhé, hẹn ăn tối hôm nay mình dời sang lần sau đi.	62398
+181|phải… thì mới|Điều kiện bắt buộc.|먹다 → 먹어야 ; 싸다 → 싸야 ; 학생 → 학생이어야|Nhấn mạnh: -아야만/어야만. ; Vế sau thường là -(으)ㄹ 수 있다.
+> 지수는 아직 어려서 부모님의 허락을 ⟦받아야⟧ 여행을 갈 수 있다.	Jisu còn nhỏ nên phải được bố mẹ cho phép thì mới đi du lịch được. (văn viết)	80222
+> 내일은 지하철을 타고 가니 평소보다 일찍 ⟦일어나야⟧ 지각하지 않을 수 있다.	Mai đi tàu điện ngầm nên phải dậy sớm hơn mọi khi thì mới không bị muộn. (văn viết)	80222
+> 가: 언제 만날까? 나: 여섯 시는 ⟦되어야⟧ 퇴근할 수 있으니까 여섯 시 반 이후에 만나자.	A: Khi nào mình gặp nhau? B: Phải sáu giờ tớ mới tan làm được nên gặp sau sáu rưỡi nhé.	80224
+> 변화는 항상 더 나은 ⟦것이어야만⟧ 의미가 있다.	Thay đổi phải luôn theo hướng tốt hơn thì mới có ý nghĩa. (văn viết)	80233
