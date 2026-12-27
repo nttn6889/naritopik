@@ -773,3 +773,18 @@
 > 우리 조금 출출한데 간단한 ⟦음식이라도⟧ 먹을까?	Bọn mình hơi đói rồi, ăn tạm món gì đơn giản nhé? (bạn bè)	85132
 > 도착하면 ⟦늦게라도⟧ 꼭 전화해.	Đến nơi thì dù muộn cũng nhớ gọi điện nhé. (bạn bè; 라도 gắn sau 늦게)	78508
 > 추운데 제 ⟦옷이라도⟧ 입을래요?	Trời lạnh đấy, bạn mặc tạm áo của tôi nhé?	86749
+# 3A Bài 6
+156|vì… mà, …đấy|Cho người nghe biết lý do họ chưa biết.|바쁘다 → 바쁘거든요 ; 먹다 → 먹거든요 ; 학생 → 학생이거든요|Đặt ở cuối câu, thường sau khi đã nói kết quả. ; Dùng nhiều quá nghe như đang dạy người khác.
+> 오늘은 지각하면 안 돼요. 오늘 수업에서 제가 발표를 ⟦하거든요⟧.	Hôm nay tôi không được đi muộn. Vì hôm nay tôi thuyết trình trong giờ học mà.	66503
+> 가: 배고플 텐데 왜 밥을 많이 남겼어? 나: 사실은 조금 전에 간식으로 빵을 ⟦먹었거든요⟧.	A: Chắc con đói mà sao để thừa nhiều cơm thế? B: Thật ra lúc nãy con ăn vặt bánh mì rồi ạ.	66503
+> 할아버지 생신 선물로 모자를 샀어. 할아버지께서 모자를 ⟦좋아하시거든⟧.	Mình mua mũ làm quà sinh nhật ông. Vì ông thích mũ mà. (bạn bè)	66501
+> 가: 우리 수요일에 강으로 놀러 갈까? 나: 안 돼. 중요한 약속이 ⟦있거든⟧. 다음 주에 가자.	A: Thứ tư bọn mình ra sông chơi nhé? B: Không được rồi. Mình có hẹn quan trọng mà. Tuần sau đi nhé. (bạn bè)	28236
+157|không… nào cả|Phủ định hoàn toàn.|일 → 아무 일도 ; 말 → 아무 말도 ; 사람 → 아무도|Vị ngữ phải là phủ định: 아무 말도 안 했어요. ; Đồ vật: 아무것도.
+> 지수가 ⟦아무 말도⟧ 하지 않았기 때문에 나는 지수의 사정을 전혀 몰랐다.	Vì Jisu không nói lời nào nên tôi hoàn toàn không biết chuyện của bạn ấy. (văn viết)	72587
+> 가: 집에 ⟦아무도⟧ 없니? 나: 네. 아버지는 회사에 가시고 누나는 학교에 갔어요.	A: Nhà không có ai à cháu? B: Vâng. Bố cháu đi làm, còn chị cháu đi học rồi ạ.	78583
+> 텔레비전이 고장이 났는지 ⟦아무것도⟧ 화면에 나오지 않는다.	Hình như tivi hỏng rồi, không có gì hiện lên màn hình cả. (văn viết)	58274
+158|bị, được (bị động)|Chủ ngữ chịu tác động chứ không tự làm. Mỗi động từ đi với một đuôi cố định nên học theo cặp.|보다 → 보이다 ; 잡다 → 잡히다 ; 듣다 → 들리다 ; 끊다 → 끊기다|Tác nhân là người dùng 에게/한테: 경찰에게 잡혔어요. ; Trạng thái còn giữ: 문이 열려 있어요.
+> 바람에 갑자기 문이 ⟦열렸다⟧.	Gió thổi làm cửa bỗng bật mở. (văn viết; 열다 → 열리다)	74352
+> 저쪽에 반짝이는 별이 ⟦보이지⟧?	Cậu thấy ngôi sao lấp lánh đằng kia không? (bạn bè; 보다 → 보이다)	86135
+> 선생님 목소리는 너무 가늘어서 교실 뒤에서는 잘 ⟦들리지⟧ 않는다.	Giọng cô nhỏ quá nên ngồi cuối lớp không nghe rõ. (văn viết; 듣다 → 들리다)	62497
+> 가: 민준이랑 요즘 연락하고 있어? 나: 아니, 졸업하고 연락이 ⟦끊겼어⟧.	A: Dạo này cậu có liên lạc với Minjun không? B: Không, tốt nghiệp xong là mất liên lạc rồi. (bạn bè; 끊다 → 끊기다)	14657
