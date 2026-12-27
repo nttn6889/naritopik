@@ -1045,3 +1045,23 @@
 > 가: 저희 가족이 행복해지려면 제가 어떻게 해야 할까요? 나: ⟦부인뿐만 아니라⟧ 가족원 모두의 노력이 필요합니다.	A: Để gia đình tôi hạnh phúc hơn thì tôi phải làm sao ạ? B: Không chỉ vợ anh mà cả nhà đều phải cố gắng.	26166
 > 김 박사는 머리가 좋아 컴퓨터와 같이 계산 속도가 ⟦빠를 뿐만 아니라⟧ 정확도도 높다.	Tiến sĩ Kim thông minh, tính toán không những nhanh như máy tính mà còn rất chính xác. (văn viết)	26799
 > 가: 이 집 주방장은 면의 가락을 가늘게 뽑는 걸로 유명하대. 나: 가락이 ⟦가늘 뿐만 아니라⟧ 길기도 하다던데?	A: Nghe nói bếp trưởng quán này nổi tiếng vì kéo sợi mì mảnh. B: Nghe nói sợi mì không những mảnh mà còn dài nữa cơ mà?	14846
+# 4A Bài 3
+212|có… cũng như không|Chưa làm đã biết kết quả không đổi.|가다 → 가나 마나 ; 먹다 → 먹으나 마나 ; 듣다 → 들으나 마나|Hay gặp: 보나 마나 (chẳng cần xem cũng biết). ; Hay kết thúc bằng 마찬가지예요, 뻔해요.
+> 딱 봐도 ⟦먹으나 마나⟧ 맛이 없을 것 같아.	Nhìn là biết, chẳng cần ăn cũng thấy không ngon rồi. (bạn bè)	87437
+> 집에 가면 ⟦보나 마나⟧ 조카가 집을 어질러 놓았을 거야.	Về nhà thì chẳng cần nhìn cũng biết cháu tôi đã bày bừa khắp nhà rồi. (bạn bè)	87436
+> 가: 오늘은 도서관에 안 가? 나: ⟦가나 마나⟧ 새로 빌릴 책이 없어서 오늘은 안 가도 될 듯해.	A: Hôm nay cậu không đi thư viện à? B: Có đi cũng như không, chẳng có sách mới để mượn nên chắc hôm nay không cần đi.	87436
+> 가: 벽에 있던 액자가 없어졌네. 나: 워낙 작아서 ⟦없으나 마나⟧ 차이가 없을 것 같았는데 금세 알아차렸구나.	A: Khung ảnh trên tường biến đâu mất rồi. B: Nó nhỏ quá nên tớ tưởng có hay không cũng vậy, thế mà cậu nhận ra ngay.	87437
+213|tại vì (việc bất ngờ)|Một việc ngoài ý muốn dẫn tới kết quả xấu.|늦잠을 자다 → 늦잠을 자는 바람에 ; 넘어지다 → 넘어지는 바람에|Luôn là -는 dù chuyện đã qua. ; Kết quả tốt thì không dùng.
+> 길이 너무 ⟦막히는 바람에⟧ 늦었어요.	Tại đường tắc quá nên tôi đến muộn.	86217
+> 비가 ⟦오는 바람에⟧ 소풍을 못 가게 되었다.	Tại trời mưa nên không đi dã ngoại được nữa. (văn viết)	86217
+> 며칠 동안 계속 비가 ⟦오는 바람에⟧ 빨래를 말리지 못하고 있다.	Tại mưa suốt mấy ngày liền nên quần áo giặt rồi mà không phơi khô được. (văn viết)	36676
+> 가: 지금이 몇 신데 라면을 먹어? 나: 야근하느라 저녁도 못 ⟦먹는 바람에⟧ 배고파 죽겠어.	A: Mấy giờ rồi mà còn ăn mì? B: Tại làm thêm giờ nên tối chưa ăn được gì, tớ đói chết mất.	86217
+214|N gọi là, N tên là|Giới thiệu tên của người hoặc thứ mà người nghe có thể chưa biết.|제주도 → 제주도라는 섬 ; 김민수 → 김민수라는 사람 ; 서울 → 서울이라는 도시|Dạng gọn của (이)라고 하는. ; Có 받침 dùng 이라는, không có dùng 라는.
+> 당시에는 ⟦‘영희’라는 이름⟧을 가진 사람이 흔했다.	Hồi đó có nhiều người mang tên “Younghee”. (văn viết)	65234
+> 신문사 사이트에 '스필버그'라는 검색어를 입력하면, ⟦스필버그라는 이름⟧이 들어간 기사의 목록이 뜬다.	Gõ từ khóa “Spielberg” vào trang của tòa báo thì hiện ra danh sách bài có tên Spielberg. (văn viết)	25217
+> 가: 방금 전에 네 ⟦고모라는 분⟧한테서 전화가 왔었어. 나: 이상하다. 내 가까운 친척이라고는 삼촌뿐인데.	A: Vừa nãy có người xưng là cô của cậu gọi điện đến. B: Lạ nhỉ. Họ hàng gần của tớ chỉ có mỗi chú thôi mà.	65200
+215|so với N|Nêu mốc để so.|작년 → 작년에 비해서 ; 가격 → 가격에 비해서|서 có thể bỏ: 작년에 비해. ; Câu 53 mô tả số liệu hay dùng: 작년에 비해 두 배 증가했다.
+> 옆 ⟦동네에 비해서⟧ 우리 동네는 학생이 많다.	So với khu bên cạnh thì khu tôi có nhiều học sinh. (văn viết)	15641
+> 지수는 연극이 ⟦영화에 비해⟧ 더 생동감이 있다고 생각했다.	Jisu nghĩ rằng kịch sống động hơn so với phim. (văn viết)	86572
+> 가: 김 선생님은 ⟦나이에 비해⟧ 머리숱이 많으신 것 같아. 나: 몰랐어? 저거 머리에 가발 쓴 거잖아.	A: Thầy Kim so với tuổi thì tóc có vẻ dày nhỉ. B: Cậu không biết à? Thầy đội tóc giả đấy.	65173
+> 가: 이번 여름에는 ⟦작년에 비해⟧ 비가 너무 많이 왔어요. 나: 네, 맞아요. 하지만 비가 많이 온 대신에 더위가 심하지는 않았던 것 같아요.	A: Mùa hè này mưa nhiều quá so với năm ngoái. B: Vâng, đúng thế. Nhưng bù lại mưa nhiều nên hình như trời không nóng lắm.	72705
