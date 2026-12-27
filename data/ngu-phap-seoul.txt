@@ -597,3 +597,24 @@
 > 미술관 안에서는 사진을 ⟦찍으면 안 된다⟧.	Trong bảo tàng mỹ thuật không được chụp ảnh. (văn viết)	84766
 > 가: 다음부터는 수업 시간에 ⟦떠들면 안 돼⟧. 나: 네, 선생님. 다음부터는 절대 떠들지 않을게요.	A: Từ lần sau trong giờ học không được nói chuyện ồn ào nhé. B: Vâng ạ. Lần sau em nhất định không làm ồn nữa.	84767
 > 가: 가방이 더러워졌는데 어떻게 해야 하지? 나: 이 가방은 소가죽으로 만든 거라 물로 ⟦빨면 안 돼⟧.	A: Túi bẩn rồi, làm thế nào nhỉ? B: Túi này làm bằng da bò nên không được giặt bằng nước đâu. (bạn bè)	85784
+# 2B Bài 15
+121|trở nên|Trạng thái thay đổi dần.|춥다 → 추워졌어요 ; 예쁘다 → 예뻐졌어요 ; 좋다 → 좋아졌어요|Tính từ gắn vào thành động từ nên hiện tại chia như động từ: 추워진다. ; Động từ thì dùng -게 되다.
+> 아침에는 날씨가 궂더니 오후가 되자 날씨가 ⟦좋아졌다⟧.	Buổi sáng thời tiết xấu nhưng đến chiều thì đẹp lên. (văn viết)	77252
+> 가: 감기가 심하다면서 좀 괜찮아? 나: 응. 약 먹었더니 좀 ⟦괜찮아졌어⟧.	A: Nghe nói cậu cảm nặng, đỡ chưa? B: Ừ. Uống thuốc xong mình đỡ hơn rồi. (bạn bè)	77252
+> 가: 반 년 만에 만났는데 키가 더 ⟦커진⟧ 것 같구나. 나: 네. 키가 좀 컸어요.	A: Nửa năm mới gặp, hình như cháu cao thêm rồi nhỉ. B: Vâng. Cháu cao lên một chút ạ.	77253
+> 가: 연일 덥던 날씨에 변화가 온 것 같아. 나: 응. 약간 ⟦쌀쌀해졌어⟧.	A: Trời nóng suốt mấy ngày, giờ có vẻ thay đổi rồi. B: Ừ. Trời hơi se lạnh rồi. (bạn bè)	69514
+122|được, thành ra|Hoàn cảnh đưa đẩy tới một kết quả, không hẳn do mình muốn.|가다 → 가게 됐어요 ; 알다 → 알게 됐어요 ; 좋아하다 → 좋아하게 됐어요|Nói tin vui một cách khiêm tốn: 합격하게 됐어요.
+> 이 모임을 통해 많은 사람을 ⟦만나게 됐어요⟧.	Nhờ nhóm này mà tôi được gặp nhiều người.	86355
+> 아버지가 직장을 옮기시면서 우리 가족은 이사를 ⟦가게 되었다⟧.	Bố đổi chỗ làm nên gia đình tôi phải chuyển nhà. (văn viết)	77329
+> 가: 내게도 기회가 왔어! 면접을 ⟦보게 됐다고⟧! 나: 우와, 축하해.	A: Cơ hội đến với mình rồi! Mình được đi phỏng vấn! B: Ôi, chúc mừng cậu. (bạn bè)	69514
+> 나는 아이를 낳고 나서야 부모님의 사랑을 ⟦깨닫게 되었다⟧.	Sinh con rồi tôi mới hiểu ra tình yêu của bố mẹ. (văn viết)	77329
+123|trước khi|Việc ở vế sau làm trước.|자다 → 자기 전에 ; 먹다 → 먹기 전에|Danh từ: 식사 전에. ; Không chia quá khứ: 오기 전에 전화했어요.
+> 밥 ⟦먹기 전에⟧ 손부터 씻어라.	Trước khi ăn cơm phải rửa tay đã nhé. (người lớn nói với trẻ)	78339
+> 고향에 ⟦가기 전에⟧ 선물을 준비합시다.	Trước khi về quê, mình chuẩn bị quà nhé.	78339
+> ⟦외출하기 전에⟧ 문을 잘 닫을게요.	Trước khi ra ngoài em sẽ đóng cửa cẩn thận ạ.	82345
+> 수영을 ⟦하기 전에⟧ 준비 운동을 철저히 해야 합니다.	Trước khi bơi phải khởi động thật kỹ.	78339
+124|sau khi|Việc trước xong rồi tới việc sau.|먹다 → 먹은 후에 ; 끝나다 → 끝난 후에 ; 만들다 → 만든 후에|Cùng nghĩa: -(으)ㄴ 다음에, -(으)ㄴ 뒤에. ; Danh từ: 수업 후에.
+> 치아 건강을 위해서 밥을 ⟦먹은 후에⟧ 이를 닦는 것이 좋다.	Để răng khỏe, ăn cơm xong nên đánh răng. (văn viết)	73004
+> 승규는 보통 식사를 ⟦마친 후에⟧ 커피를 마신다.	Seunggyu thường uống cà phê sau khi ăn xong. (văn viết)	72990
+> 영수는 손님이 모두 ⟦돌아간 후에⟧ 어머니를 도와서 설거지를 했다.	Sau khi khách về hết, Yeongsu giúp mẹ rửa bát. (văn viết)	72990
+> 가: 나는 밥을 ⟦먹은 후에⟧ 바로 그릇을 치우는 편이야. 나: 대단하다. 나는 귀찮아서 바로 안 치우는데.	A: Mình thì ăn xong là dọn bát đĩa ngay. B: Giỏi thế. Mình lười nên không dọn ngay đâu. (bạn bè)	31674
