@@ -918,3 +918,22 @@
 > 약속 시간에 늦지 ⟦않도록⟧ 나는 바쁘게 움직였다.	Tôi vội vàng đi để không trễ giờ hẹn. (văn viết)	66248
 > 내가 납득이 ⟦가도록⟧ 다시 설명해 봐.	Cậu giải thích lại sao cho tớ hiểu được xem nào. (bạn bè)	80286
 > 나는 코미디 영화를 보고 허리가 ⟦아프도록⟧ 웃었다.	Tôi xem phim hài mà cười đến đau cả lưng. (văn viết)	80286
+# 3B Bài 14
+186|vì… quá|Lý do ở mức quá đáng.|덥다 → 하도 더워서 ; 울다 → 하도 울어서|하도 hay đi với -아서/어서, vế sau là kết quả đã xảy ra. ; Vế sau không dùng câu bảo, rủ.
+> 나는 ⟦하도 바빠서⟧ 화장실 갈 시간도 없었다.	Tôi bận quá, đến thời gian đi vệ sinh cũng không có. (văn viết)	84302
+> 승규는 ⟦하도 배가 고파서⟧ 종이라도 먹을 지경이었다.	Seunggyu đói quá, đến mức giấy cũng ăn được. (văn viết)	84302
+> 애들이 ⟦하도 떠들어서⟧ 텔레비전 소리가 하나도 안 들렸다.	Bọn trẻ ồn quá nên tôi chẳng nghe thấy tiếng tivi gì cả. (văn viết)	84302
+187|(đã từng)… (nay không còn)|Nhớ lại việc hay trạng thái đã chấm dứt.|가다 → 갔던 곳 ; 먹다 → 먹었던 음식 ; 예쁘다 → 예뻤던 꽃|가던 곳 là nơi hay lui tới, 갔던 곳 là nơi đã tới, có thể chỉ một lần.
+> 가: 작년에 ⟦갔던⟧ 그 바닷가에 또 가고 싶다. 나: 나도 그래. 그때 참 재미있었는데.	A: Tớ muốn đi lại bãi biển mình đã đi năm ngoái. B: Tớ cũng thế. Hồi đó vui thật.	86100
+> 어제 ⟦갔던⟧ 식당이 오늘은 문이 닫혀 있었다.	Quán ăn hôm qua tôi đến thì hôm nay đóng cửa. (văn viết)	67076
+> 키가 ⟦작았던⟧ 동생이 어느새 쑥 커 버렸다.	Đứa em từng thấp bé, mới đó đã cao vổng lên rồi. (văn viết)	86100
+> 가: 여기 ⟦두었던⟧ 빵은 누가 먹었니? 나: 오빠가 먹은 것 같아요. 아까 빵을 먹으면서 나가던데요.	A: Ai ăn cái bánh để ở đây rồi? B: Chắc anh ăn đấy ạ. Lúc nãy con thấy anh vừa đi ra vừa ăn bánh.	86333
+188|(người khác) thấy…|Tả cảm xúc của người khác qua biểu hiện.|좋다 → 좋아하다 ; 무섭다 → 무서워하다 ; 부럽다 → 부러워하다|Đi với 을/를: 동생이 개를 무서워해요. ; Bảo đừng sợ: 무서워하지 마세요.
+> 모든 학생들이 김 선생님을 ⟦무서워해서⟧ 가까이 다가가지 못했다.	Học sinh nào cũng sợ thầy Kim nên không dám lại gần. (văn viết)	55631
+> 가: 민준이는 이번 시험에서도 일 등을 했대. 정말 부럽다. 나: 너무 ⟦부러워하지⟧ 마. 너도 성적이 많이 올랐잖아.	A: Nghe nói Minjun thi lần này lại đứng nhất. Ghen tị thật. B: Đừng ghen tị quá. Điểm cậu cũng lên nhiều mà.	30311
+> 가: 나 합격했어! 선생님께 이 소식을 빨리 알려야겠어. 나: 축하해! 선생님께서 매우 ⟦기뻐하실⟧ 거야.	A: Tớ đỗ rồi! Phải báo tin này cho cô ngay. B: Chúc mừng cậu! Cô sẽ vui lắm đấy.	69701
+189|càng… càng|Cái này tăng thì cái kia đổi theo.|보다 → 보면 볼수록 ; 많다 → 많으면 많을수록|Có thể bỏ vế 면: 볼수록 좋아요. ; Mẫu quen: 빠르면 빠를수록 좋다 (càng sớm càng tốt).
+> 보석은 ⟦크면 클수록⟧ 값이 비싸다.	Đá quý càng to thì càng đắt. (văn viết)	74357
+> 산은 높이 ⟦올라갈수록⟧ 기온이 떨어진다.	Càng lên cao trên núi, nhiệt độ càng giảm. (văn viết)	74357
+> 가: 무거우실 텐데 아이를 내려놓고 쉬세요. 나: 아니야, 하나도 안 힘들구나. 내 손녀여서 그런지 ⟦보면 볼수록⟧ 예뻐.	A: Chắc nặng lắm, bà đặt cháu xuống nghỉ đi ạ. B: Không, chẳng mệt chút nào. Chắc vì là cháu gái bà nên càng nhìn càng thấy xinh.	74357
+> 가: 무슨 책을 그렇게 열심히 보세요? 나: 예전에 봤던 책을 다시 보는 중인데요, 이 책은 ⟦읽을수록⟧ 새로운 감동을 주는 것 같아요.	A: Bạn đọc sách gì mà chăm chú thế? B: Tôi đang đọc lại cuốn hồi trước, cuốn này càng đọc càng thấy cảm động theo cách mới.	74356
