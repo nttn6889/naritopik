@@ -827,3 +827,23 @@
 > 아, 제발 이번 일이 잘 ⟦해결돼야 할 텐데⟧.	Ôi, mong sao việc lần này được giải quyết ổn thỏa. (tự nói với mình)	16247
 > 비싼 수업료를 내고 학원에 다니는 만치 시험을 잘 ⟦봐야 할 텐데⟧ 걱정이다.	Đóng học phí đắt để đi học thêm thì phải thi tốt mới được, lo quá. (tự nói với mình)	53006
 > 가: 올해에도 우리 가족 모두 건강하고 농사도 ⟦잘돼야 할 텐데⟧. 나: 대보름에 지신밟기도 했으니 별 탈 없이 잘 지나갈 거야.	A: Mong năm nay cả nhà mình cũng đều khỏe mạnh, mùa màng cũng phải tốt mới được. B: Rằm tháng Giêng đã làm lễ cúng thần đất rồi nên chắc sẽ bình an cả thôi.	76844
+# 3A Bài 9
+167|vì, để (mục đích)|Nêu mục đích một cách rõ ràng, thường thấy khi viết.|건강 → 건강을 위해서 ; 사다 → 사기 위해서 ; 읽다 → 읽기 위해서|Câu 54 hay dùng: -기 위해서는 …아야/어야 한다. ; Trước danh từ: N을/를 위한.
+> 오늘 생일을 맞은 ⟦지수를 위해서⟧ 친구들은 깜짝 파티를 준비하고 있었다.	Các bạn đang chuẩn bị bữa tiệc bất ngờ cho Jisu, người có sinh nhật hôm nay. (văn viết)	29736
+> 어머니는 김치를 ⟦담그기 위해⟧ 시장에서 배추와 무를 샀다.	Mẹ mua cải thảo và củ cải ở chợ để muối kim chi. (văn viết)	29736
+> 그는 성공과 ⟦명예를 위해⟧ 하루도 쉬지 않고 도서관에서 열심히 공부했다.	Vì thành công và danh dự, anh ấy học chăm chỉ ở thư viện, không nghỉ ngày nào. (văn viết)	29736
+168|được (tạo ra, làm ra)|Dạng bị động với một số động từ, không nói ai làm.|만들다 → 만들어지다 ; 이루다 → 이루어지다 ; 지우다 → 지워지다|Cùng đuôi nhưng gắn tính từ thì là “trở nên”: 예뻐지다.
+> 나의 오랜 소원이 마침내 ⟦이루어졌다⟧.	Điều ước bấy lâu của tôi cuối cùng đã thành hiện thực. (văn viết)	77253
+> 이 절은 삼국 시대에 ⟦지어졌다고⟧ 한다.	Nghe nói ngôi chùa này được xây vào thời Tam Quốc. (văn viết)	77253
+> 이 글은 전부 여섯 부분으로 ⟦이루어져⟧ 있다.	Bài viết này gồm tất cả sáu phần. (văn viết)	71690
+> 가: 고깃집 앞에 사람들이 줄을 서 있네. 나: 저 집이 맛있는 집으로 널리 ⟦알려진⟧ 곳이거든.	A: Người ta xếp hàng trước quán thịt kìa. B: Vì quán đó được nhiều người biết đến là quán ngon mà.	77253
+169|bất chấp, mặc dù|Nhấn mạnh rằng vượt qua cả hoàn cảnh khó khăn.|바쁘다 → 바쁜데도 불구하고 ; 오다 → 오는데도 불구하고|Danh từ: N에도 불구하고. ; Hợp với văn viết, phát biểu.
+> 추운 ⟦날씨에도 불구하고⟧ 공원에는 나들이 나온 가족들로 붐볐다.	Bất chấp thời tiết lạnh, công viên vẫn đông các gia đình đi chơi. (văn viết)	78649
+> 지수는 몸 상태가 안 ⟦좋은데도 불구하고⟧ 출근을 했다.	Mặc dù người không khỏe, Jisu vẫn đi làm. (văn viết)	78661
+> 승규는 눈이 많이 ⟦오는데도 불구하고⟧ 외출을 했다.	Mặc dù tuyết rơi nhiều, Seunggyu vẫn ra ngoài. (văn viết)	78654
+> ⟦바쁘신데도 불구하고⟧ 이렇게 찾아 주셔서 정말 감사합니다.	Thật sự cảm ơn quý vị đã đến đây dù rất bận ạ.	78665
+170|về (chủ đề)|Nêu chủ đề được nói, viết, nghĩ tới.|문화 → 문화에 대해서 ; 역사 → 역사에 대한 책|에 대해서 đi với động từ, 에 대한 đi với danh từ. ; Có thể thay bằng N에 관해서.
+> 가: 봉사활동을 계속하는 거 힘들지 않니? 나: 아니야. 오히려 봉사활동을 통해서 ⟦인생에 대해서⟧ 많은 것을 배워.	A: Làm tình nguyện mãi thế không mệt à? B: Không đâu. Ngược lại, qua việc tình nguyện tớ học được rất nhiều về cuộc sống.	62088
+> 지수는 나에게 부모님의 ⟦건강에 대해⟧ 물었다.	Jisu hỏi tôi về sức khỏe của bố mẹ. (văn viết)	69471
+> 나는 환경 잡지를 보고 ⟦환경에 대한⟧ 관심이 높아졌다.	Tôi đọc tạp chí môi trường rồi quan tâm đến môi trường nhiều hơn. (văn viết)	61190
+> 그 ⟦문제에 대한⟧ 사람들의 생각이 다양했다.	Suy nghĩ của mọi người về vấn đề đó rất đa dạng. (văn viết)	86300
