@@ -1324,3 +1324,21 @@
 > 입에서 입으로 전해지는 이야기는 여러 ⟦사람들에 의해⟧ 끊임없이 개작된다.	Những câu chuyện truyền miệng liên tục được nhiều người sửa lại. (văn viết)	18528
 > 나는 다른 사람이나 ⟦상황에 의해⟧ 설계된 삶보다 내가 계획한 삶을 살고 싶다.	Tôi muốn sống cuộc đời do mình vạch ra hơn là cuộc đời do người khác hay hoàn cảnh sắp đặt. (văn viết)	62285
 > 가: 오늘 공연이 정말 훌륭했는데 비결이 무엇인가요? 나: 철저한 ⟦연습에 의한⟧ 성과라고 생각합니다.	A: Buổi diễn hôm nay tuyệt lắm, bí quyết là gì vậy ạ? B: Tôi nghĩ đó là thành quả do luyện tập kỹ lưỡng mà có.	71122
+# 4B Bài 17
+268|thấy có vẻ, thấy là|Nói điều mình cảm thấy hoặc nghĩ trong lòng, chưa chắc chắn hẳn.|비싸다 → 비싸다 싶다 ; 늦었다 → 늦었다 싶다 ; 맛있다 → 맛있다 싶다|Hay ở giữa câu: 좀 비싸다 싶으면 사지 마세요. ; Khác với -고 싶다 “muốn”.
+> 아들이 벌써 대학교를 졸업하다니 이제 정말 다 ⟦컸다 싶다⟧.	Con trai đã tốt nghiệp đại học rồi, tôi thấy giờ nó lớn thật rồi. (văn viết)	62657
+> 가: 요즘 수영을 배운다면서? 나: 응. 운동 하나는 할 줄 ⟦알아야겠다 싶더라고⟧.	A: Nghe nói dạo này cậu học bơi à? B: Ừ. Tớ thấy mình cũng nên biết chơi một môn thể thao.	62657
+269|hay, thường|Việc lặp lại nhiều lần, bây giờ (-곤 한다) hoặc trước đây (-곤 했다).|가다 → 가곤 해요 ; 먹다 → 먹곤 했어요|Có thể nói 고는 하다. ; Không dùng cho việc xảy ra tất yếu mỗi ngày như thở, ngủ.
+> 주말이면 우리 가족은 공원에 산책을 ⟦가곤 한다⟧.	Cứ cuối tuần là gia đình tôi thường ra công viên đi dạo. (văn viết)	19548
+> 지수는 가까운 곳에 갈 때는 자전거를 ⟦타곤 한다⟧.	Khi đi đâu gần, Jisu thường đi xe đạp. (văn viết)	89952
+> 나는 잠이 안 올 때에는 따뜻한 우유 한 잔을 ⟦마시곤 한다⟧.	Những lúc khó ngủ, tôi hay uống một cốc sữa ấm. (văn viết)	17371
+> 처음 서울에 왔을 때는 종종 길을 잃고 ⟦헤매곤 했다⟧.	Hồi mới đến Seoul, thỉnh thoảng tôi hay bị lạc đường, đi loanh quanh mãi. (văn viết)	59251
+270|đã từng (nay khác)|Nhấn rằng chuyện quá khứ không còn liên hệ với hiện tại.|살다 → 살았었어요 ; 가다 → 갔었어요 ; 좋아하다 → 좋아했었어요|친구가 왔어요: bạn đã đến (có thể vẫn ở đây). 친구가 왔었어요: bạn đã đến rồi về.
+> 승규는 중학교 때까지 대전에 ⟦살았었다⟧.	Seunggyu từng sống ở Daejeon đến hết cấp hai. (văn viết)	68836
+> 우리 딸은 어릴 때 인형처럼 ⟦예뻤었어⟧.	Con gái tôi hồi nhỏ xinh như búp bê ấy.	68838
+> 가: 저희 가게의 단골이시죠? 나: 네. 얼마 전에도 이 가게에 ⟦왔었어요⟧.	A: Anh là khách quen của cửa hàng chúng tôi đúng không ạ? B: Vâng. Cách đây không lâu tôi cũng đã đến đây.	28369
+> 가: 나도 외국어 잘하고 싶다. 넌 어떻게 그렇게 잘하니? 나: 사실은 어릴 적에 부모님을 따라 외국에서 오래 ⟦살았었어⟧.	A: Tớ cũng muốn giỏi ngoại ngữ. Sao cậu giỏi thế? B: Thật ra hồi nhỏ tớ từng theo bố mẹ sống ở nước ngoài khá lâu.	70073
+271|trong lúc|Trong khoảng ngắn của việc này thì việc khác xảy ra.|자다 → 자는 사이에 ; 이야기하다 → 이야기하는 사이에 ; 비웠다 → 비운 사이에|Việc trước đã xong, kết quả còn đó thì dùng -(으)ㄴ 사이에: 나간 사이에. ; Danh từ: 며칠 사이에. ; Hai việc cùng kéo dài thì dùng -는 동안에.
+> 잠깐 친구와 ⟦이야기하는 사이에⟧ 낚싯대에 걸려 있던 물고기를 놓쳐 버렸다.	Trong lúc nói chuyện với bạn một lát, tôi để tuột mất con cá đã mắc câu. (văn viết)	62824
+> 라디오가 고장이 나 있더니 자리를 ⟦비운 사이에⟧ 누군가가 고쳐 놓았네.	Cái đài lúc nãy còn hỏng mà trong lúc tôi đi vắng ai đó đã sửa xong rồi này.	85795
+> 지수는 남편과 집을 살까 말까 ⟦상의하는 사이에⟧ 집 계약을 놓쳤다.	Trong lúc Jisu bàn với chồng xem có nên mua nhà không thì lỡ mất hợp đồng. (văn viết)	62824
