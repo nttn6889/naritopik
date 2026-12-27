@@ -102,3 +102,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Search Console: đã xác minh (thuộc tính miền) + sitemap gửi 28/11 (đọc OK). 5/12: 24 trang đã lập chỉ mục, 48 trang "Đã phát hiện – chưa lập chỉ mục" (site mới, cần thời gian + liên kết ngoài). Đã yêu cầu lập chỉ mục /hoc/ và /bang-gia/.
 - Bài mới: câu 53, 54, giải đề thật, dấu hiệu từng dạng câu đọc (bản tóm tắt).
 - Giai đoạn 2 (VIP): kho riêng tư + Cloudflare Pages + Supabase (tài khoản: miễn phí / VIP / lớp) + SePay (VietQR, webhook kích hoạt).
+
+## Đọc truyện tranh `/truyen-tieng-han/` (cô 27/12)
+- `noi-dung/80-truyen-cong-chua-ngu-1.html` (잠자는 왕녀, 방정환 1922, phần 1/6): tranh từng câu + nguyên văn + bản dịch (nút Che bản dịch), nghe đọc bằng giọng máy của trình duyệt (không có giọng Hàn thì ẩn nút), 4 câu đọc hiểu, từ vựng, bảng lời xưa ↔ bây giờ, ngữ pháp, nguồn.
+- Tranh `assets/truyen/cong-chua-ngu/p<phần>-<số>.webp` sinh từ kho `nari-fb`: `python3 tools/fb_truyen_tranh.py web <thư mục>`. Kế hoạch 6 phần: `nari-fb/fb/doc-truyen/README.md`. Trang mới đẩy nhánh `claude/truyen-…`, cô duyệt mới lên `main`.
