@@ -1024,3 +1024,24 @@
 > 강아지는 주인이 ⟦명령하는 대로⟧ 두 발을 들고 일어섰다.	Chú cún đứng lên bằng hai chân sau đúng như chủ ra lệnh. (văn viết)	48415
 > 어머니가 적어 주신 ⟦방법대로⟧ 된장찌개를 끓였더니 맛이 꽤 괜찮았다.	Tôi nấu canh tương đúng theo cách mẹ ghi cho, vị cũng khá ngon. (văn viết)	48410
 > 가: 넌 참 운이 좋은 사람이야. 나: 그래. 네 ⟦말대로⟧ 난 항상 운이 좋은 편이야.	A: Cậu đúng là người may mắn. B: Ừ. Đúng như cậu nói, tớ lúc nào cũng khá may.	48410
+# 4A Bài 2
+208|… đến nỗi|Mức độ lớn tới mức sinh ra kết quả ở vế sau.|춥다 → 어찌나 추운지 ; 크다 → 어찌나 큰지 ; 울다 → 어찌나 우는지|Quá khứ: 어찌나 울었는지. ; 얼마나 thay được cho 어찌나.
+> 가: 날씨가 ⟦어찌나 더운지⟧ 아무것도 못하겠어. 나: 나도 그래. 매일 섭씨 삼십 도를 웃도니 잠도 못 자겠어.	A: Trời nóng đến nỗi tớ chẳng làm được gì. B: Tớ cũng thế. Ngày nào cũng trên ba mươi độ nên ngủ cũng không ngủ nổi.	15093
+> 내가 그 배우를 보는 순간 ⟦어찌나 매력적인지⟧ 눈을 뗄 수가 없었다.	Khoảnh khắc nhìn thấy diễn viên đó, tôi thấy người ấy cuốn hút đến nỗi không rời mắt được. (văn viết)	15093
+> 민준은 낮잠을 ⟦어찌나 달게 잤는지⟧ 피로가 다 사라졌다.	Minjun ngủ trưa ngon đến nỗi hết sạch mệt mỏi. (văn viết)	62741
+> 내가 나타나자 동생은 ⟦얼마나 놀랐는지⟧ 말조차 꺼내지 못했다.	Tôi vừa xuất hiện, em tôi ngạc nhiên đến nỗi không nói nên lời. (văn viết)	67316
+209|đến mức|Nói mức độ bằng một ví dụ, thường hơi quá lên.|울다 → 울 정도로 ; 못 먹다 → 못 먹을 정도로 ; 유명하다 → 유명할 정도로|Đảo vế ra cuối: 맛이 이상해서 못 먹을 정도예요. ; Danh từ: 이 정도, 어느 정도.
+> 나는 식사도 제대로 ⟦못 할 정도로⟧ 바빴다.	Tôi bận đến mức không ăn uống tử tế được. (văn viết)	66248
+> 그의 집과 우리 집은 걸어서 오 분밖에 ⟦걸리지 않을 정도로⟧ 가까워서 우리는 자주 만났다.	Nhà cậu ấy với nhà tôi gần đến mức đi bộ chỉ mất năm phút nên chúng tôi hay gặp nhau. (văn viết)	65200
+> 이제 동생도 다 커서 아버지와 키가 ⟦비슷해질 정도로⟧ 자랐다.	Giờ em tôi cũng lớn rồi, cao đến mức gần bằng bố. (văn viết)	20269
+> 가: 어제 본 영화는 어땠어? 나: 정말 별로였어. 기대를 하지 않고 봤는데도 불구하고 지루해서 ⟦졸았을 정도였지⟧.	A: Phim hôm qua thế nào? B: Dở lắm. Tớ xem mà chẳng kỳ vọng gì, thế mà vẫn chán đến mức ngủ gật.	78654
+210|cứ… thì (hỏng mất)|Cảnh báo: cứ tiếp tục như thế thì sẽ có kết quả xấu.|놀다 → 놀다가는 ; 먹다 → 먹다가는|Hay đi với 이렇게, 이대로, 계속. ; Kết quả tốt thì dùng -다 보면. ; Vế sau thường là -겠다, -(으)ㄹ 것이다.
+> 가: 버스만 ⟦기다리다가는⟧ 늦겠는데? 나: 그럼 우리 택시를 타요.	A: Cứ chờ xe buýt thế này thì trễ mất. B: Vậy mình đi taxi đi.	86568
+> 저 이렇게 ⟦있다가는⟧ 잠이 올 것만 같으니까 잠깐 산책 좀 하고 올게요.	Cứ ngồi thế này chắc tôi buồn ngủ mất, tôi đi dạo một lát rồi về nhé.	69514
+> 동생은 공부를 열심히 하지 않아 이대로 ⟦가다가는⟧ 대학에 떨어질 것 같다.	Em tôi không chăm học, cứ đà này chắc trượt đại học mất. (văn viết)	27500
+> 이렇게 느린 속도로 일을 ⟦하다가는⟧ 제 시간에 끝내기 힘들 듯 싶었다.	Làm việc chậm thế này thì có vẻ khó xong đúng giờ. (văn viết)	91737
+211|không những… mà còn|Thêm một điều cùng chiều với điều đã nói.|싸다 → 쌀 뿐만 아니라 ; 먹다 → 먹을 뿐만 아니라 ; 맛 → 맛뿐만 아니라|Vế sau thường có 도. ; Danh từ viết liền 뿐만, động từ và tính từ viết cách. ; Dùng nhiều trong câu 54.
+> 나는 이 ⟦책뿐만 아니라⟧ 저 책도 좋아한다.	Tôi thích không chỉ cuốn này mà cả cuốn kia nữa. (văn viết)	86258
+> 가: 저희 가족이 행복해지려면 제가 어떻게 해야 할까요? 나: ⟦부인뿐만 아니라⟧ 가족원 모두의 노력이 필요합니다.	A: Để gia đình tôi hạnh phúc hơn thì tôi phải làm sao ạ? B: Không chỉ vợ anh mà cả nhà đều phải cố gắng.	26166
+> 김 박사는 머리가 좋아 컴퓨터와 같이 계산 속도가 ⟦빠를 뿐만 아니라⟧ 정확도도 높다.	Tiến sĩ Kim thông minh, tính toán không những nhanh như máy tính mà còn rất chính xác. (văn viết)	26799
+> 가: 이 집 주방장은 면의 가락을 가늘게 뽑는 걸로 유명하대. 나: 가락이 ⟦가늘 뿐만 아니라⟧ 길기도 하다던데?	A: Nghe nói bếp trưởng quán này nổi tiếng vì kéo sợi mì mảnh. B: Nghe nói sợi mì không những mảnh mà còn dài nữa cơ mà?	14846
