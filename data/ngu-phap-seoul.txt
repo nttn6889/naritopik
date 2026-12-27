@@ -1085,3 +1085,24 @@
 > 비가 많이 오니 집에 ⟦있을 수밖에 없었다⟧.	Mưa to quá nên tôi đành phải ở nhà. (văn viết)	86658
 > 열쇠가 없어서 어머니가 오실 때까지 밖에서 ⟦기다릴 수밖에 없었다⟧.	Không có chìa khóa nên tôi đành đợi bên ngoài đến khi mẹ về. (văn viết)	86659
 > 연말에는 백화점 직원들이 ⟦바쁠 수밖에 없다⟧.	Cuối năm thì nhân viên trung tâm thương mại đương nhiên là bận. (văn viết)	86659
+# 4A Bài 5
+220|vì… (và vài lý do nữa)|Nêu một lý do tiêu biểu, ngụ ý còn lý do khác.|피곤하다 → 피곤하고 해서 ; 멀다 → 멀고 해서 ; 방학 → 방학이고 해서|Danh từ đứng trước thường có 도: 시간도 없고 해서.
+> 가: 지금 살고 있는 집은 방도 ⟦좁고 해서⟧ 이사를 가려고 해. 나: 그게 좋겠네. 집이 회사에서도 좀 멀지?	A: Nhà đang ở phòng cũng chật, với cả nhiều thứ nên tớ định chuyển nhà. B: Thế cũng hay. Nhà còn hơi xa công ty nữa đúng không?	77336
+> 유민이는 입맛도 ⟦없고 해서⟧ 그냥 점심은 거르기로 했다.	Yumin cũng không muốn ăn lắm nên quyết định bỏ bữa trưa luôn. (văn viết)	77336
+> 모처럼 쉬는 ⟦날이고 해서⟧ 친구들과 쇼핑을 나갔다.	Lâu lắm mới có ngày nghỉ nên tôi đi mua sắm với bạn. (văn viết)	77336
+> 나는 잠도 안 오고 출출하기도 ⟦하고 해서⟧ 라면을 끓여 먹었다.	Tôi không ngủ được, lại hơi đói nữa nên nấu mì ăn. (văn viết)	77336
+221|nghe bảo… mà (thực tế)|Đối chiếu lời đã nghe với điều đang thấy.|오다 → 온다더니 ; 먹다 → 먹는다더니 ; 바쁘다 → 바쁘다더니|Thực tế có thể trái hẳn hoặc đúng y như lời. ; Danh từ: (이)라더니.
+> 오늘 흐리고 비가 ⟦온다더니⟧ 날씨만 좋네요.	Nghe bảo hôm nay nhiều mây có mưa mà trời lại đẹp thế này.	81999
+> 지수가 내 생일 파티에 ⟦온다더니⟧ 안 왔더라고요.	Jisu bảo sẽ đến tiệc sinh nhật tôi mà rồi không đến.	81999
+> 삼계탕은 오래 끓여야 ⟦맛있다더니⟧ 정말 그렇네요.	Nghe bảo gà hầm sâm phải ninh lâu mới ngon, đúng thật.	82003
+> 가: 유민이는 책을 많이 ⟦읽는다더니⟧ 정말 아는 게 많구나. 나: 아니에요. 아직 모르는 게 더 많아요.	A: Nghe nói Yumin đọc nhiều sách, đúng là biết nhiều thật. B: Không đâu ạ. Cái em chưa biết còn nhiều hơn.	82000
+222|đương nhiên sẽ|Quy luật tự nhiên, ai cũng vậy.|변하다 → 변하기 마련이다 ; 늙다 → 늙기 마련이다|Cùng nghĩa: -게 마련이다, -는 법이다. ; Không dùng cho chuyện riêng, nhất thời.
+> 노력하는 사람이 ⟦성공하기 마련이다⟧.	Người biết cố gắng thì đương nhiên sẽ thành công. (văn viết)	77330
+> 겨울이 아무리 추워도 시간이 지나면 봄이 ⟦오기 마련이다⟧.	Mùa đông có lạnh đến đâu thì thời gian qua đi, mùa xuân cũng sẽ đến. (văn viết)	77330
+> 과식을 하면 배탈이 ⟦나기 마련이니⟧ 적당히 먹는 것이 좋다.	Ăn quá nhiều thì đương nhiên sẽ đau bụng nên ăn vừa phải là tốt. (văn viết)	77330
+> 모든 것은 좋은 게 있으면 나쁜 것도 ⟦있게 마련입니다⟧.	Mọi thứ có mặt tốt thì đương nhiên cũng có mặt xấu.	77328
+223|cứ… rồi thành ra|Làm mãi hoặc ở mãi trong tình trạng đó nên dần có kết quả như hiện nay.|살다 → 살다 보니까 ; 듣다 → 듣다 보니까 ; 바쁘다 → 바쁘다 보니까|까 có thể bỏ. ; Kết quả đã có rồi. Còn đang dự đoán thì dùng -다 보면.
+> 오래 ⟦살다 보니⟧ 별일을 다 겪는다.	Sống lâu rồi thành ra chuyện lạ gì cũng gặp. (văn viết)	62171
+> 가: ⟦이야기하다 보니⟧ 시간이 벌써 이렇게 됐네? 나: 밤이 더 깊어지기 전에 일어나자.	A: Mải nói chuyện mà đã muộn thế này rồi à? B: Mình về thôi kẻo khuya hơn nữa.	600328
+> 바빠서 밖에서 식사를 많이 ⟦하다 보니⟧ 맵고 짠 식당 음식이 지겨워졌다.	Vì bận nên cứ ăn ngoài nhiều, thành ra tôi ngán đồ ăn quán vừa cay vừa mặn. (văn viết)	36693
+> 가: 오늘 하루 종일 뭐 했어요? 나: 그동안 바빠서 못했던 집안일을 ⟦하다 보니⟧ 하루가 다 갔네요.	A: Hôm nay cả ngày bạn làm gì? B: Tôi cứ làm mấy việc nhà lâu nay bận chưa làm được, thế là hết cả ngày.	27500
