@@ -36,6 +36,7 @@ NAV_FREE = [('/ngu-phap-tieng-han/', 'Ngữ pháp tiếng Hàn 1A–4B', 'npth',
 NAV_TU = [('/cach-hoc/#dang-cau', 'Theo dạng câu', 'Nghe 1–20 · Đọc 1–20, từ lấy từ câu đề thật'),
           ('/cach-hoc/#chu-de', 'Theo chủ đề', '12 nơi chốn hay gặp trong đề Nghe')]
 NAV_KHOA = [('/nang-cap/', 'Gói Nari Luyện', 'goi', 'Mở hết Luyện đề, Thi thử, Từ vựng, Hán Hàn'),
+            ('/khoa-hoc/so-cap/', 'Khóa sơ cấp 1A–2B', 'ksc', 'Sơ cấp 1 và 2, có bài kiểm tra xếp quyển'),
             ('/khoa-hoc/bieu-do/', 'Khóa Biểu đồ', 'kbd', 'Nghe 3 · Đọc 10 · Viết 53, 5 buổi'),
             ('/bang-gia/hoc-theo-tiet/', 'Học với cô theo tiết', 'htt', 'Zoom 40 phút một tiết, 1:1 hoặc nhóm')]
 NAV_LUYEN_TOPIK = [('/luyen-de/#luyen-de', 'Luyện đề', 'ld', 'Từng câu đề thật: từ vựng, ngữ pháp, giải thích'),
