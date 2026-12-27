@@ -937,3 +937,21 @@
 > 산은 높이 ⟦올라갈수록⟧ 기온이 떨어진다.	Càng lên cao trên núi, nhiệt độ càng giảm. (văn viết)	74357
 > 가: 무거우실 텐데 아이를 내려놓고 쉬세요. 나: 아니야, 하나도 안 힘들구나. 내 손녀여서 그런지 ⟦보면 볼수록⟧ 예뻐.	A: Chắc nặng lắm, bà đặt cháu xuống nghỉ đi ạ. B: Không, chẳng mệt chút nào. Chắc vì là cháu gái bà nên càng nhìn càng thấy xinh.	74357
 > 가: 무슨 책을 그렇게 열심히 보세요? 나: 예전에 봤던 책을 다시 보는 중인데요, 이 책은 ⟦읽을수록⟧ 새로운 감동을 주는 것 같아요.	A: Bạn đọc sách gì mà chăm chú thế? B: Tôi đang đọc lại cuốn hồi trước, cuốn này càng đọc càng thấy cảm động theo cách mới.	74356
+# 3B Bài 15
+190|bắt, cho, để (ai làm)|Tác động để người khác tự làm.|가다 → 가게 하다 ; 먹다 → 먹게 하다 ; 웃다 → 웃게 하다|Không cho làm: 못 …게 하다. ; Người được bảo làm đi với 에게 hoặc 을/를. ; Tùy câu mà dịch là “bắt” hay “cho phép”.
+> 어머니는 동생에게 약을 ⟦먹게 하셨다⟧.	Mẹ bắt em tôi uống thuốc. (văn viết)	66975
+> 가: 누가 테이블을 치우라고 시켰어요? 나: 제가 ⟦치우게 했습니다⟧.	A: Ai bảo dọn bàn thế? B: Tôi bảo dọn đấy ạ.	66975
+> 민준이는 아들에게 오후 여덟 시 전에만 텔레비전을 ⟦보게 한다⟧.	Minjun chỉ cho con trai xem tivi trước tám giờ tối. (văn viết)	66975
+> 가: 어머니가 아직도 여행을 못 ⟦가게 하셔⟧? 나: 응. 끝까지 허락을 안 해 주실 모양이야.	A: Mẹ cậu vẫn không cho đi du lịch à? B: Ừ. Có vẻ mẹ nhất định không cho.	66975
+191|chắc là… đấy|Đoán khi không chắc, hoặc cãi nhẹ lại ý người kia.|가다 → 갈걸요 ; 비싸다 → 비쌀걸요 ; 갔다 → 갔을걸요|Lên giọng ở cuối. ; Xuống giọng và nói về mình thì lại là tiếc: 갈걸 (biết thế đã đi).
+> 주말이라 영화관에 사람들이 ⟦많을걸요⟧.	Cuối tuần nên chắc rạp phim đông người đấy.	86746
+> 가: 아직 출발 안 했어요? 이러다가 공연 시간에 ⟦늦을걸요⟧. 나: 그럼 택시를 타고 가야겠어요.	A: Bạn chưa đi à? Cứ thế này chắc trễ giờ diễn đấy. B: Vậy tôi phải đi taxi thôi.	86746
+> 선생님은 편찮으셔서 댁에 ⟦계실걸⟧.	Thầy bị ốm nên chắc đang ở nhà đấy. (bạn bè)	76460
+> 네가 빌렸던 도서관 책은 반납 기한이 한참 ⟦지났을걸⟧.	Sách thư viện cậu mượn chắc quá hạn trả lâu rồi đấy. (bạn bè)	76475
+192|nhất định phải|Hai lần phủ định để nhấn mạnh sự bắt buộc.|가다 → 가지 않으면 안 돼요 ; 먹다 → 먹지 않으면 안 돼요|Khi nói gọn: 안 가면 안 돼요.
+> 어느새 이렇게 옷을 ⟦껴입지 않으면 안 될⟧ 정도로 매운 날씨가 되어 버렸다.	Mới đó trời đã rét buốt đến mức nhất định phải mặc nhiều áo thế này. (văn viết)	74131
+> 지구상에서 석유가 고갈되기 전에 에너지 공급을 위한 새로운 방법이 ⟦강구되지 않으면 안 된다⟧.	Trước khi dầu mỏ trên trái đất cạn kiệt, nhất định phải tìm ra cách mới để cung cấp năng lượng. (văn viết)	17502
+193|tiện đường, trên đường|Đang trên đường đi thì làm thêm việc hoặc gặp chuyện gì đó.|가다 → 가는 길에 ; 퇴근하다 → 퇴근하는 길에|Đi với 가다, 오다 và các từ như 퇴근하다, 돌아오다. Việc khác thì dùng -는 김에.
+> 학교 ⟦가는 길에⟧ 지수 집에 들러서 같이 갔다.	Trên đường đến trường, tôi ghé nhà Jisu rồi hai đứa cùng đi. (văn viết)	90136
+> 민준이는 지수를 만나러 ⟦가는 길에⟧ 꽃집에서 장미를 샀다.	Trên đường đi gặp Jisu, Minjun mua hoa hồng ở tiệm hoa. (văn viết)	90136
+> 가: 나 지금 마트에 가려고 하는데 혹시 필요한 거 있니? 나: 그럼 ⟦오는 길에⟧ 휴지 좀 사다 줄래?	A: Giờ tớ định đi siêu thị, cậu có cần gì không? B: Vậy tiện đường về mua giúp tớ ít giấy ăn nhé?	75265
