@@ -1,0 +1,481 @@
+{
+ "tuan": "tuan-03",
+ "ten": "Tuần 3 · Câu 9–12 · Thông báo, biểu đồ, tin ngắn",
+ "mo_ta": "Câu 9–12: đọc thông báo (câu 9), biểu đồ (câu 10), tin ngắn (câu 11–12) rồi chọn câu có nội dung giống bài. Mẹo: đọc 4 lựa chọn trước, gạch chữ khóa rồi dò từng ý trong bài.",
+ "zalo_dang": "Dạng câu 9–12 TOPIK II (thông báo, biểu đồ, tin ngắn) · 4 câu trong đề thi thật",
+ "phut": 8,
+ "tai_lieu": [
+  {
+   "ten": "Từ vựng câu 9–12 của cả tuần",
+   "url": "/tu-vung-topik-cau-9-12/"
+  },
+  {
+   "ten": "Luyện câu đề theo từng câu (có giải chi tiết)",
+   "url": "/luyen-de/"
+  }
+ ],
+ "de": [
+  {
+   "id": "t03-d1",
+   "ten": "Đề 1 · Đề thật kỳ 102",
+   "ngay": "2026-12-28",
+   "cau": [
+    {
+     "so": 9,
+     "loai": "Thông báo",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/98f3626ddd1f.jpg",
+     "o": [
+      "봉사 활동은 두 달 동안 하게 된다.",
+      "아이들에게 책을 읽어 줄 봉사자를 찾고 있다.",
+      "봉사자 신청은 도서관에 직접 가서 해야 한다.",
+      "학생이 아닌 사람들도 이 봉사에 참여할 수 있다."
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 102 · câu 9",
+     "full": "아이들에게 책을 읽어 줄 봉사자를 찾고 있다.",
+     "dich": "Đang tìm tình nguyện viên đọc sách cho trẻ em.",
+     "gt": "<b>Dịch bài:</b> Tuyển tình nguyện viên đọc sách tranh (cho trẻ em). “Hãy tặng ước mơ và hy vọng cho các em nhỏ.” Điều kiện: học sinh cấp 3 hoặc sinh viên (sinh viên nước ngoài giỏi tiếng Hàn cũng được). Hạn tuyển: 10/11 (thứ Hai) – 21/11 (thứ Sáu). Cách đăng ký: trang chủ Thư viện thiếu nhi Inju. Thời gian hoạt động: 1/12/2025 (thứ Hai) – 28/2/2026 (thứ Bảy).<br>① ❌ Hoạt động tình nguyện kéo dài hai tháng. → 12/1 → 28/2 là khoảng <b>ba tháng</b> (12, 1, 2).<br>② ✅ Đang tìm tình nguyện viên đọc sách cho trẻ em. → Tuyển tình nguyện viên đọc sách tranh cho trẻ: đúng.<br>③ ❌ Phải đến tận thư viện để đăng ký tình nguyện. → Đăng ký qua trang chủ thư viện.<br>④ ❌ Người không phải học sinh / sinh viên cũng tham gia được. → Chỉ học sinh cấp 3, sinh viên (kể cả sinh viên nước ngoài).<br>⚠️ Bẫy: ① dễ nhầm nếu chỉ nhìn tháng 12 → 2 rồi trừ (2 − 12).<br>💡 Câu 9 (thông báo): mỗi lựa chọn ứng với <b>một dòng</b> của thông báo — đếm tháng, xem cách đăng ký, xem 자격."
+    },
+    {
+     "so": 10,
+     "loai": "Biểu đồ",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/3b4d61917ec4.jpg",
+     "o": [
+      "회사의 규모가 중요하다고 응답한 비율이 가장 낮다.",
+      "가격을 중요하게 생각하는 사람이 전체의 반을 넘는다.",
+      "이용 후기가 여행 상품의 다양성보다 중요하다는 응답이 두 배 이상 많다.",
+      "여행 상품의 다양성보다 회사의 규모를 중요하게 생각하는 사람이 더 적다."
+     ],
+     "dap": 3,
+     "nguon": "Đề thật TOPIK II kỳ 102 · câu 10",
+     "full": "여행 상품의 다양성보다 회사의 규모를 중요하게 생각하는 사람이 더 적다.",
+     "dich": "Người coi trọng quy mô công ty ít hơn người coi trọng sự đa dạng sản phẩm.",
+     "gt": "<b>Dịch bài:</b> Điều được coi trọng khi chọn công ty du lịch. Giá 48% · Đa dạng sản phẩm 25% · Quy mô công ty 16% · Đánh giá người dùng 9% · Khác 2% (khảo sát 1.600 người trưởng thành).<br>① ❌ Tỉ lệ trả lời quy mô công ty quan trọng là thấp nhất. → Thấp nhất là 기타 (2%), rồi 이용 후기 (9%); quy mô 16%.<br>② ❌ Người coi trọng giá cả chiếm hơn một nửa. → 48% chưa vượt một nửa.<br>③ ❌ Số người cho rằng review quan trọng hơn đa dạng sản phẩm nhiều gấp đôi trở lên. → Ngược lại: đa dạng 25% gấp gần 3 lần review 9%.<br>④ ✅ Người coi trọng quy mô công ty ít hơn người coi trọng sự đa dạng sản phẩm. → 16% < 25%: đúng.<br>⚠️ Bẫy: ② 48% sát 50% nên dễ chọn vội.<br>💡 Biểu đồ: viết nhanh các số ra lề theo thứ tự lớn → nhỏ, rồi kiểm các từ <b>가장 · 반 · 두 배 · 보다 더</b>."
+    },
+    {
+     "so": 11,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "지난달 문을 연 우표 박물관이 시민들에게 사랑을 받고 있다. 박물관 내 역사실에서는 우표의 역사를 한눈에 볼 수 있다. 또 어린이 체험실에서는 향기 나는 우표의 향을 맡거나 나무 우표 등을 만져 볼 수 있다. 자신의 사진이 들어간 우표도 직접 만들 수 있다. 편지를 써서 넣으면 일 년 뒤에 받아 볼 수 있는 박물관의 '느린 우체통'도 인기를 끌고 있다.",
+     "o": [
+      "이 박물관은 일 년 전부터 운영을 시작했다.",
+      "이 박물관에서는 직접 우표를 만들어 볼 수 있다.",
+      "이 박물관의 체험실에 있는 우표는 만질 수 없다.",
+      "이 박물관의 느린 우체통으로는 편지를 보내지 못한다."
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 102 · câu 11",
+     "full": "이 박물관에서는 직접 우표를 만들어 볼 수 있다.",
+     "dich": "Ở bảo tàng này có thể tự làm thử tem.",
+     "gt": "<b>Dịch bài:</b> Bảo tàng tem mở cửa tháng trước đang được người dân yêu thích. Ở phòng lịch sử trong bảo tàng có thể xem toàn cảnh lịch sử tem. Ngoài ra, ở phòng trải nghiệm dành cho trẻ em có thể ngửi mùi tem có hương thơm hoặc sờ thử tem bằng gỗ. Còn có thể tự làm con tem có ảnh của chính mình. “Hòm thư chậm” của bảo tàng — viết thư bỏ vào thì một năm sau mới nhận được — cũng đang được ưa chuộng.<br>① ❌ Bảo tàng này bắt đầu hoạt động từ một năm trước. → Mở cửa <b>tháng trước</b>; 일 년 chỉ là thời gian của hòm thư chậm.<br>② ✅ Ở bảo tàng này có thể tự làm thử tem. → 직접 만들 수 있다: đúng.<br>③ ❌ Không thể chạm vào tem ở phòng trải nghiệm của bảo tàng. → Có thể sờ tem gỗ.<br>④ ❌ Không thể gửi thư bằng hòm thư chậm của bảo tàng. → Gửi được, chỉ là nhận sau một năm.<br>⚠️ Bẫy: ① lấy số 일 년 từ câu cuối ghép vào chuyện khai trương.<br>💡 Câu 11–12 (tin ngắn): đáp án hay <b>đổi từ</b> (직접 만들 수 있다 → 직접 만들어 볼 수 있다); lựa chọn sai thường thêm phủ định."
+    },
+    {
+     "so": 12,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "휴일에 산을 오르던 경찰이 등산객을 구조했다. 지난 1일 김민수 경위는 인주산 정상에서 한 여성이 쓰러져 있는 것을 발견했다. 김 경위는 바로 여성의 체온이 떨어지지 않게 겉옷을 벗어서 덮어 주고 119에 신고했다. 이후 김 경위는 구조대 차량이 올 수 있는 산 중턱 대피소까지 여성을 업고 뛰어 내려갔다. 병원으로 이송된 여성은 치료를 받고 건강을 되찾았다.",
+     "o": [
+      "한 등산객이 산 정상에 쓰러져 있었다.",
+      "김 경위는 대피소까지 차량으로 이동했다.",
+      "구조대가 등산객을 업고 병원으로 뛰어갔다.",
+      "김 경위는 등산객의 신고를 받고 산에 올라갔다."
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 102 · câu 12",
+     "full": "한 등산객이 산 정상에 쓰러져 있었다.",
+     "dich": "Một người leo núi ngã gục trên đỉnh núi.",
+     "gt": "<b>Dịch bài:</b> Một cảnh sát đang leo núi vào ngày nghỉ đã cứu một người leo núi. Ngày 1 vừa rồi, thanh tra Kim Min-su phát hiện một phụ nữ ngã gục trên đỉnh núi Inju. Thanh tra Kim liền cởi áo khoác đắp cho người phụ nữ để thân nhiệt không giảm và gọi báo 119. Sau đó thanh tra Kim cõng người phụ nữ chạy xuống chỗ tránh trú ở lưng chừng núi, nơi xe cứu hộ có thể đến. Người phụ nữ được chuyển đến bệnh viện, điều trị và đã khỏe lại.<br>① ✅ Một người leo núi ngã gục trên đỉnh núi. → Phụ nữ ngã gục trên đỉnh núi: đúng.<br>② ❌ Thanh tra Kim di chuyển đến chỗ tránh trú bằng xe. → Thanh tra <b>cõng chạy</b> xuống; xe cứu hộ chỉ chờ ở 대피소.<br>③ ❌ Đội cứu hộ cõng người leo núi chạy đến bệnh viện. → Người cõng là thanh tra Kim, và chỉ đến 대피소.<br>④ ❌ Thanh tra Kim nhận tin báo của người leo núi rồi lên núi. → Thanh tra đang leo núi ngày nghỉ thì phát hiện; chính ông mới là người gọi 119.<br>⚠️ Bẫy: ④ đảo vai: thanh tra mới là người 신고, không phải người nhận tin.<br>💡 Tin về <b>ai cứu ai</b>: gạch tên người làm mỗi việc (발견 · 신고 · 업다 · 이송)."
+    }
+   ]
+  },
+  {
+   "id": "t03-d2",
+   "ten": "Đề 2 · Đề thật kỳ 96",
+   "ngay": "2026-12-29",
+   "cau": [
+    {
+     "so": 9,
+     "loai": "Thông báo",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/8dd07a4b5c53.jpg",
+     "o": [
+      "결과는 이메일로 알려 준다.",
+      "11월 29일까지 신청서를 내야 한다.",
+      "신청서는 홈페이지에서 내려받을 수 있다.",
+      "노래하는 영상은 직접 가서 제출해야 한다."
+     ],
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 96 · câu 9",
+     "full": "신청서는 홈페이지에서 내려받을 수 있다.",
+     "dich": "Có thể tải đơn đăng ký từ trang chủ.",
+     "gt": "<b>Dịch bài:</b> Cách nộp: gửi video hát và đơn đăng ký qua email. ※ Đơn có thể tải về ở bảng tin trang chủ Tòa thị chính Inju. Thời gian nộp: 1–15/11/2024. Công bố kết quả: 29/11, đăng trên trang chủ Tòa thị chính.<br>① ❌ Kết quả được báo qua email. → Kết quả đăng trên trang chủ, không gửi email.<br>② ❌ Phải nộp đơn trước ngày 29/11. → Hạn nộp là 15/11; 29/11 là ngày công bố.<br>③ ✅ Có thể tải đơn đăng ký từ trang chủ. → Đơn tải về được ở trang chủ: đúng.<br>④ ❌ Video hát phải đến nộp trực tiếp. → Video gửi qua email.<br>⚠️ Bẫy: ② lấy ngày 29 của mục công bố gắn vào hạn nộp.<br>💡 Câu 9 thông báo: đối chiếu từng mục (<b>방법 / 기간 / 발표</b>) với lựa chọn; hay đảo ngày hoặc cách thức."
+    },
+    {
+     "so": 10,
+     "loai": "Biểu đồ",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/f82b90bd2153.jpg",
+     "o": [
+      "택배로 배송되는 물건 중 의류가 가장 많다.",
+      "택배로 화장품이 배송되는 비율이 식품보다 낮다.",
+      "택배로 운동 용품이 배송되는 비율은 10%가 넘는다.",
+      "택배로 전자 제품이 배송되는 비율이 두 번째로 높다."
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 96 · câu 10",
+     "full": "택배로 화장품이 배송되는 비율이 식품보다 낮다.",
+     "dich": "Tỉ lệ mỹ phẩm được chuyển phát thấp hơn thực phẩm.",
+     "gt": "<b>Dịch bài:</b> Hàng chuyển phát nhiều nhất: thực phẩm 31%, quần áo 25%, mỹ phẩm 19%, điện tử 13%, đồ thể thao 8%, khác 4%.<br>① ❌ Trong hàng chuyển phát, quần áo nhiều nhất. → Nhiều nhất là thực phẩm (31%).<br>② ✅ Tỉ lệ mỹ phẩm được chuyển phát thấp hơn thực phẩm. → 19% < 31%: đúng.<br>③ ❌ Tỉ lệ đồ thể thao được chuyển phát hơn 10%. → Đồ thể thao 8%, dưới 10%.<br>④ ❌ Tỉ lệ đồ điện tử được chuyển phát cao thứ hai. → Hạng hai là quần áo; điện tử hạng bốn.<br>⚠️ Bẫy: ④ — điện tử 13% dễ nhìn nhầm vì nằm sát bên trái.<br>💡 Biểu đồ tròn: viết nhanh thứ hạng ra nháp rồi so; lựa chọn hay đổi <b>hạng</b> hoặc <b>ngưỡng %</b>."
+    },
+    {
+     "so": 11,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "인주로봇연구소는 작년에 이어 올해에도 겨울 방학을 맞은 인주시 초등학생들을 대상으로 교육 프로그램을 운영한다. 여기에 참여하는 학생들은 연구소에서 직접 로봇을 만들어 보고 조종하는 체험을 할 수 있다. 이 프로그램은 로봇 과학자가 되기를 희망하는 학생들에게 특히 반응이 좋다. 연구소는 내년 겨울 방학에도 이 프로그램을 진행할 예정이다.",
+     "o": [
+      "이 프로그램은 올해 처음 시작됐다.",
+      "내년에는 이 프로그램이 학기 중에 진행된다.",
+      "연구소의 과학자가 학교로 직접 가서 교육을 해 준다.",
+      "이 프로그램은 로봇 과학자를 꿈꾸는 학생들에게 인기가 많다."
+     ],
+     "dap": 3,
+     "nguon": "Đề thật TOPIK II kỳ 96 · câu 11",
+     "full": "이 프로그램은 로봇 과학자를 꿈꾸는 학생들에게 인기가 많다.",
+     "dich": "Chương trình được các em mơ làm nhà khoa học robot yêu thích.",
+     "gt": "<b>Dịch bài:</b> Tiếp nối năm ngoái, năm nay Viện Robot Inju lại tổ chức chương trình giáo dục cho học sinh tiểu học Inju trong kỳ nghỉ đông. Học sinh tham gia được trực tiếp làm và điều khiển robot tại viện. Chương trình này đặc biệt được các em mong trở thành nhà khoa học robot hưởng ứng. Viện dự kiến tiếp tục chương trình vào kỳ nghỉ đông năm sau.<br>① ❌ Chương trình này bắt đầu lần đầu năm nay. → Năm ngoái đã có.<br>② ❌ Năm sau chương trình diễn ra trong học kỳ. → Năm sau vẫn vào kỳ nghỉ đông.<br>③ ❌ Nhà khoa học của viện đến tận trường dạy. → Học sinh đến viện, không phải viện đến trường.<br>④ ✅ Chương trình được các em mơ làm nhà khoa học robot yêu thích. → Được các em mơ làm nhà khoa học robot yêu thích: đúng.<br>⚠️ Bẫy: ③ có 직접 — trong bài là học sinh <b>trực tiếp</b> làm robot, không phải nhà khoa học đến tận nơi.<br>💡 Câu 11–12: lựa chọn đúng thường <b>diễn đạt lại</b> (반응이 좋다 → 인기가 많다; 희망하다 → 꿈꾸다)."
+    },
+    {
+     "so": 12,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "지난 23일, 한 차량이 산길에서 미끄러지는 사고가 발생했다. 이 사고로 차를 운전하던 김 씨가 의식을 잃자 함께 있던 김 씨의 개가 차에서 빠져나와 근처 마을로 달려갔다. 주인 없는 개가 계속 짖는 것을 이상하게 여긴 마을 사람들이 개를 따라가 김 씨를 발견했다. 사람들의 신고로 김 씨는 병원으로 옮겨져 치료 중이다.",
+     "o": [
+      "김 씨는 개를 근처 마을로 보냈다.",
+      "김 씨는 등산을 하다가 사고를 당했다.",
+      "마을 사람들이 키우던 개가 김 씨를 발견했다.",
+      "사람들은 개를 따라가 사고가 난 것을 알게 되었다."
+     ],
+     "dap": 3,
+     "nguon": "Đề thật TOPIK II kỳ 96 · câu 12",
+     "full": "사람들은 개를 따라가 사고가 난 것을 알게 되었다.",
+     "dich": "Mọi người đi theo con chó và biết có tai nạn.",
+     "gt": "<b>Dịch bài:</b> Ngày 23 vừa qua, một chiếc xe trượt trên đường núi gây tai nạn. Ông Kim lái xe bị bất tỉnh vì tai nạn, con chó của ông đi cùng đã thoát ra khỏi xe và chạy đến làng gần đó. Người làng thấy lạ khi con chó không chủ cứ sủa mãi, họ đi theo nó và tìm thấy ông Kim. Nhờ mọi người báo tin, ông Kim được đưa đến bệnh viện và đang điều trị.<br>① ❌ Ông Kim đã cho chó chạy đến làng gần đó. → Ông Kim bất tỉnh, chó tự chạy đi.<br>② ❌ Ông Kim bị tai nạn khi đang leo núi. → Ông Kim đang lái xe trên đường núi.<br>③ ❌ Con chó người làng nuôi đã tìm thấy ông Kim. → Đó là chó của ông Kim.<br>④ ✅ Mọi người đi theo con chó và biết có tai nạn. → Đi theo chó và phát hiện tai nạn: đúng.<br>⚠️ Bẫy: ③ đổi chủ con chó (của ông Kim → của người làng).<br>💡 Tin ngắn: chú ý <b>chủ ngữ</b> từng hành động (ai bất tỉnh, ai chạy, chó của ai)."
+    }
+   ]
+  },
+  {
+   "id": "t03-d3",
+   "ten": "Đề 3 · Đề thật kỳ 91",
+   "ngay": "2026-12-30",
+   "cau": [
+    {
+     "so": 9,
+     "loai": "Thông báo",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/5851b856b418.jpg",
+     "o": [
+      "성인과 학생의 버스 요금이 같다.",
+      "이 버스는 별빛공원에서 출발한다.",
+      "매일 오전에 이 버스를 탈 수 있다.",
+      "이 버스를 타려면 미리 신청해야 한다."
+     ],
+     "dap": 3,
+     "nguon": "Đề thật TOPIK II kỳ 91 · câu 9",
+     "full": "이 버스를 타려면 미리 신청해야 한다.",
+     "dich": "Muốn đi xe này phải đăng ký trước.",
+     "gt": "<b>Dịch bài:</b> Thông báo xe buýt du lịch ngắm cảnh đêm Inju. Xuất phát quảng trường ga Inju → đài quan sát núi Inju → công viên Byeolbit. Xuất phát 18:00 hằng ngày. Người lớn 10.000 won, học sinh 5.000 won (7 tuổi trở xuống miễn phí). Cách đặt: đăng ký trên trang web trước ngày xuất phát một ngày.<br>① ❌ Giá xe buýt người lớn và học sinh như nhau. → Giá khác nhau.<br>② ❌ Xe buýt này xuất phát từ công viên Byeolbit. → Xuất phát ở ga Inju.<br>③ ❌ Có thể đi xe này mỗi buổi sáng. → Chạy 18:00, buổi tối.<br>④ ✅ Muốn đi xe này phải đăng ký trước. → Đăng ký trước một ngày: đúng.<br>⚠️ Bẫy: ③ — 매일 đúng nhưng 오전 sai.<br>💡 Câu 9 (thông báo): so <b>từng dòng</b> với từng lựa chọn; chú ý số (giờ, giá)."
+    },
+    {
+     "so": 10,
+     "loai": "Biểu đồ",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/aedab5465e77.jpg",
+     "o": [
+      "자가용으로 출퇴근한다고 응답한 직장인들의 비율이 줄었다.",
+      "걸어서 출퇴근하는 직장인은 2012년보다 2022년이 더 적었다.",
+      "2022년에는 지하철을 타고 출퇴근하는 직장인이 가장 많았다.",
+      "2012년에 직장인들은 출퇴근할 때 버스를 제일 많이 이용했다."
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 91 · câu 10",
+     "full": "걸어서 출퇴근하는 직장인은 2012년보다 2022년이 더 적었다.",
+     "dich": "Người đi bộ đi làm năm 2022 ít hơn năm 2012.",
+     "gt": "<b>Dịch bài:</b> Phương tiện đi làm của người đi làm ở Inju (2012 → 2022): xe riêng 31 → 39%, buýt 28 → 21%, tàu điện 24 → 27%, đi bộ 11 → 5%, khác 6 → 8%.<br>① ❌ Tỉ lệ người đi làm bằng xe riêng giảm. → Ngược: xe riêng tăng 31 → 39.<br>② ✅ Người đi bộ đi làm năm 2022 ít hơn năm 2012. → Đi bộ 11 → 5: đúng.<br>③ ❌ Năm 2022 người đi tàu điện đi làm nhiều nhất. → Năm 2022 xe riêng nhiều nhất (39).<br>④ ❌ Năm 2012 người đi làm dùng xe buýt nhiều nhất. → Năm 2012 xe riêng nhiều nhất (31), buýt 28.<br>⚠️ Bẫy: ④ — buýt 28 gần với 31 nên dễ nhầm.<br>💡 Biểu đồ cột 2 năm: kiểm <b>tăng/giảm</b> và <b>cột cao nhất</b> từng năm."
+    },
+    {
+     "so": 11,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "인주시가 작년에 이어 올해도 10월 한 달간 '찾아가는 자전거 수리 센터'를 운영한다. 평일에는 여러 지역을 직접 방문해 고쳐 주고 주말에는 인주공원에서 수리 서비스를 제공한다. 전문 수리 기사가 자전거를 무료로 고쳐 주고 부품 교체가 필요한 경우에는 저렴한 가격으로 바꿔 준다. 시는 시민들의 자전거 타기 생활화를 위해 이 수리 센터를 운영하는 것이라고 밝혔다.",
+     "o": [
+      "이 서비스는 일 년 내내 운영된다.",
+      "올해 처음으로 이 센터가 운영되기 시작했다.",
+      "주말에는 인주공원에서 수리를 받을 수 있다.",
+      "이 수리 센터에서는 무료로 부품을 교체해 준다."
+     ],
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 91 · câu 11",
+     "full": "주말에는 인주공원에서 수리를 받을 수 있다.",
+     "dich": "Cuối tuần có thể sửa xe ở công viên Inju.",
+     "gt": "<b>Dịch bài:</b> Tiếp năm ngoái, năm nay Inju lại vận hành “Trung tâm sửa xe đạp lưu động” suốt tháng 10. Ngày thường đến tận các khu sửa, cuối tuần sửa ở công viên Inju. Thợ chuyên nghiệp sửa xe miễn phí, cần thay linh kiện thì thay với giá rẻ. Thành phố cho biết vận hành để người dân đi xe đạp thường xuyên.<br>① ❌ Dịch vụ này hoạt động quanh năm. → Chỉ tháng 10.<br>② ❌ Năm nay trung tâm lần đầu hoạt động. → Năm ngoái đã có.<br>③ ✅ Cuối tuần có thể sửa xe ở công viên Inju. → Cuối tuần sửa ở công viên Inju: đúng.<br>④ ❌ Trung tâm thay linh kiện miễn phí. → Sửa miễn phí, linh kiện thì giá rẻ.<br>⚠️ Bẫy: ④ — 무료 có trong bài nhưng đi với 고쳐 주다.<br>💡 Bẫy <b>miễn phí / giá rẻ</b>: đọc kỹ cái gì miễn phí."
+    },
+    {
+     "so": 12,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "피자 가게를 운영하는 김민수 씨의 사연이 잔잔한 감동을 주고 있다. 최근 김 씨는 피자를 배달하러 가다가 오토바이가 빗길에 미끄러지는 사고를 당했다. 다행히 사람이 다치는 피해는 없었지만 피자가 망가져서 배달에 문제가 생겼다. 배달이 늦어지는 것에 대해 김 씨가 고객에게 연락하자 고객은 \"천천히 오셔도 돼요. 몸은 괜찮나요?\"라며 따뜻한 말부터 전했다고 한다.",
+     "o": [
+      "고객은 주문한 피자를 취소하겠다고 말했다.",
+      "사고가 생겨서 배달 중이던 피자가 망가졌다.",
+      "오토바이가 빗길에 미끄러져서 김 씨가 다쳤다.",
+      "김 씨는 피자를 시킨 고객에게 연락하다 사고가 났다."
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 91 · câu 12",
+     "full": "사고가 생겨서 배달 중이던 피자가 망가졌다.",
+     "dich": "Vì tai nạn nên pizza đang giao bị hỏng.",
+     "gt": "<b>Dịch bài:</b> Câu chuyện của anh Kim Minsu, chủ tiệm pizza, đang gây xúc động nhẹ nhàng. Gần đây khi đang đi giao pizza, xe máy anh trượt trên đường mưa. May không ai bị thương nhưng pizza bị hỏng nên việc giao gặp trục trặc. Khi anh báo khách là giao muộn, khách nói lời ấm áp trước tiên: “Anh cứ đến từ từ. Anh có sao không?”<br>① ❌ Khách nói sẽ hủy pizza đã đặt. → Khách bảo cứ từ từ, không hủy.<br>② ✅ Vì tai nạn nên pizza đang giao bị hỏng. → Pizza hỏng do tai nạn: đúng.<br>③ ❌ Xe máy trượt trên đường mưa nên anh Kim bị thương. → Không ai bị thương.<br>④ ❌ Anh Kim gặp tai nạn khi đang gọi cho khách đặt pizza. → Tai nạn khi đang đi giao; gọi khách là sau đó.<br>⚠️ Bẫy: ④ đảo thứ tự: tai nạn trước, gọi khách sau.<br>💡 Tin ngắn: chú ý <b>trình tự sự việc</b> (가다가 → 사고 → 연락하자)."
+    }
+   ]
+  },
+  {
+   "id": "t03-d4",
+   "ten": "Đề 4 · Đề thật kỳ 83",
+   "ngay": "2026-12-31",
+   "cau": [
+    {
+     "so": 9,
+     "loai": "Thông báo",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/317c69425bca.jpg",
+     "o": [
+      "이 행사는 한 달 동안 진행된다.",
+      "사진은 이메일로 제출해야 한다.",
+      "인주시에서 올해 찍은 사진을 내면 된다.",
+      "이 행사에 참여하면 인주시의 옛날 사진을 받는다."
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 83 · câu 9",
+     "full": "이 행사는 한 달 동안 진행된다.",
+     "dich": "Sự kiện này diễn ra trong một tháng.",
+     "gt": "<b>Dịch bài:</b> Tìm hình ảnh ngày xưa của thành phố Inju. Thời gian: 1/9 – 30/9/2022. Đối tượng: ảnh chụp trước năm 1980. Cách: mang đến nộp tại phòng truyền thông tòa thị chính. Người nộp ảnh được tặng phiếu quà văn hóa 30.000 won.<br>① ✅ Sự kiện này diễn ra trong một tháng. → Từ 1 đến 30/9: đúng.<br>② ❌ Phải nộp ảnh qua email. → Nộp trực tiếp tại tòa thị chính.<br>③ ❌ Nộp ảnh chụp ở Inju năm nay là được. → Ảnh phải chụp trước 1980.<br>④ ❌ Tham gia sự kiện sẽ nhận ảnh xưa của Inju. → Nhận phiếu quà văn hóa.<br>⚠️ Bẫy: ③ — 과거 모습 nhưng đáp án đổi thành 올해.<br>💡 Câu 9: đọc <b>từng mục</b> (기간, 대상, 방법, ※) rồi so với đáp án; mỗi đáp án sai đổi một mục."
+    },
+    {
+     "so": 10,
+     "loai": "Biểu đồ",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/1525980491af.jpg",
+     "o": [
+      "용돈 중 물건 구입비의 비율이 가장 낮았다.",
+      "학원비 사용은 교통비보다 두 배 이상 많았다.",
+      "대학생들은 용돈의 절반 이상을 식비로 지출했다.",
+      "대학생들은 문화생활비보다 교통비를 더 적게 사용했다."
+     ],
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 83 · câu 10",
+     "full": "대학생들은 용돈의 절반 이상을 식비로 지출했다.",
+     "dich": "Sinh viên chi hơn nửa tiền tiêu vặt cho ăn uống.",
+     "gt": "<b>Dịch bài:</b> Sinh viên tiêu tiền tháng vào đâu? Tiền ăn 53%, học thêm 21%, đi lại 16%, mua đồ 6%, văn hóa 3%, khác 1%.<br>① ❌ Tiền mua đồ chiếm tỉ lệ thấp nhất. → Thấp nhất là 기타 (1%), sau đó 문화생활비.<br>② ❌ Tiền học thêm gấp đôi tiền đi lại trở lên. → 21% chưa gấp đôi 16%.<br>③ ✅ Sinh viên chi hơn nửa tiền tiêu vặt cho ăn uống. → 53% hơn một nửa: đúng.<br>④ ❌ Sinh viên tiêu tiền đi lại ít hơn tiền văn hóa. → Đi lại 16% nhiều hơn văn hóa 3%.<br>⚠️ Bẫy: ① — 물건 구입비 nhỏ nhưng không phải nhỏ nhất.<br>💡 Biểu đồ tròn: chú ý từ <b>절반, 두 배, 가장 낮다/높다</b> rồi tính nhanh."
+    },
+    {
+     "so": 11,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "그림책 작가 이수지 씨가 한국인 최초로 어린이책 노벨상이라는 안데르센 상을 받아 주목받고 있다. 이 상은 1956년에 만들어진 상으로 작가가 발표한 모든 작품을 대상으로 심사한다. 이 작가는 어린이들이 꿈꾸고 상상하는 세계를 그림으로 잘 표현해 낸다는 평을 받았다.",
+     "o": [
+      "이 작가가 받은 상은 작년에 만들어졌다.",
+      "이 작가는 한국인 중 처음으로 이 상을 받았다.",
+      "이 작가는 자신이 직접 경험한 이야기를 그림으로 표현했다.",
+      "이 작가는 자신의 작품 중 한 편을 골라 심사 대상으로 제출했다."
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 83 · câu 11",
+     "full": "이 작가는 한국인 중 처음으로 이 상을 받았다.",
+     "dich": "Tác giả là người Hàn đầu tiên nhận giải này.",
+     "gt": "<b>Dịch bài:</b> Tác giả sách tranh Lee Su-ji được chú ý khi là người Hàn đầu tiên nhận giải Andersen — “Nobel sách thiếu nhi”. Giải lập năm 1956, chấm trên toàn bộ tác phẩm tác giả đã công bố. Tác giả được đánh giá là thể hiện rất tốt bằng tranh thế giới trẻ em mơ ước và tưởng tượng.<br>① ❌ Giải tác giả nhận được lập năm ngoái. → Lập năm 1956.<br>② ✅ Tác giả là người Hàn đầu tiên nhận giải này. → Người Hàn đầu tiên: đúng.<br>③ ❌ Tác giả vẽ những câu chuyện chính mình trải qua. → Vẽ thế giới tưởng tượng của trẻ em.<br>④ ❌ Tác giả chọn một tác phẩm nộp để chấm. → Chấm toàn bộ tác phẩm.<br>⚠️ Bẫy: ④ đổi 모든 작품 thành 한 편.<br>💡 Tin ngắn: dò <b>con số, “đầu tiên / tất cả”</b> — đáp án sai hay đổi đúng những chữ này."
+    },
+    {
+     "so": 12,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "17일 오전 6시 22분 인주시에서 규모 3.2의 지진이 발생했다. 이날 지진은 올해 인주시에서 발생한 지진 중 가장 큰 규모다. 119 상황실에는 지진을 느낀 시민들의 신고가 여러 건 접수됐다. 그러나 이번 지진으로 입은 큰 피해는 없는 것으로 조사됐다. 기상청은 이번 주 내로 규모 2.0 정도의 지진이 몇 번 더 발생할 것으로 보고 있다.",
+     "o": [
+      "이번 지진은 늦은 밤에 일어났다.",
+      "시민들이 지진을 느껴 상황실에 신고를 했다.",
+      "이번 지진으로 큰 피해를 입은 사람들이 많다.",
+      "이번 주에는 더 이상 지진이 일어나지 않을 것이다."
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 83 · câu 12",
+     "full": "시민들이 지진을 느껴 상황실에 신고를 했다.",
+     "dich": "Người dân cảm nhận động đất nên đã báo phòng trực.",
+     "gt": "<b>Dịch bài:</b> 6h22 sáng ngày 17 xảy ra động đất 3.2 độ ở Inju, lớn nhất năm nay ở thành phố. Phòng trực 119 nhận nhiều cuộc báo của người dân cảm nhận được động đất. Nhưng điều tra cho thấy không có thiệt hại lớn. Cục khí tượng dự báo trong tuần sẽ còn vài trận khoảng 2.0 độ.<br>① ❌ Trận động đất xảy ra lúc đêm khuya. → Xảy ra lúc 6h22 sáng.<br>② ✅ Người dân cảm nhận động đất nên đã báo phòng trực. → Người dân báo phòng trực: đúng.<br>③ ❌ Nhiều người chịu thiệt hại lớn vì trận động đất. → Không có thiệt hại lớn.<br>④ ❌ Tuần này sẽ không còn động đất nữa. → Dự báo còn vài trận nữa.<br>⚠️ Bẫy: ③ đảo 없다 thành 많다.<br>💡 Tin tức: mỗi câu trong bài ứng với một đáp án — dò lần lượt từ trên xuống."
+    }
+   ]
+  },
+  {
+   "id": "t03-d5",
+   "ten": "Đề 5 · Đề thật kỳ 64",
+   "ngay": "2027-01-01",
+   "cau": [
+    {
+     "so": 9,
+     "loai": "Thông báo",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/1801501da34a.jpg",
+     "o": [
+      "이 대회는 이번에 처음으로 열린다.",
+      "이 대회에는 누구나 참가할 수 있다.",
+      "이 대회에 참가하려면 돈을 내야 한다.",
+      "이 대회의 출발 장소는 인주기념관이다."
+     ],
+     "dap": 1,
+     "nguon": "Đề thật TOPIK II kỳ 64 · câu 9",
+     "full": "이 대회에는 누구나 참가할 수 있다.",
+     "dich": "Ai cũng có thể tham gia cuộc thi này.",
+     "gt": "<b>Dịch bài:</b> Cuộc thi đi bộ Đồng lòng lần 3 · Ngày giờ: thứ Bảy 14/9/2019, 9:00–13:00 · Đối tượng: không giới hạn · Nội dung: đi bộ 3,8 km (từ Công viên Thị dân đến Đài tưởng niệm Inju) · Phí: miễn phí.<br>① ❌ Cuộc thi này lần đầu được tổ chức. → Lần thứ 3.<br>② ✅ Ai cũng có thể tham gia cuộc thi này. → Đúng.<br>③ ❌ Muốn tham gia phải trả tiền. → Miễn phí.<br>④ ❌ Điểm xuất phát là Đài tưởng niệm Inju. → Đài tưởng niệm là đích đến.<br>⚠️ Bẫy: ④ — đảo điểm đầu và điểm cuối (부터 ↔ 까지).<br>💡 Câu 9: mỗi lựa chọn ứng với <b>một dòng</b> của thông báo — dò lần lượt."
+    },
+    {
+     "so": 10,
+     "loai": "Biểu đồ",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/517fb3f3b59c.jpg",
+     "o": [
+      "1위 순위의 직업이 바뀌었다.",
+      "공무원은 순위의 변화가 없었다.",
+      "군인이 새롭게 5위 안에 들었다.",
+      "간호사는 4위로 순위가 떨어졌다."
+     ],
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 64 · câu 10",
+     "full": "군인이 새롭게 5위 안에 들었다.",
+     "dich": "Quân nhân mới lọt vào top 5.",
+     "gt": "<b>Dịch bài:</b> Nghề mơ ước của học sinh THPT thay đổi thế nào? (khảo sát 10.000 học sinh) · 2008: giáo viên, nhân viên công ty, công chức, y tá, kinh doanh riêng · 2018: giáo viên, y tá, kiến trúc sư, công chức, quân nhân.<br>① ❌ Nghề hạng 1 đã thay đổi. → Giáo viên vẫn hạng 1.<br>② ❌ Công chức không đổi thứ hạng. → Công chức từ 3 xuống 4.<br>③ ✅ Quân nhân mới lọt vào top 5. → Đúng.<br>④ ❌ Y tá tụt xuống hạng 4. → Y tá từ 4 lên 2 (ngược).<br>⚠️ Bẫy: ④ — 간호사 có số 4 nhưng là năm 2008.<br>💡 Biểu đồ hai năm: kẻ <b>mũi tên</b> cho từng nghề (3→4, 4→2…) trước khi đọc lựa chọn."
+    },
+    {
+     "so": 11,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "지난 24일에 '제7회 소비자 선정 최고 브랜드 대상' 시상식이 인주신문사 대강당에서 개최됐다. 이 상은 소비자의 온라인 투표로 수상 브랜드가 선정되어 의미가 크다. 지난해와 같이 100개 브랜드가 상을 받았는데 올해는 처음으로 친환경 화장품 브랜드 두 개가 포함되었다.",
+     "o": [
+      "소비자가 수상 브랜드를 선정했다.",
+      "기업들이 직접 온라인 투표에 참여했다.",
+      "지난해보다 더 많은 브랜드가 선정됐다.",
+      "친환경 화장품 브랜드는 상을 못 받았다."
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 64 · câu 11",
+     "full": "소비자가 수상 브랜드를 선정했다.",
+     "dich": "Người tiêu dùng đã chọn thương hiệu nhận giải.",
+     "gt": "<b>Dịch bài:</b> Ngày 24 vừa qua, lễ trao “Giải thưởng thương hiệu tốt nhất do người tiêu dùng bình chọn lần 7” được tổ chức tại hội trường báo Inju. Giải này ý nghĩa vì thương hiệu đoạt giải được chọn qua bình chọn trực tuyến của người tiêu dùng. Giống năm ngoái, 100 thương hiệu nhận giải, và năm nay lần đầu có 2 thương hiệu mỹ phẩm thân thiện môi trường.<br>① ✅ Người tiêu dùng đã chọn thương hiệu nhận giải. → Đúng.<br>② ❌ Các doanh nghiệp trực tiếp tham gia bỏ phiếu trực tuyến. → Người tiêu dùng bỏ phiếu, không phải doanh nghiệp.<br>③ ❌ Nhiều thương hiệu được chọn hơn năm ngoái. → Bằng năm ngoái (100).<br>④ ❌ Thương hiệu mỹ phẩm xanh không nhận được giải. → Có 2 thương hiệu nhận giải.<br>⚠️ Bẫy: ② — 온라인 투표 đúng nhưng đổi chủ thể.<br>💡 Tin ngắn: chú ý <b>chủ thể</b> (ai làm) và <b>so sánh</b> (같이 / 보다)."
+    },
+    {
+     "so": 12,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "최근 한 나라에서 4,400년 전에 만들어진 무덤이 발견됐다. 이 무덤의 주인은 당시 왕으로 밝혀졌으며 무덤 벽에는 고대 문자와 다양한 색의 그림이 가득했다. 이 무덤은 오랜 시간이 지났지만 색이 거의 그대로 보존되어 있어 역사적 가치가 높다고 전문가들은 전했다. 무덤의 일부는 일반인에게도 곧 공개될 예정이다.",
+     "o": [
+      "무덤의 주인이 누구인지 찾고 있다.",
+      "무덤 안을 구경하는 사람들이 많아졌다.",
+      "무덤 안의 그림은 색의 상태가 좋은 편이다.",
+      "무덤 바닥에서 다양한 문자와 그림이 발견됐다."
+     ],
+     "dap": 2,
+     "nguon": "Đề thật TOPIK II kỳ 64 · câu 12",
+     "full": "무덤 안의 그림은 색의 상태가 좋은 편이다.",
+     "dich": "Tranh trong lăng có màu khá tốt.",
+     "gt": "<b>Dịch bài:</b> Gần đây ở một nước phát hiện lăng mộ 4.400 năm trước. Chủ nhân được xác định là vua thời đó, trên tường đầy chữ cổ và tranh nhiều màu. Dù đã rất lâu nhưng màu gần như được giữ nguyên nên chuyên gia cho rằng có giá trị lịch sử cao. Một phần lăng sắp được mở cho công chúng.<br>① ❌ Đang tìm xem chủ nhân lăng là ai. → Đã xác định là vua.<br>② ❌ Người tham quan trong lăng đã tăng. → Chưa mở cho công chúng.<br>③ ✅ Tranh trong lăng có màu khá tốt. → Đúng.<br>④ ❌ Phát hiện nhiều chữ và tranh trên sàn lăng. → Trên tường, không phải sàn.<br>⚠️ Bẫy: ④ — đổi 벽 thành 바닥.<br>💡 Tin phát hiện khảo cổ: kiểm <b>đã / sắp</b> (밝혀졌다 / 예정) và <b>vị trí</b> (벽 / 바닥)."
+    }
+   ]
+  },
+  {
+   "id": "t03-d6",
+   "ten": "Đề 6 · Đề thật kỳ 60",
+   "ngay": "2027-01-02",
+   "cau": [
+    {
+     "so": 9,
+     "loai": "Thông báo",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/a41ef1f44df8.jpg",
+     "o": [
+      "주말에는 이용 요금을 더 받는다.",
+      "캠핑장은 1년 내내 이용할 수 있다.",
+      "예약은 이용 당일 홈페이지에서 하면 된다.",
+      "주차장을 이용하려면 돈을 따로 내야 한다."
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 60 · câu 9",
+     "full": "주말에는 이용 요금을 더 받는다.",
+     "dich": "Cuối tuần thu phí sử dụng cao hơn.",
+     "gt": "<b>Dịch bài:</b> Hướng dẫn sử dụng khu cắm trại thành phố Inju. Thời gian: tháng 3 – tháng 11. Cách dùng: đặt trước trên trang chủ (không nhận đặt trong ngày). Phí 2 ngày 1 đêm: ngày thường 30.000 won, cuối tuần 35.000 won, đã gồm phí bãi đỗ xe và phòng tắm. Liên hệ: văn phòng quản lý khu cắm trại.<br>① ✅ Cuối tuần thu phí sử dụng cao hơn. → Ngày thường 30.000 won, cuối tuần 35.000 won: đúng.<br>② ❌ Khu cắm trại dùng được quanh năm. → Chỉ mở từ tháng 3 đến tháng 11.<br>③ ❌ Đặt chỗ trên trang chủ ngay trong ngày sử dụng là được. → 당일 예약 불가 = không đặt được trong ngày.<br>④ ❌ Muốn dùng bãi đỗ xe phải trả tiền riêng. → 주차장 이용료 포함 = đã gồm phí đỗ xe.<br>💡 Dòng có dấu ※ (당일 예약 불가) và chữ 포함 / 불가 rất hay bị đem ra làm bẫy."
+    },
+    {
+     "so": 10,
+     "loai": "Biểu đồ",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "",
+     "anh": "/hoc/thu-thach/img/d36222e81314.jpg",
+     "o": [
+      "여성은 봉사 활동보다 취미 활동을 더 하고 싶어 한다.",
+      "종교 활동을 하고 싶어 하는 비율은 남성이 여성보다 높다.",
+      "남녀 모두 경제 활동을 하고 싶다는 응답이 절반을 넘는다.",
+      "경제 활동보다 봉사 활동을 하고 싶어 하는 남성들이 많다."
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 60 · câu 10",
+     "full": "여성은 봉사 활동보다 취미 활동을 더 하고 싶어 한다.",
+     "dich": "Nữ giới muốn hoạt động sở thích hơn hoạt động tình nguyện.",
+     "gt": "<b>Dịch bài:</b> Việc muốn làm nhất khi về già (khảo sát nam nữ 40–50 tuổi, mỗi bên 500 người). Nam / nữ: hoạt động kinh tế 58 / 35% · sở thích 27 / 42% · tình nguyện 9 / 16% · tôn giáo 4 / 6% · khác 2 / 1%.<br>① ✅ Nữ giới muốn hoạt động sở thích hơn hoạt động tình nguyện. → Nữ: sở thích 42% > tình nguyện 16%: đúng.<br>② ❌ Tỉ lệ muốn hoạt động tôn giáo của nam cao hơn nữ. → Nam 4%, nữ 6%: nam thấp hơn.<br>③ ❌ Cả nam và nữ đều có hơn một nửa muốn hoạt động kinh tế. → Nam 58% quá nửa, nhưng nữ chỉ 35%.<br>④ ❌ Nhiều nam giới muốn làm tình nguyện hơn hoạt động kinh tế. → Nam: kinh tế 58%, tình nguyện 9%: ngược lại.<br>💡 Biểu đồ có 2 cột nam / nữ: gạch 남성 hay 여성 trong lựa chọn trước, rồi mới nhìn đúng màu cột."
+    },
+    {
+     "so": 11,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "인주시의 한 고등학교는 올해부터 여름 교복으로 티셔츠와 반바지를 입고 있다. 기존 정장형 교복은 활동할 때 불편하다는 학생들의 의견이 많았기 때문이다. 몸이 편해지니 학생들은 다양한 활동에 적극적으로 참여하기 시작했고 공부에도 더 집중할 수 있어서 학습 효율이 올라갔다. 새 교복은 기존 교복보다 가격이 저렴해서 학부모에게도 인기다.",
+     "o": [
+      "학부모들은 정장형 교복을 더 좋아한다.",
+      "새 교복은 정장형 교복보다 가격이 비싸다.",
+      "기존 교복에 비해 새 교복은 활동할 때 불편하다.",
+      "학교는 학생들의 의견을 받아들여서 교복을 바꿨다."
+     ],
+     "dap": 3,
+     "nguon": "Đề thật TOPIK II kỳ 60 · câu 11",
+     "full": "학교는 학생들의 의견을 받아들여서 교복을 바꿨다.",
+     "dich": "Trường đã tiếp nhận ý kiến học sinh và đổi đồng phục.",
+     "gt": "<b>Dịch bài:</b> Một trường cấp 3 ở Inju từ năm nay mặc áo thun và quần soóc làm đồng phục hè. Vì nhiều học sinh góp ý rằng đồng phục kiểu vest trước đây bất tiện khi vận động. Cơ thể thoải mái nên học sinh bắt đầu tích cực tham gia nhiều hoạt động, học cũng tập trung hơn nên hiệu quả học tập tăng. Đồng phục mới rẻ hơn đồng phục cũ nên cũng được phụ huynh ưa thích.<br>① ❌ Phụ huynh thích đồng phục kiểu vest hơn. → Phụ huynh thích đồng phục mới vì rẻ.<br>② ❌ Đồng phục mới đắt hơn đồng phục kiểu vest. → Đồng phục mới rẻ hơn (저렴해서).<br>③ ❌ So với đồng phục cũ, đồng phục mới bất tiện khi vận động. → Ngược lại: đồng phục cũ mới bất tiện.<br>④ ✅ Trường đã tiếp nhận ý kiến học sinh và đổi đồng phục. → Học sinh góp ý bất tiện nên trường đổi: đúng.<br>💡 Bài so sánh cũ và mới (기존 ↔ 새): ghi nhanh 2 cột “cũ: bất tiện, đắt” và “mới: thoải mái, rẻ” là loại được 3 câu."
+    },
+    {
+     "so": 12,
+     "loai": "Tin ngắn",
+     "de": "다음 글 또는 그래프의 내용과 같은 것을 고르십시오.",
+     "cau": "최근 한 아파트에서는 힘들게 일하는 택배 기사, 청소원 등을 위한 무료 카페를 열어서 화제가 되고 있다. 이 카페는 언제든 부담 없이 음료를 마시면서 쉴 수 있는 곳이어서 이용자들이 만족해하고 있다. 주민들은 처음에는 관심을 안 보였지만 지금은 카페에 음료와 간식을 제공하는 등 많은 도움을 주고 있다.",
+     "o": [
+      "이 카페에 간식을 가져다주는 주민들이 생겼다.",
+      "카페를 열 때 아파트 주민들이 적극적으로 도왔다.",
+      "이 카페는 아파트 주민들이 돈을 벌기 위해서 열었다.",
+      "택배 기사들이 카페의 운영에 참여해 화제가 되고 있다."
+     ],
+     "dap": 0,
+     "nguon": "Đề thật TOPIK II kỳ 60 · câu 12",
+     "full": "이 카페에 간식을 가져다주는 주민들이 생겼다.",
+     "dich": "Đã có những cư dân mang đồ ăn nhẹ đến quán.",
+     "gt": "<b>Dịch bài:</b> Gần đây một khu chung cư gây chú ý khi mở quán cà phê miễn phí cho những người làm việc vất vả như tài xế giao hàng, nhân viên vệ sinh. Quán là nơi lúc nào cũng có thể thoải mái uống nước và nghỉ ngơi nên người dùng rất hài lòng. Lúc đầu cư dân không quan tâm nhưng bây giờ giúp đỡ rất nhiều, như cung cấp đồ uống và đồ ăn nhẹ cho quán.<br>① ✅ Đã có những cư dân mang đồ ăn nhẹ đến quán. → Bây giờ cư dân cung cấp đồ uống và đồ ăn nhẹ: đúng.<br>② ❌ Khi mở quán, cư dân chung cư đã tích cực giúp đỡ. → Lúc đầu cư dân không quan tâm.<br>③ ❌ Quán do cư dân mở ra để kiếm tiền. → Đây là quán miễn phí (무료 카페).<br>④ ❌ Tài xế giao hàng tham gia điều hành quán nên gây chú ý. → Tài xế là người đến nghỉ, không phải người điều hành.<br>💡 Gặp 처음에는 … 지금은 … (lúc đầu … bây giờ …) thì để ý lựa chọn đang nói về lúc nào."
+    }
+   ]
+  }
+ ]
+}
