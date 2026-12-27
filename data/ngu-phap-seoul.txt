@@ -788,3 +788,23 @@
 > 저쪽에 반짝이는 별이 ⟦보이지⟧?	Cậu thấy ngôi sao lấp lánh đằng kia không? (bạn bè; 보다 → 보이다)	86135
 > 선생님 목소리는 너무 가늘어서 교실 뒤에서는 잘 ⟦들리지⟧ 않는다.	Giọng cô nhỏ quá nên ngồi cuối lớp không nghe rõ. (văn viết; 듣다 → 들리다)	62497
 > 가: 민준이랑 요즘 연락하고 있어? 나: 아니, 졸업하고 연락이 ⟦끊겼어⟧.	A: Dạo này cậu có liên lạc với Minjun không? B: Không, tốt nghiệp xong là mất liên lạc rồi. (bạn bè; 끊다 → 끊기다)	14657
+# 3A Bài 7
+159|đã… rồi lại|Làm xong hẳn một việc rồi làm việc ngược lại hoặc việc khác.|가다 → 갔다가 ; 입다 → 입었다가 ; 사다 → 샀다가|Khác 가다가 (đang đi giữa chừng), 갔다가 là đã tới nơi rồi. ; Hai vế cùng chủ ngữ.
+> 유민이가 여행을 ⟦갔다가⟧ 돌아왔다.	Yumin đi du lịch rồi đã trở về. (văn viết)	85740
+> 노란 나비가 꽃에 잠시 ⟦앉았다가⟧ 하늘로 날아갔다.	Con bướm vàng đậu trên hoa một lát rồi bay lên trời. (văn viết)	71463
+> 가: 오래 걸었더니 다리가 아파. 나: 그럼 저 벤치에 앉아서 잠시 ⟦쉬었다가⟧ 갈까?	A: Đi bộ lâu nên mình đau chân quá. B: Vậy ngồi nghỉ ở ghế kia một lát rồi đi nhé? (bạn bè)	71463
+> 가: 지금 은행에 가면 사람이 많지 않을까? 나: ⟦갔다가⟧ 사람이 너무 많으면 내일 다시 오자.	A: Giờ ra ngân hàng có đông người không nhỉ? B: Cứ đến đó, đông quá thì mai mình quay lại. (bạn bè)	80262
+160|mặc dù… vẫn|Kết quả trái với điều người ta nghĩ.|바쁘다 → 바쁜데도 ; 먹다 → 먹는데도 ; 휴일 → 휴일인데도|Quá khứ: 았/었는데도. ; Vế sau không dùng câu bảo, rủ.
+> 조금 전에 밥을 ⟦먹었는데도⟧ 또 배가 고파요.	Vừa ăn cơm lúc nãy mà tôi lại đói rồi.	79036
+> 밖에 눈이 많이 ⟦오는데도⟧ 거리에 사람들이 많다.	Ngoài trời tuyết rơi nhiều mà trên phố vẫn đông người. (văn viết)	79036
+> 그 학생은 집이 ⟦먼데도⟧ 늘 학교에 가장 먼저 와 있다.	Bạn học sinh đó nhà xa mà lúc nào cũng đến trường sớm nhất. (văn viết)	79035
+> 날씨가 흐려서 ⟦낮인데도⟧ 어둡다.	Trời âm u nên ban ngày mà vẫn tối. (văn viết)	79035
+161|trước thì… mà giờ / vì thế nên|Đã thấy tận mắt điều trước, rồi kể sự thay đổi hay kết quả.|춥다 → 춥더니 ; 먹다 → 먹더니 ; 공부하다 → 공부하더니|Thường nói về người khác hoặc thời tiết. ; Muốn kể việc mình làm rồi có kết quả thì dùng -았더니/었더니.
+> 아침에는 눈이 ⟦오더니⟧ 지금은 하늘이 맑네.	Buổi sáng còn có tuyết mà giờ trời quang rồi nhỉ. (tự nói với mình)	85795
+> 하늘이 ⟦흐려지더니⟧ 비가 온다.	Trời âm u dần rồi đổ mưa. (văn viết)	85795
+> 내 친구는 매일 ⟦놀더니⟧ 결국 시험에 떨어졌다.	Bạn tôi ngày nào cũng chơi, cuối cùng thi trượt. (văn viết)	17260
+> 민준이가 아까까지만 해도 자고 ⟦있더니⟧ 지금은 공부를 하네?	Minjun lúc nãy còn đang ngủ mà giờ đã học bài rồi à? (bạn bè)	85795
+162|hãy / sẽ (trang trọng)|Chỉ dẫn hay hứa hẹn một cách nghiêm túc.|오다 → 오도록 하세요 ; 노력하다 → 노력하도록 하겠습니다|Bác sĩ, thầy cô, cấp trên hay dùng. ; Bảo đừng làm: -지 말도록 하세요.
+> 가: 예산이 얼마 없으니 꼭 필요한 물품들만 ⟦사도록 하세요⟧. 나: 네, 과장님. 가용 금액 내에서 최대한 아껴서 ⟦쓰도록 하겠습니다⟧.	A: Ngân sách không còn nhiều, hãy chỉ mua những đồ thật cần thiết. B: Vâng, thưa trưởng phòng. Tôi sẽ chi tiêu tiết kiệm hết mức trong số tiền cho phép ạ.	16337
+> 가: 이제 너도 다 컸으니 네 일은 알아서 ⟦하도록 해라⟧. 나: 네, 아버지. 이제 제 일은 저 스스로 결정하겠습니다.	A: Giờ con lớn rồi, việc của con thì con hãy tự lo. B: Vâng, thưa bố. Từ nay việc của con con sẽ tự quyết định ạ.	89445
+> 가: 무조건 전력을 다해서 ⟦뛰도록 해⟧. 나: 네, 감독님, 최선을 다해 일 위로 들어오겠습니다.	A: Dù thế nào cũng phải chạy hết sức mình. B: Vâng, thưa huấn luyện viên, em sẽ cố hết sức để về nhất ạ.	70118
