@@ -536,6 +536,8 @@ MAY_TINH_V1 = ('<script>try{if(/[?&]may-tinh=/.test(location.search)||localStora
 MAY_TINH = ('<script>try{(function(u){if(/[?&]may-tinh=1/.test(location.search)||(!/[?&]may-tinh=/.test(location.search)&&localStorage.getItem("nari-may-tinh")=="1"))'
             'document.write(\'<script src="\'+u+\'"><\\/script>\');else if(Math.min(screen.width,screen.height)<600){var s=document.createElement("script");s.src=u;'
             'document.head.appendChild(s)}})("/assets/may-tinh.js?v=2")}catch(e){}</script>')
+# Đếm lượt truy cập (cô 27/12): cũng chèn vào mọi trang. Đổi đoạn này thì giữ bản cũ để gỡ như MAY_TINH_V1
+LUOT_XEM = '<script defer src="/assets/luot-xem.js?v=1"></script>'
 
 
 def chen_may_tinh():
@@ -547,11 +549,12 @@ def chen_may_tinh():
                 continue
             q = os.path.join(d, f)
             t = open(q, encoding='utf-8', newline='').read().replace(MAY_TINH_V1, '')
-            if MAY_TINH in t or 'http-equiv="refresh"' in t:
+            them = ''.join(x for x in (MAY_TINH, LUOT_XEM) if x not in t)
+            if not them or 'http-equiv="refresh"' in t:
                 continue
             m = re.search(r'<meta[^>]*name=["\']?viewport[^>]*>', t, re.I)
             if m:
-                open(q, 'w', encoding='utf-8', newline='').write(t[:m.end()] + MAY_TINH + t[m.end():])
+                open(q, 'w', encoding='utf-8', newline='').write(t[:m.end()] + them + t[m.end():])
                 n += 1
     return n
 
@@ -582,7 +585,7 @@ def build_sitemap():
     new, rows = {}, []
     for p, m in sorted(set(PAGES)):
         f = os.path.join(ROOT, p.strip('/'), 'index.html') if p != '/' else os.path.join(ROOT, 'index.html')
-        raw = open(f, 'rb').read().replace(MAY_TINH.encode(), b'').replace(MAY_TINH_V1.encode(), b'')  # công tắc máy tính không tính là đổi nội dung
+        raw = open(f, 'rb').read().replace(MAY_TINH.encode(), b'').replace(MAY_TINH_V1.encode(), b'').replace(LUOT_XEM.encode(), b'')  # công tắc máy tính không tính là đổi nội dung
         txt = raw.decode('utf-8', 'replace')
         h = HASH.get(p) or sha_nd(txt)
         d = m or (old[p][1] if p in old and old[p][0] in {h, sha(raw)} | ma_cu(txt) else TODAY)
