@@ -1188,3 +1188,24 @@
 > 다들 ⟦주무시는 듯해서⟧ 저는 조용히 집으로 돌아갔어요.	Dường như mọi người đang ngủ cả nên tôi lặng lẽ về nhà.	49988
 > 오늘은 날이 하루 종일 꾸물거리는 것이 소나기라도 ⟦올 듯하다⟧.	Hôm nay trời âm u cả ngày, dường như sắp có mưa rào. (văn viết)	49988
 > 가: 임신 축하해! 아기는 아들이야, 딸이야? 나: 아직 모르겠는데 아기가 활기찬 걸 보면 ⟦아들인 듯해⟧.	A: Chúc mừng cậu có em bé! Con trai hay con gái thế? B: Tớ chưa biết, nhưng thấy bé hiếu động thì chắc là con trai.	49988
+# 4B Bài 10
+240|không lẽ nào, không thể có chuyện|Tin chắc là không thể.|모르다 → 모를 리가 없어요 ; 가다 → 갈 리가 없어요 ; 비싸다 → 비쌀 리가 없어요|Hỏi ngược lại cũng cùng nghĩa: 그럴 리가 있어요?
+> 그렇게 ⟦비쌀 리가 없다⟧.	Không thể nào đắt thế được. (văn viết)	52617
+> 지수처럼 정직한 아이가 거짓말을 ⟦할 리가 없지요⟧.	Đứa trẻ thật thà như Jisu thì không lẽ nào nói dối.	85770
+> 승규는 한번 마음먹은 일은 모두 다 성공했으니 이번 일도 결코 ⟦실패할 리가 없다⟧.	Seunggyu đã quyết việc gì là thành công việc đó, nên lần này cũng không thể thất bại. (văn viết)	52617
+> 가: 지수가 우리 모르게 ⟦연애할 리가 있을까⟧? 나: 아니, 설마. ⟦그럴 리가 없어⟧.	A: Lẽ nào Jisu yêu đương mà giấu bọn mình? B: Không đâu, chẳng lẽ. Không thể có chuyện đó.	52617
+241|vừa… đã… ngay|Việc sau nối liền, như chỉ chờ việc trước xong.|끝나다 → 끝나기가 무섭게 ; 앉다 → 앉기가 무섭게|Vế sau không dùng câu bảo, rủ. Muốn bảo thì dùng -자마자.
+> 수업 종이 ⟦울리기가 무섭게⟧ 아이들이 교실 밖으로 뛰어나갔다.	Chuông vừa reo là bọn trẻ đã chạy ùa ra khỏi lớp. (văn viết)	72223
+> 지수는 선생님의 질문이 ⟦끝나기가 무섭게⟧ 대답을 했다.	Cô giáo vừa hỏi xong là Jisu đã trả lời ngay. (văn viết)	72223
+> 선배는 매일 학교가 ⟦끝나기가 무섭게⟧ 아르바이트를 하러 간다.	Ngày nào cũng vậy, vừa tan học là anh khóa trên đi làm thêm ngay. (văn viết)	34734
+> 가: 횡단보도에 파란불이 ⟦켜지기가 무섭게⟧ 뛰어가는 사람들 좀 봐. 나: 저렇게 급하게 건너면 위험한데.	A: Nhìn mấy người kia kìa, đèn xanh vừa bật là chạy luôn. B: Sang đường vội thế thì nguy hiểm lắm.	72223
+242|sau (bao lâu)|Nhấn vào quãng thời gian đã qua cho đến khi việc xảy ra.|한 달 → 한 달 만에 ; 10년 → 10년 만에|만 ở đây viết cách. ; Hay đi với -(으)ㄴ 지: 산 지 하루 만에. ; Gặp lại sau lâu ngày: 오랜만이에요.
+> 그는 유학을 떠난 지 ⟦오 년 만에⟧ 한국으로 돌아왔다.	Anh ấy trở về Hàn Quốc sau năm năm đi du học. (văn viết)	50295
+> 이 휴대폰은 산 지 ⟦하루 만에⟧ 고장이 났다.	Chiếc điện thoại này mua mới một ngày đã hỏng. (văn viết)	89041
+> 승규는 월급을 받은 지 ⟦일주일 만에⟧ 돈을 다 써 버렸다.	Seunggyu nhận lương mới một tuần đã tiêu sạch tiền. (văn viết)	89040
+> 가: ⟦반 년 만에⟧ 만났는데 키가 더 커진 것 같구나. 나: 네. 키가 좀 컸어요.	A: Nửa năm mới gặp mà cháu có vẻ cao hơn rồi nhỉ. B: Vâng. Cháu cao lên một chút ạ.	77253
+243|nhưng (văn viết)|Nối hai ý trái nhau khi viết hoặc nói trang trọng.|비싸다 → 비싸나 ; 작다 → 작으나 ; 노력했다 → 노력했으나|Khi nói thì dùng -지만.
+> 이 가게의 물건은 값은 ⟦싸나⟧ 질이 안 좋다.	Hàng ở tiệm này giá rẻ nhưng chất lượng không tốt. (văn viết)	80176
+> 이 가방이 조금 무겁기는 ⟦하나⟧ 튼튼하다.	Chiếc túi này hơi nặng nhưng bền. (văn viết)	80176
+> 나는 아이들을 일찍 재우려고 ⟦했으나⟧ 아이들은 쉽게 자지 않았다.	Tôi định cho bọn trẻ ngủ sớm nhưng chúng mãi không chịu ngủ. (văn viết)	80160
+> 가: 앞으로 이 일을 맡아서 잘 할 수 있겠죠? 나: 제가 잘 할 수 있을지는 ⟦모르나⟧ 열심히 해 보겠습니다.	A: Từ nay anh nhận việc này sẽ làm tốt chứ? B: Tôi không biết mình có làm tốt được không nhưng sẽ cố gắng hết sức.	80176
