@@ -735,3 +735,23 @@
 > 친구는 우리 회사 근처에서 모임이 있으니 거기서 ⟦만나자고 했다⟧.	Bạn tôi bảo có buổi họp mặt gần công ty tôi nên rủ gặp nhau ở đó. (văn viết)	62258
 > 가: 내일 파티에 승규도 초대했어? 나: 응. 내 생일이라서 파티를 하니까 와서 같이 ⟦놀자고 했지⟧.	A: Cậu có mời Seunggyu đến bữa tiệc ngày mai không? B: Có. Mình tổ chức tiệc sinh nhật nên rủ bạn ấy đến chơi cùng rồi. (bạn bè)	83885
 > 가: 네가 차를 ⟦마시자고 했더니⟧ 지수가 뭐라고 했어? 나: 싫다는 듯이 고개를 저었어.	A: Cậu rủ uống trà thì Jisu nói gì? B: Bạn ấy lắc đầu như thể không thích. (bạn bè)	75774
+# 3A Bài 4
+148|chắc là, có vẻ|Thấy dấu hiệu rồi suy ra.|바쁘다 → 바쁜가 봐요 ; 오다 → 오나 봐요 ; 학생 → 학생인가 봐요 ; 왔다 → 왔나 봐요|Không dùng cho việc mình biết chắc về bản thân. ; Tính từ ở quá khứ cũng dùng 았/었나 봐요.
+> 콧노래를 부르는 걸 보니 지수가 기분이 ⟦좋은가 봐요⟧.	Thấy Jisu ngân nga hát, chắc bạn ấy đang vui.	76464
+> 가: 지수야, 너 입술이 왜 그렇게 파래? 나: 그래? ⟦추워서 그런가 봐⟧.	A: Jisu à, sao môi cậu tái xanh thế? B: Thế à? Chắc tại mình lạnh đấy. (bạn bè)	71306
+> 가: 버스가 왜 안 오지? 나: 벌써 ⟦끊겼나 봐⟧.	A: Sao xe buýt mãi không đến nhỉ? B: Chắc là hết chuyến rồi. (bạn bè)	69514
+> 가: 음식 맛이 어때? 나: 좀 매운데. 후추를 너무 많이 ⟦넣었나 봐⟧.	A: Món ăn vị thế nào? B: Hơi cay. Chắc là cho nhiều tiêu quá. (bạn bè)	74131
+149|…hay gì đó (cũng được)|Chọn tạm một thứ, không quá quan trọng.|커피 → 커피나 ; 밥 → 밥이나|Nghe hơi hờ hững nên khi mời khách cần cẩn thận. ; Khác (이)나 “hoặc” đứng giữa hai danh từ.
+> 심심한데 ⟦영화나⟧ 보러 갈래?	Chán quá, đi xem phim hay gì đó không? (bạn bè)	89218
+> 가: 우리 내일 만나서 ⟦밥이나⟧ 먹자. 나: 응. 그래. 만나서 이야기하자. 그럼 끊을게.	A: Mai mình gặp nhau ăn bữa cơm đi. B: Ừ, được. Gặp rồi nói chuyện nhé. Vậy mình cúp máy đây. (bạn bè)	66591
+> 날씨도 좋은데 ⟦바람이나⟧ 쐴까?	Trời cũng đẹp, hay mình đi hóng gió chút nhé? (bạn bè)	86335
+> 가: 날씨도 좋은데 드라이브 가자. 나: 아냐. 피곤하기도 하고 난 집에서 ⟦숙제나⟧ 할래.	A: Trời đẹp thế này, đi lái xe dạo đi. B: Thôi. Mình cũng mệt, mình ở nhà làm bài tập vậy. (bạn bè)	89218
+150|thử… thì thấy|Làm rồi mới nhận ra.|가다 → 가 보니까 ; 먹다 → 먹어 보니까 ; 살다 → 살아 보니까|Vế sau là điều mình nhận ra sau khi làm. ; 니까 có thể bỏ 까: 가 보니.
+> 밖에 ⟦나와 보니⟧ 날씨가 추운 것을 알겠다.	Ra ngoài rồi mới biết là trời lạnh. (văn viết)	89445
+> 슈퍼에서 일을 ⟦해 보니⟧ 가장 잘 팔리는 물품이 요일별로 달랐다.	Làm việc ở siêu thị rồi tôi mới thấy mặt hàng bán chạy nhất mỗi thứ trong tuần một khác. (văn viết)	67865
+> 가: 회사 일은 할 만하니? 나: 어려울 줄 알았는데, ⟦해 보니까⟧ 적성에 잘 맞고 좋아요.	A: Việc ở công ty có ổn không cháu? B: Cháu tưởng là khó, nhưng làm thử thì thấy hợp với mình và thích ạ.	62171
+151|(tôi thấy)… đấy|Kể điều chính mình đã thấy, nghe, trải qua.|맛있다 → 맛있던데요 ; 가다 → 가던데요 ; 학생 → 학생이던데요|Phải là điều tự mình chứng kiến. ; Nối câu cũng được: 잘 타던데 언제 배운 거니?
+> 그곳에는 맛있는 음식들이 ⟦많던데요⟧.	Tôi thấy ở đó nhiều món ngon lắm đấy.	85637
+> 가: 유민 씨, 어머니 음식 솜씨가 ⟦좋으시던데요⟧. 나: 저희 어머니께서 원래 음식을 잘하세요.	A: Yumin à, mẹ bạn nấu ăn khéo thật đấy. B: Mẹ tôi vốn nấu ăn giỏi ạ.	85637
+> 가: 저는 이번에 개봉한 영화가 ⟦재미있던데요⟧. 나: 그래도 원작이 더 재미있지 않나?	A: Tôi thấy phim mới chiếu lần này hay đấy. B: Nhưng nguyên tác vẫn hay hơn chứ nhỉ?	85637
+> 어제 보니까 자전거를 잘 ⟦타던데⟧ 언제 배운 거니?	Hôm qua mình thấy cậu đi xe đạp giỏi lắm, học từ bao giờ thế? (bạn bè)	85634
