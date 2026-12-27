@@ -695,3 +695,24 @@
 > 주말에 비 ⟦온대⟧.	Nghe bảo cuối tuần mưa đấy. (bạn bè)	86859
 > 가: 와, 정말 높다. 대체 몇 층이야? 나: 이 빌딩이 세계에서 가장 높은 ⟦빌딩이래⟧.	A: Ôi, cao thật. Rốt cuộc là mấy tầng vậy? B: Nghe bảo tòa này là tòa nhà cao nhất thế giới đấy. (bạn bè)	80344
 > 가: 우리 이 영화 보자. 나: 지수가 이 영화 봤는데 굉장히 ⟦슬프대⟧. 딴 거 보자.	A: Mình xem phim này đi. B: Jisu xem rồi, bảo là buồn lắm. Xem phim khác đi. (bạn bè)	85757
+# 3A Bài 2
+140|vừa… là|Việc sau xảy ra gần như ngay lập tức.|도착하다 → 도착하자마자 ; 먹다 → 먹자마자|Không chia quá khứ trước 자마자. ; Vế sau dùng được câu bảo, câu rủ.
+> 나는 너무 피곤해서 침대에 ⟦눕자마자⟧ 잠이 들었다.	Tôi mệt quá nên vừa nằm xuống giường là ngủ luôn. (văn viết)	80340
+> 민준이는 게임을 좋아해서 집에 ⟦오자마자⟧ 항상 컴퓨터부터 켠다.	Minjun thích chơi game nên cứ về đến nhà là bật máy tính trước tiên. (văn viết)	80340
+> 가: 너 모자를 새로 샀구나. 잘 어울려. 나: 고마워. 가게에서 ⟦보자마자⟧ 마음에 들어서 바로 산 거야.	A: Cậu mới mua mũ à. Hợp với cậu lắm. B: Cảm ơn cậu. Ở cửa hàng, vừa nhìn thấy là mình thích nên mua luôn đấy. (bạn bè)	80340
+> 지수는 방학을 ⟦하자마자⟧ 고향에 갔다.	Vừa nghỉ học kỳ là Jisu về quê ngay. (văn viết)	66954
+141|bảo hãy|Thuật lại lời ra lệnh, khuyên, nhờ.|가다 → 가라고 했어요 ; 먹다 → 먹으라고 했어요|Bảo đừng làm: -지 말라고 하다. ; Nhờ làm cho chính người nói: -아/어 달라고 하다.
+> 선생님은 항상 지금 빨리 ⟦오라고 하신다⟧.	Thầy lúc nào cũng bảo đến nhanh ngay bây giờ. (văn viết)	62523
+> 가: 이건 우리가 다 먹어도 되는 거니? 나: 응. 유민이가 여기 있는 음식은 마음껏 ⟦먹으라고 했어⟧.	A: Bọn mình ăn hết cái này cũng được à? B: Ừ. Yumin bảo cứ ăn thoải mái đồ ăn ở đây. (bạn bè)	86589
+> 아버지께서 전화가 오면 이 말을 ⟦전하라고 하셨어요⟧.	Bố em dặn là nếu có điện thoại thì nhắn lại lời này ạ.	86500
+> 가: 지수가 자꾸 컴퓨터를 새로 ⟦사 달라고 해요⟧. 나: 그렇게 갖고 싶어 하는데 하나 사 줘요.	A: Jisu cứ đòi mua máy tính mới cho nó. B: Nó thích thế thì mua cho nó một cái đi. (nhờ làm cho chính mình: 달라고)	75270
+142|vì mải, vì bận|Mất thời gian vào một việc nên việc khác hỏng hoặc không làm được.|보다 → 보느라고 ; 자다 → 자느라고 ; 만들다 → 만드느라고|Hai vế cùng chủ ngữ, kết quả thường không tốt. ; Không dùng câu bảo, rủ ở vế sau.
+> 가: 너 숙제는 안 하니? 나: 방 ⟦청소하느라고⟧ 못 했어요.	A: Con không làm bài tập à? B: Con mải dọn phòng nên chưa làm được ạ.	80327
+> 가: 왜 이렇게 늦었어? 나: 미안해. 누구를 잠깐 ⟦만나고 오느라고⟧ 늦었어.	A: Sao cậu đến muộn thế? B: Xin lỗi nhé. Mình ghé gặp một người nên bị muộn. (bạn bè)	62078
+> 지수는 텔레비전을 ⟦보느라고⟧ 친구와의 약속을 까맣게 잊어버렸다.	Jisu mải xem tivi nên quên bẵng cuộc hẹn với bạn. (văn viết)	64358
+> 승규는 오래 ⟦기다리느라고⟧ 지쳤다.	Seunggyu mệt lử vì phải chờ lâu. (văn viết)	80327
+143|ai cũng, lúc nào cũng, ở đâu cũng|Từ để hỏi + (이)나 mang nghĩa “tất cả, không trừ”.|누구 → 누구나 ; 언제 → 언제나 ; 어디 → 어디나 ; 무엇 → 무엇이나|Đi với câu khẳng định. Câu phủ định dùng 아무도, 아무것도.
+> 가: 어떤 음식 좋아해요? 나: 저는 ⟦무엇이나⟧ 다 잘 먹습니다.	A: Bạn thích món gì? B: Món gì tôi cũng ăn ngon lành ạ.	89214
+> 나는 점심 식사를 하고 나서 ⟦언제나⟧ 커피를 마신다.	Ăn trưa xong lúc nào tôi cũng uống cà phê. (văn viết)	67285
+> 인간은 ⟦누구나⟧ 평등하다.	Con người ai cũng bình đẳng. (văn viết)	89218
+> 그 과자는 ⟦어디서나⟧ 볼 수 있는 흔한 것이었다.	Loại bánh kẹo đó rất phổ biến, ở đâu cũng thấy. (văn viết; 어디서나 = 어디에서 + 나)	89218
