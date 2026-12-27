@@ -1106,3 +1106,23 @@
 > 가: ⟦이야기하다 보니⟧ 시간이 벌써 이렇게 됐네? 나: 밤이 더 깊어지기 전에 일어나자.	A: Mải nói chuyện mà đã muộn thế này rồi à? B: Mình về thôi kẻo khuya hơn nữa.	600328
 > 바빠서 밖에서 식사를 많이 ⟦하다 보니⟧ 맵고 짠 식당 음식이 지겨워졌다.	Vì bận nên cứ ăn ngoài nhiều, thành ra tôi ngán đồ ăn quán vừa cay vừa mặn. (văn viết)	36693
 > 가: 오늘 하루 종일 뭐 했어요? 나: 그동안 바빠서 못했던 집안일을 ⟦하다 보니⟧ 하루가 다 갔네요.	A: Hôm nay cả ngày bạn làm gì? B: Tôi cứ làm mấy việc nhà lâu nay bận chưa làm được, thế là hết cả ngày.	27500
+# 4A Bài 6
+224|… gì đâu|Phủ nhận nhẹ lời người kia, hay dùng khi được khen.|예쁘다 → 예쁘기는요 ; 잘하다 → 잘하기는요 ; 고맙다 → 고맙기는요|Khi nói gọn: 잘하긴요. ; Không chia quá khứ. ; Với bạn bè bỏ 요: 잘하기는.
+> 가: 유민 씨, 영어를 잘하시네요. 나: ⟦잘하기는요⟧. 겨우 인사 몇 마디 하는걸요.	A: Yumin giỏi tiếng Anh quá. B: Giỏi gì đâu ạ. Tôi chỉ nói được mấy câu chào thôi.	86171
+> 가: 지수 씨, 음식 솜씨가 좋으시네요. 나: ⟦좋기는요⟧. 그냥 남들 하는 정도죠.	A: Jisu nấu ăn khéo quá. B: Khéo gì đâu ạ. Cũng như mọi người thôi mà.	86171
+> 가: 발표 준비를 많이 했네요. 나: 많이 ⟦하기는요⟧. 시간이 없어서 겨우 마무리했어요.	A: Bạn chuẩn bị bài thuyết trình kỹ thế. B: Kỹ gì đâu. Không có thời gian nên tôi mới chỉ kịp làm xong.	86171
+> 가: 바쁜데도 결혼식에 와 줘서 정말 고마워. 나: ⟦고맙기는⟧. 친구라면 당연히 와야지.	A: Bận mà vẫn đến dự đám cưới tớ, cảm ơn cậu nhiều. B: Ơn huệ gì. Bạn bè thì đương nhiên phải đến chứ.	78756
+225|… hoặc…; dù… hay…|Nêu các lựa chọn, chọn cách nào cũng được.|가다 → 가든지 말든지 ; 싸다 → 싸든지 비싸든지 ; 밥 → 밥이든지 빵이든지|지 có thể bỏ. ; Dễ nhầm với -던지 (nhớ lại quá khứ): lựa chọn thì viết 든지.
+> 더우면 점퍼를 ⟦벗든지 창문을 열든지⟧ 하세요.	Nóng thì bạn cởi áo khoác ra hoặc mở cửa sổ đi.	82337
+> 가: 네가 방을 ⟦치우든지 거실을 치우든지⟧ 해. 나: 알았어. 내가 방을 치울 테니까 언니는 거실을 맡아.	A: Em dọn phòng hoặc dọn phòng khách đi. B: Vâng. Em dọn phòng, còn chị lo phòng khách nhé.	82337
+> 가: 무슨 냉면으로 먹을래? 나: 난 비빔 ⟦냉면이든지 물 냉면이든지⟧ 다 좋아.	A: Cậu ăn mì lạnh loại nào? B: Mì trộn hay mì nước tớ đều thích.	86139
+> 우리 회사는 성실한 사람이면 ⟦남자든지 여자든지⟧ 상관없다.	Công ty chúng tôi chỉ cần người chăm chỉ, nam hay nữ đều được. (văn viết)	70334
+226|chính N mới là|Khẳng định N là tiêu biểu nhất.|건강 → 건강이야말로 ; 너 → 너야말로|너야말로 còn dùng để đáp lại: “chính cậu ấy”.
+> 지난 ⟦겨울이야말로⟧ 역대 가장 추운 겨울이었지.	Mùa đông năm ngoái mới đúng là mùa đông lạnh nhất từ trước tới nay. (bạn bè)	86103
+> 우리 ⟦스승님이야말로⟧ 진정한 대가라 할 수 있지.	Chính thầy của chúng ta mới đáng gọi là bậc thầy thực sự. (bạn bè)	86103
+> 가: 우와, 여기에 너랑 내가 좋아하는 과일이 가득해. 나: 정말 ⟦이곳이야말로⟧ 과일 천국이구나!	A: Ôi, ở đây đầy trái cây mà cậu với tớ thích. B: Đúng là chỗ này mới là thiên đường trái cây!	24938
+> 가: 내가 너한테 무슨 원한이라도 샀어? 나: ⟦너야말로⟧ 왜 내가 하는 일마다 방해야?	A: Tớ có làm gì để cậu ghét à? B: Chính cậu ấy, sao việc gì tớ làm cậu cũng phá thế?	49419
+227|vô cùng (không phải vừa)|Nói phủ định nhưng nghĩa là “rất”.|어렵다 → 여간 어렵지 않다 ; 비싸다 → 여간 비싼 것이 아니다|여간 luôn đi với phủ định. ; Dịch thành “không khó” là sai nghĩa. ; Danh từ: 여간 어려운 일이 아니다.
+> 유학 생활이 ⟦여간 힘들지 않다⟧.	Cuộc sống du học vất vả vô cùng. (văn viết)	15171
+> 시험 문제를 모두 맞히는 것은 ⟦여간 어려운 일이 아니다⟧.	Làm đúng hết các câu trong đề thi là việc vô cùng khó. (văn viết)	15171
+> 가: 매번 배를 타고 육지로 나가려니 ⟦여간 번거로운 게 아니에요⟧. 나: 섬과 육지를 이어 주는 다리가 생기면 좋을 텐데요.	A: Lần nào cũng phải đi thuyền vào đất liền, phiền vô cùng. B: Giá mà có cây cầu nối đảo với đất liền thì tốt.	24748
