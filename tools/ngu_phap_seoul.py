@@ -133,9 +133,10 @@ def build(B):
     for n, (t, g, b, l) in enumerate(TEN, 1):
         o = f'<span class="so">{hai(n)}</span><span class="t ko" lang="ko">{tl(g or t)}</span><span class="tr">{b} · Bài {l}</span>'
         li += f'<li><a href="{url[n]}">{o}</a></li>' if n in D else f'<li><span class="cho">{o}</span></li>'
+    mo = 'Bấm tên ngữ pháp để học.' if len(D) == len(TEN) else f'<b>Đang mở: {", ".join(bai)}</b>, bấm tên ngữ pháp để học; các bài sau mở dần.'
     body = f'''{CSS}<div class="ns"><div class="dau"><div class="duong"><a href="/">Trang chủ</a><span>›</span><span class="ko">서울대 한국어 1A–4B</span><span>›</span><b>Ngữ pháp</b></div>
 <div class="ten"><span class="bt">{SV}<path d="M12 6.500C10 5 7 4.600 3 5v13.500c4-.400 7 0 9 1.500 2-1.500 5-1.900 9-1.500V5c-4-.400-7 0-9 1.500zM12 6.500V20"/></svg></span><h1>Ngữ pháp tiếng Hàn 1A–4B</h1><span class="dem">{SV}<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>{len(TEN)} ngữ pháp</span></div></div>
-<div class="than"><p class="cg"><span class="tl">A</span> tính từ · <span class="tl">V</span> động từ · <span class="tl">N</span> danh từ. Thứ tự theo giáo trình 서울대 한국어, bên phải là cuốn và bài. <b>Đang mở: {", ".join(bai)}</b>, bấm tên ngữ pháp để học; các bài sau mở dần.</p>
+<div class="than"><p class="cg"><span class="tl">A</span> tính từ · <span class="tl">V</span> động từ · <span class="tl">N</span> danh từ. Thứ tự theo giáo trình 서울대 한국어, bên phải là cuốn và bài. {mo}</p>
 <ol class="ml">{li}</ol></div></div>'''
     B.write(GOC, B.layout(GOC, 'Ngữ pháp tiếng Hàn 1A–4B: danh sách 273 mẫu theo giáo trình Seoul',
                           'Danh sách 273 ngữ pháp tiếng Hàn sơ cấp đến trung cấp theo thứ tự giáo trình Seoul 1A–4B: nghĩa, cách dùng, cách chia, câu ví dụ có dịch, lưu ý dễ nhầm.', body, 'npth', [ld]))
