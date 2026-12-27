@@ -33,6 +33,7 @@ $("#app").innerHTML = `
     <button data-t="courses">Khóa học & bài</button>
     <a href="thu-thach-admin.html" style="display:inline-flex;align-items:center;padding:8px 16px;border:1px solid #D4A843;border-radius:10px;background:#fff8e6;color:#53468F;font-weight:700;text-decoration:none">🏆 Thử thách Zalo</a>
   </div>
+  <div id="doiGia"></div>
   <div id="pane"></div>`;
 document.querySelectorAll(".tabs button[data-t]").forEach((b) => b.onclick = () => {
   document.querySelectorAll(".tabs button[data-t]").forEach((x) => x.classList.toggle("on", x === b));
@@ -229,6 +230,22 @@ async function showLessons(cid) {
   });
   $("#lessonsBox").scrollIntoView({ behavior: "smooth" });
 }
+// Nút đổi giá Nari VIP (cô 28/12): chỉ hiện khi giá hệ thống khác giá đang ghi trên web. GIA_VIP phải khớp GIA trong mua.html.
+const GIA_VIP = 33000;
+async function nutDoiGia() {
+  const o = $("#doiGia"), { data: g } = await sb.from("courses").select("id, price").eq("id", "vip-1m").maybeSingle();
+  if (!g || g.price === GIA_VIP) { o.innerHTML = ""; return; }
+  o.innerHTML = `<div style="margin:14px 0;padding:18px;border:2px solid #D4A843;border-radius:14px;background:#fff8e6">
+    <p style="margin:0 0 12px">Web đang ghi Nari VIP <b>${money(GIA_VIP)}</b>, hệ thống thanh toán vẫn là <b>${money(g.price)}</b> nên học sinh chưa mua được.</p>
+    <button class="btn primary" id="nutGia">Đổi thành ${money(GIA_VIP)}</button></div>`;
+  $("#nutGia").onclick = async () => {
+    $("#nutGia").disabled = true;
+    const { data, error } = await sb.from("courses").update({ price: GIA_VIP, title: "Nari VIP · 1 tháng" }).eq("id", "vip-1m").select("price");
+    if (error || data?.[0]?.price !== GIA_VIP) { toast(error?.message || "Chưa đổi được giá, cô chụp màn hình gửi em nhé", false); $("#nutGia").disabled = false; return; }
+    o.innerHTML = `<div style="margin:14px 0;padding:18px;border:2px solid #2f7a4f;border-radius:14px;background:#eaf6ee"><b>✓ Đã đổi xong.</b> Học sinh mua Nari VIP với giá ${money(GIA_VIP)} được rồi. <a href="mua.html">Xem trang mua</a></div>`;
+  };
+}
+nutDoiGia();
 TABS.dash();
 </script>
 </body>
