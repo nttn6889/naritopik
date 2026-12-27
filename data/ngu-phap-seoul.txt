@@ -993,3 +993,14 @@
 201|không phải cứ… là|Bác một suy nghĩ vơ đũa cả nắm.|비싸다 → 비싸다고 해서 다 좋은 것은 아니다 ; 한국 사람 → 한국 사람이라고 다 … 것은 아니다|Có thể bỏ 해서: 비싸다고 다 좋은 것은 아니다. ; Rất tiện cho bài viết 54 khi nêu ý phản biện.
 > 가: 빵이 중요하지만 인간에게는 그 이상이 필요합니다. 나: 맞습니다. 굶주림이 ⟦해결된다고⟧ 마음까지 ⟦해결되는 것은 아니죠⟧.	A: Bánh mì quan trọng, nhưng con người cần nhiều hơn thế. B: Đúng vậy. Không phải cứ hết đói là lòng cũng được yên.	23402
 > 가: 학생이라면 공부하는 것이 당연한 일이거든 너희는 학생이 아니냐? 나: ⟦학생이라고⟧ 일 년 내내 공부만 해야 ⟦되는 것은 아니지⟧ 않습니까?	A: Là học sinh thì học là chuyện đương nhiên, các em không phải học sinh à? B: Đâu phải cứ là học sinh thì phải học suốt cả năm ạ?	66501
+# 3B Bài 18
+202|đã bảo là… mà|Nhấn lại điều mình nói vì người kia không tin hoặc không nghe.|가다 → 간다니까요 ; 먹다 → 먹는다니까요 ; 바쁘다 → 바쁘다니까요 ; 학생 → 학생이라니까요|Giọng hơi bực, tránh dùng với người trên. ; Quá khứ: 갔다니까요, 먹었다니까요. ; Nhắc lại lời bảo làm: 빨리 오라니까요.
+> 괜찮아. 안 데려다 줘도 ⟦괜찮다니까⟧.	Không sao. Không cần đưa về đâu, đã bảo không sao mà. (bạn bè)	74687
+> 아니, 오늘 점심은 내가 ⟦산다니까⟧.	Không, bữa trưa nay đã bảo là tớ mời mà. (bạn bè)	74685
+> 가: 뭐하고 있어? 시간이 ⟦없다니까⟧! 나: 아, 하고 있잖아. 재촉하지 좀 마.	A: Làm gì thế? Đã bảo là không có thời gian mà! B: Ôi, tớ đang làm đây. Đừng giục nữa.	74687
+> 가: 너 왜 안경을 화장실에 두었니? 나: 그건 할머니 ⟦안경이라니까요⟧.	A: Sao con để kính trong nhà vệ sinh? B: Con đã bảo đó là kính của bà mà.	82018
+203|cuối cùng… mất|Việc không mong muốn rốt cuộc đã xảy ra.|헤어지다 → 헤어지고 말았어요 ; 잃다 → 잃고 말았어요|Dạng này thường ở quá khứ: -고 말았다. ; Quyết tâm: -고 말겠다 (nhất định sẽ làm bằng được).
+> 유민은 늦잠을 자서 학교에 지각을 ⟦하고 말았다⟧.	Yumin ngủ dậy muộn nên cuối cùng đi học trễ mất. (văn viết)	66993
+> 민준은 지갑을 손에 들고 다니다가 ⟦잃어버리고 말았다⟧.	Minjun cứ cầm ví trên tay đi khắp nơi, rốt cuộc làm mất. (văn viết)	66993
+> 동생이 마지막 하나 남은 아이스크림을 ⟦먹고 말았다⟧.	Em tôi ăn mất cây kem cuối cùng còn lại rồi. (văn viết)	66993
+> 밤 열두 시 전에 숙제를 꼭 ⟦끝내고 말겠어⟧.	Tớ nhất định sẽ làm xong bài tập trước mười hai giờ đêm. (quyết tâm)	66993
