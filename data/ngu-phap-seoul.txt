@@ -638,3 +638,24 @@
 > 퇴근 시간이라 길이 ⟦막힐 테니까⟧ 지하철을 타.	Đang giờ tan làm, chắc đường tắc đấy, đi tàu điện ngầm đi. (bạn bè)	86679
 > 오후에는 비가 ⟦올 테니까⟧ 우산을 가져가는 것이 좋겠어.	Buổi chiều chắc sẽ mưa nên cậu mang ô đi thì hơn. (bạn bè)	86679
 > 지수는 지금쯤 집에 ⟦도착했을 테니까⟧ 전화해 보세요.	Giờ này chắc Jisu về đến nhà rồi, bạn gọi điện thử xem.	86677
+# 2B Bài 17
+129|…rồi mang cho|Lấy hoặc làm ở chỗ khác rồi đem tới cho người ta.|사다 → 사다 줘요 ; 가지다 → 가져다줘요 ; 데리다 → 데려다줘요|사 주다 là mua tặng, trả tiền cho. 사다 주다 là đi mua hộ. ; Người trên: -아다/어다 드리다.
+> 가: 나 지금 마트에 가려고 하는데 혹시 필요한 거 있니? 나: 그럼 오는 길에 휴지 좀 ⟦사다 줄래⟧?	A: Mình đang định đi siêu thị, cậu có cần gì không? B: Thế trên đường về mua hộ mình ít giấy vệ sinh nhé? (bạn bè)	75265
+> 가: 네 방에 내 짐이 아직 좀 남았지? 나: 응, 내가 직접 ⟦가져다줄게⟧.	A: Phòng cậu vẫn còn ít đồ của mình nhỉ? B: Ừ, để mình tự mang sang cho cậu. (bạn bè)	62369
+> 가: 아빠, 저 약속에 늦었는데 지하철역 근처까지 차로 ⟦데려다주실⟧ 수 있어요? 나: 그래. ⟦데려다줄게⟧.	A: Bố ơi, con trễ hẹn rồi, bố chở con đến gần ga tàu điện ngầm được không ạ? B: Ừ. Để bố đưa con đi.	600722
+> 가: 아기한테는 식탁이 너무 높은 것 같네요. 나: 아동용 의자를 ⟦가져다 드릴까요⟧?	A: Bàn ăn hình như cao quá so với em bé. B: Tôi mang ghế trẻ em đến cho mình nhé?	71121
+130|suýt nữa|Gần xảy ra nhưng rồi không xảy ra.|넘어지다 → 넘어질 뻔했어요 ; 늦다 → 늦을 뻔했어요|Luôn ở quá khứ: 뻔했다. ; Hay đi với 하마터면 (suýt nữa thì). ; Nói quá: 배고파 죽을 뻔했어요 (đói suýt chết).
+> 급하게 뛰어오다가 하마터면 ⟦넘어질 뻔했다⟧.	Đang chạy vội tới, suýt nữa thì tôi ngã. (văn viết)	74022
+> 가: 오늘 입사하고 첫 출근이었는데 어땠어? 나: 말도 마. 늦잠을 자서 첫날부터 ⟦지각할 뻔했어⟧.	A: Hôm nay là ngày đầu đi làm, thế nào rồi? B: Thôi đừng nhắc nữa. Ngủ quên nên suýt đi muộn ngay ngày đầu. (bạn bè)	74022
+> 가: 승규야, 내일 아홉 시에 도서관에서 모이는 거 알지? 나: 아, 맞다. 네가 말해 주지 않았으면 ⟦잊을 뻔했어⟧.	A: Seunggyu, cậu biết mai chín giờ tập trung ở thư viện chứ? B: À, đúng rồi. Cậu mà không nhắc thì mình suýt quên. (bạn bè)	74023
+> 아침을 못 먹었더니 배가 고파 ⟦죽을 뻔했어⟧.	Sáng không được ăn nên mình đói suýt chết. (bạn bè, nói quá)	74023
+131|bất quy tắc ㅎ|Tính từ có phụ âm cuối ㅎ như từ chỉ màu, gặp 으 thì mất ㅎ và 으, gặp 아/어 thì mất ㅎ và đổi thành ㅐ (하얗다 thành ㅒ).|빨갛다 → 빨간, 빨개요 ; 그렇다 → 그런, 그래요 ; 하얗다 → 하얀, 하얘요|좋다, 많다, 싫다 chia bình thường.
+> 유민이는 지난 주말에도 지금처럼 ⟦빨간⟧ 원피스를 입고 있었다.	Cuối tuần trước Yumin cũng mặc váy liền màu đỏ như bây giờ. (văn viết)	62522
+> 눈으로 산이 ⟦하얘졌어요⟧.	Tuyết rơi làm ngọn núi trắng xóa.	73274
+> 강아지 코가 아주 ⟦까매요⟧.	Mũi chú cún đen ơi là đen.	64358
+> 가: 지수야, 너 입술이 왜 그렇게 ⟦파래⟧? 나: 그래? 추워서 그런가 봐.	A: Jisu ơi, sao môi cậu tái xanh thế? B: Thế à? Chắc tại lạnh đấy. (bạn bè)	71306
+132|đang ở trạng thái|Hành động đã xong và kết quả còn đó.|앉다 → 앉아 있어요 ; 열리다 → 열려 있어요 ; 피다 → 피어 있어요|Chỉ đi với động từ không cần tân ngữ. ; 앉고 있다 là đang ngồi xuống, 앉아 있다 là đang ngồi.
+> 그쪽에 혼자 ⟦서 있지⟧ 말고 여기로 와서 앉아.	Đừng đứng một mình ở đó nữa, lại đây ngồi đi. (bạn bè)	17863
+> 길가에 예쁜 꽃들이 줄지어 ⟦피어 있다⟧.	Bên đường, hoa đẹp nở thành hàng. (văn viết)	89697
+> 상 위에 컵이 ⟦놓여 있다⟧.	Trên bàn có đặt một chiếc cốc. (văn viết)	86572
+> 가: 잃어버린 지갑 찾았다면서? 나: 응. 돈은 없어졌는데 다행히 카드하고 신분증은 그대로 ⟦들어 있었어⟧.	A: Nghe nói cậu tìm được ví rồi à? B: Ừ. Tiền thì mất nhưng may là thẻ với giấy tờ vẫn còn nguyên trong đó. (bạn bè)	31502
