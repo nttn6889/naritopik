@@ -535,3 +535,23 @@
 > 우리는 주말에 놀이공원에서 ⟦만나기로 했다⟧.	Chúng tôi hẹn cuối tuần gặp nhau ở công viên giải trí. (văn viết)	68853
 > 가: 너 내일 뭐하니? 나: 나 내일 유민이하고 유원지 놀러 ⟦가기로 했는데⟧ 왜?	A: Mai cậu làm gì? B: Mai mình hẹn đi khu vui chơi với Yumin rồi, sao thế? (bạn bè)	78635
 > 가: 오늘 불고기를 먹으면 어때요? 나: 좋아요. 그럼 저녁에 ⟦먹기로 해요⟧.	A: Hôm nay ăn bulgogi thì sao? B: Hay đấy. Vậy tối mình ăn nhé.	78337
+# 2B Bài 12
+109|trông có vẻ|Nhận xét theo vẻ ngoài.|피곤하다 → 피곤해 보여요 ; 맛있다 → 맛있어 보여요 ; 젊다 → 젊어 보여요|Chỉ đi với tính từ. ; Nhìn giống một thứ gì thì dùng N처럼 보여요.
+> 가: 요새 너무 ⟦피곤해 보여요⟧. 나: 아이가 밤낮으로 울어 대니 잠을 못 자요.	A: Dạo này trông anh/chị mệt quá. B: Con tôi khóc cả ngày lẫn đêm nên tôi không ngủ được.	85784
+> 가: 이 케이크가 정말 ⟦맛있어 보인다⟧. 나: 그렇지? 지금 방금 구운 거라서 진짜 맛있을 거야.	A: Cái bánh này trông ngon thật. B: Đúng không? Vừa nướng xong nên chắc ngon lắm đấy. (bạn bè)	76446
+> 가: 손님, 이 제품 한번 보세요. 이번에 새로 나왔어요. 나: ⟦좋아 보이네요⟧. 그거 얼마예요?	A: Quý khách xem thử sản phẩm này ạ. Hàng mới về đấy ạ. B: Trông được đấy. Cái đó bao nhiêu tiền ạ?	62251
+110|như, giống như|So sánh với một hình ảnh quen thuộc.|가수 → 가수처럼 ; 눈 → 눈같이|같이 gắn liền danh từ là “như”, đứng riêng là “cùng nhau”. ; Trước danh từ thì dùng N 같은: 천사 같은 사람.
+> 우리 형은 농구 ⟦선수처럼⟧ 키가 크다.	Anh trai tôi cao như cầu thủ bóng rổ. (văn viết)	66586
+> 민지는 ⟦모델처럼⟧ 걸음걸이가 예쁘다.	Dáng đi của Minji đẹp như người mẫu. (văn viết)	89697
+> 가: 방학이라서 너무 심심해. 나: 아. 나도 ⟦너처럼⟧ 좀 한가했으면 좋겠다.	A: Nghỉ hè nên chán quá. B: Trời, mình cũng ước được rảnh như cậu. (bạn bè)	68275
+> 가: 혹시 ⟦운동화같이⟧ 편한 구두는 없나요? 나: 네, 있습니다. 이쪽으로 오세요.	A: Có đôi giày da nào êm như giày thể thao không ạ? B: Vâng, có ạ. Mời quý khách sang bên này.	22776
+111|thuộc loại, khá là|Đánh giá nghiêng về một phía, không nói tuyệt đối.|크다 → 큰 편이에요 ; 먹다 → 많이 먹는 편이에요|Với động từ thường cần trạng từ như 많이, 자주, 잘. ; Dùng để nói giảm nhẹ khi chê: 비싼 편이에요. ; 있다, 없다 dùng 는: 재미있는 편이에요.
+> 가: 영화를 보는 것이 취미라고 하셨는데 영화를 자주 보세요? 나: 일주일에 한 편 이상 보니까 자주 ⟦보는 편이에요⟧.	A: Bạn nói sở thích là xem phim, bạn có hay xem không? B: Mỗi tuần tôi xem ít nhất một phim nên cũng thuộc loại hay xem.	72995
+> 가: 나는 아침을 든든히 먹어야 종일 힘이 나는 거 같아. 나: 나도 아침은 꼭 챙겨 ⟦먹는 편이야⟧.	A: Mình phải ăn sáng no thì cả ngày mới có sức. B: Mình cũng thuộc kiểu luôn ăn sáng đầy đủ. (bạn bè)	27368
+> 회사 앞 레스토랑은 분위기도 좋고 음식도 맛있지만 가격이 좀 ⟦비싼 편이다⟧.	Nhà hàng trước công ty không khí đẹp, đồ ăn ngon nhưng giá hơi đắt. (văn viết)	66318
+> 성격이 좋은 승규는 친구들 사이에 인기가 ⟦많은 편이다⟧.	Seunggyu tốt tính nên khá được bạn bè quý mến. (văn viết)	73003
+112|một cách, cho…|Biến tính từ thành trạng từ để tả cách làm.|크다 → 크게 ; 맛있다 → 맛있게 ; 쉽다 → 쉽게|맛있게 드세요 là “chúc ngon miệng”. ; Một số từ có trạng từ riêng: 많이, 빨리, 조용히.
+> 나는 방이 더러운 것 같아 ⟦깨끗하게⟧ 청소를 했다.	Tôi thấy phòng có vẻ bẩn nên đã dọn dẹp sạch sẽ. (văn viết)	77326
+> 주위가 시끄러워 잘 들리지 않으니 ⟦크게⟧ 말씀해 주세요.	Xung quanh ồn quá nghe không rõ, anh/chị nói to lên giúp tôi ạ.	66586
+> 가: 라디오 볼륨 좀 ⟦크게⟧ 해 놓지 마. 나: 시끄러웠어? 미안해.	A: Đừng mở đài to thế chứ. B: Ồn à? Xin lỗi nhé. (bạn bè)	77326
+> 남편은 회식이 있어서 ⟦늦게⟧ 온다고 했다.	Chồng tôi bảo hôm nay có liên hoan công ty nên về muộn. (văn viết)	68797
