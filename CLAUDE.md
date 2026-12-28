@@ -45,6 +45,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 ## Ngữ pháp tiếng Hàn 1A–4B `/ngu-phap-tieng-han/` (cô 26/12)
 - Mục lục 273 mẫu theo thứ tự giáo trình Seoul (chỉ tên mẫu + số bài), **đã mở đủ 273 mẫu** (28/12). Mỗi mẫu một trang tĩnh. Sinh bằng `tools/ngu_phap_seoul.py` (build tự gọi); thêm bài = thêm dòng vào `data/ngu-phap-seoul.txt` rồi build. Đã mở: 1A Bài 1.
 - **Không chép sách Seoul**: lời giải thích tự soạn (nháp đủ 273 mẫu ở kho `nari-giaoan` `tools/ngu_phap_cong_khai/soan.txt`); câu ví dụ lấy nguyên văn 한국어기초사전 (CC BY-SA 2.0 KR), phải ghi nguồn + giữ giấy phép ở cuối bài.
+- **Thẻ “Học sâu”** (cô 28/12): mẫu có file `data/ngu-phap-hoc-sau/<số>.json` thì trang có 2 thẻ Bài học · Học sâu (link `#hoc-sau`): tình huống dùng, đuôi hay đi cùng, dễ nhầm, bài tập có chấm. Khung + cách viết dữ liệu: đầu `tools/ngu_phap_hoc_sau.py`; kiểm nguồn câu: `nari-giaoan/tools/ngu_phap_cong_khai/hoc_sau_kiem.py`. Trang công khai nên không chép bài tập 경희 / Seoul. Mẫu đầu tiên: 109 -아/어 보이다 (chờ cô duyệt khung).
 - Link vào: menu + thẻ trang chủ (sửa ở kho giaoan `tools/trang_chu_tu_hoc_web.py`), menu Phương pháp, chân trang.
 
 ## Đề công khai câu 1–20 `/de-cong-khai/ky-<N>/` (cô 25/12)

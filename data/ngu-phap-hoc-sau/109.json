@@ -1,0 +1,97 @@
+{
+"tom": "Mình **nhìn** người, vật, nơi chốn rồi nói cảm nhận: “trông có vẻ…”. Đây là điều mình thấy, **thực tế có thể khác**.",
+"th": [
+ {"bt":"🤒","ten":"Hỏi thăm khi thấy ai đó không ổn","y":"Thấy bạn mệt, buồn, ốm thì mở lời bằng câu này rồi hỏi lý do.",
+  "cum":[["피곤해 보여요","trông mệt"],["아파 보여요","trông như bị ốm"],["힘이 없어 보여요","trông không có sức"],["기분이 안 좋아 보여요","trông không vui"]],
+  "vd":[["가: 너 왜 이렇게 ⟦피곤해 보여⟧? 나: 일이 너무 많아서. 잠을 잘 시간이 조금이라도 있었으면 좋게.","A: Sao trông cậu mệt thế? B: Nhiều việc quá. Giá mà có chút thời gian để ngủ thì tốt.","79033"],
+        ["가: 얼굴이 ⟦안 좋아 보이는데⟧ 어제 잠 못 잤어? 나: 남편이 눕자마자 이를 갈아서 한숨도 못 잤어.","A: Trông sắc mặt cậu không tốt, hôm qua không ngủ được à? B: Chồng mình vừa nằm xuống là nghiến răng nên mình không chợp mắt được tí nào.","62334"]]},
+ {"bt":"👗","ten":"Nhận xét ngoại hình, quần áo, kiểu tóc","y":"Hay đi với N보다 (hơn so với…) hoặc -(으)니까, -(으)면 (vì mặc…, nếu mặc…).",
+  "cum":[["어려 보여요","trông trẻ, ít tuổi"],["젊어 보여요","trông trẻ (người lớn tuổi)"],["날씬해 보여요","trông thon thả"],["시원해 보여요","trông mát mẻ"]],
+  "vd":[["지수는 또래보다 다섯 살은 ⟦어려 보여서⟧ 가끔 오해를 샀다.","Jisu trông trẻ hơn bạn cùng tuổi đến năm tuổi nên thỉnh thoảng bị hiểu lầm. (văn viết)","76446"],
+        ["그는 가벼운 색의 옷을 입고 있어 아주 ⟦시원해 보였다⟧.","Anh ấy mặc đồ màu nhẹ nên trông rất mát mẻ. (văn viết)","26788"]]},
+ {"bt":"🛍️","ten":"Nhìn món ăn, chọn đồ khi đi mua sắm","y":"Mới nhìn, chưa ăn, chưa dùng. Hay đi với đuôi -네요.",
+  "cum":[["맛있어 보여요","trông ngon"],["싱싱해 보여요","trông tươi"],["비싸 보여요","trông đắt tiền"],["괜찮아 보여요","trông được, trông ổn"]],
+  "vd":[["가: 갓 잡아온 오징어 사 가세요. 나: 고거 참 ⟦싱싱해 보이네요⟧. 하나 주세요.","A: Mua mực vừa đánh bắt về đi ạ. B: Trông tươi thật đấy. Bán cho tôi một con.","89008"],
+        ["가: 감이 ⟦맛있어 보이네요⟧. 나: 그러게요. 곶감용으로 좋을 것 같아요.","A: Hồng trông ngon nhỉ. B: Đúng thế. Chắc hợp để làm hồng khô đấy.","79033"]]},
+ {"bt":"🏠","ten":"Tả phòng, nhà cửa, không gian","y":"Dùng khi nói về trang trí, sắp xếp đồ đạc: làm thế nào thì trông rộng, trông sáng.",
+  "cum":[["넓어 보여요","trông rộng"],["좁아 보여요","trông chật"],["답답해 보여요","trông bí bách"],["깨끗해 보여요","trông sạch sẽ"]],
+  "vd":[["가: 방이 ⟦칙칙해 보여서⟧ 조명으로 장식을 좀 해 봤어요. 나: 생각보다 분위기가 훨씬 좋은데요.","A: Phòng trông tối tăm nên tôi thử trang trí bằng đèn. B: Không khí đẹp hơn tôi nghĩ nhiều đấy.","86130"],
+        ["가: 집이 좁은데도 불구하고 ⟦답답해 보이지 않네요⟧. 나: 네. 가구를 적게 두니 좁아도 여유가 있어 보이죠.","A: Nhà nhỏ mà trông không bí bách nhỉ. B: Vâng. Để ít đồ nên nhà chật mà trông vẫn thoáng.","78661"]]},
+ {"bt":"🎭","ten":"Vẻ ngoài khác với thực tế","y":"Khung câu: (겉으로는 · 보기에는) A-아/어 보이지만 / 보여도 + (사실은 · 실제로는) …",
+  "cum":[["무뚝뚝해 보이지만","trông lạnh lùng nhưng"],["쉬워 보이지만","trông dễ nhưng"],["약해 보여도","trông yếu nhưng"],["작아 보여도","trông nhỏ nhưng"]],
+  "vd":[["가: 챙겨야 할 짐이 많은데 그게 가방에 다 들어가니? 나: 보기에는 ⟦작아 보여도⟧ 생각보다 많이 들어가.","A: Nhiều đồ phải mang thế, có cho hết vào cái túi đó được không? B: Nhìn thì nhỏ thế thôi chứ đựng được nhiều hơn cậu nghĩ đấy.","18259"],
+        ["가: 도대체 정상은 얼마나 더 올라가야 되는 거지? 나: 그러게. 보기에는 ⟦가까워 보였는데⟧ 실제로는 엄청나게 머네.","A: Rốt cuộc phải leo bao nhiêu nữa mới tới đỉnh? B: Ừ nhỉ. Nhìn thì tưởng gần mà thực tế xa kinh khủng.","26833"]]},
+ {"bt":"🤝","ten":"Nhìn thấy rồi ngỏ lời giúp, rủ, gợi ý","y":"Khung câu: A-아/어 보이는데 + -(으)ㄹ까요? / -아/어 드릴까요? / -(으)세요.",
+  "cum":[["힘들어 보이는데","trông vất vả, …"],["추워 보이는데","trông lạnh, …"],["바빠 보이는데","trông bận, …"],["재미있어 보이는데","trông hay đấy, …"]],
+  "vd":[["⟦추워 보이는데⟧ 창문을 닫을까요?","Trông bạn có vẻ lạnh, tôi đóng cửa sổ nhé?","tự soạn"],
+        ["저 영화 ⟦재미있어 보이는데⟧ 같이 볼까요?","Phim kia trông hay đấy, mình cùng xem nhé?","tự soạn"]]},
+ {"bt":"✍️","ten":"Nêu nhận định trong bài đọc, bài viết","y":"Văn viết dùng -아/어 보인다: nêu nhận định nhẹ nhàng, không khẳng định chắc chắn.",
+  "cum":[["부족해 보인다","có vẻ còn thiếu"],["필요해 보인다","có vẻ cần"],["어려워 보인다","có vẻ khó"],["충분해 보인다","có vẻ đủ"]],
+  "vd":[["그러나 오염을 막기 위한 구체적인 노력은 ⟦부족해 보인다⟧.","Tuy nhiên, những nỗ lực cụ thể để ngăn ô nhiễm có vẻ còn thiếu.","Đề TOPIK II kỳ 36 · Đọc câu 21"],
+        ["이 선수는 운동할 때의 표정이 어느 때보다 훨씬 ⟦즐거워 보인다⟧.","Nét mặt vận động viên này khi tập trông vui hơn hẳn mọi khi. (văn viết)","69522"]]}
+],
+"duoi": [
+ ["-아/어 보이네요","vừa nhìn thấy, buột miệng nhận xét","와, 정말 ⟦맛있어 보이네요⟧!","Ôi, trông ngon thật đấy!"],
+ ["-아/어 보이세요","nói về người lớn tuổi, người trên","선생님, 오늘 기분이 ⟦좋아 보이세요⟧.","Hôm nay trông cô vui ạ."],
+ ["-아/어 보이는 + N","đứng trước danh từ","⟦편해 보이는⟧ 신발을 샀어요.","Tôi đã mua đôi giày trông thoải mái."],
+ ["-아/어 보여서","vì trông… nên…","⟦맛있어 보여서⟧ 두 개 샀어요.","Trông ngon nên tôi mua hai cái."],
+ ["-아/어 보이고 싶다","muốn trông…","⟦젊어 보이고 싶어서⟧ 머리를 잘랐어요.","Muốn trông trẻ nên tôi đã cắt tóc."],
+ ["-아/어 보였어요","lúc đó trông…","어제 민수 씨가 ⟦바빠 보였어요⟧.","Hôm qua trông Minsu bận."],
+ ["안 … 보여요 / … 보이지 않아요","trông không…, hai cách đều được","⟦안 비싸 보여요⟧. = ⟦비싸 보이지 않아요⟧.","Trông không đắt."]
+],
+"nham": [
+ {"ten":"-아/어 보이다 ↔ -(으)ㄴ 것 같다","y":"보이다 chỉ dựa vào **mắt nhìn**. 것 같다 dựa vào gì cũng được: nhìn, nghe kể, đã ăn, đã dùng thử.",
+  "cau":[["o","(mới nhìn) 김치가 매워 보여요.","Kim chi trông cay."],["o","(đã ăn) 김치가 좀 매운 것 같아요.","Kim chi hình như hơi cay."],["x","(đã ăn) 먹어 보니까 매워 보여요.","ăn rồi thì không dùng 보이다"]]},
+ {"ten":"Danh từ, động từ thì sao?","y":"Danh từ dùng **N처럼 보이다**. Động từ dùng **-는 것 같다 / -(으)ㄹ 것 같다**.",
+  "cau":[["o","민수 씨는 학생처럼 보여요.","Minsu trông như học sinh."],["o","비가 올 것 같아요.","Hình như trời sắp mưa."],["x","비가 와 보여요.","오다 là động từ"]]},
+ {"ten":"Nói về cảm giác của chính mình","y":"Mình mệt thì nói thẳng 피곤해요. Chỉ dùng 보이다 cho mình khi hỏi **người khác nhìn mình thế nào**.",
+  "cau":[["o","저는 지금 피곤해요.","Tôi đang mệt."],["o","제가 피곤해 보여요?","Trông tôi mệt à?"],["x","저는 지금 피곤해 보여요. 그래서 자고 싶어요.","đang nói cảm giác của mình"]]},
+ {"ten":"Ba chữ “보” dễ lẫn","y":"**A-아/어 보이다** trông có vẻ · **V-아/어 보다** thử làm · **N이/가 보이다** nhìn thấy được.",
+  "cau":[["o","옷이 커 보여요.","Áo trông rộng."],["o","옷을 입어 봤어요.","Tôi đã mặc thử áo."],["o","창문으로 산이 보여요.","Nhìn thấy núi qua cửa sổ."]]},
+ {"ten":"Mấy cụm đặc biệt nên nhớ luôn","y":"Có vài cụm nói về tuổi không phải tính từ nhưng người Hàn vẫn dùng: **나이 들어 보이다** (trông già), **… 살은 되어 보이다** (trông phải đến … tuổi).",
+  "cau":[["o","김 선생님은 마흔 가까이 되어 보였다.","Thầy Kim trông gần bốn mươi tuổi.","62494"]]}
+],
+"tuc": ["남의 떡이 커 보인다","Bánh của người khác trông to hơn. Giống câu “đứng núi này trông núi nọ”: đồ của người khác lúc nào trông cũng hơn đồ của mình."],
+"bt": [
+ {"k":"go","ten":"Chia dạng","de":"Viết tính từ sang dạng -아/어 보여요.","luoi":1,"cau":[
+  ["편하다 (thoải mái) → [[편해 보여요]]",""],["작다 (nhỏ) → [[작아 보여요]]",""],["멋있다 (ngầu, đẹp) → [[멋있어 보여요]]",""],
+  ["바쁘다 (bận) → [[바빠 보여요]]","","으 rụng: 바쁘 + 아 → 바빠"],["예쁘다 (xinh) → [[예뻐 보여요]]","","으 rụng: 예쁘 + 어 → 예뻐"],
+  ["무겁다 (nặng) → [[무거워 보여요]]","","ㅂ → 우: 무거워"],["맵다 (cay) → [[매워 보여요]]","","ㅂ → 우: 매워"],
+  ["다르다 (khác) → [[달라 보여요]]","","르 → ㄹ라: 달라"],["어리다 (ít tuổi) → [[어려 보여요]]","","리 + 어 → 려"],["행복하다 (hạnh phúc) → [[행복해 보여요]]",""]]},
+ {"k":"go","ten":"Điền vào câu","de":"Ghép từ trong ngoặc với -아/어 보이다 và đuôi cho sẵn.","cau":[
+  ["민준이는 체구가 크고 좋아서 누가 봐도 [[건강해 보인다]]. (건강하다 + -ㄴ다)","Minjun người to khỏe nên ai nhìn cũng thấy trông khỏe mạnh.","","79033"],
+  ["굽이 높은 하이힐은 키가 [[커 보여서]] 좋기는 하지만 걷기에 매우 불편하다. (크다 + -아/어서)","Giày cao gót trông cao hơn nên cũng thích nhưng đi lại rất bất tiện.","으 rụng: 크 + 어 → 커","71049"],
+  ["가: 한쪽 다리가 [[불편해 보이네요]]? 나: 어제 넘어졌는데 발목이 아파서 걷기가 힘들어요. (불편하다 + -네요)","A: Trông một bên chân bạn không ổn nhỉ? B: Hôm qua tôi bị ngã, đau cổ chân nên đi lại khó.","","62239"],
+  ["다리가 [[아파 보이는데]] 여기에 앉을래요? (아프다 + -는데)","Trông bạn đau chân, ngồi đây không?","으 rụng: 아프 + 아 → 아파","86749"],
+  ["김 선생이 조금 [[무뚝뚝해 보이지만]] 알고 보면 매우 친절한 사람이다. (무뚝뚝하다 + -지만)","Thầy Kim trông hơi lạnh lùng nhưng quen rồi mới biết là người rất tử tế.","","89445"],
+  ["책이 모두 [[재미있어 보여서]] 딱 한 권만 고르기가 어려웠다. (재미있다 + -아/어서)","Cuốn nào trông cũng hay nên khó chọn đúng một cuốn.","","19935"]]},
+ {"k":"chon","ten":"Chọn câu đúng","de":"Chọn đáp án hợp với tình huống.","cau":[
+  ["(Nhìn bánh trong tủ kính) 저 케이크가 정말 ( ).",["맛있어 봐요","맛있어 보여요","맛있는 보여요"],1,"Mới nhìn, chưa ăn: 맛있어 보여요. 아/어 보다 là “thử làm”."],
+  ["(Đã ăn một miếng) 이 떡볶이가 좀 ( ).",["매운 것 같아요","매워 보여요","매워 봐요"],0,"Ăn rồi mới nói thì không dùng 보이다."],
+  ["흐엉 씨는 키가 크고 옷을 잘 입어서 ( ).",["모델 보여요","모델이 보여요","모델처럼 보여요"],2,"모델 là danh từ nên dùng N처럼 보이다. 모델이 보여요 là “nhìn thấy người mẫu”."],
+  ["(Nhìn mây đen) 곧 비가 ( ).",["와 보여요","올 것 같아요","오는 보여요"],1,"오다 là động từ, đoán việc sắp xảy ra dùng -(으)ㄹ 것 같다."],
+  ["할아버지께서 아주 ( ).",["건강해 보이세요","건강해 보세요","건강하세 보여요"],0,"Kính ngữ gắn vào 보이다: 보이세요."],
+  ["저는 오늘 너무 ( ). 그래서 일찍 잘 거예요.",["피곤해 봐요","피곤해 보여요","피곤해요"],2,"Nói cảm giác của chính mình thì nói thẳng 피곤해요."],
+  ["그 책은 ( ) 사실은 아주 재미있어요.",["지루해 보이지만","지루해 보여서","지루해 보이는"],0,"Vẻ ngoài khác thực tế: 보이지만 … 사실은 …"]]},
+ {"k":"noi","ten":"Nhìn tình huống, nói một câu","de":"Tự nói bằng -아/어 보이다 trước, rồi mở câu gợi ý.","cau":[
+  ["😴 Bạn cùng lớp ngáp liên tục.","피곤해 보여요. 어제 늦게 잤어요?","Trông bạn mệt. Hôm qua ngủ muộn à?"],
+  ["🍲 Bạn đăng ảnh món mới nấu.","우와, 정말 맛있어 보여요. 저도 먹고 싶어요.","Ôi, trông ngon thật. Tôi cũng muốn ăn."],
+  ["💇 Bạn mới cắt tóc ngắn.","머리를 자르니까 더 어려 보여요.","Cắt tóc xong trông bạn trẻ hơn."],
+  ["🛋️ Phòng nhỏ nhưng dọn rất gọn.","정리를 잘해서 방이 넓어 보여요.","Dọn gọn nên phòng trông rộng."],
+  ["📚 Đồng nghiệp có cả chồng tài liệu trên bàn.","많이 바빠 보이는데 좀 도와 드릴까요?","Trông anh/chị bận quá, tôi giúp một tay nhé?"],
+  ["👩‍🏫 Lần đầu gặp thì sợ, quen rồi mới biết là người tốt bụng.","처음에는 무서워 보였지만 사실은 아주 친절해요.","Lúc đầu trông đáng sợ nhưng thật ra rất tốt bụng."]]},
+ {"k":"noi","ten":"Dịch sang tiếng Hàn","de":"Tự dịch ra vở hoặc nói to, rồi mở câu gợi ý.","cau":[
+  ["Đôi giày này trông thoải mái nhỉ.","이 신발이 편해 보이네요."],
+  ["Hôm nay trông Minsu không vui.","오늘 민수 씨가 기분이 안 좋아 보여요."],
+  ["Mặc đồ đen vào trông gầy hơn.","검은색 옷을 입으면 더 날씬해 보여요."],
+  ["Quán đó trông cũ nhưng đồ ăn rất ngon.","그 식당은 오래돼 보이지만 음식이 아주 맛있어요."],
+  ["Bài này trông dễ nhưng thật ra khó.","이 문제는 쉬워 보이지만 사실은 어려워요."]]},
+ {"k":"go","ten":"Điền câu trong đề thật","de":"Câu trích từ đề TOPIK II đã công khai. Ghép từ trong ngoặc với -아/어 보이다.","cau":[
+  ["활쏘기는 [[쉬워 보이지만]] 판단력과 인내심이 필요한 운동이다. (쉽다 + -지만)","Bắn cung trông dễ nhưng là môn cần khả năng phán đoán và tính kiên nhẫn.","ㅂ → 우: 쉬워","Đề TOPIK II kỳ 41 · Đọc câu 19"],
+  ["제일 오른쪽에 있는 줄무늬 넥타이가 [[괜찮아 보이네요]]. (괜찮다 + -네요)","Chiếc cà vạt kẻ sọc ở ngoài cùng bên phải trông được đấy.","","Đề TOPIK II kỳ 91 · Nghe câu 1"],
+  ["거실이 너무 넓어서 [[허전해 보였는데]] 이렇게 화분을 몇 개 놓으니까 훨씬 좋지? (허전하다 + -았/었는데)","Phòng khách rộng quá nên trông trống trải, đặt mấy chậu cây thế này đẹp hơn hẳn nhỉ?","","Đề TOPIK II kỳ 35 · Nghe câu 7"]]},
+ {"k":"chon","ten":"Làm câu đề thật","de":"Đọc lời thoại rồi chọn đáp án.","dai":1,"cau":[
+  ["남자: 우리 차 한잔할까? 저 카페 어때?\n여자: 그래. 분위기 ⟦좋아 보인다⟧.\n남자: ( )",["카페를 찾고 있어.","같이 들어가 보자.","벌써 만난 것 같아.","차를 마시기로 했어."],1,"Bạn nữ khen quán trông không khí hay → bạn nam rủ “cùng vào thử đi”.","Đề TOPIK II kỳ 102 · Nghe câu 4"],
+  ["남자: 이 소파로 살까? 우리 집 거실이 넓지 않으니까 밝은색이 좋겠지?\n여자: 그렇긴 한데 밝은 건 관리가 힘드니까 어두운 걸로 하는 게 어때?\n남자: 거실도 작은데 색까지 어두우면 더 ⟦좁아 보여서⟧ 안 좋을 것 같아.\n남자의 중심 생각은?",["거실에 맞는 크기의 소파를 골라야 한다.","마음에 드는 색의 소파를 찾기가 어렵다.","관리하기 쉬운 소파를 구입하는 것이 좋다.","거실이 넓어 보이는 밝은색의 소파를 사고 싶다."],3,"Màu tối thì phòng trông chật hơn → bạn nam muốn mua sofa màu sáng cho phòng trông rộng.","Đề TOPIK II kỳ 102 · Nghe câu 18"]]}
+]
+}

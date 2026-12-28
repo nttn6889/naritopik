@@ -6,10 +6,12 @@
     > câu Hàn (⟦…⟧ = chỗ tô) <TAB> câu Việt <TAB> mã mục 한국어기초사전      ← câu ví dụ, giữ nguyên văn từ điển
     > câu Hàn <TAB> câu Việt <TAB> tự soạn      ← từ điển không có câu nào thì Nari tự soạn (cô 27/12); trang ghi rõ, không ghi nguồn từ điển
 - Nguồn câu ví dụ: 한국어기초사전 (국립국어원), CC BY-SA 2.0 KR: phải ghi nguồn + giữ cùng giấy phép (khung NGUON cuối bài).
+- data/ngu-phap-hoc-sau/<số>.json: có file thì trang mẫu đó thêm thẻ “Học sâu” (cô 28/12), xem ngu_phap_hoc_sau.py.
 - Bản nháp lời giải thích đủ 273 mẫu: kho nari-giaoan tools/ngu_phap_cong_khai/soan.txt.
 """
 import json, os, re
 from html import escape
+import ngu_phap_hoc_sau
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 GOC = '/ngu-phap-tieng-han/'
@@ -152,12 +154,17 @@ def build(B):
         de = de if len(de) <= 158 else de[:155].rsplit(' ', 1)[0] + '…'
         nav = lambda m, a, z: f'<a class="nut" href="{url[m]}">{a}<span class="ko" lang="ko">{escape((TEN[m - 1][1] or TEN[m - 1][0]).split(", ")[0])}</span>{z}</a>'
         chia = ''.join('<li class="ko">' + re.sub(r'(→|:) (.*)', r'\1 <b>\2</b>', escape(x)) + '</li>' for x in g['chia'])
+        sau = ngu_phap_hoc_sau.the(n)
+        mo_the = dong_the = js_the = ''
+        if sau:
+            mo_the = f'''{sau[0]}<div class="tabs" role="tablist"><button role="tab" data-t="bai" aria-selected="true">📖 Bài học</button><button role="tab" data-t="sau" aria-selected="false">🔎 Học sâu</button></div><div class="tam hien" data-t="bai">'''
+            dong_the, js_the = f'</div><div class="tam hs" data-t="sau" id="hoc-sau-tam">{sau[1]}</div>', sau[2]
         body = f'''{CSS}<div class="ns"><div class="dau gon"><div class="duong"><a href="/">Trang chủ</a><span>›</span><a href="{GOC}">Ngữ pháp tiếng Hàn</a><span>›</span><b>{b} · Bài {l}</b></div></div>
-<div class="than"><div class="tb"><span class="so">{hai(n)}</span><div><h1 class="ko" lang="ko">{tl(t)}</h1><span>{escape(g["nghia"])}</span></div><span class="tr">{b} · Bài {l}</span></div>
+<div class="than"><div class="tb"><span class="so">{hai(n)}</span><div><h1 class="ko" lang="ko">{tl(t)}</h1><span>{escape(g["nghia"])}</span></div><span class="tr">{b} · Bài {l}</span></div>{mo_the}
 <h2><span class="ko">설명</span> Cách dùng</h2><p class="giai">{escape(g["dung"])}</p>
 <h2><span class="ko">활용</span> Cách chia, cách ghép</h2><ul class="chia">{chia}</ul>
 <h2><span class="ko">예문</span> Câu ví dụ</h2><p style="margin:0"><button class="nut" data-hd>Mở dịch câu ví dụ</button></p><ul class="vd">{"".join(cau(*x) for x in g["ex"])}</ul>
 <h2><span class="ko">주의</span> Lưu ý</h2><ul class="luu">{"".join(f"<li>{escape(x)}</li>" for x in g["luu"])}</ul>
-{nguon(g["ex"])}
-<div class="bn">{nav(ds[k - 1], "← ", "") if k else "<span></span>"}<a class="nut" href="{GOC}">Mục lục</a>{nav(ds[k + 1], "", " →") if k + 1 < len(ds) else "<span></span>"}</div></div></div>{JS}'''
+{nguon(g["ex"])}{dong_the}
+<div class="bn">{nav(ds[k - 1], "← ", "") if k else "<span></span>"}<a class="nut" href="{GOC}">Mục lục</a>{nav(ds[k + 1], "", " →") if k + 1 < len(ds) else "<span></span>"}</div></div></div>{JS}{js_the}'''
         B.write(url[n], B.layout(url[n], ti, de, body, 'npth', [ld], 'article'))
