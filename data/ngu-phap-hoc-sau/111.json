@@ -1,0 +1,98 @@
+{
+"tom":"So với mức chung thì **nghiêng về phía đó**: “khá là…, thuộc loại…”. Nghe nhẹ hơn nói thẳng, nên người Hàn hay dùng khi nói về mình và khi nhận xét người khác.",
+"duoi_ten":"Dạng hay gặp",
+"th":[
+ {"bt":"🙋","ten":"Giới thiệu tính cách, thói quen của mình","y":"Rất hay dùng khi tự giới thiệu, phỏng vấn, nói chuyện làm quen.",
+  "cum":[["말이 적은 편이에요","khá ít nói"],["활발한 편이에요","khá năng động"],["낯을 가리는 편이에요","thuộc kiểu ngại người lạ"],["일찍 일어나는 편이에요","thuộc kiểu dậy sớm"]],
+  "vd":[["나는 결정을 쉽게 ⟦못하는 편이라⟧ 자주 갈등에 빠진다.","Tôi thuộc kiểu khó quyết định nên hay phân vân. (văn viết)","16223"],
+        ["지수는 쇼핑 목록을 작성해서 꼭 필요한 물건만 ⟦사는 편이다⟧.","Jisu thuộc kiểu viết sẵn danh sách rồi chỉ mua đồ thật cần. (văn viết)","72995"]]},
+ {"bt":"💬","ten":"Nhận xét người khác một cách tế nhị","y":"Khi chê, thêm **좀** (hơi) và 편이다 cho nhẹ lời.",
+  "cum":[["성격이 급한 편이에요","tính khá nóng vội"],["좀 까다로운 편이에요","hơi khó tính"],["조용한 편이에요","khá trầm"],["키가 큰 편이에요","khá cao"]],
+  "vd":[["가: 민준은 성격이 좀 ⟦까다로운 편인⟧ 것 같아요. 나: 그렇게 사람이 어려우면 사회생활을 하기 힘든데.","A: Minjun có vẻ hơi khó tính. B: Khó gần như thế thì ra ngoài xã hội sẽ vất vả đấy.","62232"],
+        ["그는 일 처리가 꼼꼼하지 못하고 좀 ⟦거친 편이다⟧.","Anh ấy làm việc không kỹ, hơi ẩu. (văn viết)","16551"]]},
+ {"bt":"🛒","ten":"Nhận xét giá cả, quán xá, nhà cửa","y":"Hay so sánh hai mặt: -지만, -(으)ㄴ 대신에, -(으)ㄴ 반면에.",
+  "cum":[["값이 싼 편이에요","giá khá rẻ"],["값이 비싼 편이에요","giá khá đắt"],["방이 넓은 편이에요","phòng khá rộng"],["깨끗한 편이에요","khá sạch"]],
+  "vd":[["편의점은 이십사 시간 운영해서 편리한 대신에 값이 조금 ⟦비싼 편이다⟧.","Cửa hàng tiện lợi mở 24 giờ nên tiện, bù lại giá hơi đắt. (văn viết)","72705"],
+        ["우리 할머니 댁은 마당이 넓은 반면에 집 내부는 ⟦좁은 편이다⟧.","Nhà bà tôi sân rộng, còn bên trong thì khá chật. (văn viết)","72999"]]},
+ {"bt":"🌤️","ten":"So sánh thời tiết, nơi sống","y":"Khung câu: **N보다 / N에 비해 / N에 비하면** … -(으)ㄴ 편이다 (so với N thì khá…).",
+  "cum":[["따뜻한 편이에요","khá ấm"],["추운 편이에요","khá lạnh"],["교통이 편리한 편이에요","đi lại khá tiện"],["공기가 좋은 편이에요","không khí khá trong lành"]],
+  "vd":[["어제에 비하면 오늘 날씨는 ⟦좋은 편이다⟧.","So với hôm qua thì hôm nay thời tiết khá đẹp. (văn viết)","15641"],
+        ["강남 지방은 강북 지방보다 기온이 높고 날씨가 ⟦따뜻한 편이다⟧.","Vùng phía nam sông có nhiệt độ cao hơn phía bắc sông, thời tiết khá ấm. (văn viết)","14853"]]},
+ {"bt":"🔁","ten":"Nói mức độ thường xuyên, nhiều ít","y":"Với động từ, thêm từ chỉ mức độ: **자주, 많이, 잘, 거의, 별로**.",
+  "cum":[["자주 가는 편이에요","khá hay đi"],["많이 마시는 편이에요","uống khá nhiều"],["골고루 먹는 편이에요","ăn khá đa dạng, không kén"],["거의 안 보는 편이에요","gần như không xem"]],
+  "vd":[["가: 책을 많이 ⟦읽는 편인가요⟧? 나: 한 달에 두 권쯤 읽습니다.","A: Bạn có thuộc kiểu đọc nhiều sách không? B: Mỗi tháng tôi đọc khoảng hai cuốn.","62537"],
+        ["승규는 책을 읽는 것을 좋아해서 주말마다 거의 도서관에 ⟦가는 편이다⟧.","Seunggyu thích đọc sách nên cuối tuần nào cũng gần như ra thư viện. (văn viết)","72995"]]},
+ {"bt":"🎣","ten":"Đánh giá một việc đã xong","y":"Việc đã xảy ra: **V-(으)ㄴ 편이다**. So với mọi khi thì khá nhiều, khá tốt…",
+  "cum":[["잘 본 편이에요","(thi) làm khá tốt"],["일찍 온 편이에요","đến khá sớm"],["빨리 끝난 편이에요","xong khá nhanh"],["많이 먹은 편이에요","ăn khá nhiều"]],
+  "vd":[["가: 지난 주말에 낚시하러 간다더니 고기는 많이 잡았어? 나: 이번에는 새로운 곳으로 낚시를 갔는데 평소보다 많이 ⟦잡은 편이야⟧.","A: Nghe nói cuối tuần trước cậu đi câu, có được nhiều cá không? B: Lần này mình đi chỗ mới, câu được khá nhiều so với mọi khi.","73003"],
+        ["민준이가 배탈이 난 후로 잘 먹지 못하더니 오늘은 많이 ⟦먹은 편이네요⟧.","Từ hôm đau bụng Minjun không ăn được mấy, hôm nay thì ăn khá nhiều rồi nhỉ.","73003"]]},
+ {"bt":"📊","ten":"Nhận xét số liệu trong bài nghe, bài đọc","y":"Tỉ lệ, số lượng, mức độ: nêu nhận xét chung, không cần con số chính xác.",
+  "cum":[["비율이 높은 편이다","tỉ lệ khá cao"],["비율이 낮은 편이다","tỉ lệ khá thấp"],["수가 적은 편이다","số lượng khá ít"],["기간이 긴 편이다","thời gian khá dài"]],
+  "vd":[["교수님, 우리나라는 영유아 발달 장애의 조기 진단율이 ⟦낮은 편이라고요⟧.","Thưa giáo sư, nghe nói ở nước ta tỉ lệ chẩn đoán sớm rối loạn phát triển ở trẻ nhỏ khá thấp.","Đề TOPIK II kỳ 102 · Nghe câu 37"],
+        ["남자에 비해 여자가 수명이 ⟦긴 편이다⟧.","So với nam thì nữ sống khá thọ. (văn viết)","15641"]]}
+],
+"duoi":[
+ ["A-(으)ㄴ 편이에요","tính từ","우리 동네는 ⟦조용한 편이에요⟧.","Khu tôi ở khá yên tĩnh."],
+ ["V-는 편이에요","động từ, thói quen","저는 밥을 천천히 ⟦먹는 편이에요⟧.","Tôi thuộc kiểu ăn chậm."],
+ ["있다/없다 → 있는/없는 편","kể cả 맛있다, 재미없다","그 식당은 ⟦맛있는 편이에요⟧.","Quán đó khá ngon."],
+ ["V-(으)ㄴ 편이에요","việc đã xong","이번 시험은 잘 ⟦본 편이에요⟧.","Lần này tôi thi khá tốt."],
+ ["-(으)ㄴ/는 편이라서","vì khá… nên…","더위를 많이 ⟦타는 편이라서⟧ 여름이 싫어요.","Tôi thuộc kiểu chịu nóng kém nên ghét mùa hè."],
+ ["-(으)ㄴ/는 편이지만","khá… nhưng…","좀 ⟦비싼 편이지만⟧ 자주 가요.","Hơi đắt nhưng tôi hay đến."],
+ ["-(으)ㄴ/는 편이었어요","trước đây thuộc loại…","어릴 때는 키가 ⟦작은 편이었어요⟧.","Hồi nhỏ tôi khá thấp."]
+],
+"nham":[
+ {"ten":"Tính từ hay động từ?","y":"Tính từ **-(으)ㄴ**, động từ **-는**. Từ có 있다, 없다 luôn dùng **-는**.",
+  "cau":[["o","이 방은 큰 편이에요.","Phòng này khá rộng."],["x","이 방은 크는 편이에요.","크다 “to” là tính từ"],["x","이 영화는 재미있은 편이에요.","phải là 재미있는"]]},
+ {"ten":"Động từ đứng một mình nghe cụt","y":"“Thuộc kiểu ăn” thì chưa rõ ăn thế nào. Thêm **많이, 자주, 잘, 일찍**…",
+  "cau":[["o","저는 물을 많이 마시는 편이에요.","Tôi thuộc kiểu uống nhiều nước."],["x","저는 물을 마시는 편이에요.","thiếu từ chỉ mức độ"]]},
+ {"ten":"-(으)ㄴ/는 편이다 ↔ -(으)ㄴ/는 것 같다","y":"편이다: **đã biết**, so với mức chung. 것 같다: **đoán**, chưa chắc.",
+  "cau":[["o","(ăn nhiều lần rồi) 그 집 김치는 매운 편이에요.","Kim chi quán đó thuộc loại cay."],["o","(nhìn rồi đoán) 저 김치는 매운 것 같아요.","Kim chi kia hình như cay."]]},
+ {"ten":"Số chính xác, sự thật rõ ràng","y":"Đã có con số cụ thể thì nói thẳng, không dùng 편이다.",
+  "cau":[["o","제 키는 170cm예요.","Tôi cao 170cm."],["o","저는 키가 큰 편이에요.","Tôi khá cao."],["x","제 키는 170cm인 편이에요.","đã có số chính xác"]]},
+ {"ten":"-는 편이 좋다 / 빠르다","y":"Có **더, 낫다, 좋다, 빠르다** ở sau thì là mẫu khác: “làm thế thì hơn”.",
+  "cau":[["o","길이 막히니까 걸어가는 편이 더 빨라요.","Đường tắc nên đi bộ còn nhanh hơn."]]}
+],
+"bt":[
+ {"k":"go","ten":"Chia dạng","de":"Viết sang dạng -(으)ㄴ/는 편이에요.","luoi":1,"cau":[
+  ["높다 (cao) → [[높은 편이에요]]",""],["바쁘다 (bận) → [[바쁜 편이에요]]",""],["조용하다 (yên tĩnh) → [[조용한 편이에요]]",""],
+  ["춥다 (lạnh) → [[추운 편이에요]]","","ㅂ → 우: 추운"],["쉽다 (dễ) → [[쉬운 편이에요]]","","ㅂ → 우: 쉬운"],["길다 (dài) → [[긴 편이에요]]","","ㄹ rụng: 길 + ㄴ → 긴"],
+  ["재미없다 (chán) → [[재미없는 편이에요]]","","có 없다 → -는"],["잘 먹다 (ăn khỏe) → [[잘 먹는 편이에요]]",""],
+  ["많이 걷다 (đi bộ nhiều) → [[많이 걷는 편이에요]]","","trước -는 không đổi: 걷는"],["자주 만들다 (hay làm) → [[자주 만드는 편이에요]]","","ㄹ rụng: 만들 + 는 → 만드는"]]},
+ {"k":"go","ten":"Điền vào câu","de":"Ghép từ trong ngoặc với phần cho sẵn, nhớ chọn -(으)ㄴ hay -는.","cau":[
+  ["이 아르바이트는 시급이 [[큰 편이라]] 학생들 사이에서 인기가 많다. (크다 + 편이라)","Việc làm thêm này lương giờ khá cao nên được học sinh ưa chuộng.","","66586"],
+  ["승규네 회사는 월급은 [[많지 않은 편이지만]] 근무 환경이 좋다. (많지 않다 + 편이지만)","Công ty Seunggyu lương không cao lắm nhưng môi trường làm việc tốt.","tính từ + 지 않다 → 않은","73003"],
+  ["유민이는 외국인 친구와 자주 영어로 이야기해서 그런지 영어를 [[잘하는 편이에요]]. (잘하다 + 편이에요)","Chắc do hay nói chuyện bằng tiếng Anh với bạn nước ngoài nên Yumin khá giỏi tiếng Anh.","잘하다 là động từ → -는","72995"],
+  ["인스턴트 음식은 열량이 높은 반면 영양은 [[적은 편이어서]] 먹지 않는 것이 건강에 좋다. (적다 + 편이어서)","Đồ ăn liền nhiều calo mà khá ít dinh dưỡng nên không ăn thì tốt cho sức khỏe.","","73003"],
+  ["민준이는 고향에 계신 부모님을 자주 찾아뵙지 못해서 주로 전화로 안부를 [[묻는 편이다]]. (묻다 + 편이다)","Minjun không hay về thăm bố mẹ ở quê được nên thường hỏi thăm qua điện thoại.","","72995"],
+  ["그는 맡은 일을 열심히 해냈고, 성실한 만큼 승진도 [[빠른 편이었다]]. (빠르다 + 편이었다)","Anh ấy chăm chỉ làm tròn việc được giao, siêng năng nên thăng tiến cũng khá nhanh.","","68755"]]},
+ {"k":"chon","ten":"Chọn câu đúng","de":"Chọn đáp án hợp với tình huống.","cau":[
+  ["이 가방은 값이 ( ).",["싸는 편이에요","싼 편이에요","쌀 편이에요"],1,"싸다 “rẻ” là tính từ → 싼."],
+  ["저는 아침을 꼭 ( ).",["먹는 편이에요","먹을 편이에요","먹다 편이에요"],0,"Thói quen, động từ → -는."],
+  ["그 식당은 음식이 ( ).",["맛있은 편이에요","맛있을 편이에요","맛있는 편이에요"],2,"맛있다 có 있다 → -는."],
+  ["(Chưa ăn, chỉ nhìn) 저 음식은 좀 ( ).",["매운 편이에요","매울 것 같아요","맵는 편이에요"],1,"Chưa biết, chỉ đoán → 것 같다."],
+  ["(Câu nào tự nhiên hơn?) 저는 영화를 ( ).",["자주 보는 편이에요","보는 편이에요","볼 편이에요"],0,"Động từ cần từ chỉ mức độ: 자주."],
+  ["(Thi xong, kết quả khá) 지난 시험은 잘 ( ).",["볼 편이에요","보는 편이에요","본 편이에요"],2,"Việc đã xong → V-(으)ㄴ 편이다."],
+  ["저는 추위를 많이 ( ) 겨울에는 밖에 잘 안 나가요.",["타는 편이지만","타는 편이라서","타는 편이었는데"],1,"Chịu lạnh kém nên ít ra ngoài → 편이라서."]]},
+ {"k":"noi","ten":"Nhìn tình huống, nói một câu","de":"Tự nói bằng -(으)ㄴ/는 편이다 trước, rồi mở câu gợi ý.","cau":[
+  ["🌙 Bạn thường thức đến 1 giờ đêm.","저는 늦게 자는 편이에요.","Tôi thuộc kiểu ngủ muộn."],
+  ["☕ Mỗi ngày bạn uống ba cốc cà phê.","저는 커피를 많이 마시는 편이에요.","Tôi uống cà phê khá nhiều."],
+  ["😳 Gặp người lạ bạn hay ngại.","저는 낯을 좀 가리는 편이에요.","Tôi thuộc kiểu hơi ngại người lạ."],
+  ["👟 Đôi giày hơi đắt, bạn muốn nói khéo.","이 신발은 좀 비싼 편이네요.","Đôi giày này hơi đắt nhỉ."],
+  ["🚌 Nhà bạn gần bến xe buýt và ga tàu.","우리 집은 교통이 편리한 편이에요.","Nhà tôi đi lại khá tiện."],
+  ["🏃 Hôm nay bạn đến lớp sớm hơn mọi khi.","오늘은 일찍 온 편이에요.","Hôm nay tôi đến khá sớm."]]},
+ {"k":"noi","ten":"Dịch sang tiếng Hàn","de":"Tự dịch ra vở hoặc nói to, rồi mở câu gợi ý.","cau":[
+  ["Em tôi khá cao.","제 동생은 키가 큰 편이에요."],
+  ["Tôi khá hay đi dạo.","저는 산책을 자주 하는 편이에요."],
+  ["Quán này khá rẻ nên đông học sinh.","이 식당은 싼 편이라서 학생이 많아요."],
+  ["Hồi nhỏ tôi khá ít nói.","어릴 때 저는 말이 없는 편이었어요."],
+  ["Mùa đông ở Việt Nam không lạnh lắm.","베트남의 겨울은 별로 춥지 않은 편이에요."]]},
+ {"k":"go","ten":"Điền câu trong đề thật","de":"Câu trích từ đề TOPIK II đã công khai.","cau":[
+  ["운동선수들의 평균 은퇴 연령은 23.6세로 매우 [[짧은 편이다]]. (짧다 + 편이다)","Tuổi giải nghệ trung bình của vận động viên là 23,6 tuổi, thuộc loại rất sớm.","","Đề TOPIK II kỳ 102 · Đọc câu 39"],
+  ["우리 호텔은 고객 만족도는 높은 데 비해 이용 후기는 [[적은 편이잖아요]]. (적다 + 편이잖아요)","Khách sạn chúng ta khách hài lòng cao nhưng số đánh giá lại khá ít mà.","","Đề TOPIK II kỳ 64 · Nghe câu 21"],
+  ["회사에서도 이용을 [[권장하는 편이고]], 이용해 본 사원들도 만족스러워 하던데. (권장하다 + 편이고)","Công ty cũng khá khuyến khích dùng, nhân viên dùng thử rồi cũng thấy hài lòng mà.","권장하다 là động từ → -는","Đề TOPIK II kỳ 36 · Nghe câu 23"]]},
+ {"k":"chon","ten":"Câu ngữ pháp đề thật có -는 편이다","de":"Trong ba câu này 편이다 là đáp án gài. Chọn đáp án đúng và tự nói vì sao 편이다 sai.","cau":[
+  ["내일 친구와 함께 놀이공원에 ( ).",["가는 편이다","가는 중이다","가기로 했다","간 적이 있다"],2,"Có 내일 (ngày mai): một kế hoạch đã hẹn → 가기로 했다. 가는 편이다 nói về thói quen nên không hợp.","Đề TOPIK II kỳ 47 · Đọc câu 1"],
+  ["꽃이 피기 시작하는 걸 보니 봄이 ( ).",["오곤 한다","온 모양이다","오는 편이다","온 적이 있다"],1,"-는 걸 보니 (nhìn thấy… thì) → đoán: 온 모양이다. 편이다 không dùng để đoán.","Đề TOPIK II kỳ 83 · Đọc câu 2"],
+  ["후배가 한 잘못을 알고 있었지만 미안해할까 봐 ⟦모르는 척했다⟧.\n(Chọn cách nói giống phần tô vàng)",["모르는 체했다","모르는 듯했다","모르는 편이다","모르기 마련이다"],0,"척하다 = 체하다: giả vờ. 모르는 편이다 là “thuộc loại không biết”.","Đề TOPIK II kỳ 37 · Đọc câu 4"]]}
+]
+}

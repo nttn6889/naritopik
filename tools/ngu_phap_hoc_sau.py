@@ -2,7 +2,7 @@
 
 Mẫu nào có file data/ngu-phap-hoc-sau/<số mẫu>.json thì trang mẫu đó có 2 thẻ: Bài học · Học sâu (link #hoc-sau). Không có file thì trang giữ nguyên.
 - th: tình huống {bt biểu tượng, ten, y, cum [[Hàn, Việt]], vd [[câu ⟦tô⟧, dịch, nguồn]]}
-- duoi: [đuôi, nghĩa, câu ⟦tô⟧, dịch] · nham: {ten, y, cau [[o|x, câu, dịch/lý do, mã từ điển?]]} · tuc: [tục ngữ, nghĩa]
+- duoi: [đuôi, nghĩa, câu ⟦tô⟧, dịch], duoi_ten = tên mục nếu không phải “Đuôi câu hay đi cùng” · nham: {ten, y, cau [[o|x, câu, dịch/lý do, mã từ điển?]]} · tuc: [tục ngữ, nghĩa]
 - bt: k = go (ô [[đáp án|cách khác]]: [câu, dịch, mẹo, nguồn]) · chon ([đề, lựa chọn, số đáp án từ 0, giải thích, nguồn]) · noi ([đề, câu Hàn, dịch])
 - Nguồn: mã mục 한국어기초사전 (câu giữ nguyên văn; bài điền chỉ đục ô) | “tự soạn” | “Đề TOPIK II kỳ …”. Trang công khai: KHÔNG chép câu, bài tập trong sách Seoul, 경희.
 - Kiểm: python3 tools/ngu_phap_cong_khai/hoc_sau_kiem.py (kho nari-giaoan).
@@ -63,9 +63,9 @@ def the(n):
         f'<li class="{c[0]}"><b>{"✓" if c[0] == "o" else "✗"}</b><div><span class="ko" lang="ko">{E(c[1])}</span><small>{E(c[2])}</small></div></li>' for c in x['cau']) + '</ul></section>' for x in D['nham'])
     tuc = f'<p class="tuc"><b class="ko" lang="ko">{E(D["tuc"][0])}</b>{E(D["tuc"][1])}</p>' if D.get('tuc') else ''
     body = f'''<p class="giai">{dam(D["tom"])}</p>
-<p class="hang nhay"><button class="nut" data-toi="hs1">Tình huống</button><button class="nut" data-toi="hs2">Đuôi câu</button><button class="nut" data-toi="hs3">Dễ nhầm</button><button class="nut" data-toi="hs4">Luyện tập</button></p>
+<p class="hang nhay"><button class="nut" data-toi="hs1">Tình huống</button><button class="nut" data-toi="hs2">{"Dạng hay gặp" if D.get("duoi_ten") else "Đuôi câu"}</button><button class="nut" data-toi="hs3">Dễ nhầm</button><button class="nut" data-toi="hs4">Luyện tập</button></p>
 {h2(1, "상황", f"{len(D['th'])} tình huống hay dùng")}<p class="hang"><button class="nut" data-dich>Mở hết bản dịch</button></p>{th}
-{h2(2, "활용", "Đuôi câu hay đi cùng")}<ul class="du">{duoi}</ul>
+{h2(2, "활용", E(D.get("duoi_ten", "Đuôi câu hay đi cùng")))}<ul class="du">{duoi}</ul>
 {h2(3, "비교", "Phân biệt, tránh nhầm")}<div class="nhs">{nham}</div>{tuc}
 {h2(4, "연습", f"Luyện tập: {len(D['bt'])} bài")}{"".join(bai(i, b) for i, b in enumerate(D["bt"], 1))}
 <p class="nguon">Câu ví dụ và câu điền tiếng Hàn lấy từ <a href="https://krdict.korean.go.kr/" rel="noopener">한국어기초사전</a>, Viện Quốc ngữ Hàn Quốc (국립국어원), giấy phép <a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" rel="license noopener">CC BY-SA 2.0 KR</a>; Nari TOPIK dịch, tô màu, đục ô trống, phần này dùng cùng giấy phép. Câu đề thật có ghi kỳ thi và số câu (đề TOPIK II do 국립국제교육원 công khai). Các câu còn lại do Nari TOPIK tự soạn.</p>'''
