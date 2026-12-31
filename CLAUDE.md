@@ -114,3 +114,7 @@ Repo này chạy GitHub Pages ở tên miền `naritopik.com` (file `CNAME`). H�
 - Trang danh sách + mỗi cuốn một trang chi tiết. Sinh bằng `python3 tools/sach.py` (ghi `noi-dung/80-sach-danh-sach.html`, `81-sach-*.html`) rồi `python3 tools/build.py`; không sửa tay file sinh ra. Dữ liệu ở `tools/sach.py`: `SACH` (thông tin), `GT` (giới thiệu), `ML`/`CD` (mục lục tóm tắt), `XEM` (link trang nhà xuất bản).
 - Link affiliate: điền `mua='…'` cho từng cuốn; trống thì nút mua và dòng “link tiếp thị” tự ẩn. Ảnh bìa: đặt `assets/sach/<slug>.jpg` (ảnh cô chụp hoặc đã được phép), tự thay bìa minh họa.
 - Giới thiệu, mục lục viết lại bằng tiếng Việt, không chép nguyên văn. Mở thêm bài ngữ pháp Seoul thì chạy lại `tools/sach.py` để cập nhật link.
+
+## Seri “Hàn Quốc có gì mới?” `/han-quoc-co-gi-moi/` (cô 31/12)
+- Mỗi tin một trang: tin nhanh tiếng Việt ở trên, dưới là bài học (nguyên văn + dịch, từ vựng, bài tập). Dữ liệu `data/tin-han/NNN-<slug>.json` → `python3 tools/tin_han.py` rồi `python3 tools/build.py`; không sửa tay `noi-dung/82-tin-han-*`.
+- Facebook chỉ 1 ảnh tiêu đề + caption có link về trang; ảnh và caption ở kho `nari-fb` (`fb/TIN-HAN.md`).
